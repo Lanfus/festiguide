@@ -11174,5 +11174,89 @@
    -1.5239
   ],
   "lineup_edition": "2027"
+ },
+ {
+  "slug": "pete-the-monkey",
+  "name": "Pete the Monkey Festival",
+  "short": "Pete the Monkey",
+  "city": "Saint-Aubin-sur-Mer (Seine-Maritime)",
+  "country": "France",
+  "region": "Normandie",
+  "venue": "Saint-Aubin-sur-Mer, sur la côte d'Albâtre près de Dieppe",
+  "maps_q": "Saint-Aubin-sur-Mer 76740",
+  "genres": [
+   "Électro",
+   "Pop",
+   "Musiques du monde",
+   "Indie",
+   "Écoresponsable"
+  ],
+  "mois": [
+   "juillet"
+  ],
+  "dates": "8 – 10 juillet 2027",
+  "iso": [
+   "2027-07-08",
+   "2027-07-10"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la prochaine édition (8, 9 et 10 juillet 2027) affichées sur la page d'accueil du site officiel, relevées le 30 novembre 2026. Programmation 2027 pas encore annoncée.",
+  "price_from": null,
+  "price_label": "Voir la billetterie officielle",
+  "prices": [],
+  "prices_note": "Aucun tarif 2027 publié sur le site officiel au 30 novembre 2026, et les tarifs de l'édition 2026 n'y sont plus affichés. Billets ni remboursables ni échangeables ; tarif réduit pour les personnes en situation de handicap, accompagnant gratuit (FAQ officielle).",
+  "last_label": "Édition 2026",
+  "last_dates": "10 – 12 juillet 2026",
+  "lineup": [
+   "Sébastien Tellier",
+   "Étienne de Crécy",
+   "Ino Casablanca",
+   "Marlon Magnée (La Femme)",
+   "Fulu Miziki",
+   "Magi Merlin",
+   "KiLLOWEN",
+   "Camille Yembe",
+   "Kids Return",
+   "Sam Tshabalala"
+  ],
+  "lineup_note": "Aucun artiste 2027 annoncé. Quelques noms de l'édition 2026 (13e édition), d'après la page « Le programme 2026 » du site officiel, qui en liste environ 70.",
+  "about": "Petit festival associatif et à but non lucratif créé en 2012 dans un village du bord de mer en Normandie. Il mise sur les découvertes plutôt que sur les grosses têtes d'affiche, avec une programmation éclectique la nuit, des activités familiales le jour (ateliers, conférences sur l'écologie, cabaret, stand-up) et une scénographie soignée. Les bénéfices soutiennent une association bolivienne qui recueille des animaux victimes de la déforestation et du trafic.",
+  "access": [
+   "Gare la plus proche : Dieppe, à 20 km (environ 2h15 de train depuis Paris), puis navette du festival plusieurs fois par jour",
+   "Bus directs depuis Paris, Rouen, Le Havre et Caen, à réserver via la page « How to get there » du festival",
+   "Depuis le Royaume-Uni : ferry Newhaven – Dieppe, navettes pour les piétons depuis le port le premier et le dernier jour",
+   "Attention à l'homonyme : c'est Saint-Aubin-sur-Mer en Seine-Maritime (76), pas celui du Calvados"
+  ],
+  "tips": [
+   "Camping à 5 minutes à pied du site, emplacements au premier arrivé : venir tôt ; glamping et emplacements caravane proposés sur la billetterie",
+   "Les nuits sont fraîches sur la côte normande : prévoir duvet chaud et couvertures",
+   "Alcool interdit sur le site du festival mais autorisé au camping ; chiens, feux et barbecues interdits",
+   "Festival ouvert à tous les âges, avec une programmation familiale en journée"
+  ],
+  "official": "https://petethemonkeyfestival.org/",
+  "sources": [
+   [
+    "Pete the Monkey : site officiel (dates 2027)",
+    "https://petethemonkeyfestival.org/"
+   ],
+   [
+    "Pete the Monkey : infos pratiques et FAQ",
+    "https://petethemonkeyfestival.org/en/infos"
+   ],
+   [
+    "Pete the Monkey : le programme 2026",
+    "https://petethemonkeyfestival.org/line-up"
+   ]
+  ],
+  "liens": [
+   [
+    "Infos pratiques, accès et accessibilité",
+    "https://petethemonkeyfestival.org/en/infos"
+   ]
+  ],
+  "geo": [
+   49.8881,
+   0.8759
+  ]
  }
 ]

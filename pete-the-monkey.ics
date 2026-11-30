@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:pete-the-monkey-20270708@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270711
+SUMMARY:Pete the Monkey Festival
+LOCATION:Saint-Aubin-sur-Mer\, sur la côte d'Albâtre près de Dieppe
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/pete-the-monkey.html
+URL:https://petethemonkeyfestival.org/
+END:VEVENT
+END:VCALENDAR
