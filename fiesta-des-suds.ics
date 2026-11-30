@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fiesta-des-suds-20271007@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271011
+SUMMARY:Fiesta des Suds
+LOCATION:Marseille
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/fiesta-des-suds.html
+URL:https://fiestadessuds.com/
+END:VEVENT
+END:VCALENDAR

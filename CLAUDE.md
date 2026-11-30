@@ -128,6 +128,8 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+30/11/2026 : 99 festivals sur 150 ont des dates confirmées (Fiesta des Suds 7–10 octobre 2027, site officiel ; Les Ardentes 1–4 juillet 2027 reconfirmé sur le site officiel, source ajoutée). Rampage : 5–6 mars 2027 relevé seulement sur Festivalinfo (non officiel), laissé à confirmer.
+
 27/11/2026 : 97 festivals sur 149 ont des dates confirmées (Esperanzah! 30 juillet – 1er août 2027, site officiel ; déménage de Floreffe au parc Nelson Mandela à Charleroi). Vérifiés sans changement : Brosella, Fête de l'Humanité (aucune date 2027 officielle), Nuits de Fourvière (seul Jean-Michel Jarre les 15–16 juillet 2027 annoncé, plage complète non publiée), Solidays (rien sur le site après l'annulation 2026).
 
 25/11/2026 (2e vérification) : 94 festivals sur 147 ont des dates confirmées (sites officiels : Rock the Pistes 14–21 mars 2027, Horst 6–8 mai, Werchter Boutique 26 juin, Terres du Son 9–11 juillet, Festival Radio France Montpellier 4–17 juillet, Paradise City 2–4 juillet). Laissés à confirmer car ambigus : Les Escales (21 ou 22 juillet, deux pages officielles), Rampage (fin 6 ou 7 mars), Brakrock (6–7 août sans année), Décibulles, Yardland (presse seulement).

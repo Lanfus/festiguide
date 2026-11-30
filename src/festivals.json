@@ -237,7 +237,7 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates relevées sur des sites spécialisés, à confirmer sur le site officiel. Programmation et tarifs 2027 pas encore publiés.",
+  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Programmation (20 premiers noms annoncés « cette semaine ») et tarifs 2027 pas encore publiés ici.",
   "price_from": 105.0,
   "price_label": "dès 105 € / jour (tarif 2025)",
   "prices": [
@@ -273,6 +273,10 @@
   ],
   "official": "https://www.lesardentes.be",
   "sources": [
+   [
+    "Site officiel : 1-4 juillet 2027",
+    "https://lesardentes.be/"
+   ],
    [
     "Technoairlines : dates 2027",
     "https://www.technoairlines.com/festival/les-ardentes-liege-belgium-2027"
@@ -5158,10 +5162,13 @@
   "mois": [
    "octobre"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : l'édition 2026 s'est tenue du 8 au 11 octobre ; la suivante n'est pas annoncée.",
+  "dates": "7 – 10 octobre 2027",
+  "iso": [
+   "2027-10-07",
+   "2027-10-10"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 annoncées sur le site officiel le 30/11/2026 (« RDV les 7, 8, 9 et 10 octobre 2027 »). La billetterie est déjà ouverte avec un « pass mystère » à tarif préférentiel ; les tarifs ne sont pas relevés ici. L'édition 2026 s'est tenue du 8 au 11 octobre.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -5176,7 +5183,7 @@
   "official": "https://fiestadessuds.com/",
   "sources": [
    [
-    "Site officiel",
+    "Site officiel (dates 2027)",
     "https://fiestadessuds.com/"
    ]
   ],
