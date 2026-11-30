@@ -75,6 +75,9 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals pop en août](https://lefestiguide.fr/festivals-pop-aout.html): 10 festivals
 - [Festivals rock en août](https://lefestiguide.fr/festivals-rock-aout.html): 11 festivals
 - [Festivals de musiques du monde en août](https://lefestiguide.fr/festivals-musiques-du-monde-aout.html): 8 festivals
+- [Festivals électro en Belgique](https://lefestiguide.fr/festivals-electro-belgique.html): 11 festivals
+- [Festivals pop en Belgique](https://lefestiguide.fr/festivals-pop-belgique.html): 13 festivals
+- [Festivals rock en Belgique](https://lefestiguide.fr/festivals-rock-belgique.html): 16 festivals
 
 ## Festivals
 - [Les Trans Musicales de Rennes](https://lefestiguide.fr/les-trans-musicales.html): Rennes (Ille-et-Vilaine), 2 – 6 décembre 2026

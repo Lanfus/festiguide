@@ -436,6 +436,10 @@ GENRE_PAGES = {
 }
 REGION_PREP = {"Grand Est": "dans le Grand Est", "Pays de la Loire": "dans les Pays de la Loire",
                "Bruxelles-Capitale": "à Bruxelles"}
+# Comment les gens nomment ces régions dans Google (Search Console, 30/11/2026 : « festival sud de la france »,
+# « festival cote d'azur ») : ajouté au titre quand il tient, à la description et au premier paragraphe.
+REGION_ZONE = {"Occitanie": "sud de la France",
+               "Provence-Alpes-Côte d'Azur": "sud de la France"}
 
 
 def slugify(s):
@@ -469,7 +473,7 @@ def group_defs(fests):
         if len(lst) >= MIN_REGION:
             ou = REGION_PREP.get(r, f"en {r}")
             defs.append({"slug": f"festivals-musique-{slugify(r)}", "h1": f"Festivals de musique {ou}", "kind": "lieu",
-                         "label": r, "list": lst, "ou": ou})
+                         "label": r, "list": lst, "ou": ou, "zone": REGION_ZONE.get(r)})
     # Pages d'intention : ce que les gens tapent vraiment (« festival pas cher », « festival juillet Bretagne », « festival rock juillet »).
     # Seuils plus hauts que les autres listes pour ne jamais publier de page creuse.
     lst = [f for f in fests if prix_num(f) is not None and prix_num(f) <= BUDGET_MAX]
@@ -490,6 +494,13 @@ def group_defs(fests):
                 defs.append({"slug": f"{slug}-{slugify(m)}", "h1": f"{h1} en {m}", "kind": "combo",
                              "label": f"{h1.replace('Festivals de ', '').replace('Festivals ', '').capitalize()} · {m}",
                              "list": lst, "ou": f"dans le style « {g} » en {m}"})
+    # Style × Belgique (Search Console, 30/11/2026 : « festival rock belgique », « festival belgique 2027 »)
+    for g, (slug, h1) in GENRE_PAGES.items():
+        lst = [f for f in fests if f.get("country") == "Belgique" and g in (f.get("genres") or [])]
+        if len(lst) >= MIN_COMBO_GENRE:
+            defs.append({"slug": f"{slug}-belgique", "h1": f"{h1} en Belgique", "kind": "combo",
+                         "label": f"{h1.replace('Festivals de ', '').replace('Festivals ', '').capitalize()} · Belgique",
+                         "list": lst, "ou": f"dans le style « {g} » en Belgique"})
     return defs
 
 
@@ -551,7 +562,8 @@ def group_page(d, defs, fests):
     gros = sorted([f for f in lst if f.get("visiteurs")], key=lambda f: -f["visiteurs"])[:3]
     prix = [(prix_num(f), f) for f in lst if prix_num(f) is not None]
     free = [f for f in lst if is_free(f)]
-    p1 = f"{n} festivals de musique sont référencés {d['ou']} sur {SITE}, dont {len(conf)} aux dates de la prochaine édition déjà confirmées par une source officielle."
+    zone = d.get("zone")
+    p1 = f"{n} festivals de musique sont référencés {d['ou']}{(' (' + zone + ')') if zone else ''} sur {SITE}, dont {len(conf)} aux dates de la prochaine édition déjà confirmées par une source officielle."
     if gros:
         p1 += " Les plus gros d'après la fréquentation publiée de leur dernière édition : " + ", ".join(
             f"{g['name']} (environ {fmt_n(g['visiteurs'])} visiteurs)" for g in gros) + "."
@@ -580,11 +592,11 @@ def group_page(d, defs, fests):
                  f'<span class="gl-meta"><span class="badge {badge}">{esc(f.get("status") or "")}</span> {esc(f.get("price_label") or "Tarifs non publiés")}</span>'
                  f'<span class="tags">{tags}</span></li>\n')
     an = annee_cible(d["list"])
-    tete = f"{n} festivals de musique {d['ou']}" + (f" {an}" if an else "")
+    tete = f"{n} festivals de musique {d['ou']}" + (f" ({zone})" if zone else "") + (f" {an}" if an else "")
     fin = f" Dates, prix et accès, dont {len(conf)} aux dates confirmées."
     desc = f"{tete} :{fin}"
     noms = []
-    for g in d["list"]:
+    for g in lst:
         if len(noms) == 4:
             break
         cand = noms + [g.get("short") or g["name"]]
@@ -601,7 +613,7 @@ def group_page(d, defs, fests):
         {"@type": "ListItem", "position": 2, "name": d["h1"], "item": url}]}, ensure_ascii=False) + "</script>\n"
     ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": d["h1"],
         "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{BASE_URL}/{f["slug"]}.html'} for i, f in enumerate(lst)]}, ensure_ascii=False) + "</script>\n"
-    page = head(group_title(d["h1"], annee_cible(d["list"]), " en France et Belgique" if d["kind"] in ("mois", "style") else ""), desc, url, ld)
+    page = head(group_title(d["h1"], annee_cible(d["list"]), " en France et Belgique" if d["kind"] in ("mois", "style") else (f" ({zone})" if zone else "")), desc, url, ld)
     page += f'''<main id="contenu" class="wrap fiche groupe">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(d["h1"])}</span></nav>
 <h1>{esc(d["h1"])}</h1>
