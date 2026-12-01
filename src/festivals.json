@@ -8670,7 +8670,7 @@
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : le festival se tient chaque année autour du 15 août (source : Wikipédia).",
+  "status_note": "Dates 2027 non confirmées. Après le retour de l'édition 2025, les organisateurs ont annoncé (Brussels Times / Belga, 24 août 2025) qu'il n'y aurait pas d'édition 2026 et que le festival reviendrait peut-être « un jour, mais pas de sitôt ».",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -8687,6 +8687,10 @@
    [
     "Wikipédia",
     "https://en.wikipedia.org/wiki/Marktrock"
+   ],
+   [
+    "Brussels Times / Belga : pas d'édition 2026",
+    "https://www.brusselstimes.com/1716160/marktrock-leuven-does-not-return-despite-2025-success"
    ]
   ],
   "visiteurs": null,
@@ -9507,10 +9511,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates relevées sur un agrégateur non officiel (Music Festival Wizard) : 1er au 4 juillet 2027. À vérifier sur le site de l'organisateur.",
+  "dates": "1er au 4 juillet 2027",
+  "iso": [
+   "2027-07-01",
+   "2027-07-04"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 annoncées sur le site officiel de l'organisateur le 1er décembre 2026 (prévente ouverte le 2 décembre).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -9524,6 +9531,10 @@
   "tips": [],
   "official": "https://www.musicfestivalwizard.com/festivals/rampage-open-air-2027/",
   "sources": [
+   [
+    "Site officiel Rampage Open Air",
+    "https://www.rampageopenair.eu/"
+   ],
    [
     "Fiche Music Festival Wizard (non officiel)",
     "https://www.musicfestivalwizard.com/festivals/rampage-open-air-2027/"

@@ -139,6 +139,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Rock Werchter](https://lefestiguide.fr/rock-werchter.html): Werchter, 1er – 4 juillet 2027
 - [Calvi on the Rocks](https://lefestiguide.fr/calvi-on-the-rocks.html): Calvi, 1er – 4 juillet 2027
 - [Gent Jazz](https://lefestiguide.fr/gent-jazz.html): Gand, 1er – 17 juillet 2027
+- [Rampage Open Air](https://lefestiguide.fr/rampage-open-air.html): Lommel, 1er au 4 juillet 2027
 - [La Nuit de l'Erdre](https://lefestiguide.fr/la-nuit-de-l-erdre.html): Nort-sur-Erdre, 1er au 4 juillet 2027
 - [Les Eurockéennes de Belfort](https://lefestiguide.fr/eurockeennes-de-belfort.html): Belfort (Territoire de Belfort), 2 – 5 juillet 2027
 - [Main Square Festival](https://lefestiguide.fr/main-square-festival.html): Arras (Pas-de-Calais), 2 – 4 juillet 2027
@@ -188,7 +189,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festival international de Colmar](https://lefestiguide.fr/festival-international-de-colmar.html): Colmar, À confirmer
 - [Festival de Saint-Céré](https://lefestiguide.fr/festival-de-saint-cere.html): Saint-Céré, À confirmer
 - [Brosella](https://lefestiguide.fr/brosella.html): Bruxelles, À confirmer
-- [Rampage Open Air](https://lefestiguide.fr/rampage-open-air.html): Lommel, À confirmer
 - [Ostend Beach Festival](https://lefestiguide.fr/ostend-beach-festival.html): Ostende, À confirmer
 - [Décibulles](https://lefestiguide.fr/decibulles.html): Neuve-Église (Bas-Rhin), À confirmer
 - [Reggae Geel](https://lefestiguide.fr/reggae-geel.html): Geel, À confirmer
