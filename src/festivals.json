@@ -1334,7 +1334,7 @@
    "2027-05-16"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates confirmées par le site officiel : trois jours à Saint-Laurent-de-Cuves. Ni programmation ni tarifs 2027 publiés à ce jour.",
+  "status_note": "Dates confirmées par le site officiel : 25e édition les 14, 15 et 16 mai 2027 à Saint-Laurent-de-Cuves. Premiers artistes 2027 annoncés en novembre et le 1er décembre 2026 ; billetterie 2027 ouverte sur le site officiel (tarifs 2027 non relevés ici).",
   "price_from": 54.0,
   "price_label": "dès 54 € / jour (tarif 2026)",
   "prices": [
@@ -1359,18 +1359,23 @@
   "last_label": "Édition 2026",
   "last_dates": "22 – 24 mai 2026",
   "lineup": [
-   "PLK",
-   "Mika",
-   "Sean Paul",
-   "Amelie Lens",
-   "Matt Pokora",
-   "Vald x Vladimir Cauchemar x Todiefor",
-   "Skip the Use",
-   "Suzane",
-   "Helena",
-   "Biga*Ranx"
+   "Tiakola",
+   "Christophe Maé",
+   "Grand Corps Malade",
+   "Feu! Chatterton",
+   "Hoshi",
+   "Magic System",
+   "Zaho",
+   "TeddyBear",
+   "Mentissa",
+   "Theodora",
+   "R3HAB",
+   "Eva",
+   "Ino Casablanca",
+   "Triangle des Bermudes",
+   "Perceval"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026.",
+  "lineup_note": "Premiers noms de l'édition 2027 (25e édition) publiés sur le site officiel, dont sept artistes annoncés le 1er décembre 2026 (Tiakola, Grand Corps Malade, TeddyBear, Zaho, Eva, R3HAB, Ino Casablanca). Relevé du 1er décembre 2026 ; la programmation se complète, voir le site officiel pour la répartition par jour.",
   "about": "Festival normand qui se présente comme le plus petit village-festival de France, avec une affiche mêlant rap, pop, techno, dancehall et rock. Trois jours mi-mai.",
   "access": [
    "A84, sortie 38 depuis Caen ou sortie 36 depuis Rennes, puis direction Brécey",
@@ -1392,6 +1397,14 @@
    [
     "JDS : accès, tarifs et affiche de référence",
     "https://www.jds.fr/manifestations/festival/festival-papillons-de-nuit-trois-jours-de-musique-en-normandie-1419351_A"
+   ],
+   [
+    "Papillons de Nuit : programmation 2027 (relevé du 01/12/2026)",
+    "https://papillonsdenuit.com/programmation/"
+   ],
+   [
+    "Tendance Ouest : 7 nouveaux noms 2027 (01/12/2026)",
+    "https://www.tendanceouest.com/actualite-444662-sud-manche-tiakola-grand-corps-malade-zaho-7-nouveaux-noms-devoiles-pour-le-festival-papillons-de-nuit"
    ]
   ],
   "visiteurs": null,
@@ -1403,7 +1416,8 @@
   "geo": [
    48.7455,
    -1.1094
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -3060,7 +3074,7 @@
    "2027-07-18"
   ],
   "status": "Dates annoncées",
-  "status_note": "Le site officiel affiche 14 concerts dans les Arènes du 15 juin au 18 juillet 2027 (30e anniversaire du festival). D'autres noms peuvent s'ajouter. Les concerts se réservent à la date, pas au pass.",
+  "status_note": "Le site officiel affiche 15 dates dans les Arènes du 15 juin au 18 juillet 2027 (30e anniversaire du festival), dont 14 concerts et un spectacle de danse. D'autres noms peuvent s'ajouter. Les concerts se réservent à la date, pas au pass.",
   "price_from": 46.0,
   "price_label": "dès 46 € le concert (tarif plein 2027)",
   "prices": [
@@ -3085,18 +3099,22 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Slash feat. Myles Kennedy (15 juin)",
+   "Slash feat. Myles Kennedy & The Conspirators (15 juin)",
    "Fontaines D.C. (16 juin)",
    "Julien Clerc et Laurent Voulzy (19 juin)",
    "Queens of the Stone Age (23 juin)",
    "Ninho (25 juin)",
+   "Sofiane Pamart (26 juin)",
+   "Placebo (29 juin)",
    "Christophe Maé (1er juillet)",
+   "Hubert-Félix Thiéfaine (7 juillet)",
    "Vianney (9 juillet)",
    "Tokio Hotel + Kyo (11 juillet)",
    "Scorpions (15 juillet)",
-   "Toto et Christopher Cross (17 juillet)"
+   "Toto et Christopher Cross (17 juillet)",
+   "SCH (18 juillet)"
   ],
-  "lineup_note": "Artistes déjà annoncés pour 2027 : la programmation se complète encore. Pour mémoire, 2026 comprenait The Cure, Sting, Nick Cave, Lenny Kravitz et Jamiroquai.",
+  "lineup_note": "Concerts 2027 affichés sur le site officiel au 1er décembre 2026 (SCH le 18 juillet et Placebo le 29 juin font partie des dernières annonces). Le programme compte aussi un spectacle du Béjart Ballet Lausanne le 3 juillet. La programmation peut encore se compléter. Pour mémoire, 2026 comprenait The Cure, Sting, Nick Cave, Lenny Kravitz et Jamiroquai.",
   "about": "Chaque été, le Festival de Nîmes réunit des têtes d'affiche du rock, de la pop et de la chanson dans les Arènes de Nîmes, un amphithéâtre romain en plein air.",
   "access": [
    "Parking Q-Park Gare Feuchères à 10 min à pied, forfait soirée à 8 € les soirs de concert",
@@ -3125,6 +3143,10 @@
    [
     "Gard Tourisme : tarifs et billetterie",
     "https://www.tourismegard.com/fr/fiche/fete-et-manifestation/christophe-mae-festival-de-nimes-nimes_TFO8049655/"
+   ],
+   [
+    "Sortiraparis : SCH et Placebo au Festival de Nîmes 2027 (mis à jour le 01/12/2026)",
+    "https://www.sortiraparis.com/en/getaways-from-paris/southwest/articles/50325-nimes-festival-2027-placebo-a-new-name-on-the-lineup"
    ]
   ],
   "visiteurs": null,
@@ -3196,8 +3218,85 @@
   "prices_note": "Tarifs de l'édition 2026 relevés sur la billetterie officielle le 28/11/2026 (billetterie ouverte). Tarifs « Sortir! » de 6 à 40 € réservés aux bénéficiaires, aux bureaux des Trans ou à l'office de tourisme de Rennes.",
   "last_label": "Édition 2025",
   "last_dates": "3 – 7 décembre 2025",
-  "lineup": [],
-  "lineup_note": "Programmation 2026 publiée sur le site officiel et l'appli du festival, non reprise sur cette fiche. Le festival se présente comme un défricheur de talents depuis 1979 : les artistes y passent souvent avant d'être connus.",
+  "lineup": [
+   "Nina Winder-lind",
+   "Sexytadhg",
+   "Mengers",
+   "Teddybear",
+   "Iris 2000",
+   "Radwan Ghazi Moumneh et Frédéric D. Oberland",
+   "Chikiss",
+   "La Cigue",
+   "Z S",
+   "Bella Baguena",
+   "C. Coiffure",
+   "Dica",
+   "Cinaé",
+   "Nina Welch",
+   "Dééfait",
+   "Fellatio",
+   "Fuzzycat Organ Quartet",
+   "Venn",
+   "Léna C",
+   "Arsenal Mikebe et HHY",
+   "Jersey",
+   "Madra Salach",
+   "Tolstoys",
+   "Wendy Martinez",
+   "Les Testarudes",
+   "Guappecarto",
+   "Blassila",
+   "DJ LMS",
+   "Roulita",
+   "Los Sara Fontan",
+   "Gyrofield",
+   "U R S",
+   "Ezezez",
+   "Findom",
+   "Leenalchi",
+   "Teethpark",
+   "Akchamel",
+   "Brava",
+   "DJ Darwin",
+   "Decoder",
+   "Kobalt 60",
+   "Kyoyoko",
+   "Magi Merlin",
+   "DJ Bako",
+   "Brother Wallace",
+   "Grand bruit",
+   "Pigeon",
+   "Planta Industrial",
+   "Trans ar gwez",
+   "Shadi",
+   "Stick in the wheel",
+   "Zeme",
+   "Triss and the soap horrifique",
+   "Hatihati",
+   "I am black panther",
+   "Mika Oki",
+   "Khadija el Kharraz Alami & Cheb Runner",
+   "Amor Leone",
+   "Kosmetika",
+   "Kulku",
+   "Y",
+   "Zoe Heselton",
+   "Dj Cup of Tea",
+   "Alex Wilcox",
+   "Brainrot Cowboy",
+   "F T K",
+   "Goupile",
+   "Kiss Nuka",
+   "State Off",
+   "Bagad de Vannes",
+   "Kokoko Nola",
+   "Naga Kirana",
+   "Rosa Pistola",
+   "Wild classic music ensemble",
+   "fournèz",
+   "Jam N Joy"
+  ],
+  "lineup_note": "Programmation de la 48e édition (2 – 6 décembre 2026) d'après le document de programmation publié par le festival en octobre 2026, relevé le 30/11/2026. Concerts au Parc Expo (payants), à la Salle de la Cité, à l'Aire Libre, au Liberté et aux Champs Libres (gratuits au Liberté et aux Champs Libres). La répartition jour par jour et les horaires sont sur le site et l'appli officiels. Le festival se présente comme un défricheur de talents depuis 1979 : les artistes y passent souvent avant d'être connus.",
   "about": "Rendez-vous de décembre à Rennes consacré à la découverte : le festival programme des artistes émergents des musiques actuelles, avec des concerts publics et un volet professionnel (rencontres, conférences-concerts).",
   "access": [
    "Parc Expo à Bruz, à une dizaine de kilomètres du centre de Rennes (édition 2025)",
@@ -3224,6 +3323,10 @@
    [
     "Les Trans : le Liberté pendant le festival (27/11/2026)",
     "https://www.lestrans.com/article/trans2026-quest-ce-quil-se-passe-au-liberte/"
+   ],
+   [
+    "Les Trans : programmation 2026 (document officiel, octobre 2026)",
+    "https://www.lestrans.com/wp-content/uploads/2026/10/trans2026-synthesevocale-programmation.pdf"
    ]
   ],
   "visiteurs": null,
@@ -3235,7 +3338,8 @@
   "geo": [
    48.1159,
    -1.6884
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -4268,10 +4372,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : les sources relevées se contredisent (la page Facebook évoque un week-end fin juillet 2027, le site officiel affiche encore les dates 2026).",
+  "dates": "21 – 25 juillet 2027",
+  "iso": [
+   "2027-07-21",
+   "2027-07-25"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "35e édition du 21 au 25 juillet 2027 sur l'île du Petit Maroc à Saint-Nazaire, d'après le site officiel (pages d'accueil, programmation et billetterie, relevé du 1er décembre 2026). Les concerts annoncés vont du jeudi 22 au dimanche 25 juillet. Billetterie ouverte le mardi 1er décembre 2026 à midi, avec des forfaits 2, 3 et 4 jours.",
   "price_from": 16.0,
   "price_label": "dès 16 € le dimanche (2026)",
   "prices": [
@@ -4296,11 +4403,23 @@
     "gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 relevés par Ouest-France ; ceux de 2027 ne sont pas publiés.",
+  "prices_note": "Tarifs de l'édition 2026 relevés par Ouest-France. Les tarifs 2027 sont publiés sur la billetterie officielle depuis le 1er décembre 2026 (tarifs par vagues), mais la page affichait des montants incohérents lors du relevé : ils ne sont pas repris ici.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Tiakola",
+   "MC Solaar & Youssoupha",
+   "Jain",
+   "Magic System",
+   "Suzane",
+   "Ben PLG",
+   "TeddyBear",
+   "Saint Levant",
+   "Piche",
+   "Luiza",
+   "Buena Vista All Stars"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 dévoilés le 1er décembre 2026 sur le site officiel, avec les « Nuits électro » au Life les nuits du vendredi et du samedi. Programmation complétée au fil des annonces.",
   "about": "Festival de musiques du monde et de musiques actuelles dans le port et le centre de Saint-Nazaire, organisé depuis 1992.",
   "access": [
    "Billet TER « Live » à 5 € le trajet depuis toutes les gares des Pays de la Loire, avec des TER de nuit vers Nantes après les concerts",
@@ -4331,6 +4450,14 @@
    [
     "Ouest-France : accès, tarifs, mobilité (2026)",
     "https://www.ouest-france.fr/pays-de-la-loire/saint-nazaire-44600/acces-tarif-mobilite-tout-ce-quil-faut-savoir-pour-le-festival-les-escales-en-loire-atlantique-e42af236-8419-11f1-8650-d79ccbde952a"
+   ],
+   [
+    "Les Escales : programmation 2027 (relevé du 01/12/2026)",
+    "https://www.festival-les-escales.com/programmation/"
+   ],
+   [
+    "Les Escales : billetterie 2027",
+    "https://www.festival-les-escales.com/billetterie/"
    ]
   ],
   "visiteurs": null,
@@ -4342,7 +4469,8 @@
   "geo": [
    47.2768,
    -2.2392
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",

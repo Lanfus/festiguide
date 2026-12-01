@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:les-escales-20270721@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270726
+SUMMARY:Les Escales
+LOCATION:Centre-ville et port\, Saint-Nazaire
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/les-escales.html
+URL:https://www.festival-les-escales.com/
+END:VEVENT
+END:VCALENDAR
