@@ -3607,16 +3607,18 @@
   "last_label": "Édition 2026",
   "last_dates": "10 – 12 juillet 2026",
   "lineup": [
-   "Julien Doré",
-   "Feu! Chatterton",
-   "Rilès",
-   "Ofenbach",
-   "Superbus",
-   "Suzane",
-   "Skip The Use",
-   "Georgio"
+   "Orelsan (vendredi 9 juillet)",
+   "Eva (vendredi 9 juillet)",
+   "Creeds (vendredi 9 juillet)",
+   "Vald x Vladimir Cauchemar x Todiefor (samedi 10 juillet)",
+   "Hoshi (samedi 10 juillet)",
+   "Eddy de Pretto (samedi 10 juillet)",
+   "Christophe Maé (dimanche 11 juillet)",
+   "Dub Inc (dimanche 11 juillet)",
+   "Trinix (dimanche 11 juillet)",
+   "Marguerite (dimanche 11 juillet)"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Extrait des 14 premiers noms de l'édition 2026 communiqués par l'organisation ; la programmation complète a été publiée en plusieurs vagues.",
+  "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel au 1er décembre 2026 (Orelsan, Creeds, Hoshi et Christophe Maé annoncés en premier, relayés par JDS le 19/11/2026). La programmation sera complétée. Pour mémoire, 2026 réunissait notamment Julien Doré, Feu! Chatterton, Rilès et Ofenbach.",
   "about": "Festival de trois jours dans le parc du Domaine de Candé, près de Tours, avec une programmation grand public qui croise chanson, pop, rap et électro.",
   "access": [
    "Domaine de Candé, à Monts, au sud de Tours : consulter les navettes et parkings sur le site officiel"
@@ -3644,6 +3646,10 @@
    [
     "Terres du Son : billetterie officielle 2027",
     "https://www.terresduson.com/billetterie/"
+   ],
+   [
+    "JDS : Terres du Son 2027, premiers noms (19/11/2026)",
+    "https://www.jds.fr/actu/terres-du-son-2027-orelsan-hoshi-christophe-mae-et-creeds-les-premiers-noms-de-la-programmation-devoiles-1853760_A"
    ]
   ],
   "visiteurs": null,
@@ -3655,7 +3661,8 @@
   "geo": [
    47.2723,
    0.6429
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
