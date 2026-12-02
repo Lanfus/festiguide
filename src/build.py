@@ -353,6 +353,15 @@ def liste_fr(mots):
     return mots[0] if len(mots) == 1 else ", ".join(mots[:-1]) + " et " + mots[-1]
 
 
+def tetes_affiche(f, n=3):
+    """Premiers noms du line-up, seulement s'il appartient à l'édition datée (même règle que le JSON-LD
+    performer) : jamais les artistes d'une édition passée. Sans la précision entre parenthèses."""
+    ed = edition_annee(f)
+    if not (f.get("lineup") and ed and ed in (f.get("lineup_edition") or f.get("last_label") or "")):
+        return []
+    return [re.sub(r"\s*\([^()]*\)$", "", a).strip() for a in f["lineup"][:n]]
+
+
 def make_desc(f):
     """Meta description de 140 à 160 caractères, écrite uniquement avec les données de la fiche.
     Priorité : dates, lieu, prix (jamais coupés), puis contenu de la fiche, accroche, style."""
@@ -373,6 +382,13 @@ def make_desc(f):
     infos = [mot for champ, mot in (("lineup", mot_lineup(f)), ("access", "accès"), ("tips", "conseils")) if f.get(champ)]
     if not prix and f.get("prices"):
         infos.insert(0, "prix des billets")
+    noms = tetes_affiche(f)
+    if noms:
+        # Les noms disent mieux que le mot « programmation » ce qu'il y a sur la fiche, et laissent la place
+        # aux têtes d'affiche (demandé par Florent le 02/12/2026).
+        infos = [m for m in infos if m != mot_lineup(f)]
+        if len(infos) < 2:
+            infos = []  # « Billets dès 54 €/jour et conseils. » se lit mal : on garde seulement « accès et conseils »
     while True:
         if prix:
             phrase = liste_fr([prix] + infos) + "."
@@ -384,6 +400,22 @@ def make_desc(f):
             break
         infos.pop()
     desc = tete + (" " + phrase if phrase else "")
+    # Têtes d'affiche de l'édition annoncée : après les dates et le prix, avant le descriptif. Autant de noms
+    # que la limite de 160 caractères le permet (3 au plus) ; s'il n'y a pas la place pour un seul nom,
+    # on retire « conseils » puis « accès », jamais les dates ni le prix.
+    while noms:
+        aff = "À l'affiche : " + liste_fr(noms) + "."
+        if len(desc) + 1 + len(aff) <= 160:
+            desc += " " + aff
+            break
+        if len(noms) > 1:
+            noms.pop()
+        elif infos:
+            infos.pop()
+            phrase = (liste_fr([prix] + infos) + ".") if prix else (("À lire : " + liste_fr(infos) + ".") if infos else "")
+            desc = tete + (" " + phrase if phrase else "")
+        else:
+            break
     genres = ", ".join((f.get("genres") or [])[:2])
     accroche = re.split(r"(?<=[.!?])\s", (f.get("about") or "").strip())[0]
     complements = [accroche, f"Style : {genres}." if genres else "",
