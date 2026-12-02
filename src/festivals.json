@@ -237,7 +237,7 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Programmation (20 premiers noms annoncés « cette semaine ») et tarifs 2027 pas encore publiés ici.",
+  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billets « Wave 1 » en vente le vendredi 4 décembre 2026 à 11 h, en quantité limitée, d'après le site officiel (relevé du 2 décembre 2026). Tarifs 2027 pas encore publiés.",
   "price_from": 105.0,
   "price_label": "dès 105 € / jour (tarif 2025)",
   "prices": [
@@ -254,14 +254,28 @@
   "last_label": "Édition 2026 (20e)",
   "last_dates": "2 – 5 juillet 2026",
   "lineup": [
-   "Bigflo & Oli",
-   "PLK",
-   "Josman",
-   "La Fouine",
-   "Bia",
-   "Nico Moreno"
+   "Lil Uzi Vert (jeudi 1er juillet)",
+   "Major Lazer (jeudi 1er juillet)",
+   "SDM (jeudi 1er juillet)",
+   "La Fève (jeudi 1er juillet)",
+   "Meryl (jeudi 1er juillet)",
+   "Ninho (vendredi 2 juillet)",
+   "Trippie Redd (vendredi 2 juillet)",
+   "L2B (vendredi 2 juillet)",
+   "Ino Casablanca (vendredi 2 juillet)",
+   "Triangle des Bermudes (vendredi 2 juillet)",
+   "Miimii KDS (vendredi 2 juillet)",
+   "RnBoi (samedi 3 juillet)",
+   "La Mano 1.9 (samedi 3 juillet)",
+   "Konieur (samedi 3 juillet)",
+   "Onlynumbers (samedi 3 juillet)",
+   "Bedry (samedi 3 juillet)",
+   "Darling Chouchou (samedi 3 juillet)",
+   "Swae Lee (dimanche 4 juillet)",
+   "Tiakola (dimanche 4 juillet)",
+   "SCH (dimanche 4 juillet)"
   ],
-  "lineup_note": "Extrait de l'affiche 2026 (117 artistes annoncés au total).",
+  "lineup_note": "20 premiers noms de l'édition 2027, annoncés par le festival le 2 décembre 2026 (affiche sur le site officiel) ; répartition par jour d'après L'Avenir et Info-lux, qui concordent. Environ 14 % de l'affiche complète selon les organisateurs.",
   "about": "Festival belge de rap, hip-hop et musiques urbaines, né en 2006 à Liège. Quatre jours de concerts du jeudi au dimanche, avec des sets électro tard dans la nuit. Environ 50 000 festivaliers par jour.",
   "access": [
    "Site de Rocourt, au nord de Liège",
@@ -276,6 +290,14 @@
    [
     "Site officiel : 1-4 juillet 2027",
     "https://lesardentes.be/"
+   ],
+   [
+    "L'Avenir : 20 premiers noms 2027 (2 décembre 2026)",
+    "https://www.lavenir.net/culture/festival/2026/12/02/les-ardentes-2027-lil-uzi-vert-ninho-sch-sdm-et-major-lazer-parmi-les-20-premiers-noms-annonces-5LIPZMCTQJBA7ILC6IOXUKGMPE/"
+   ],
+   [
+    "Info-lux : programme 2027 jour par jour et billets Wave 1",
+    "https://www.info-lux.com/les-ardentes-2027-premiere-annonce-20-artistes/pays/belgique/wallonie/province-de-liege/liege/"
    ],
    [
     "Technoairlines : dates 2027",
@@ -299,7 +321,8 @@
   "geo": [
    50.6754,
    5.5518
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -646,7 +669,7 @@
    "2027-07-18"
   ],
   "status": "Dates annoncées",
-  "status_note": "35e édition. Les billets du jeudi 15 juillet (Muse) sont déjà épuisés. Le reste de la billetterie, pass 3 et 4 jours compris, est annoncé « prochainement ».",
+  "status_note": "35e édition. Les billets du jeudi 15 juillet (Muse) sont déjà épuisés. Le site officiel annonce l'ouverture du reste de la billetterie le vendredi 4 décembre 2026 à 13 h (relevé du 2 décembre 2026) ; n'achetez que sur la billetterie et la bourse aux billets officielles.",
   "price_from": 53.0,
   "price_label": "dès 53 € le billet vendredi (annoncé)",
   "prices": [
@@ -676,9 +699,30 @@
   "last_dates": "",
   "lineup": [
    "Muse (jeudi 15 juillet)",
-   "Angèle (vendredi 16 juillet)"
+   "MC Solaar & Youssoupha (jeudi 15 juillet)",
+   "16 Horsepower (jeudi 15 juillet)",
+   "Angèle (vendredi 16 juillet)",
+   "Ben Harper & The Innocent Criminals (vendredi 16 juillet)",
+   "Timmy Trumpet (vendredi 16 juillet)",
+   "Eva (vendredi 16 juillet)",
+   "Ino Casablanca (vendredi 16 juillet)",
+   "Teddybear (vendredi 16 juillet)",
+   "Ghinzu (vendredi 16 juillet)",
+   "Theodora (samedi 17 juillet)",
+   "SDM (samedi 17 juillet)",
+   "Kraftwerk (samedi 17 juillet)",
+   "Jain (samedi 17 juillet)",
+   "Marguerite (samedi 17 juillet)",
+   "The Avener (samedi 17 juillet)",
+   "Ibeyi (samedi 17 juillet)",
+   "Sam Sauvage (samedi 17 juillet)",
+   "Placebo (dimanche 18 juillet)",
+   "Vianney (dimanche 18 juillet)",
+   "Meryl (dimanche 18 juillet)",
+   "Triangle des Bermudes (dimanche 18 juillet)",
+   "Suzanne Vega (dimanche 18 juillet)"
   ],
-  "lineup_note": "Seuls deux noms sont annoncés pour 2027. Le reste de l'affiche sera dévoilé plus tard.",
+  "lineup_note": "Premiers noms de l'édition 2027 (23 artistes), publiés sur la page Programmation du site officiel (relevé du 2 décembre 2026, annonce du 1er décembre). Le reste de l'affiche sera dévoilé plus tard.",
   "about": "Festival 100 % associatif au cœur de la Bretagne, qui revendique des tarifs parmi les plus accessibles pour un événement de cette ampleur. Quatre jours de concerts à Carhaix.",
   "access": [
    "Gare de Carhaix à environ 10 min à pied du site, avec des trains supplémentaires pendant le festival",
@@ -696,6 +740,10 @@
    [
     "Vieilles Charrues : site officiel",
     "https://www.vieillescharrues.asso.fr"
+   ],
+   [
+    "Vieilles Charrues : programmation 2027 (premiers noms)",
+    "https://www.vieillescharrues.asso.fr/programmation/"
    ],
    [
     "Vieilles Charrues : billetterie",
@@ -8683,8 +8731,13 @@
   "prices_note": "Tarifs 2027 non publiés (billetterie fermée en novembre 2026). En 2026 : pass et tickets jour, ticket camping en plus du pass (1 ticket par personne, pas par tente), tickets kids pour les moins de 10 ans, gratuit pour les moins de 2 ans, paiement possible en 3 fois.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Black Eyed Peas (samedi 7 août)",
+   "TeddyBear (samedi 7 août)",
+   "Bigflo & Oli (dimanche 8 août)",
+   "Pomme (dimanche 8 août)"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 publiés sur la page Artistes du site officiel (relevé du 2 décembre 2026 ; Pomme annoncée le 2 décembre). Le reste de l'affiche n'est pas encore annoncé.",
   "about": "Festival en Hainaut, sur le site de Ronquières.",
   "access": [
    "Site du Plan incliné de Ronquières, commune de Braine-le-Comte (Hainaut)",
@@ -8706,6 +8759,10 @@
     "https://ronquieresfestival.be/"
    ],
    [
+    "Ronquières Festival : artistes 2027",
+    "https://ronquieresfestival.be/lineup/"
+   ],
+   [
     "Ronquières Festival : FAQ (édition 2026)",
     "https://ronquieresfestival.be/infos/f-a-q/"
    ]
@@ -8725,7 +8782,8 @@
   "geo": [
    50.6084,
    4.2235
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
