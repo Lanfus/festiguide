@@ -9463,7 +9463,7 @@
    "2027-05-30"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 (22e édition) publiées sur le site officiel du festival, à Toul et Dommartin-lès-Toul. Premiers artistes annoncés, d'autres noms attendus avant les fêtes.",
+  "status_note": "Dates 2027 (22e édition) publiées sur le site officiel du festival, à Toul et Dommartin-lès-Toul. Programmation quasi complète annoncée début décembre 2026.",
   "price_from": 38,
   "price_label": "À partir de 38 € (billet 1 jour)",
   "prices": [
@@ -9491,8 +9491,30 @@
   "prices_note": "Tarifs de la billetterie officielle pour l'édition 2027 relevés le 23/11/2026, hors frais de location et en quantité limitée : le pass 3 jours Regular (99 €) et le billet Early du vendredi sont épuisés. Gratuit jusqu'à 10 ans inclus sur demande.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Damian « Jr. Gong » Marley (vendredi 28 mai)",
+   "Claudio Capéo (dimanche 30 mai)",
+   "Kassav' (dimanche 30 mai)",
+   "Meryl (samedi 29 mai)",
+   "Vladimir Cauchemar (samedi 29 mai)",
+   "L'Entourloop (vendredi 28 mai)",
+   "Sinik (vendredi 28 mai)",
+   "TeddyBear (dimanche 30 mai)",
+   "The Locos (dimanche 30 mai)",
+   "Eva (samedi 29 mai)",
+   "BEN plg (samedi 29 mai)",
+   "Johnny Jane (dimanche 30 mai)",
+   "Omega Nebula (vendredi 28 mai)",
+   "Cozik & Faya Pyd (vendredi 28 mai)",
+   "Olkan & La Vipère Rouge (vendredi 28 mai)",
+   "Lushe (samedi 29 mai)",
+   "Bardix le Gaulois (samedi 29 mai)",
+   "Feu à volonté (samedi 29 mai)",
+   "Mauvaise Bouche (samedi 29 mai)",
+   "NAVA (dimanche 30 mai)",
+   "LMZG (dimanche 30 mai)"
+  ],
+  "lineup_note": "Programmation (presque) complète de l'édition 2027 : 21 artistes publiés sur le site officiel (relevé du 3 décembre 2026), sur la Scène du Michel et à La Cabane. Têtes d'affiche en premier, puis ordre du site. La programmation de la Michellaneous sera dévoilée début 2027.",
   "about": "Festival de musiques actuelles à Nancy.",
   "access": [],
   "tips": [],
@@ -9516,7 +9538,8 @@
   "geo": [
    48.6881,
    6.1734
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
