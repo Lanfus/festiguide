@@ -129,6 +129,8 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+03/12/2026 : 103 festivals sur 151 ont des dates confirmées (Couleur Café 25–27 juin 2027, site officiel ; premiers noms 2027 ajoutés). Reggae Geel, Crammerock, Festival Berlioz, Nice Jazz, Ostend Beach : rien d'officiel trouvé, inchangés.
+
 01/12/2026 : 100 festivals sur 151 ont des dates confirmées (Rampage Open Air 1–4 juillet 2027, site officiel). Marktrock : les organisateurs ont annoncé pas d'édition 2026 (Brussels Times), 2027 incertain, laissé à confirmer. Rampage (mars) toujours non officiel, Nice Jazz Festival (« rendez-vous en 2027 », sans date), Les 3 Éléphants (rien publié) inchangés.
 
 30/11/2026 : 99 festivals sur 150 ont des dates confirmées (Fiesta des Suds 7–10 octobre 2027, site officiel ; Les Ardentes 1–4 juillet 2027 reconfirmé sur le site officiel, source ajoutée). Rampage : 5–6 mars 2027 relevé seulement sur Festivalinfo (non officiel), laissé à confirmer.

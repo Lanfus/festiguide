@@ -5303,18 +5303,28 @@
   "mois": [
    "juin"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : un site agrégateur annonce du 25 au 27 juin 2027, non vérifié sur le site officiel.",
+  "dates": "25 – 27 juin 2027",
+  "iso": [
+   "2027-06-25",
+   "2027-06-27"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 (36e édition) annoncées par l'organisateur le 25 novembre 2026 : 25 au 27 juin 2027 au parc d'Osseghem.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Meryl",
+   "Kokoroko",
+   "Ino Casablanca",
+   "Victony",
+   "Biga*Ranx",
+   "Odeal"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 annoncés le 25 novembre 2026 par l'organisateur ; programmation encore incomplète.",
   "about": "Festival de musiques du monde au parc d'Osseghem, au pied de l'Atomium, à Bruxelles.",
   "access": [],
   "tips": [],
@@ -5323,6 +5333,10 @@
    [
     "Site officiel",
     "https://www.couleurcafe.be/en/"
+   ],
+   [
+    "Annonce officielle des premiers artistes 2027 (25/11/2026)",
+    "https://www.couleurcafe.be/en/news/a-6-star-announcement"
    ]
   ],
   "visiteurs": null,
@@ -5334,7 +5348,8 @@
   "geo": [
    50.8551,
    4.3511
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
