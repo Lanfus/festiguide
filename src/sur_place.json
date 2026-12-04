@@ -1,4 +1,20 @@
 {
+ "aluna-festival": {
+  "camping": [
+   "Une trentaine de campings partenaires à moins de 30 km.",
+   "https://aluna-festival.fr/camping-partenaires-festival-ardeche/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings gratuits dans Ruoms, fléchés.",
+   "https://aluna-festival.fr/venir-au-festival/"
+  ],
+  "pmr": [
+   "Questionnaire d'inscription PMR/PSH à remplir, puis la billetterie recontacte pour finaliser la réservation.",
+   "https://aluna-festival.fr/pmr-psh/"
+  ],
+  "releve": "2026-12-04"
+ },
  "art-rock": {
   "animations": [
    "Scène des musiciens du métro jusqu'à 1 h et exposition au musée pendant les trois jours.",
@@ -25,6 +41,66 @@
   "restauration": [
    "Stands de restauration pendant toute l'ouverture du site, et Rock'n Toques, place de la Résistance, avec des plats de chefs à petits prix.",
    "https://artrock.org/sur-place/"
+  ]
+ },
+ "astropolis": {
+  "bar": [
+   "Bières de brasseurs locaux et vins nature ou bio.",
+   "https://astropolis.org/infos-pratiques-hiver/"
+  ],
+  "eau": [
+   "Bars à eau gratuits sur les sites.",
+   "https://astropolis.org/infos-pratiques-hiver/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-04",
+  "restauration": [
+   "Restaurants et traiteurs locaux, avec options végétariennes.",
+   "https://astropolis.org/infos-pratiques-hiver/"
+  ]
+ },
+ "au-foin-de-la-rue": {
+  "camping": [
+   "Bornes de recharge et de regonflage pour fauteuils roulants au camping.",
+   "https://www.aufoindelarue.com/acces-pour-tous/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings adaptés dédiés.",
+   "https://www.aufoindelarue.com/acces-pour-tous/"
+  ],
+  "pmr": [
+   "Bénévoles formés pour accompagner sur tout le site, bénévoles en langue des signes au bar et à la restauration ; contacter l'équipe dédiée pour organiser sa venue.",
+   "https://www.aufoindelarue.com/acces-pour-tous/"
+  ],
+  "releve": "2026-12-04"
+ },
+ "bobital": {
+  "bar": [
+   "Bars et stands payables avec la monnaie du festival.",
+   "https://bobital-festival.fr/foire-aux-questions/"
+  ],
+  "camping": [
+   "Camping gratuit avec une contremarque ; nuit en voiture ou camion possible sur le parking.",
+   "https://bobital-festival.fr/foire-aux-questions/"
+  ],
+  "cashless": [
+   "Monnaie du festival, seul moyen de paiement, rechargeable par carte ou en espèces.",
+   "https://bobital-festival.fr/bobicah/"
+  ],
+  "eau": [
+   "Points d'eau froide dans la zone sanitaire du camping.",
+   "https://bobital-festival.fr/foire-aux-questions/"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Billetterie PSH dédiée ; entrée offerte à l'accompagnant si la carte le mentionne.",
+   "https://bobital-festival.fr/billetterie-psh/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Petits-déjeuners vendus au village, à côté du camping.",
+   "https://bobital-festival.fr/foire-aux-questions/"
   ]
  },
  "cabaret-vert": {
@@ -58,6 +134,25 @@
    "Cuisine locale et de saison, en majorité végétarienne ; restauration aussi dans les campings.",
    "https://cabaretvert.com/infos-pratiques/restauration-boissons/"
   ]
+ },
+ "cactus-festival": {
+  "cashless": [
+   "Paiement cashless avec un QR code.",
+   "https://www.cactusmusic.be/NL/Info/praktisch"
+  ],
+  "consigne": [
+   "Casiers à louer au Cactus Muziekcentrum.",
+   "https://www.cactusmusic.be/NL/Info/praktisch"
+  ],
+  "parking": [
+   "Parking de la gare, places PMR réservées sous le pont de la Bargeweg.",
+   "https://www.cactusmusic.be/NL/Info/praktisch"
+  ],
+  "pmr": [
+   "Accompagnateur avec la carte européenne du handicap : demande par e-mail avec billet et copie de la carte.",
+   "https://www.cactusmusic.be/NL/Info/praktisch"
+  ],
+  "releve": "2026-12-04"
  },
  "choregies-d-orange": {
   "edition": "2026",
@@ -247,6 +342,26 @@
   ],
   "releve": "2026-12-04"
  },
+ "family-piknik": {
+  "camping": [
+   "Pas de camping du festival en 2026.",
+   "https://www.familypiknikfestival.com/infos-pratiques"
+  ],
+  "cashless": [
+   "Pas d'espèces aux stands : carte, smartphone ou carte cashless échangée contre des espèces.",
+   "https://www.familypiknikfestival.com/infos-pratiques"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parkings gratuits près du Parc des expositions, parkings vélos et motos.",
+   "https://www.familypiknikfestival.com/infos-pratiques"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Wraps, burgers, pâtes (dont végan), frites et sandwichs, avec une zone pour s'asseoir.",
+   "https://www.familypiknikfestival.com/infos-pratiques"
+  ]
+ },
  "festival-beauregard": {
   "animations": [
    "Espace enfants avec sport, cirque et arts graphiques, sous la surveillance des parents.",
@@ -338,6 +453,22 @@
    "https://festivaldenimes.com/infos-pratiques/"
   ],
   "releve": "2026-12-04"
+ },
+ "festival-de-saint-denis": {
+  "bar": [
+   "Bar et boutique du festival sur le parvis pendant les concerts à la Basilique.",
+   "https://festival-saint-denis.com/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking public à proximité, sortie possible à toute heure.",
+   "https://festival-saint-denis.com/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Plusieurs restaurants partenaires proches, les jours de concert.",
+   "https://festival-saint-denis.com/infos-pratiques/"
+  ]
  },
  "festival-du-bout-du-monde": {
   "bar": [
@@ -507,6 +638,18 @@
   ],
   "releve": "2026-12-04"
  },
+ "jazz-a-la-villette": {
+  "edition": "2026",
+  "parking": [
+   "Parking Philharmonie accessible depuis le périphérique, avec quelques places pour personnes handicapées.",
+   "https://jazzalavillette.com/en/pratical-info"
+  ],
+  "pmr": [
+   "Billetteries et toilettes accessibles, prêt gratuit de fauteuil roulant à la Grande Halle.",
+   "https://jazzalavillette.com/en/accessibility"
+  ],
+  "releve": "2026-12-04"
+ },
  "jazz-a-vienne": {
   "bar": [
    "Bar à vin au jardin de Cybèle, verres consignés.",
@@ -561,6 +704,34 @@
   "restauration": [
    "Trois espaces de restauration en ville, avec animations musicales.",
    "https://www.jazzsouslespommiers.com/infos-pratiques/"
+  ]
+ },
+ "la-folle-journee-de-nantes": {
+  "animations": [
+   "Concerts gratuits de 20 minutes toute la journée dans la Grande Halle.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
+  "bar": [
+   "Deux bars à la Cité des Congrès, de la matinée au soir.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
+  "consigne": [
+   "Vestiaire et dépôt de bagages à la Cité des Congrès.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings près des lieux du festival, parkings-relais avec tram ou busway conseillés.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
+  "pmr": [
+   "Réservation obligatoire des places pour fauteuil roulant auprès du service accessibilité.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Café de la Cité le vendredi et le samedi.",
+   "https://www.follejournee.fr/fr/page/faq-1"
   ]
  },
  "la-roque-d-antheron": {
@@ -655,6 +826,30 @@
    "https://www.festival-les-escales.com/pratique/"
   ]
  },
+ "les-nuits-botanique": {
+  "bar": [
+   "Bar avec bière pression.",
+   "https://www.lesnuits.be/info"
+  ],
+  "cashless": [
+   "Paiement uniquement par carte bancaire.",
+   "https://www.lesnuits.be/info"
+  ],
+  "consigne": [
+   "Vestiaire et casiers payables par carte ; sacs plus grands qu'un A4 interdits en salle.",
+   "https://www.lesnuits.be/info"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Contacter l'équipe à l'avance pour préparer la visite.",
+   "https://www.lesnuits.be/info"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Cuisine locale et de saison, avec options véganes.",
+   "https://www.lesnuits.be/info"
+  ]
+ },
  "les-siestes-electroniques": {
   "edition": "2026",
   "parking": [
@@ -664,6 +859,18 @@
   "pmr": [
    "Jardin accessible en fauteuil avec toilettes adaptées ; demande particulière par e-mail (adresse sur la page officielle).",
    "https://www.les-siestes.com/accessibilite/"
+  ],
+  "releve": "2026-12-04"
+ },
+ "les-suds-a-arles": {
+  "edition": "2027",
+  "parking": [
+   "Nombreuses places payantes dans le centre-ville d'Arles.",
+   "https://www.suds-arles.com/festival/infos-pratiques"
+  ],
+  "pmr": [
+   "Lieux de concert accessibles sauf les petits-déjeuners orientaux ; contacter la billetterie pour adapter l'accueil.",
+   "https://www.suds-arles.com/festival-2/accessibilite-2/"
   ],
   "releve": "2026-12-04"
  },
@@ -830,6 +1037,34 @@
   ],
   "releve": "2026-12-04"
  },
+ "panoramas-festival": {
+  "camping": [
+   "Camping partenaire à Garlan, avec emplacements et gîtes.",
+   "https://www.festivalpanoramas.com/informations/"
+  ],
+  "cashless": [
+   "Compte cashless rechargeable sur place en espèces ou par carte.",
+   "https://www.festivalpanoramas.com/informations/"
+  ],
+  "consigne": [
+   "Consigne à l'entrée de chaque site (sacs à dos et valises refusés).",
+   "https://www.festivalpanoramas.com/informations/"
+  ],
+  "eau": [
+   "Points d'eau potable sur le site, gourdes acceptées.",
+   "https://www.festivalpanoramas.com/informations/"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Signaler sa venue à l'avance pour un accueil personnalisé.",
+   "https://www.festivalpanoramas.com/informations/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Food trucks et stands locaux, avec options végétariennes.",
+   "https://www.festivalpanoramas.com/informations/"
+  ]
+ },
  "pause-guitare": {
   "consigne": [
    "Stand de consigne à toutes les entrées.",
@@ -946,6 +1181,26 @@
   ],
   "releve": "2026-12-04"
  },
+ "rio-loco": {
+  "cashless": [
+   "Carte cashless, solde remboursable après le festival.",
+   "https://rio-loco.org/infos-pratiques/"
+  ],
+  "consigne": [
+   "Consignes sur la Prairie des Filtres pendant les soirées.",
+   "https://rio-loco.org/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings proches du festival, avec forfaits pour les cinq jours.",
+   "https://rio-loco.org/infos-pratiques/"
+  ],
+  "pmr": [
+   "Place accompagnateur à réserver après inscription, avec justificatif et billet PSH.",
+   "https://rio-loco.org/infos-pratiques/"
+  ],
+  "releve": "2026-12-04"
+ },
  "rock-werchter": {
   "camping": [
    "Plusieurs formules de camping, du camping classique aux mobil-homes.",
@@ -977,6 +1232,14 @@
    "Restaurants du terroir et du monde, food trucks et street food, dont des stands bio, végétariens ou en circuit court.",
    "https://www.solidays.org/sur-place/food/"
   ]
+ },
+ "suikerrock": {
+  "cashless": [
+   "Carte de paiement cashless.",
+   "https://www.suikerrock.be/nl/info/faq"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-04"
  },
  "terres-du-son": {
   "animations": [
