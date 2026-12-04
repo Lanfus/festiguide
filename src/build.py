@@ -548,6 +548,12 @@ def group_defs(fests):
     if len(lst) >= MIN_BUDGET:
         defs.append({"slug": "festivals-pas-chers", "h1": f"Festivals pas chers : billet à {BUDGET_MAX} € ou moins", "kind": "budget",
                      "label": f"{BUDGET_MAX} € ou moins", "list": lst, "ou": f"avec un billet d'entrée à {BUDGET_MAX} € ou moins", "tri": "prix"})
+    # Page « gratuits » demandée par Florent le 04/12/2026 : seulement les festivals dont le libellé de prix dit
+    # « gratuit » ou « entrée libre » (is_free), même s'ils sont peu nombreux.
+    lst = [f for f in fests if is_free(f)]
+    if lst:
+        defs.append({"slug": "festivals-gratuits", "h1": "Festivals de musique gratuits", "kind": "budget", "free": True,
+                     "label": "Gratuits", "list": lst, "ou": "en entrée libre"})
     for m in MOIS_ORDRE:
         for r in sorted({f.get("region") for f in fests if f.get("region")}, key=norm):
             lst = [f for f in fests if m in (f.get("mois") or []) and f.get("region") == r]
@@ -636,6 +642,9 @@ def group_page(d, defs, fests):
         p1 += " Les plus gros d'après la fréquentation publiée de leur dernière édition : " + ", ".join(
             f"{g['name']} (environ {fmt_n(g['visiteurs'])} visiteurs)" for g in gros) + "."
     bits = []
+    if d.get("free"):
+        prix = free = []
+        bits.append("Entrée libre d'après le site officiel ou la dernière édition : vérifie sur la fiche de chaque festival, certains concerts ou espaces peuvent rester payants.")
     if prix:
         pm, fm = min(prix, key=lambda x: x[0])
         bits.append(f"Le ticket d'entrée le plus bas relevé : {fm['name']}, {fm.get('price_label') or str(pm) + ' €'}, d'après la dernière grille tarifaire publiée.")
