@@ -237,7 +237,7 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billets « Wave 1 » en vente le vendredi 4 décembre 2026 à 11 h, en quantité limitée, d'après le site officiel (relevé du 2 décembre 2026). Tarifs 2027 pas encore publiés.",
+  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billetterie 2027 ouverte : billets « Wave 1 » en vente depuis le vendredi 4 décembre 2026, en quantité limitée (site officiel et billetterie officielle, relevé du 04/12/2026). Les prix 2027 ne sont pas affichés hors du tunnel d'achat : non relevés ici.",
   "price_from": 105.0,
   "price_label": "dès 105 € / jour (tarif 2025)",
   "prices": [
@@ -290,6 +290,10 @@
    [
     "Site officiel : 1-4 juillet 2027",
     "https://lesardentes.be/"
+   ],
+   [
+    "Billetterie officielle Les Ardentes 2027",
+    "https://tickets.lesardentes.be/"
    ],
    [
     "L'Avenir : 20 premiers noms 2027 (2 décembre 2026)",
@@ -3730,7 +3734,7 @@
   "dates": "Dates 2027 à confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Aucune annonce d'édition 2027 trouvée. L'édition 2026 s'est tenue l'été, avec des concerts « IN » au Théâtre Jean-Deschamps et un festival « OFF » dans les rues de la Bastide en juillet. Les dates exactes de chaque soirée n'ont pas été relevées.",
+  "status_note": "Édition 2027 annoncée par le site officiel le 3 décembre 2026 : premiers concerts du IN entre le 8 et le 28 juillet 2027 au Théâtre Jean-Deschamps, billetterie ouverte le mardi 8 décembre 2026 à 10 h. Les dates de début et de fin du festival ne sont pas encore publiées, d'où « à confirmer ».",
   "price_from": null,
   "price_label": "Tarifs non relevés",
   "prices": [
@@ -3755,13 +3759,16 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Chris Isaak",
-   "Christophe Maé",
-   "Tom Odell",
-   "Franz Ferdinand",
-   "Booba"
+   "James Blunt (lundi 12 juillet)",
+   "Tom Jones (mercredi 21 juillet)",
+   "Europe (vendredi 16 juillet)",
+   "Vianney (samedi 24 juillet)",
+   "Jean-Louis Aubert",
+   "Zazie (mardi 27 juillet)",
+   "Axel Bauer (mardi 27 juillet)",
+   "SatchVai : Joe Satriani et Steve Vai (jeudi 15 juillet)"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Têtes d'affiche de l'édition 2026. Pour mémoire, 2025 comptait notamment Robert Plant, Alanis Morissette, Judas Priest, Soprano et Jean-Louis Aubert.",
+  "lineup_note": "Premiers concerts du IN 2027 au Théâtre Jean-Deschamps, annoncés par le festival le 3 décembre 2026 (site officiel : article et agenda des spectacles). La date de Jean-Louis Aubert n'est pas encore affichée sur le site officiel (MaWebTV indique le mercredi 28 juillet). Deux soirées de danse (Ballet de Barcelone le 8 juillet, « Étoiles d'aujourd'hui, étoiles de demain » le 10 juillet) complètent cette première annonce. Têtes d'affiche de 2026 pour mémoire : Chris Isaak, Christophe Maé, Tom Odell, Franz Ferdinand, Booba.",
   "about": "Festival d'été dans la Cité médiévale de Carcassonne : concerts de têtes d'affiche dans le théâtre en plein air Jean-Deschamps, soirées documentaires au Château comtal et festival « OFF » dans la ville basse.",
   "access": [
    "Concerts IN au Théâtre Jean-Deschamps, dans la Cité",
@@ -3773,6 +3780,18 @@
   ],
   "official": "https://www.festivaldecarcassonne.fr",
   "sources": [
+   [
+    "Festival de Carcassonne : premiers artistes du IN 2027 (03/12/2026)",
+    "https://www.festivaldecarcassonne.fr/article-page/festival-de-carcassonne-2027-les-premiers-artistes-du"
+   ],
+   [
+    "Festival de Carcassonne : agenda des spectacles 2027",
+    "https://www.festivaldecarcassonne.fr/agenda-manifestations-carcassonne"
+   ],
+   [
+    "MaWebTV : James Blunt, Tom Jones, Europe… le Festival de Carcassonne 2027 (04/12/2026)",
+    "https://www.mawebtv.fr/2026/12/04/james-blunt-tom-jones-europe-festival-carcassonne-frappe-fort-2027/"
+   ],
    [
     "Office de tourisme de Carcassonne : Festival de Carcassonne",
     "https://www.tourisme-carcassonne.fr/en/highligths/carcassonne-festival/"
@@ -3799,7 +3818,8 @@
   "geo": [
    43.2078,
    2.3491
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -6192,15 +6212,24 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 confirmées par le site officiel du festival : programme des 9, 10 et 11 juillet 2027 (alt-J en clôture le dimanche 11), combitickets en vente depuis novembre 2026.",
+  "status_note": "Dates 2027 confirmées par le site officiel du festival : programme des 9, 10 et 11 juillet 2027 (alt-J en clôture le dimanche 11). Combitickets en vente depuis le 19 novembre 2026, tickets journée depuis le 20 novembre (site officiel, relevé du 04/12/2026).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "alt-J (dimanche 11 juillet)",
+   "Beth Gibbons (samedi 10 juillet)",
+   "Bazart (vendredi 9 juillet)",
+   "Jalen Ngonda (dimanche 11 juillet)",
+   "Brutus (samedi 10 juillet)",
+   "Dressed Like Boys (vendredi 9 juillet)",
+   "BLUAI (dimanche 11 juillet)",
+   "Elmer (dimanche 11 juillet)"
+  ],
+  "lineup_note": "8 premiers noms de l'édition 2027 publiés sur le site officiel entre le 17 et le 19 novembre 2026 (relevé du 04/12/2026), avec le jour de passage. D'autres noms suivront.",
   "about": "Festival de musique en plein cœur de Bruges.",
   "access": [],
   "tips": [],
@@ -6224,7 +6253,8 @@
   "geo": [
    51.2086,
    3.2268
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "La Folle Journée",
@@ -8371,7 +8401,7 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 données par le site officiel (37e édition).",
+  "status_note": "Dates 2027 données par le site officiel (37e édition). 31 premiers noms annoncés début décembre 2026 ; billetterie du festival accessible depuis le site officiel.",
   "price_from": 55.0,
   "price_label": "55 € la soirée (2026)",
   "prices": [
@@ -8395,8 +8425,40 @@
   "prices_note": "Tarifs de l'édition 2026 (page officielle) : ceux de 2027 ne sont pas encore publiés. Les pass 2 et 3 jours partent en prévente, sans vente sur place.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Alpha Blondy (vendredi 30 juillet)",
+   "Camille (vendredi 30 juillet)",
+   "Chinese Man Records : The Musicalarue Independent Session (vendredi 30 juillet)",
+   "Hugo TSR (vendredi 30 juillet)",
+   "Madam (vendredi 30 juillet)",
+   "MPL (vendredi 30 juillet)",
+   "Peter Doherty (vendredi 30 juillet)",
+   "UB40 (vendredi 30 juillet)",
+   "Vianney (vendredi 30 juillet)",
+   "Abd al Malik (samedi 31 juillet)",
+   "I Muvrini (samedi 31 juillet)",
+   "Jain (samedi 31 juillet)",
+   "La P'tite Fumée (samedi 31 juillet)",
+   "Laurent Voulzy (samedi 31 juillet)",
+   "Massilia Reggae Club (samedi 31 juillet)",
+   "O.B.F (samedi 31 juillet)",
+   "Pomme (samedi 31 juillet)",
+   "Sniper (samedi 31 juillet)",
+   "Tété (samedi 31 juillet)",
+   "The Selecter (samedi 31 juillet)",
+   "Tribute to Naâman « La vie est un cadeau » (samedi 31 juillet)",
+   "Biga*Ranx (dimanche 1er août)",
+   "Collectif « La lutte est belle » (dimanche 1er août)",
+   "Gaëtan Roussel (dimanche 1er août)",
+   "Joe Yorke (dimanche 1er août)",
+   "La Rue Kétanou (dimanche 1er août)",
+   "Roland Cristal (dimanche 1er août)",
+   "Sofiane Pamart (dimanche 1er août)",
+   "TeddyBear (dimanche 1er août)",
+   "Tshegue (dimanche 1er août)",
+   "Yves Jamait (dimanche 1er août)"
+  ],
+  "lineup_note": "31 premiers noms de la 37e édition (2027), publiés sur le site officiel début décembre 2026 (relevé du 04/12/2026), dans l'ordre du site : par jour, puis par ordre alphabétique. La programmation arts de la rue n'est pas listée ici.",
   "about": "Festival de village dans les Landes, à Luxey. 37e édition en 2027.",
   "access": [
    "Train jusqu'à Morcenx ou Langon (40 km), Mont-de-Marsan (50 km) ou Bordeaux (85 km)",
@@ -8422,6 +8484,10 @@
    [
     "Musicalarue : infos pratiques (édition 2026)",
     "https://www.musicalarue.com/le-festival/"
+   ],
+   [
+    "Musicalarue : 31 premiers noms 2027 (programmation par jour)",
+    "https://www.musicalarue.com/le-festival/#programmation"
    ]
   ],
   "visiteurs": null,
@@ -8451,7 +8517,8 @@
   "geo": [
    44.2382,
    -0.5061
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
