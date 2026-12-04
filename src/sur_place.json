@@ -59,6 +59,54 @@
    "https://cabaretvert.com/infos-pratiques/restauration-boissons/"
   ]
  },
+ "crammerock": {
+  "bar": [
+   "Bière et boissons sans alcool aux stands répartis sur le terrain.",
+   "https://crammerock.be/info"
+  ],
+  "camping": [
+   "Camping ouvert sans interruption du vendredi matin au dimanche midi.",
+   "https://crammerock.be/info"
+  ],
+  "cashless": [
+   "Nourriture et boissons se paient avec des bons achetés sur place.",
+   "https://crammerock.be/info"
+  ],
+  "consigne": [
+   "Casiers payants à la journée sur le terrain.",
+   "https://crammerock.be/info"
+  ],
+  "eau": [
+   "Eau chaude gratuite au camping (café, nouilles).",
+   "https://crammerock.be/info"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parkings du festival et du camping fléchés depuis la sortie d'autoroute.",
+   "https://crammerock.be/info"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Pizzas, sandwichs, plats vietnamiens et wok, entre autres.",
+   "https://crammerock.be/info"
+  ]
+ },
+ "decibulles": {
+  "camping": [
+   "Camping réservé aux personnes à mobilité réduite.",
+   "https://www.decibulles.com/accessibilite/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking réservé aux personnes à mobilité réduite.",
+   "https://www.decibulles.com/accessibilite/"
+  ],
+  "pmr": [
+   "Billet au tarif normal, puis passage à l'accueil PMR à l'arrivée.",
+   "https://www.decibulles.com/accessibilite/"
+  ],
+  "releve": "2026-12-04"
+ },
  "dour-festival": {
   "animations": [
    "Animations sur les campings : yoga, beach-volley, piscines à Dour les Bains, jeux de type Far West au Ranch.",
@@ -131,6 +179,46 @@
    "https://www.eurockeennes.fr/faq/"
   ]
  },
+ "festival-beauregard": {
+  "animations": [
+   "Espace enfants avec sport, cirque et arts graphiques, sous la surveillance des parents.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "bar": [
+   "Plusieurs bars, dont un bar à vins bio, un bar à bières normandes et un bar à cidres.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "camping": [
+   "Option camping disponible avec tous les pass.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "cashless": [
+   "Paiement cashless sur tout le festival, sauf aux stands de merchandising des artistes.",
+   "https://www.festivalbeauregard.com/johnecash"
+  ],
+  "consigne": [
+   "Consigne et espace de recharge pour téléphones.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "eau": [
+   "Points d'eau potable en libre accès pour remplir sa gourde (75 cl maximum, pas en verre).",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking public gratuit à environ 1,9 km à pied du festival.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "pmr": [
+   "Parking PMR aux portes du festival pour les titulaires d'une carte de stationnement ou d'une carte mobilité inclusion.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Large choix de stands, chacun avec au moins une option végétarienne.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ]
+ },
  "festival-du-roi-arthur": {
   "camping": [
    "Camping gratuit pour tous les festivaliers au pied du Château, avec douches et restauration.",
@@ -195,6 +283,26 @@
    "https://www.francofolies.fr/infos-pratiques/faq/"
   ]
  },
+ "freemusic-festival": {
+  "camping": [
+   "Camping avec une zone réservée et accessible aux personnes à mobilité réduite.",
+   "https://freemusic-festival.com/infos-pratiques/"
+  ],
+  "cashless": [
+   "Paiement uniquement avec le bracelet cashless, rechargeable en ligne ou par carte.",
+   "https://freemusic-festival.com/cashless/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking voitures à environ 10 minutes à pied de l'entrée.",
+   "https://freemusic-festival.com/infos-pratiques/"
+  ],
+  "pmr": [
+   "Demande d'accès PMR par e-mail (adresse sur la page officielle) et formulaire pour un billet accompagnant.",
+   "https://freemusic-festival.com/infos-pratiques/"
+  ],
+  "releve": "2026-12-04"
+ },
  "hellfest": {
   "edition": "2027",
   "pmr": [
@@ -202,6 +310,26 @@
    "https://hellfest.fr/accessibilite"
   ],
   "releve": "2026-12-04"
+ },
+ "les-ardentes": {
+  "cashless": [
+   "Paiement cashless, solde remboursable après le festival.",
+   "https://lesardentes.be/f-a-q/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Un parking près de l'entrée PMR et un autre près du camping.",
+   "https://lesardentes.be/f-a-q/"
+  ],
+  "pmr": [
+   "Formulaire de demande de ticket PMR/PSH, puis lien d'achat personnel envoyé par le festival.",
+   "https://lesardentes.be/pmr/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Zone de cuisson dans le village d'accueil du camping.",
+   "https://lesardentes.be/f-a-q/"
+  ]
  },
  "musilac": {
   "animations": [
@@ -241,6 +369,38 @@
   "restauration": [
    "Une vingtaine de restaurants de cuisines du monde, chacun avec au moins une option végétarienne.",
    "https://www.musilac.com/infos/le-village"
+  ]
+ },
+ "no-logo-festival": {
+  "animations": [
+   "Fanfares, déambulations et espaces de jeux en libre accès.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "bar": [
+   "Plusieurs bars sur le site du festival et au camping.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "camping": [
+   "Camping réservé aux détenteurs d'un pass camping.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "cashless": [
+   "Espèces à échanger contre une carte de paiement gratuite.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking ouvert à partir du jeudi midi.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "pmr": [
+   "Parking et accès dédiés ; prévenir l'organisation au plus tôt par e-mail (adresse sur la page officielle).",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Options végétariennes et véganes sur le site et au camping.",
+   "https://nologofestival.fr/infos-pratiques/"
   ]
  },
  "nuits-sonores": {
