@@ -1,3 +1,13 @@
+// Affiches de la liste : elles apparaissent en douceur quand on les fait défiler (sans script, elles restent visibles).
+(function () {
+  var imgs = document.querySelectorAll('.thumb img');
+  if (!imgs.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('rv');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -40px 0px' });
+  imgs.forEach(function (i) { io.observe(i); });
+})();
 // Cartes : rien n'est demandé à Google tant que le visiteur n'a pas cliqué.
 (function () {
   var wrap = document.querySelector('.map-wrap');
