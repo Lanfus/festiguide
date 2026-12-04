@@ -147,6 +147,34 @@
    "https://www.dourfestival.eu/faq/"
   ]
  },
+ "dream-nation": {
+  "bar": [
+   "Buvettes sur le site, paiement cashless uniquement.",
+   "https://dreamnation.fr/faq-2/"
+  ],
+  "cashless": [
+   "Bracelet cashless, seul moyen de paiement.",
+   "https://dreamnation.fr/cashless/"
+  ],
+  "consigne": [
+   "Casiers vestiaires en libre-service, en nombre limité.",
+   "https://dreamnation.fr/faq-2/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking sur place.",
+   "https://dreamnation.fr/faq-2/"
+  ],
+  "pmr": [
+   "Présenter sa carte d'invalidité et sa carte de stationnement avec le billet.",
+   "https://dreamnation.fr/faq-2/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Stands de nourriture sur le site.",
+   "https://dreamnation.fr/faq-2/"
+  ]
+ },
  "eurockeennes-de-belfort": {
   "animations": [
    "Au camping : espace détente, jeux de société, tournoi de foot, yoga le matin.",
@@ -218,6 +246,58 @@
    "Large choix de stands, chacun avec au moins une option végétarienne.",
    "https://www.festivalbeauregard.com/infos-pratiques"
   ]
+ },
+ "festival-de-carcassonne": {
+  "edition": "2026",
+  "parking": [
+   "Parkings municipaux près des entrées de la Cité.",
+   "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
+  ],
+  "pmr": [
+   "Parking réservé près du Théâtre et entrée avec rampe vers les places PMR ; demande de place ou d'accueil à la billetterie officielle.",
+   "https://www.festivaldecarcassonne.fr/article-page/accueil-des-personnes-mobilite-reduite"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Sandwich ou nourriture dans son emballage d'origine autorisés ; boissons vendues sur place.",
+   "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
+  ]
+ },
+ "festival-de-cornouaille": {
+  "bar": [
+   "Bars à l'Espace Saint-Corentin, à L'Éphémère et rue de Falkirk, de la fin de matinée à la nuit.",
+   "https://www.festival-cornouaille.bzh/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Quatre parkings relais reliés au centre par bus.",
+   "https://www.festival-cornouaille.bzh/infos-pratiques/"
+  ],
+  "pmr": [
+   "Places PMR au Théâtre de Cornouaille et à la médiathèque, à signaler à la billetterie ; prêt d'un kit d'accessibilité contre une pièce d'identité.",
+   "https://www.festival-cornouaille.bzh/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Crêpes, galettes et gâteaux bretons sur plusieurs espaces du festival.",
+   "https://www.festival-cornouaille.bzh/infos-pratiques/"
+  ]
+ },
+ "festival-de-nimes": {
+  "consigne": [
+   "Consigne gratuite pour les casques de moto.",
+   "https://festivaldenimes.com/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Forfait parking les soirs de concert dans deux parkings du centre.",
+   "https://festivaldenimes.com/infos-pratiques/"
+  ],
+  "pmr": [
+   "Places PMR pour fauteuils et titulaires d'une carte d'invalidité à 80 %, à demander à l'avance à la billetterie.",
+   "https://festivaldenimes.com/infos-pratiques/"
+  ],
+  "releve": "2026-12-04"
  },
  "festival-du-roi-arthur": {
   "camping": [
@@ -303,11 +383,71 @@
   ],
   "releve": "2026-12-04"
  },
+ "graspop": {
+  "camping": [
+   "Camping adapté sur demande, places limitées.",
+   "https://www.graspop.be/nl/info/toegankelijkheid"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Toutes les places de parking sont payantes, y compris les places pour personnes handicapées.",
+   "https://www.graspop.be/nl/info/toegankelijkheid"
+  ],
+  "pmr": [
+   "Après l'achat du billet, inscription en ligne auprès du service accessibilité avec un justificatif, avant la date limite indiquée.",
+   "https://www.graspop.be/nl/info/toegankelijkheid"
+  ],
+  "releve": "2026-12-04"
+ },
  "hellfest": {
   "edition": "2027",
   "pmr": [
    "Accréditation à l'accueil PMR avec attestation médicale, parking PMR sur réservation en ligne (carte mobilité inclusion), plateformes face aux grandes scènes, espace repos et camping PMR.",
    "https://hellfest.fr/accessibilite"
+  ],
+  "releve": "2026-12-04"
+ },
+ "jazz-a-juan": {
+  "edition": "2026",
+  "parking": [
+   "Parking payant du Palais des Congrès et autres parkings payants proches, avec quelques places PMR.",
+   "https://jazzajuan.com/en/useful-information/"
+  ],
+  "releve": "2026-12-04"
+ },
+ "jazz-a-vienne": {
+  "bar": [
+   "Bar à vin au jardin de Cybèle, verres consignés.",
+   "https://www.jazzavienne.com/fr/bar-restauration"
+  ],
+  "eau": [
+   "Fontaines d'eau fraîche gratuites au Théâtre antique et au jardin de Cybèle.",
+   "https://www.jazzavienne.com/fr/faq"
+  ],
+  "edition": "2026 et 2027",
+  "parking": [
+   "Places de parking réservées aux conducteurs en situation de handicap.",
+   "https://www.jazzavienne.com/fr/handi-accueil"
+  ],
+  "pmr": [
+   "Formulaire handi-accueil à remplir avant l'achat des billets, avec justificatif pour les places dédiées.",
+   "https://www.jazzavienne.com/fr/handi-accueil"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Deux espaces de restauration éphémères avec des produits locaux, en démarche zéro déchet.",
+   "https://www.jazzavienne.com/fr/bar-restauration"
+  ]
+ },
+ "jazz-in-marciac": {
+  "edition": "2027",
+  "parking": [
+   "Parking PSH accessible après préinscription.",
+   "https://www.jazzinmarciac.com/accessibilite"
+  ],
+  "pmr": [
+   "Préinscription en ligne, puis réservation de la place de parking PSH.",
+   "https://www.jazzinmarciac.com/accessibilite"
   ],
   "releve": "2026-12-04"
  },
@@ -329,6 +469,58 @@
   "restauration": [
    "Zone de cuisson dans le village d'accueil du camping.",
    "https://lesardentes.be/f-a-q/"
+  ]
+ },
+ "les-deferlantes": {
+  "bar": [
+   "Bar premium dans l'espace Panorama.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
+  "camping": [
+   "Camping du festival, le Def'Camp, avec son propre parking.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
+  "cashless": [
+   "Paiement cashless, rechargeable depuis son espace client.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
+  "consigne": [
+   "Casiers au camping.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Demande d'accès PMR par formulaire en ligne.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Food trucks matin, midi et soir au camping Def'Camp.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ]
+ },
+ "les-siestes-electroniques": {
+  "edition": "2026",
+  "parking": [
+   "Parkings-relais du métro B conseillés (Borderouge ou Ramonville).",
+   "https://www.les-siestes.com/accessibilite/"
+  ],
+  "pmr": [
+   "Jardin accessible en fauteuil avec toilettes adaptées ; demande particulière par e-mail (adresse sur la page officielle).",
+   "https://www.les-siestes.com/accessibilite/"
+  ],
+  "releve": "2026-12-04"
+ },
+ "les-trans-musicales": {
+  "cashless": [
+   "Au Parc Expo, tous les achats en cashless, rechargeable en ligne ou sur place.",
+   "https://www.lestrans.com/le-festival/infos-pratiques/cashless/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-04",
+  "restauration": [
+   "Stands de restauration variés dans le Hall 3 du Parc Expo.",
+   "https://www.lestrans.com/article/restauration-aux-trans-musicales-2026-au-menu-cette-annee/"
   ]
  },
  "musilac": {
@@ -403,6 +595,29 @@
    "https://nologofestival.fr/infos-pratiques/"
   ]
  },
+ "nuits-de-fourviere": {
+  "bar": [
+   "Le Bar des Nuits ouvre 1 h 30 avant les représentations au Grand théâtre.",
+   "https://www.nuitsdefourviere.com/faq"
+  ],
+  "consigne": [
+   "Consigne seulement pour les objets interdits dans les théâtres ; valises et gros sacs interdits.",
+   "https://www.nuitsdefourviere.com/faq"
+  ],
+  "parking": [
+   "Venir en voiture est déconseillé : circulation et stationnement difficiles.",
+   "https://www.nuitsdefourviere.com/faq"
+  ],
+  "pmr": [
+   "Accueil personnalisé sur demande, avec un formulaire à remplir au moins 24 h avant le spectacle.",
+   "https://www.nuitsdefourviere.com/faq"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Le Bar des Nuits sert une carte de saison.",
+   "https://www.nuitsdefourviere.com/faq"
+  ]
+ },
  "nuits-sonores": {
   "edition": "2027",
   "parking": [
@@ -413,6 +628,62 @@
    "Formulaire en ligne pour chaque journée avec billetterie accessibilité, fermée la veille ; accompagnateur gratuit avec une carte mobilité inclusion.",
    "https://nuits-sonores.com/accessibilite/"
   ],
+  "releve": "2026-12-04"
+ },
+ "peacock-society": {
+  "consigne": [
+   "Consigne aux portes pour les casques, gros bagages et matériel.",
+   "https://peacocksociety.fr/faq/"
+  ],
+  "eau": [
+   "Fontaines à eau pour remplir sa gourde.",
+   "https://peacocksociety.fr/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Pas de parking voiture à proximité : métro, bus ou vélo.",
+   "https://peacocksociety.fr/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Nourriture et boissons extérieures interdites.",
+   "https://peacocksociety.fr/faq/"
+  ]
+ },
+ "printemps-de-bourges": {
+  "consigne": [
+   "Consigne pour les objets interdits, à récupérer en sortant (sacs à dos de 24 L maximum).",
+   "https://www.printemps-bourges.com/pratique/"
+  ],
+  "eau": [
+   "Bar à eau en accès libre au W et place Séraucourt.",
+   "https://www.printemps-bourges.com/pratique/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Stationnement possible dans toute la ville.",
+   "https://www.printemps-bourges.com/pratique/"
+  ],
+  "pmr": [
+   "Contacter l'équipe avant d'acheter ses billets ; justificatif et confirmation d'inscription pour l'entrée prioritaire.",
+   "https://www.printemps-bourges.com/accessibilite/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Stands et food trucks place Séraucourt et aux Rives d'Auron.",
+   "https://www.printemps-bourges.com/pratique/"
+  ]
+ },
+ "rock-werchter": {
+  "camping": [
+   "Plusieurs formules de camping, du camping classique aux mobil-homes.",
+   "https://www.rockwerchter.be/en/info/camping"
+  ],
+  "cashless": [
+   "Festival cashless.",
+   "https://www.rockwerchter.be/en/"
+  ],
+  "edition": "2027",
   "releve": "2026-12-04"
  },
  "solidays": {
@@ -433,6 +704,34 @@
   "restauration": [
    "Restaurants du terroir et du monde, food trucks et street food, dont des stands bio, végétariens ou en circuit court.",
    "https://www.solidays.org/sur-place/food/"
+  ]
+ },
+ "terres-du-son": {
+  "animations": [
+   "À l'Éco-Village, massages pour bébés, ateliers de portage et espace allaitement.",
+   "https://www.terresduson.com/infos-pratiques/acces-pour-tous/"
+  ],
+  "bar": [
+   "Bar au camping en journée (bières, vins, sodas).",
+   "https://www.terresduson.com/infos-pratiques/camping/"
+  ],
+  "camping": [
+   "Camping gratuit avec un pass 1, 2 ou 3 jours.",
+   "https://www.terresduson.com/infos-pratiques/camping/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Véhicules aménagés acceptés sur le parking du camping.",
+   "https://www.terresduson.com/infos-pratiques/camping/"
+  ],
+  "pmr": [
+   "Un responsable accessibilité répond aux questions avant la venue (contact sur la page officielle).",
+   "https://www.terresduson.com/infos-pratiques/acces-pour-tous/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Tente de restauration au camping.",
+   "https://www.terresduson.com/infos-pratiques/camping/"
   ]
  },
  "vieilles-charrues": {
@@ -493,6 +792,46 @@
   "restauration": [
    "Restauration entièrement végétarienne avec une soixantaine de stands ; nourriture et boissons extérieures interdites.",
    "https://www.welovegreen.fr/food/"
+  ]
+ },
+ "yardland-festival": {
+  "animations": [
+   "Nombreuses animations sur le site.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "bar": [
+   "Bars sur le site, avec bouchons d'oreilles gratuits.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "camping": [
+   "Pas de camping.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "cashless": [
+   "Cashless, seul moyen de paiement sur tous les stands.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "consigne": [
+   "Consigne aux portes pour les casques, gros bagages et matériel.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "eau": [
+   "Points d'eau gratuits.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking réservé aux personnes à mobilité réduite.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "pmr": [
+   "Contacter le festival jusqu'à deux jours avant pour organiser sa venue.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Food trucks et stands de restauration.",
+   "https://yardland.paris/infos-pratiques/"
   ]
  }
 }
