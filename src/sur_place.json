@@ -1,4 +1,64 @@
 {
+ "art-rock": {
+  "animations": [
+   "Scène des musiciens du métro jusqu'à 1 h et exposition au musée pendant les trois jours.",
+   "https://artrock.org/sur-place/"
+  ],
+  "bar": [
+   "Boissons avec ou sans alcool sur le site Grande Scène / Scène B.",
+   "https://artrock.org/sur-place/"
+  ],
+  "cashless": [
+   "Bracelet cashless obligatoire sur le site principal, rechargeable en ligne ou sur place ; carte bancaire acceptée place de la Résistance.",
+   "https://artrock.org/cashless/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Centre-ville fermé à la circulation : parkings périphériques ou desservis par les bus conseillés, parking à vélos gratuit rue de la Gare.",
+   "https://artrock.org/faq/"
+  ],
+  "pmr": [
+   "Billetterie PSH avec demande d'accompagnement, entrée prioritaire, parking PMR, plateforme devant la Grande Scène sur réservation, boucles magnétiques et gilets vibrants à emprunter.",
+   "https://artrock.org/accessibilites/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Stands de restauration pendant toute l'ouverture du site, et Rock'n Toques, place de la Résistance, avec des plats de chefs à petits prix.",
+   "https://artrock.org/sur-place/"
+  ]
+ },
+ "cabaret-vert": {
+  "animations": [
+   "Espace d'animations dans les deux campings, avec jeux et espace détente au Camping 1.",
+   "https://cabaretvert.com/infos-pratiques/dormir/"
+  ],
+  "bar": [
+   "Buvettes sans sodas industriels, avec limonade artisanale et un grand choix de bières, dont des sans alcool ; buvette dans chaque camping.",
+   "https://cabaretvert.com/infos-pratiques/restauration-boissons/"
+  ],
+  "camping": [
+   "Deux campings réservés aux festivaliers, l'un près du site, l'autre à environ 20 minutes à pied, avec un billet valable 5 nuits.",
+   "https://cabaretvert.com/infos-pratiques/dormir/"
+  ],
+  "eau": [
+   "Quatre bars à eau gratuits pour remplir gobelets et gourdes.",
+   "https://cabaretvert.com/infos-pratiques/restauration-boissons/"
+  ],
+  "edition": "2026 et 2027",
+  "parking": [
+   "Dépose-minute et parking réservés aux titulaires d'une carte mobilité inclusion, sur réservation.",
+   "https://cabaretvert.com/accessibilite/"
+  ],
+  "pmr": [
+   "Bénévoles dédiés, zone d'accueil et de repos, plateformes surélevées avec boucle magnétique, comptoirs abaissés et cartes en braille ; conditions à lire sur la page officielle.",
+   "https://cabaretvert.com/accessibilite/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Cuisine locale et de saison, en majorité végétarienne ; restauration aussi dans les campings.",
+   "https://cabaretvert.com/infos-pratiques/restauration-boissons/"
+  ]
+ },
  "dour-festival": {
   "animations": [
    "Animations sur les campings : yoga, beach-volley, piscines à Dour les Bains, jeux de type Far West au Ranch.",
@@ -71,6 +131,26 @@
    "https://www.eurockeennes.fr/faq/"
   ]
  },
+ "festival-du-roi-arthur": {
+  "camping": [
+   "Camping gratuit pour tous les festivaliers au pied du Château, avec douches et restauration.",
+   "https://www.festivalduroiarthur.fr/royaume/pratique/dormir/"
+  ],
+  "cashless": [
+   "Bracelet Kartenn'Go seul moyen de paiement sur le site (sauf la boutique), rechargeable sur place ou dans l'application.",
+   "https://www.festivalduroiarthur.fr/royaume/pratique/payer/"
+  ],
+  "edition": "2025 et 2026",
+  "pmr": [
+   "Demande d'accueil par e-mail avec numéro de billet et justificatif (adresse sur la page officielle) ; pas de tarif réduit, l'accompagnant prend aussi un billet.",
+   "https://www.festivalduroiarthur.fr/accueils-specifiques/accueil-psh/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Tavernes et cantines au Château, food trucks au Village.",
+   "https://www.festivalduroiarthur.fr/royaume/pratique/manger-boire/"
+  ]
+ },
  "festival-interceltique-de-lorient": {
   "cashless": [
    "Carte Celticash ou carte bancaire aux bars, restaurants et boutique officielle ; solde remboursable après le festival.",
@@ -123,6 +203,58 @@
   ],
   "releve": "2026-12-04"
  },
+ "musilac": {
+  "animations": [
+   "Afters la nuit au camping pour les campeurs et zone calme pour se reposer ; pas d'espace de jeux ni de garderie pour enfants.",
+   "https://www.musilac.com/infos/camping"
+  ],
+  "bar": [
+   "Une dizaine de bars (bières, vins, cocktails, jus) et un coffee shop mobile.",
+   "https://www.musilac.com/infos/le-village"
+  ],
+  "camping": [
+   "Camping officiel payant au bord du lac, à environ 20 minutes à pied de l'entrée ; véhicules interdits à l'intérieur.",
+   "https://www.musilac.com/infos/camping"
+  ],
+  "cashless": [
+   "Bracelet cashless, qui sert aussi de billet ; espèces et carte acceptées seulement aux points de rechargement.",
+   "https://www.musilac.com/cashless"
+  ],
+  "consigne": [
+   "Pas de consigne pour les sacs ou bagages, d'après le site.",
+   "https://www.musilac.com/infos/le-village"
+  ],
+  "eau": [
+   "Nombreux points d'eau potable en libre accès pour remplir sa gourde (1 L maximum).",
+   "https://www.musilac.com/infos/le-village"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Navettes gratuites depuis des parkings relais et parking à vélos gardé gratuit ; parking Garibaldi réservé aux titulaires d'une carte mobilité inclusion.",
+   "https://www.musilac.com/infos/venir-au-festival"
+  ],
+  "pmr": [
+   "Entrée et accueil PSH avec accès aux plateformes, navette depuis le parking Garibaldi, tarifs réduits selon les places disponibles.",
+   "https://www.musilac.com/accessibilite"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Une vingtaine de restaurants de cuisines du monde, chacun avec au moins une option végétarienne.",
+   "https://www.musilac.com/infos/le-village"
+  ]
+ },
+ "nuits-sonores": {
+  "edition": "2027",
+  "parking": [
+   "Parking réservé aux titulaires de la carte mobilité inclusion stationnement, sur préinscription, et dépose-minute près de l'entrée.",
+   "https://nuits-sonores.com/accessibilite/"
+  ],
+  "pmr": [
+   "Formulaire en ligne pour chaque journée avec billetterie accessibilité, fermée la veille ; accompagnateur gratuit avec une carte mobilité inclusion.",
+   "https://nuits-sonores.com/accessibilite/"
+  ],
+  "releve": "2026-12-04"
+ },
  "solidays": {
   "animations": [
    "Silent disco et color party gratuites, saut à l'élastique, manège, espace famille avec jeux et ateliers, espace bien-être.",
@@ -169,6 +301,38 @@
   "restauration": [
    "Une quarantaine de restaurants, plats végétariens dans presque tous les stands, pas de food trucks.",
    "https://www.vieillescharrues.asso.fr/infos-pratiques/"
+  ]
+ },
+ "we-love-green": {
+  "bar": [
+   "Comptoirs de tous les bars abaissés à hauteur de fauteuil ; paiement avec le bracelet.",
+   "https://www.welovegreen.fr/infos-pratiques/"
+  ],
+  "cashless": [
+   "Festival entièrement cashless avec un bracelet remis à l'entrée, rechargeable en ligne ou sur place.",
+   "https://www.welovegreen.fr/cashless/"
+  ],
+  "consigne": [
+   "Consigne payante aux portes pour les casques et gros bagages.",
+   "https://www.welovegreen.fr/faq/"
+  ],
+  "eau": [
+   "Fontaines d'eau potable sur le site, gourde vide autorisée (pas en verre).",
+   "https://www.welovegreen.fr/faq/"
+  ],
+  "edition": "2026 et 2027",
+  "parking": [
+   "Pas de parking voiture sur le site ; parking PMR gratuit pour les titulaires de la carte mobilité inclusion et parking à vélos gardé ou libre.",
+   "https://www.welovegreen.fr/infos-pratiques/"
+  ],
+  "pmr": [
+   "Entrée PSH dédiée, voiturettes jusqu'au site, plateformes devant trois scènes, boucle magnétique et gilets vibrants ; billetterie PMR/PSH dédiée.",
+   "https://www.welovegreen.fr/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Restauration entièrement végétarienne avec une soixantaine de stands ; nourriture et boissons extérieures interdites.",
+   "https://www.welovegreen.fr/food/"
   ]
  }
 }
