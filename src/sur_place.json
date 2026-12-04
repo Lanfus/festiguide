@@ -59,6 +59,30 @@
    "https://cabaretvert.com/infos-pratiques/restauration-boissons/"
   ]
  },
+ "choregies-d-orange": {
+  "edition": "2026",
+  "parking": [
+   "Plusieurs parkings en ville, dont celui du Théâtre antique et du hall des expositions.",
+   "https://www.choregies.fr/venir-a-orange.html"
+  ],
+  "releve": "2026-12-04"
+ },
+ "cognac-blues-passions": {
+  "edition": "2027",
+  "releve": "2026-12-04",
+  "restauration": [
+   "Restauration du festival dès midi, l'après-midi et le soir.",
+   "https://bluespassions.com/infos-pratiques/hebergement-et-restauration/"
+  ]
+ },
+ "couleur-cafe": {
+  "camping": [
+   "Camping pour les festivaliers des 3 jours, avec un billet Combi + Camping.",
+   "https://www.couleurcafe.be/en/practical/camping"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-04"
+ },
  "crammerock": {
   "bar": [
    "Bière et boissons sans alcool aux stands répartis sur le terrain.",
@@ -207,6 +231,22 @@
    "https://www.eurockeennes.fr/faq/"
   ]
  },
+ "europavox": {
+  "cashless": [
+   "Pas d'espèces : carte bancaire, paiement mobile, ou carte prépayée échangée à l'entrée.",
+   "https://www.europavoxfestivals.com/faq/faq-sur-place/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Places de stationnement PSH à réserver en contactant le festival.",
+   "https://www.europavoxfestivals.com/faq/faq-accessibilite/"
+  ],
+  "pmr": [
+   "Billet accompagnant gratuit sur demande et une personne dédiée au handicap avant et pendant le festival.",
+   "https://www.europavoxfestivals.com/faq/faq-accessibilite/"
+  ],
+  "releve": "2026-12-04"
+ },
  "festival-beauregard": {
   "animations": [
    "Espace enfants avec sport, cirque et arts graphiques, sous la surveillance des parents.",
@@ -299,6 +339,30 @@
   ],
   "releve": "2026-12-04"
  },
+ "festival-du-bout-du-monde": {
+  "bar": [
+   "Bars sur le site et au camping, paiement en Gwenneg.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/gwenneg"
+  ],
+  "camping": [
+   "Camping adapté réservé, avec sanitaires et douches accessibles.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
+  ],
+  "cashless": [
+   "Monnaie du festival (Gwenneg) à charger en espèces ou par carte ; pas de distributeur sur place.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/gwenneg"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking réservé aux personnes handicapées avec entrée dédiée.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
+  ],
+  "pmr": [
+   "Demandes auprès du bureau du festival à partir de mai.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
+  ],
+  "releve": "2026-12-04"
+ },
  "festival-du-roi-arthur": {
   "camping": [
    "Camping gratuit pour tous les festivaliers au pied du Château, avec douches et restauration.",
@@ -338,6 +402,34 @@
    "https://www.festival-interceltique.bzh/accessibilite/"
   ],
   "releve": "2026-12-04"
+ },
+ "fiesta-des-suds": {
+  "bar": [
+   "Buvettes payables par carte ou en jetons achetés sur place en espèces.",
+   "https://fiestadessuds.com/infos-pratiques/"
+  ],
+  "consigne": [
+   "Pas de vestiaire, sauf pour les casques de moto et batteries de vélo.",
+   "https://fiestadessuds.com/infos-pratiques/"
+  ],
+  "eau": [
+   "Point d'eau gratuit sur le site ; gourdes non autorisées.",
+   "https://fiestadessuds.com/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking souterrain sous l'esplanade du J4.",
+   "https://fiestadessuds.com/infos-pratiques/"
+  ],
+  "pmr": [
+   "Contacter l'équipe avant d'acheter ses billets ; casques anti-bruit prêtés contre une pièce d'identité.",
+   "https://fiestadessuds.com/infos-pratiques/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Huit food trucks locaux, carte ou espèces.",
+   "https://fiestadessuds.com/infos-pratiques/"
+  ]
  },
  "francofolies-de-la-rochelle": {
   "cashless": [
@@ -451,6 +543,46 @@
   ],
   "releve": "2026-12-04"
  },
+ "jazz-sous-les-pommiers": {
+  "bar": [
+   "Bar du théâtre ouvert jusqu'à 1 h et bar au Magic Mirrors pendant les concerts.",
+   "https://www.jazzsouslespommiers.com/infos-pratiques/"
+  ],
+  "consigne": [
+   "Vestiaire gratuit square de l'Évêché, avec point de recharge pour téléphone.",
+   "https://www.jazzsouslespommiers.com/infos-pratiques/"
+  ],
+  "eau": [
+   "Deux fontaines à eau au village de Gaulle ; gourdes aussi remplies aux bars.",
+   "https://www.jazzsouslespommiers.com/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-04",
+  "restauration": [
+   "Trois espaces de restauration en ville, avec animations musicales.",
+   "https://www.jazzsouslespommiers.com/infos-pratiques/"
+  ]
+ },
+ "la-roque-d-antheron": {
+  "bar": [
+   "Buvette sur la placette du festival.",
+   "https://www.festival-piano.com/fpr_editorial/votre-sejour/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking PMR/PSH sur réservation près de l'entrée nord-est.",
+   "https://www.festival-piano.com/fpr_editorial/accessibilite/"
+  ],
+  "pmr": [
+   "Demande de réservation par formulaire sur la page officielle.",
+   "https://www.festival-piano.com/fpr_editorial/accessibilite/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Food trucks et spécialités régionales sur la placette, deux heures avant le concert du soir.",
+   "https://www.festival-piano.com/fpr_editorial/votre-sejour/"
+  ]
+ },
  "les-ardentes": {
   "cashless": [
    "Paiement cashless, solde remboursable après le festival.",
@@ -499,6 +631,30 @@
    "https://lesdeferlantes.fr/f-a-q/"
   ]
  },
+ "les-escales": {
+  "bar": [
+   "Bars avec gobelets réutilisables consignés.",
+   "https://www.festival-les-escales.com/faq/"
+  ],
+  "eau": [
+   "Gourde vide de moins de 75 cl acceptée.",
+   "https://www.festival-les-escales.com/faq/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Pas de parking réservé au festival, parkings payants en centre-ville.",
+   "https://www.festival-les-escales.com/pratique/"
+  ],
+  "pmr": [
+   "Demande écrite avant le festival ou au point info près de l'entrée.",
+   "https://www.festival-les-escales.com/accessibilite/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Restauration tenue par des associations, cuisines du monde, produits bio ou locaux.",
+   "https://www.festival-les-escales.com/pratique/"
+  ]
+ },
  "les-siestes-electroniques": {
   "edition": "2026",
   "parking": [
@@ -522,6 +678,26 @@
    "Stands de restauration variés dans le Hall 3 du Parc Expo.",
    "https://www.lestrans.com/article/restauration-aux-trans-musicales-2026-au-menu-cette-annee/"
   ]
+ },
+ "lokerse-feesten": {
+  "edition": "2027",
+  "parking": [
+   "Places réservées aux personnes à mobilité réduite près de l'entrée, en nombre limité.",
+   "https://www.lokersefeesten.be/nl/info/bezoekers-met-een-beperking"
+  ],
+  "pmr": [
+   "Podium pour fauteuils roulants avec un billet podium, demande par e-mail (adresse sur la page officielle).",
+   "https://www.lokersefeesten.be/nl/info/bezoekers-met-een-beperking"
+  ],
+  "releve": "2026-12-04"
+ },
+ "motocultor": {
+  "camping": [
+   "Camping privilège au pied du château de Kerampuilh avec le pass VIP.",
+   "https://www.motocultor-festival.com/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-04"
  },
  "musilac": {
   "animations": [
@@ -561,6 +737,30 @@
   "restauration": [
    "Une vingtaine de restaurants de cuisines du monde, chacun avec au moins une option végétarienne.",
    "https://www.musilac.com/infos/le-village"
+  ]
+ },
+ "nice-jazz-festival": {
+  "bar": [
+   "Stands de boissons sur le site.",
+   "https://www.nicejazzfest.fr/en/faq"
+  ],
+  "consigne": [
+   "Casiers à l'entrée du festival.",
+   "https://www.nicejazzfest.fr/en/faq"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Stationnement dans la rue ou les parkings proches.",
+   "https://www.nicejazzfest.fr/en/accessibilite"
+  ],
+  "pmr": [
+   "Formulaire d'accueil dédié aux personnes en situation de handicap.",
+   "https://www.nicejazzfest.fr/en/accessibilite"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Chapiteaux de restauration et food trucks sur le site.",
+   "https://www.nicejazzfest.fr/en/faq"
   ]
  },
  "no-logo-festival": {
@@ -630,6 +830,30 @@
   ],
   "releve": "2026-12-04"
  },
+ "pause-guitare": {
+  "consigne": [
+   "Stand de consigne à toutes les entrées.",
+   "https://www.pauseguitare.net/infos-pratiques/faq/"
+  ],
+  "eau": [
+   "Points d'eau pour remplir sa gourde, vide à l'entrée.",
+   "https://www.pauseguitare.net/infos-pratiques/faq/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking réservé aux titulaires de la carte mobilité inclusion stationnement.",
+   "https://www.pauseguitare.net/infos-pratiques/accessibilite-handicap/"
+  ],
+  "pmr": [
+   "Formulaire d'inscription à remplir avant l'achat du billet, avec copie de la carte d'invalidité ; un accompagnant maximum.",
+   "https://www.pauseguitare.net/infos-pratiques/accessibilite-handicap/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Repas apporté autorisé si le contenant reste raisonnable.",
+   "https://www.pauseguitare.net/infos-pratiques/faq/"
+  ]
+ },
  "peacock-society": {
   "consigne": [
    "Consigne aux portes pour les casques, gros bagages et matériel.",
@@ -673,6 +897,54 @@
    "Stands et food trucks place Séraucourt et aux Rives d'Auron.",
    "https://www.printemps-bourges.com/pratique/"
   ]
+ },
+ "pukkelpop": {
+  "animations": [
+   "Soirée d'avant-festival le jeudi pour les détenteurs de certains billets.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "bar": [
+   "Bar ouvert jour et nuit dans les campings.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "camping": [
+   "Deux campings ouverts jour et nuit du jeudi matin au lundi midi.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "consigne": [
+   "Casiers à réserver en ligne ; pas de bagagerie.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "eau": [
+   "Points d'eau gratuits dans les deux campings.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking sans réservation préalable, paiement par carte conseillé.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "pmr": [
+   "Demande d'aménagements par formulaire d'inscription en ligne.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Food trucks, traiteur et stand de petit-déjeuner.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ]
+ },
+ "rendez-vous-de-l-erdre": {
+  "camping": [
+   "Formules à vélo en bivouac ou en camping pour suivre le festival.",
+   "https://www.rendezvouserdre.com/"
+  ],
+  "edition": "2026",
+  "pmr": [
+   "Spectacles accessibles, accompagnement jusqu'aux entrées sur demande et transport adapté à réserver une semaine avant.",
+   "https://www.rendezvouserdre.com/accessibilite-du-festival/"
+  ],
+  "releve": "2026-12-04"
  },
  "rock-werchter": {
   "camping": [
