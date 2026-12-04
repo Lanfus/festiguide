@@ -48,9 +48,9 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin p{margin:0 0 8px}
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
-.hero{position:relative;overflow:hidden;color:#fff;padding:36px 0 92px;background:url(fond-hero.svg?v=151d1fc2) center bottom/auto 96px no-repeat,linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
+.hero{position:relative;overflow:hidden;color:#fff;padding:36px 0 92px;background:url(fond-hero.svg?v=65723cc3) center bottom/auto 96px no-repeat,linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
 .hero .wrap{position:relative;z-index:1}
-.hero::before{content:"";position:absolute;right:-120px;top:-150px;width:480px;height:480px;background:url(trame.svg?v=151d1fc2) center/contain no-repeat;opacity:.32;pointer-events:none}
+.hero::before{content:"";position:absolute;right:-120px;top:-150px;width:480px;height:480px;background:url(trame.svg?v=65723cc3) center/contain no-repeat;opacity:.32;pointer-events:none}
 .hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
 .hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:var(--pop)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
@@ -96,17 +96,21 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .when::before,.when::after{content:"";position:absolute;right:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
 .when::before{top:-28px}
 .when::after{bottom:-28px}
-.when span,.when b,.when i{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.08;font-style:normal;white-space:nowrap;text-transform:uppercase}
+.when span,.when b{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.08;font-style:normal;white-space:nowrap;text-transform:uppercase}
 .when span{color:var(--ink)}
 .when b{color:var(--accent)}
-.when i{color:var(--muted)}
-.when .dp:not(.be)::before{content:"Dép. ";font-size:.5em;letter-spacing:.04em}
+.meta .dp{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
 .when.tbc b{color:#82776e}
 .when .sr,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .thumb{align-self:center}
 .thumb img{display:block;width:56px;height:auto;max-height:84px;object-fit:cover;border-radius:3px;border:1px solid var(--line);background:#fff}
 .rv .thumb img{opacity:0;transform:translateY(8px) scale(.96);transition:opacity .45s var(--ease),transform .45s var(--ease)}
 .rv .thumb img.in{opacity:1;transform:none}
+.onsite{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 28px}
+.onsite div{padding:10px 0;border-bottom:1px solid var(--line)}
+.onsite dt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.05rem;letter-spacing:.01em}
+.onsite dd{margin:2px 0 0;font-size:.92rem;line-height:1.45}
+.onsite dd a{font-size:.8rem;color:var(--muted)}
 .home{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;max-width:1260px;align-items:start}
 .news{position:sticky;top:20px;margin-top:40px}
 .news h2{margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase}
@@ -253,7 +257,7 @@ a:hover{text-decoration-thickness:2px}
 .affiche.vide{width:min(220px,60%)}
 }
 @media (max-width:640px){
-.hero{padding:28px 0 68px;background:url(fond-hero.svg?v=151d1fc2) center bottom/auto 64px no-repeat,linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
+.hero{padding:28px 0 68px;background:url(fond-hero.svg?v=65723cc3) center bottom/auto 64px no-repeat,linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
 .hero::before{width:340px;height:340px;right:-130px;top:-120px;opacity:.28}
 .filters input{flex:1 1 100%;min-width:0}
 .filters select{flex:1 1 calc(50% - 4px);min-width:0;height:44px;padding:0 10px;font-size:16px}
@@ -264,7 +268,7 @@ a:hover{text-decoration-thickness:2px}
 .thumb img{width:44px;max-height:66px}
 .when::before{top:-24px}
 .when::after{bottom:-24px}
-.when span,.when b,.when i{font-size:1.15rem}
+.when span,.when b{font-size:1.15rem}
 .when span{white-space:normal}
 .card h3{font-size:1.5rem}
 .aside{grid-column:2/span 2;flex-direction:row;flex-wrap:wrap;align-items:baseline;text-align:left;gap:2px 12px;margin-top:6px}

@@ -1,0 +1,174 @@
+{
+ "dour-festival": {
+  "animations": [
+   "Animations sur les campings : yoga, beach-volley, piscines à Dour les Bains, jeux de type Far West au Ranch.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "bar": [
+   "Bars sur le site, boissons en gobelets réutilisables consignés ; bar ouvert jour et nuit sur les campings à options.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "camping": [
+   "Campings du festival seulement (camping sauvage et nuit en voiture interdits) ; épicerie de camping, douches payantes au Regular Camping.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "cashless": [
+   "Paiement cashless (espèces ou carte aux caisses de rechargement). Pas de distributeur sur le site.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "consigne": [
+   "Casiers payants sur la Mainstreet et dans les campings à options, réservables à l'avance.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "eau": [
+   "Points d'eau potable gratuits dans les sanitaires.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "4 parkings payants, à acheter à part (de 25 à 55 € pour la durée du festival) ; espace séparé pour les camping-cars.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "pmr": [
+   "Une page accessibilité est annoncée dans la FAQ ; une partie du camping The Ranch est aménagée pour les personnes à mobilité réduite.",
+   "https://www.dourfestival.eu/faq/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Stands de restauration sur le site et au Regular Camping, plus un restaurant à menu sur réservation. Sandwich et gourde vide autorisés.",
+   "https://www.dourfestival.eu/faq/"
+  ]
+ },
+ "eurockeennes-de-belfort": {
+  "animations": [
+   "Au camping : espace détente, jeux de société, tournoi de foot, yoga le matin.",
+   "https://www.eurockeennes.fr/camping-hebergements/"
+  ],
+  "camping": [
+   "Camping gratuit pour les détenteurs d'un billet, avec douches et zone confort ; zone séparée pour camping-cars et fourgons.",
+   "https://www.eurockeennes.fr/faq/"
+  ],
+  "cashless": [
+   "Paiement cashless avec un bracelet à puce ; créer son compte avant évite l'attente.",
+   "https://www.eurockeennes.fr/faq/"
+  ],
+  "consigne": [
+   "Consignes à bagages (casques de moto compris) sur le site et au camping.",
+   "https://www.eurockeennes.fr/faq/"
+  ],
+  "eau": [
+   "4 bars à eau et 50 points d'eau potable gratuits ; gourde vide de 75 cl maximum acceptée.",
+   "https://www.eurockeennes.fr/faq/"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Accueil prioritaire à l'entrée, podiums accessibles et parking PMR sur préinscription ; formulaire de demande d'accompagnement sur le site officiel.",
+   "https://www.eurockeennes.fr/accessibilite/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Stands et foodtrucks avec au moins une option végétarienne chacun ; vaisselle consignée.",
+   "https://www.eurockeennes.fr/faq/"
+  ]
+ },
+ "festival-interceltique-de-lorient": {
+  "cashless": [
+   "Carte Celticash ou carte bancaire aux bars, restaurants et boutique officielle ; solde remboursable après le festival.",
+   "https://www.festival-interceltique.bzh/celticash-moyens-de-paiement/"
+  ],
+  "consigne": [
+   "Pas de consigne sur les sites du festival, casques de moto compris.",
+   "https://www.festival-interceltique.bzh/faq/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parking relais gratuit à Lanester relié au festival par bus, parkings payants en ville et places PMR près des lieux de spectacle.",
+   "https://www.festival-interceltique.bzh/venir-et-circuler/"
+  ],
+  "pmr": [
+   "Stand accessibilité avec prêt gratuit de fauteuils, casques anti-bruit et gilets vibrants, recharge de fauteuils, triporteurs gratuits et plateforme pour la Grande Parade.",
+   "https://www.festival-interceltique.bzh/accessibilite/"
+  ],
+  "releve": "2026-12-04"
+ },
+ "francofolies-de-la-rochelle": {
+  "cashless": [
+   "Pas de cashless : paiement en espèces ou par carte bancaire.",
+   "https://www.francofolies.fr/infos-pratiques/faq/"
+  ],
+  "consigne": [
+   "Pas de consigne sur le festival, d'après la FAQ ; des conciergeries existent en ville.",
+   "https://www.francofolies.fr/infos-pratiques/faq/"
+  ],
+  "eau": [
+   "Fontaines et bar à eau sur tout le site ; gourde vide acceptée à l'entrée.",
+   "https://www.francofolies.fr/infos-pratiques/faq/"
+  ],
+  "edition": "2026",
+  "pmr": [
+   "Inscription obligatoire avant l'achat du billet (formulaire et justificatif) ; plateforme et places assises réservées, en nombre limité, accompagnant possible.",
+   "https://www.francofolies.fr/accessibilite-psh/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Restauration sur place à la Scène Foulquier dès l'ouverture des portes ; petits en-cas autorisés, verre interdit.",
+   "https://www.francofolies.fr/infos-pratiques/faq/"
+  ]
+ },
+ "hellfest": {
+  "edition": "2027",
+  "pmr": [
+   "Accréditation à l'accueil PMR avec attestation médicale, parking PMR sur réservation en ligne (carte mobilité inclusion), plateformes face aux grandes scènes, espace repos et camping PMR.",
+   "https://hellfest.fr/accessibilite"
+  ],
+  "releve": "2026-12-04"
+ },
+ "solidays": {
+  "animations": [
+   "Silent disco et color party gratuites, saut à l'élastique, manège, espace famille avec jeux et ateliers, espace bien-être.",
+   "https://www.solidays.org/sur-place/fun/"
+  ],
+  "bar": [
+   "Bar à spritz à La Palmeraie et bars à vins à La Guinguette.",
+   "https://solidays.org/sur-place/chill/"
+  ],
+  "edition": "2026",
+  "pmr": [
+   "Plateformes couvertes face aux scènes, sanitaires adaptés, accès prioritaire, pass accompagnant offert ; billetterie accessibilité sur la page officielle.",
+   "https://www.solidays.org/festival/accessible-a-tous/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Restaurants du terroir et du monde, food trucks et street food, dont des stands bio, végétariens ou en circuit court.",
+   "https://www.solidays.org/sur-place/food/"
+  ]
+ },
+ "vieilles-charrues": {
+  "bar": [
+   "Bars avec bière bretonne, cidre et jus de pomme locaux, vins et champagne ; gobelet consigné 1 €.",
+   "https://www.vieillescharrues.asso.fr/infos-pratiques/"
+  ],
+  "camping": [
+   "Camping gratuit avec un billet, à réserver depuis son compte, tentes seulement ; snack-bar, petits-déjeuners et poste de secours ouvert jour et nuit.",
+   "https://www.vieillescharrues.asso.fr/camping/"
+  ],
+  "cashless": [
+   "Paiement uniquement avec Moneiz, rechargeable dans l'application ; crédit non dépensé remboursable.",
+   "https://www.vieillescharrues.asso.fr/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings fléchés mauve et orange, navettes gratuites vers la gare de Carhaix ; parkings dédiés aux vans et camping-cars.",
+   "https://www.vieillescharrues.asso.fr/infos-pratiques/"
+  ],
+  "pmr": [
+   "Billetterie PSH pour le parking à moins de 300 m, les quatre plateformes surélevées et le camping adapté ; entrée par couloirs réservés.",
+   "https://www.vieillescharrues.asso.fr/handicap-accessibilite/"
+  ],
+  "releve": "2026-12-04",
+  "restauration": [
+   "Une quarantaine de restaurants, plats végétariens dans presque tous les stands, pas de food trucks.",
+   "https://www.vieillescharrues.asso.fr/infos-pratiques/"
+  ]
+ }
+}
