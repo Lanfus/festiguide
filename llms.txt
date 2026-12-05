@@ -207,7 +207,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Rendez-vous de l'Erdre](https://lefestiguide.fr/rendez-vous-de-l-erdre.html): Nantes, 23 – 29 août 2027
 - [Rose Festival](https://lefestiguide.fr/rose-festival.html): Aussonne (Haute-Garonne), 26 au 28 août 2027
 - [Festival du Roi Arthur](https://lefestiguide.fr/festival-du-roi-arthur.html): Bréal-sous-Montfort (Ille-et-Vilaine), 27 – 29 août 2027
-- [Golden Coast](https://lefestiguide.fr/golden-coast.html): Dijon (Côte-d'Or), 27 au 29 août 2027
+- [Golden Coast](https://lefestiguide.fr/golden-coast.html): Dijon (Côte-d'Or), 27 – 29 août 2027
 - [Jazz à la Villette](https://lefestiguide.fr/jazz-a-la-villette.html): Paris, À confirmer
 - [Family Piknik](https://lefestiguide.fr/family-piknik.html): Montpellier, À confirmer
 - [Les Plages Électroniques](https://lefestiguide.fr/les-plages-electroniques.html): Cannes, À confirmer
