@@ -19,24 +19,28 @@
    "2027-06-06"
   ],
   "status": "Dates annoncées",
-  "status_note": "16e édition. Les premiers noms (dix) ont été dévoilés à l'automne 2026 : liste complète à reprendre depuis le site officiel.",
-  "price_from": 84.0,
-  "price_label": "dès 84 € / jour (tarif 2026)",
+  "status_note": "16e édition. Billetterie 2027 ouverte (relevé du 5 décembre 2026 sur le site officiel) : billets jour et pass 2 jours disponibles, tarifs « Register » et « Early » épuisés ; billets du dimanche annoncés « très prochainement ».",
+  "price_from": 79.0,
+  "price_label": "dès 79 € / jour (2027)",
   "prices": [
    [
-    "Billet jour, plein tarif (2026)",
-    "84 €"
+    "Billet jour, tarif Regular (2027)",
+    "79 €"
    ],
    [
-    "Tarif réduit (étudiants, demandeurs d'emploi…)",
+    "Étudiants et demandeurs d'emploi (2027)",
     "59 €"
    ],
    [
-    "Teens 12–17 ans",
+    "Tarif Voisin, 18-25 ans des communes voisines (2027)",
+    "59 €"
+   ],
+   [
+    "Teens 12–17 ans (2027)",
     "49 €"
    ],
    [
-    "Kids 5–11 ans",
+    "Kids 5–11 ans (2027)",
     "29 €"
    ],
    [
@@ -44,24 +48,58 @@
     "Gratuit"
    ],
    [
-    "Pass 3 jours early bird (2026)",
-    "159 € (épuisé)"
+    "Billet jour Green Club (2027)",
+    "159 €"
+   ],
+   [
+    "Pass 2 jours, tarif Regular (2027)",
+    "149 €"
+   ],
+   [
+    "Pass 3 jours, tarif Early (2027)",
+    "179 €"
+   ],
+   [
+    "Tarifs Register (54 €/jour, 159 € les 3 jours) et Early (64 €/jour, 119 € les 2 jours) (2027)",
+    "épuisés"
+   ],
+   [
+    "Options Primary Entry / Green Corner / Green View (2027)",
+    "10 € / 29 € / 49 €, en plus d'un billet jour"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026. Les tarifs 2027 ne sont pas encore publiés. Justificatif obligatoire pour les tarifs réduits.",
-  "last_label": "Édition 2026 (15e)",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 5 décembre 2026 (paiement en 4 fois sans frais). Justificatif obligatoire pour les tarifs réduits.",
+  "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "5 – 7 juin 2026",
   "lineup": [
-   "Gorillaz",
-   "The xx",
-   "Theodora",
-   "Addison Rae",
-   "Charlotte Cardin",
-   "Little Simz",
-   "Charlotte de Witte",
-   "Dom Dolla"
+   "Angèle (vendredi 4 juin)",
+   "Phoebe Bridgers (dimanche 6 juin)",
+   "Fontaines D.C. (samedi 5 juin)",
+   "Lola Young (vendredi 4 juin)",
+   "Chvrches (samedi 5 juin)",
+   "Tinashe (dimanche 6 juin)",
+   "Ino Casablanca (vendredi 4 juin)",
+   "Amélie Lens (vendredi 4 juin)",
+   "Angine de Poitrine (samedi 5 juin)",
+   "Adèle Castillon (vendredi 4 juin)",
+   "Wallows (vendredi 4 juin)",
+   "Boy Harsher (samedi 5 juin)",
+   "Bad Gyal (dimanche 6 juin)",
+   "Marlon Hoffstadt (vendredi 4 juin)",
+   "Underscores (samedi 5 juin)",
+   "The Hellp (samedi 5 juin)",
+   "Ben UFO B2B Joy Orbison (samedi 5 juin)",
+   "Kittin B2B Tiga (samedi 5 juin)",
+   "Arca B2B Crystallmess (dimanche 6 juin)",
+   "Interplanetary Criminal (dimanche 6 juin)",
+   "VTSS (vendredi 4 juin)",
+   "Jersey (vendredi 4 juin)",
+   "Zep (samedi 5 juin)",
+   "Gigi FM (samedi 5 juin)",
+   "Adéla (dimanche 6 juin)",
+   "Cannelle (dimanche 6 juin)"
   ],
-  "lineup_note": "Extrait de l'affiche 2026. Première édition après le rachat du festival par AEG et Combat.",
+  "lineup_note": "Programmation 2027 publiée sur le site officiel (relevé du 5 décembre 2026), jour par jour ; d'autres noms viendront. Pour mémoire, l'affiche 2026 comptait Gorillaz, The xx, Theodora et Little Simz.",
   "about": "Festival de musiques et d'écologie installé dans le Bois de Vincennes depuis 2011 : pop, électro, rap et rock sur trois jours, avec conférences, installations artistiques et restauration responsable. Plus de 100 000 festivaliers sur le week-end.",
   "access": [
    "Métro ligne 1 ou RER A jusqu'à Château de Vincennes",
@@ -75,6 +113,14 @@
   ],
   "official": "https://www.welovegreen.fr",
   "sources": [
+   [
+    "We Love Green : site officiel (programmation 2027)",
+    "https://www.welovegreen.fr/"
+   ],
+   [
+    "We Love Green : billetterie 2027",
+    "https://www.welovegreen.fr/billetterie/"
+   ],
    [
     "Time Out : premiers noms 2027",
     "https://www.timeout.fr/paris/actualites/we-love-green-2027-premiers-noms-101926"
@@ -115,7 +161,8 @@
   "geo": [
    48.8589,
    2.347
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -237,20 +284,48 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billets « Wave 1 » en vente le vendredi 4 décembre 2026 à 11 h, en quantité limitée, d'après le site officiel (relevé du 2 décembre 2026). Tarifs 2027 pas encore publiés.",
+  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billetterie 2027 ouverte depuis le vendredi 4 décembre 2026 : au 06/12/2026, les tickets 1 jour et pass 2 jours « Wave 1 » sont épuisés, les tickets 1 jour « Wave 2 » (105 €) et les pass 4 jours « Wave 1 » (275 €) sont en vente (billetterie officielle).",
   "price_from": 105.0,
-  "price_label": "dès 105 € / jour (tarif 2025)",
+  "price_label": "dès 105 € / jour (Wave 2, tarif 2027)",
   "prices": [
    [
-    "Pass 1 jour (2025)",
+    "Ticket 1 jour, Wave 1 (2027, épuisé)",
+    "99 €"
+   ],
+   [
+    "Ticket 1 jour, Wave 2 (2027)",
     "105 €"
    ],
    [
-    "Pass 4 jours (2025)",
-    "292 €"
+    "Pass 2 jours, Wave 1 (2027, épuisé)",
+    "190 € (300 € avec camping indoor, épuisé)"
+   ],
+   [
+    "Pass 4 jours, Wave 1 (2027)",
+    "275 €"
+   ],
+   [
+    "Pass 4 jours + camping outdoor, Wave 1 (2027)",
+    "335 €"
+   ],
+   [
+    "Pass 4 jours + camping indoor, Wave 1 (2027)",
+    "420 €"
+   ],
+   [
+    "VIP Club 1 jour, Wave 1 (2027)",
+    "245 €"
+   ],
+   [
+    "VIP Club pass 4 jours, Wave 1 (2027)",
+    "600 €"
+   ],
+   [
+    "Bus aller-retour 4 jours depuis Paris ou Lille, Wave 1 (2027)",
+    "114 € (Paris), 84 € (Lille)"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2025. Je n'ai pas retrouvé de grille fiable pour 2026. Tarifs 2027 non publiés.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 06/12/2026, TVA comprise. Les tickets 1 jour et les pass 2 jours « Wave 1 » sont déjà épuisés ; les tickets 1 jour sont passés en « Wave 2 » à 105 €. Paiement en plusieurs fois proposé.",
   "last_label": "Édition 2026 (20e)",
   "last_dates": "2 – 5 juillet 2026",
   "lineup": [
@@ -292,6 +367,10 @@
     "https://lesardentes.be/"
    ],
    [
+    "Billetterie officielle Les Ardentes 2027 (tarifs relevés le 06/12/2026)",
+    "https://tickets.lesardentes.be/"
+   ],
+   [
     "L'Avenir : 20 premiers noms 2027 (2 décembre 2026)",
     "https://www.lavenir.net/culture/festival/2026/12/02/les-ardentes-2027-lil-uzi-vert-ninho-sch-sdm-et-major-lazer-parmi-les-20-premiers-noms-annonces-5LIPZMCTQJBA7ILC6IOXUKGMPE/"
    ],
@@ -306,10 +385,6 @@
    [
     "Info-lux : édition 2026",
     "https://www.info-lux.com/festival-les-ardentes-liege-2026-programmation-billets-infos-pratiques/pays/belgique/wallonie/province-de-liege/liege/"
-   ],
-   [
-    "RA : tarifs 2025",
-    "https://ra.co/events/2207729"
    ]
   ],
   "visiteurs": null,
@@ -669,32 +744,48 @@
    "2027-07-18"
   ],
   "status": "Dates annoncées",
-  "status_note": "35e édition. Les billets du jeudi 15 juillet (Muse) sont déjà épuisés. Le site officiel annonce l'ouverture du reste de la billetterie le vendredi 4 décembre 2026 à 13 h (relevé du 2 décembre 2026) ; n'achetez que sur la billetterie et la bourse aux billets officielles.",
-  "price_from": 53.0,
-  "price_label": "dès 53 € le billet vendredi (annoncé)",
+  "status_note": "35e édition. Billetterie 2027 ouverte depuis le vendredi 4 décembre 2026 (site officiel). Au 06/12/2026 : billets du jeudi 15 juillet épuisés, pass 4 jours et pass 3 jours jeudi-vendredi-samedi non disponibles, billets du vendredi, samedi et dimanche et pass 3 jours vendredi-samedi-dimanche encore en vente. N'achetez que sur la billetterie et la bourse aux billets officielles.",
+  "price_from": 57.0,
+  "price_label": "dès 57 € le billet jour (tarif Regular 2027)",
   "prices": [
    [
-    "Billet jeudi 15 juillet, tarif Presto (épuisé)",
-    "61 €"
+    "Billet jeudi 15 juillet (2027, épuisé)",
+    "61 € Presto, 65 € Regular"
    ],
    [
-    "Billet jeudi 15 juillet, tarif Regular (épuisé)",
-    "65 €"
+    "Billet vendredi, samedi ou dimanche, tarif Regular (2027)",
+    "57 €"
    ],
    [
-    "Billet vendredi 16 juillet (annoncé « dès »)",
+    "Billet vendredi, tarif Presto (2027, épuisé)",
     "53 €"
    ],
    [
-    "Pass 4 jours (référence 2026)",
-    "dès 196 €"
+    "Pass 3 jours vendredi-samedi-dimanche, tarif Regular (2027)",
+    "157 € (payable en 3 fois)"
    ],
    [
-    "Pass 3 jours (référence 2026)",
-    "144 à 149 €"
+    "Pass 3 jours vendredi-samedi-dimanche, tarif Presto (2027, épuisé)",
+    "147 €"
+   ],
+   [
+    "Pass 3 jours jeudi-vendredi-samedi, tarif Regular (2027, non disponible)",
+    "161 €"
+   ],
+   [
+    "Pass 4 jours, tarif Regular (2027, non disponible)",
+    "209 €"
+   ],
+   [
+    "Enfants nés après le 16 juillet 2013",
+    "-50 %, en points de vente physiques seulement"
+   ],
+   [
+    "Camping",
+    "gratuit, réservation obligatoire à partir de juin 2027"
    ]
   ],
-  "prices_note": "Le tarif de 53 € vient de la presse, pas de la billetterie officielle. Les pass sont donnés à titre de référence 2026.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle See Tickets le 06/12/2026, frais compris (0,50 € de moins hors frais). Le pass 4 jours et le pass 3 jours jeudi-vendredi-samedi y sont affichés « billets non disponibles » ; les billets du jeudi (Muse) sont épuisés. Billets envoyés en juin 2027, bourse aux billets officielle fin juin 2027.",
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
@@ -748,6 +839,10 @@
    [
     "Vieilles Charrues : billetterie",
     "https://www.vieillescharrues.asso.fr/billetterie/"
+   ],
+   [
+    "Billetterie officielle See Tickets : tarifs 2027 (relevé du 06/12/2026)",
+    "https://lesvieillescharrues.seetickets.com/content/billetterie"
    ],
    [
     "Sortiraparis : dates de l'édition 2027",
@@ -3414,40 +3509,95 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 publiées sur le site officiel. Pass et line-up pas encore annoncés.",
-  "price_from": null,
-  "price_label": "Tarifs 2027 non publiés",
+  "status_note": "Dates 2027 publiées sur le site officiel. Billetterie ouverte : Wave 1 en vente (relevé du 5 décembre 2026).",
+  "price_from": 80.0,
+  "price_label": "dès 80 € / jour (Wave 1, 2027)",
   "prices": [
    [
-    "Pass festival : formules « Doureuuuh » avec camping inclus (1 jour, week-end, 5 jours, VIP)",
-    "Tarifs 2027 pas encore publiés"
+    "Ticket 1 jour (Wave 1, 2027)",
+    "dès 80 €"
    ],
    [
-    "Dour Camper Van (2026), véhicule + 1 personne",
-    "200 €"
+    "Pass 2 jours d'affilée (Wave 1, 2027)",
+    "dès 145 €"
    ],
    [
-    "Dour Camper Van (2026), par personne en plus",
-    "90 €"
+    "Pass 3 jours d'affilée (Wave 1, 2027)",
+    "dès 165 €"
    ],
    [
-    "Parking Sud (2026)",
-    "25 €"
+    "Pass 5 jours, du mercredi au dimanche (Wave 1, 2027)",
+    "dès 200 €"
    ],
    [
-    "Parkings Easy et Nord (2026)",
-    "45 €"
+    "Pass + Regular Camping (Wave 1, 2027)",
+    "dès 125 € (1 jour), 190 € (2 jours), 210 € (3 jours), 245 € (5 jours)"
+   ],
+   [
+    "Ticket VIP (Wave 1, 2027)",
+    "dès 150 € (1 jour) à 280 € (5 jours)"
+   ],
+   [
+    "Campings à thème (2027), en plus du pass",
+    "Regular dès 45 €, Dour les Bains et Tripàdour dès 85 €, Green dès 95 €, Petit-Bois dès 120 €"
+   ],
+   [
+    "Parking (2027), pass obligatoire en prévente",
+    "dès 25 €"
+   ],
+   [
+    "Bus aller-retour depuis la Belgique, la France, le Luxembourg ou la Suisse (2027)",
+    "dès 75 €"
    ],
    [
     "Recharge cashless en prévente (vouchers)",
     "17,50 €, 35 €, 70 € ou 105 €"
    ]
   ],
-  "prices_note": "Depuis 2026, les pass incluent le camping (hausse de la TVA belge sur les nuitées). Tarifs relevés dans la FAQ officielle de l'édition 2026 ; ceux de 2027 ne sont pas publiés.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la page Tickets du site officiel le 5 décembre 2026 (Wave 1, prix « dès », frais de service inclus ; les prix augmentent à chaque wave). Le camping ne se vend plus seul : il s'ajoute à un billet festival. Entrée gratuite pour les moins de 8 ans, tarif riverains pour Dour, Honnelles, Hensies, Quiévrain et Boussu.",
   "last_label": "Édition 2026",
   "last_dates": "15 – 19 juillet 2026",
-  "lineup": [],
-  "lineup_note": "Aucun artiste 2027 annoncé à ma connaissance. La presse belge (DH) a rapporté 220 000 participants pour l'édition 2026.",
+  "lineup": [
+   "Limp Bizkit (jeudi 8 juillet)",
+   "Busta Rhymes (vendredi 9 juillet)",
+   "PLK (samedi 10 juillet)",
+   "Paul Kalkbrenner",
+   "Netsky (jeudi 8 juillet)",
+   "KETTAMA (jeudi 8 juillet)",
+   "La Fève (dimanche 11 juillet)",
+   "KI/KI (samedi 10 juillet)",
+   "Hatebreed",
+   "Channel Tres",
+   "Folamour",
+   "Camo & Krooked (20 ans)",
+   "Angerfist",
+   "VTSS",
+   "Igorrr",
+   "Rise Of The Northstar",
+   "Stand High Patrol",
+   "Anthony B",
+   "SNIPER",
+   "Hugo TSR",
+   "Ziak",
+   "BEN plg",
+   "TeddyBear",
+   "Novah",
+   "Pegassi",
+   "HOLY PRIEST",
+   "Roland Cristal",
+   "Lil Texas",
+   "Iseo & Dodosound",
+   "Guilt Trip",
+   "PRADA2000",
+   "ZEP",
+   "NIKOLINA",
+   "Ueberrest",
+   "Vieze Asbak",
+   "Bou",
+   "Davyboi",
+   "Natte Visstick"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel (annonce du 4 décembre 2026, relevé du 5 décembre) : jour indiqué quand le site le donne. La DH a rapporté 220 000 participants pour l'édition 2026.",
   "about": "Grand festival belge de cinq jours dans le Hainaut, à une cinquantaine de kilomètres de Lille. Il mêle électro, rap, rock et musiques alternatives, avec un camping sur place.",
   "access": [
    "Train SNCB jusqu'à la gare de Quiévrain (réduction de 40 % avec le code du festival), puis navettes gratuites vers le site et les campings",
@@ -3468,10 +3618,6 @@
     "https://www.dourfestival.eu/"
    ],
    [
-    "Techno Airlines : Dour Festival 2027",
-    "https://www.technoairlines.com/festival/dour-festival-dour-belgium-2027"
-   ],
-   [
     "DH : bilan de l'édition 2026 (220 000 participants)",
     "https://www.dhnet.be/dernieres-depeches/2026/07/20/le-dour-festival-a-accueilli-220000-participants-5BYEGTXRZRGOLLVQKKAIX7NATE/"
    ],
@@ -3482,6 +3628,14 @@
    [
     "Dour Festival : FAQ officielle",
     "https://www.dourfestival.eu/faq/"
+   ],
+   [
+    "Dour Festival : premiers noms 2027 (site officiel)",
+    "https://dourfestival.eu/#line-up"
+   ],
+   [
+    "Dour Festival : tickets et formules 2027",
+    "https://dourfestival.eu/tickets"
    ]
   ],
   "visiteurs": 220000,
@@ -3503,7 +3657,8 @@
   "geo": [
    50.3964,
    3.7787
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -3730,7 +3885,7 @@
   "dates": "Dates 2027 à confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Aucune annonce d'édition 2027 trouvée. L'édition 2026 s'est tenue l'été, avec des concerts « IN » au Théâtre Jean-Deschamps et un festival « OFF » dans les rues de la Bastide en juillet. Les dates exactes de chaque soirée n'ont pas été relevées.",
+  "status_note": "Édition 2027 annoncée par le site officiel le 3 décembre 2026 : premiers concerts du IN entre le 8 et le 28 juillet 2027 au Théâtre Jean-Deschamps, billetterie ouverte le mardi 8 décembre 2026 à 10 h. Les dates de début et de fin du festival ne sont pas encore publiées, d'où « à confirmer ».",
   "price_from": null,
   "price_label": "Tarifs non relevés",
   "prices": [
@@ -3755,13 +3910,16 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Chris Isaak",
-   "Christophe Maé",
-   "Tom Odell",
-   "Franz Ferdinand",
-   "Booba"
+   "James Blunt (lundi 12 juillet)",
+   "Tom Jones (mercredi 21 juillet)",
+   "Europe (vendredi 16 juillet)",
+   "Vianney (samedi 24 juillet)",
+   "Jean-Louis Aubert",
+   "Zazie (mardi 27 juillet)",
+   "Axel Bauer (mardi 27 juillet)",
+   "SatchVai : Joe Satriani et Steve Vai (jeudi 15 juillet)"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Têtes d'affiche de l'édition 2026. Pour mémoire, 2025 comptait notamment Robert Plant, Alanis Morissette, Judas Priest, Soprano et Jean-Louis Aubert.",
+  "lineup_note": "Premiers concerts du IN 2027 au Théâtre Jean-Deschamps, annoncés par le festival le 3 décembre 2026 (site officiel : article et agenda des spectacles). La date de Jean-Louis Aubert n'est pas encore affichée sur le site officiel (MaWebTV indique le mercredi 28 juillet). Deux soirées de danse (Ballet de Barcelone le 8 juillet, « Étoiles d'aujourd'hui, étoiles de demain » le 10 juillet) complètent cette première annonce. Têtes d'affiche de 2026 pour mémoire : Chris Isaak, Christophe Maé, Tom Odell, Franz Ferdinand, Booba.",
   "about": "Festival d'été dans la Cité médiévale de Carcassonne : concerts de têtes d'affiche dans le théâtre en plein air Jean-Deschamps, soirées documentaires au Château comtal et festival « OFF » dans la ville basse.",
   "access": [
    "Concerts IN au Théâtre Jean-Deschamps, dans la Cité",
@@ -3773,6 +3931,18 @@
   ],
   "official": "https://www.festivaldecarcassonne.fr",
   "sources": [
+   [
+    "Festival de Carcassonne : premiers artistes du IN 2027 (03/12/2026)",
+    "https://www.festivaldecarcassonne.fr/article-page/festival-de-carcassonne-2027-les-premiers-artistes-du"
+   ],
+   [
+    "Festival de Carcassonne : agenda des spectacles 2027",
+    "https://www.festivaldecarcassonne.fr/agenda-manifestations-carcassonne"
+   ],
+   [
+    "MaWebTV : James Blunt, Tom Jones, Europe… le Festival de Carcassonne 2027 (04/12/2026)",
+    "https://www.mawebtv.fr/2026/12/04/james-blunt-tom-jones-europe-festival-carcassonne-frappe-fort-2027/"
+   ],
    [
     "Office de tourisme de Carcassonne : Festival de Carcassonne",
     "https://www.tourisme-carcassonne.fr/en/highligths/carcassonne-festival/"
@@ -3799,7 +3969,8 @@
   "geo": [
    43.2078,
    2.3491
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -4234,11 +4405,11 @@
    "2027-07-25"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 confirmées par l'organisateur (FAQ officielle) : deux week-ends, du 16 au 18 juillet et du 23 au 25 juillet 2027, au domaine De Schorre à Boom.",
+  "status_note": "Dates 2027 confirmées par l'organisateur : deux week-ends, du 16 au 18 juillet et du 23 au 25 juillet 2027, au domaine De Schorre à Boom. Calendrier officiel des ventes : préinscription ouverte (obligatoire pour acheter), packages Global Journey le samedi 30 janvier 2027, prévente mondiale le samedi 6 février et vente générale le samedi 13 février 2027, chaque fois à 17 h (heure de Bruxelles).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Tarifs 2027 pas encore publiés sur le site officiel (relevé du 5 décembre 2026) : ils seront visibles au moment des ventes, réservées aux préinscrits.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -4248,6 +4419,10 @@
   "tips": [],
   "official": "https://www.tomorrowland.com/",
   "sources": [
+   [
+    "Tomorrowland Belgium : site officiel (dates et calendrier des ventes 2027)",
+    "https://belgium.tomorrowland.com/en/welcome/"
+   ],
    [
     "Page officielle Tomorrowland Belgium 2027",
     "https://faq.tomorrowland.com/hc/en-us/articles/4402621418132-Where-and-when-will-Tomorrowland-Belgium-2027-take-place"
@@ -6192,15 +6367,24 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 confirmées par le site officiel du festival : programme des 9, 10 et 11 juillet 2027 (alt-J en clôture le dimanche 11), combitickets en vente depuis novembre 2026.",
+  "status_note": "Dates 2027 confirmées par le site officiel du festival : programme des 9, 10 et 11 juillet 2027 (alt-J en clôture le dimanche 11). Combitickets en vente depuis le 19 novembre 2026, tickets journée depuis le 20 novembre (site officiel, relevé du 04/12/2026).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "alt-J (dimanche 11 juillet)",
+   "Beth Gibbons (samedi 10 juillet)",
+   "Bazart (vendredi 9 juillet)",
+   "Jalen Ngonda (dimanche 11 juillet)",
+   "Brutus (samedi 10 juillet)",
+   "Dressed Like Boys (vendredi 9 juillet)",
+   "BLUAI (dimanche 11 juillet)",
+   "Elmer (dimanche 11 juillet)"
+  ],
+  "lineup_note": "8 premiers noms de l'édition 2027 publiés sur le site officiel entre le 17 et le 19 novembre 2026 (relevé du 04/12/2026), avec le jour de passage. D'autres noms suivront.",
   "about": "Festival de musique en plein cœur de Bruges.",
   "access": [],
   "tips": [],
@@ -6224,7 +6408,8 @@
   "geo": [
    51.2086,
    3.2268
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "La Folle Journée",
@@ -8021,10 +8206,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 a débuté le 5 juillet.",
+  "dates": "2 – 11 juillet 2027",
+  "iso": [
+   "2027-07-02",
+   "2027-07-11"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de l'édition 2027 (2 au 11 juillet) affichées sur la page d'accueil du site officiel, relevées le 06/12/2026 ; programme non publié.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -8371,7 +8559,7 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 données par le site officiel (37e édition).",
+  "status_note": "Dates 2027 données par le site officiel (37e édition). 31 premiers noms annoncés début décembre 2026 ; billetterie du festival accessible depuis le site officiel.",
   "price_from": 55.0,
   "price_label": "55 € la soirée (2026)",
   "prices": [
@@ -8395,8 +8583,40 @@
   "prices_note": "Tarifs de l'édition 2026 (page officielle) : ceux de 2027 ne sont pas encore publiés. Les pass 2 et 3 jours partent en prévente, sans vente sur place.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Alpha Blondy (vendredi 30 juillet)",
+   "Camille (vendredi 30 juillet)",
+   "Chinese Man Records : The Musicalarue Independent Session (vendredi 30 juillet)",
+   "Hugo TSR (vendredi 30 juillet)",
+   "Madam (vendredi 30 juillet)",
+   "MPL (vendredi 30 juillet)",
+   "Peter Doherty (vendredi 30 juillet)",
+   "UB40 (vendredi 30 juillet)",
+   "Vianney (vendredi 30 juillet)",
+   "Abd al Malik (samedi 31 juillet)",
+   "I Muvrini (samedi 31 juillet)",
+   "Jain (samedi 31 juillet)",
+   "La P'tite Fumée (samedi 31 juillet)",
+   "Laurent Voulzy (samedi 31 juillet)",
+   "Massilia Reggae Club (samedi 31 juillet)",
+   "O.B.F (samedi 31 juillet)",
+   "Pomme (samedi 31 juillet)",
+   "Sniper (samedi 31 juillet)",
+   "Tété (samedi 31 juillet)",
+   "The Selecter (samedi 31 juillet)",
+   "Tribute to Naâman « La vie est un cadeau » (samedi 31 juillet)",
+   "Biga*Ranx (dimanche 1er août)",
+   "Collectif « La lutte est belle » (dimanche 1er août)",
+   "Gaëtan Roussel (dimanche 1er août)",
+   "Joe Yorke (dimanche 1er août)",
+   "La Rue Kétanou (dimanche 1er août)",
+   "Roland Cristal (dimanche 1er août)",
+   "Sofiane Pamart (dimanche 1er août)",
+   "TeddyBear (dimanche 1er août)",
+   "Tshegue (dimanche 1er août)",
+   "Yves Jamait (dimanche 1er août)"
+  ],
+  "lineup_note": "31 premiers noms de la 37e édition (2027), publiés sur le site officiel début décembre 2026 (relevé du 04/12/2026), dans l'ordre du site : par jour, puis par ordre alphabétique. La programmation arts de la rue n'est pas listée ici.",
   "about": "Festival de village dans les Landes, à Luxey. 37e édition en 2027.",
   "access": [
    "Train jusqu'à Morcenx ou Langon (40 km), Mont-de-Marsan (50 km) ou Bordeaux (85 km)",
@@ -8422,6 +8642,10 @@
    [
     "Musicalarue : infos pratiques (édition 2026)",
     "https://www.musicalarue.com/le-festival/"
+   ],
+   [
+    "Musicalarue : 31 premiers noms 2027 (programmation par jour)",
+    "https://www.musicalarue.com/le-festival/#programmation"
    ]
   ],
   "visiteurs": null,
@@ -8451,7 +8675,8 @@
   "geo": [
    44.2382,
    -0.5061
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -10885,34 +11110,34 @@
   "mois": [
    "août"
   ],
-  "dates": "27 au 29 août 2027",
+  "dates": "27 – 29 août 2027",
   "iso": [
    "2027-08-27",
    "2027-08-29"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates de la 4e édition affichées par l'organisateur sur le site officiel et annoncées dans le bilan de l'édition 2026. Programmation 2027 pas encore dévoilée.",
+  "status_note": "Dates de la 4e édition affichées par l'organisateur sur le site officiel. Premiers noms 2027 annoncés le 1er décembre 2026 ; billetterie 2027 ouverte le 3 décembre 2026 à midi (tarifs « early »), d'après JDS et Le Bonbon.",
   "price_from": null,
   "price_label": "",
   "prices": [],
-  "prices_note": "Aucun tarif 2027 lisible sur la billetterie officielle au 24 novembre 2026 (page annonçant un paiement en 4 fois sans frais). À vérifier sur le site officiel.",
-  "last_label": "Édition 2026",
+  "prices_note": "Tarifs 2027 affichés seulement en images sur la billetterie officielle (pass 1, 2 et 3 jours, Platinium, Pass Culture), non relevés ici. La presse locale (Dijon Actualités) annonce les premiers pass à 169 €, prix non vérifié sur la billetterie. Paiement en 3 ou 4 fois sans frais.",
+  "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "28 au 30 août 2026",
   "lineup": [
-   "Damso",
-   "PLK",
-   "Busta Rhymes",
-   "Macklemore",
-   "Niska",
-   "Josman",
-   "Disiz",
-   "Rohff",
-   "Fianso",
-   "Kalash Criminel",
-   "Sniper",
-   "Médine"
+   "Orelsan (dimanche 29 août)",
+   "Black Eyed Peas (vendredi 27 août)",
+   "Theodora (dimanche 29 août)",
+   "Tiakola (samedi 28 août)",
+   "SDM (vendredi 27 août)",
+   "La Fève (vendredi 27 août)",
+   "Niro (samedi 28 août)",
+   "RnBoi (dimanche 29 août)",
+   "Ben PLG (dimanche 29 août)",
+   "Triangle des Bermudes (vendredi 27 août)",
+   "Supremnova (samedi 28 août)",
+   "Lagui (dimanche 29 août)"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'affiche 2026 ; Aya Nakamura, prévue le dimanche, a annulé.",
+  "lineup_note": "Douze premiers noms de l'édition 2027, dévoilés par le festival le 1er décembre 2026 (affiche publiée sur le site officiel) ; liste et jours relevés dans JDS, têtes d'affiche confirmées par Le Bonbon. D'autres artistes seront annoncés. Pour mémoire, l'édition 2026 réunissait Damso, PLK, Busta Rhymes, Macklemore et Niska.",
   "about": "Festival entièrement consacré au rap et à la culture hip-hop, lancé en 2024 au sud-ouest de Dijon. Trois jours en pleine nature à la Combe à la Serpent, une cinquantaine d'artistes sur quatre scènes, des têtes d'affiche françaises et internationales et une place pour la nouvelle génération. Il est devenu en trois éditions l'un des plus gros rendez-vous rap de France.",
   "access": [
    "Navettes gratuites de Dijon métropole toutes les 5 minutes entre la Cité internationale de la gastronomie et du vin (près de la gare de Dijon) et le site, de 14 h à 4 h en 2026",
@@ -10936,6 +11161,18 @@
    [
     "DijonBeaune Mag : bilan 2026 (83 500 festivaliers) et dates 2027",
     "https://www.dijonbeaunemag.fr/golden-coast-83-500-festivaliers-et-une-troisieme-edition-qui-installe-le-festival-dans-la-duree/"
+   ],
+   [
+    "Golden Coast : billetterie officielle 2027",
+    "https://goldencoastfestival.com/billetterie/"
+   ],
+   [
+    "JDS : premiers noms 2027 (1er décembre 2026)",
+    "https://www.jds.fr/dijon/actu/golden-coast-2027-a-dijon-orelsan-black-eyed-peas-theodora-tiakola-une-premiere-programmation-xxl-1875296_A"
+   ],
+   [
+    "Le Bonbon Dijon : premiers artistes 2027",
+    "https://lebonbon.fr/dijon/news/golden-coast-2027-dijon-artistes-devoiles/"
    ]
   ],
   "visiteurs": 83500,
@@ -10953,7 +11190,8 @@
   "geo": [
    47.3319,
    5.0322
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "FIMU Belfort",

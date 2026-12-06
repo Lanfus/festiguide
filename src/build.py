@@ -460,7 +460,7 @@ def make_desc(f):
     # que la limite de 160 caractères le permet (3 au plus) ; s'il n'y a pas la place pour un seul nom,
     # on retire « conseils » puis « accès », jamais les dates ni le prix.
     while noms:
-        aff = "À l'affiche : " + liste_fr(noms) + "."
+        aff = "À l'affiche : " + liste_fr(noms).rstrip(".") + "."  # « Fontaines D.C.. » → un seul point
         if len(desc) + 1 + len(aff) <= 160:
             desc += " " + aff
             break
