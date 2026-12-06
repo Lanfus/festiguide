@@ -8021,10 +8021,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 a débuté le 5 juillet.",
+  "dates": "2 – 11 juillet 2027",
+  "iso": [
+   "2027-07-02",
+   "2027-07-11"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de l'édition 2027 (2 au 11 juillet) affichées sur la page d'accueil du site officiel, relevées le 06/12/2026 ; programme non publié.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
