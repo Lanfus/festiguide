@@ -284,20 +284,48 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billetterie 2027 ouverte : billets « Wave 1 » en vente depuis le vendredi 4 décembre 2026, en quantité limitée (site officiel et billetterie officielle, relevé du 04/12/2026). Les prix 2027 ne sont pas affichés hors du tunnel d'achat : non relevés ici.",
+  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billetterie 2027 ouverte depuis le vendredi 4 décembre 2026 : au 06/12/2026, les tickets 1 jour et pass 2 jours « Wave 1 » sont épuisés, les tickets 1 jour « Wave 2 » (105 €) et les pass 4 jours « Wave 1 » (275 €) sont en vente (billetterie officielle).",
   "price_from": 105.0,
-  "price_label": "dès 105 € / jour (tarif 2025)",
+  "price_label": "dès 105 € / jour (Wave 2, tarif 2027)",
   "prices": [
    [
-    "Pass 1 jour (2025)",
+    "Ticket 1 jour, Wave 1 (2027, épuisé)",
+    "99 €"
+   ],
+   [
+    "Ticket 1 jour, Wave 2 (2027)",
     "105 €"
    ],
    [
-    "Pass 4 jours (2025)",
-    "292 €"
+    "Pass 2 jours, Wave 1 (2027, épuisé)",
+    "190 € (300 € avec camping indoor, épuisé)"
+   ],
+   [
+    "Pass 4 jours, Wave 1 (2027)",
+    "275 €"
+   ],
+   [
+    "Pass 4 jours + camping outdoor, Wave 1 (2027)",
+    "335 €"
+   ],
+   [
+    "Pass 4 jours + camping indoor, Wave 1 (2027)",
+    "420 €"
+   ],
+   [
+    "VIP Club 1 jour, Wave 1 (2027)",
+    "245 €"
+   ],
+   [
+    "VIP Club pass 4 jours, Wave 1 (2027)",
+    "600 €"
+   ],
+   [
+    "Bus aller-retour 4 jours depuis Paris ou Lille, Wave 1 (2027)",
+    "114 € (Paris), 84 € (Lille)"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2025. Je n'ai pas retrouvé de grille fiable pour 2026. Tarifs 2027 non publiés.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 06/12/2026, TVA comprise. Les tickets 1 jour et les pass 2 jours « Wave 1 » sont déjà épuisés ; les tickets 1 jour sont passés en « Wave 2 » à 105 €. Paiement en plusieurs fois proposé.",
   "last_label": "Édition 2026 (20e)",
   "last_dates": "2 – 5 juillet 2026",
   "lineup": [
@@ -339,7 +367,7 @@
     "https://lesardentes.be/"
    ],
    [
-    "Billetterie officielle Les Ardentes 2027",
+    "Billetterie officielle Les Ardentes 2027 (tarifs relevés le 06/12/2026)",
     "https://tickets.lesardentes.be/"
    ],
    [
@@ -357,10 +385,6 @@
    [
     "Info-lux : édition 2026",
     "https://www.info-lux.com/festival-les-ardentes-liege-2026-programmation-billets-infos-pratiques/pays/belgique/wallonie/province-de-liege/liege/"
-   ],
-   [
-    "RA : tarifs 2025",
-    "https://ra.co/events/2207729"
    ]
   ],
   "visiteurs": null,
@@ -720,32 +744,48 @@
    "2027-07-18"
   ],
   "status": "Dates annoncées",
-  "status_note": "35e édition. Les billets du jeudi 15 juillet (Muse) sont déjà épuisés. Le site officiel annonce l'ouverture du reste de la billetterie le vendredi 4 décembre 2026 à 13 h (relevé du 2 décembre 2026) ; n'achetez que sur la billetterie et la bourse aux billets officielles.",
-  "price_from": 53.0,
-  "price_label": "dès 53 € le billet vendredi (annoncé)",
+  "status_note": "35e édition. Billetterie 2027 ouverte depuis le vendredi 4 décembre 2026 (site officiel). Au 06/12/2026 : billets du jeudi 15 juillet épuisés, pass 4 jours et pass 3 jours jeudi-vendredi-samedi non disponibles, billets du vendredi, samedi et dimanche et pass 3 jours vendredi-samedi-dimanche encore en vente. N'achetez que sur la billetterie et la bourse aux billets officielles.",
+  "price_from": 57.0,
+  "price_label": "dès 57 € le billet jour (tarif Regular 2027)",
   "prices": [
    [
-    "Billet jeudi 15 juillet, tarif Presto (épuisé)",
-    "61 €"
+    "Billet jeudi 15 juillet (2027, épuisé)",
+    "61 € Presto, 65 € Regular"
    ],
    [
-    "Billet jeudi 15 juillet, tarif Regular (épuisé)",
-    "65 €"
+    "Billet vendredi, samedi ou dimanche, tarif Regular (2027)",
+    "57 €"
    ],
    [
-    "Billet vendredi 16 juillet (annoncé « dès »)",
+    "Billet vendredi, tarif Presto (2027, épuisé)",
     "53 €"
    ],
    [
-    "Pass 4 jours (référence 2026)",
-    "dès 196 €"
+    "Pass 3 jours vendredi-samedi-dimanche, tarif Regular (2027)",
+    "157 € (payable en 3 fois)"
    ],
    [
-    "Pass 3 jours (référence 2026)",
-    "144 à 149 €"
+    "Pass 3 jours vendredi-samedi-dimanche, tarif Presto (2027, épuisé)",
+    "147 €"
+   ],
+   [
+    "Pass 3 jours jeudi-vendredi-samedi, tarif Regular (2027, non disponible)",
+    "161 €"
+   ],
+   [
+    "Pass 4 jours, tarif Regular (2027, non disponible)",
+    "209 €"
+   ],
+   [
+    "Enfants nés après le 16 juillet 2013",
+    "-50 %, en points de vente physiques seulement"
+   ],
+   [
+    "Camping",
+    "gratuit, réservation obligatoire à partir de juin 2027"
    ]
   ],
-  "prices_note": "Le tarif de 53 € vient de la presse, pas de la billetterie officielle. Les pass sont donnés à titre de référence 2026.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle See Tickets le 06/12/2026, frais compris (0,50 € de moins hors frais). Le pass 4 jours et le pass 3 jours jeudi-vendredi-samedi y sont affichés « billets non disponibles » ; les billets du jeudi (Muse) sont épuisés. Billets envoyés en juin 2027, bourse aux billets officielle fin juin 2027.",
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
@@ -799,6 +839,10 @@
    [
     "Vieilles Charrues : billetterie",
     "https://www.vieillescharrues.asso.fr/billetterie/"
+   ],
+   [
+    "Billetterie officielle See Tickets : tarifs 2027 (relevé du 06/12/2026)",
+    "https://lesvieillescharrues.seetickets.com/content/billetterie"
    ],
    [
     "Sortiraparis : dates de l'édition 2027",
