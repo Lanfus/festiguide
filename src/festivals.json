@@ -3323,13 +3323,10 @@
   "mois": [
    "décembre"
   ],
-  "dates": "2 – 6 décembre 2026",
-  "iso": [
-   "2026-12-02",
-   "2026-12-06"
-  ],
-  "status": "Dates annoncées",
-  "status_note": "Dates confirmées par le site officiel : 48es Rencontres Trans Musicales du 2 au 6 décembre 2026, avec la soirée d'ouverture à la Salle de la Cité le 2 décembre, les soirées au Parc Expo (Bruz) du 3 au 5 décembre et l'accueil du festival au Liberté, au centre de Rennes, du 3 au 5 décembre.",
+  "dates": "À confirmer",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "L'édition précédente a eu lieu : 48es Rencontres Trans Musicales du 2 au 6 décembre 2026 à Rennes et Bruz. Les dates de la prochaine édition ne sont pas encore annoncées (rien d'officiel trouvé le 07/12/2026) ; le festival se tient habituellement début décembre.",
   "price_from": 18.0,
   "price_label": "dès 18 € plein tarif (édition 2026)",
   "prices": [
@@ -3363,8 +3360,8 @@
    ]
   ],
   "prices_note": "Tarifs de l'édition 2026 relevés sur la billetterie officielle le 28/11/2026 (billetterie ouverte). Tarifs « Sortir! » de 6 à 40 € réservés aux bénéficiaires, aux bureaux des Trans ou à l'office de tourisme de Rennes.",
-  "last_label": "Édition 2025",
-  "last_dates": "3 – 7 décembre 2025",
+  "last_label": "Édition 2026",
+  "last_dates": "2 – 6 décembre 2026",
   "lineup": [
    "Nina Winder-lind",
    "Sexytadhg",
@@ -3443,7 +3440,7 @@
    "fournèz",
    "Jam N Joy"
   ],
-  "lineup_note": "Programmation de la 48e édition (2 – 6 décembre 2026) d'après le document de programmation publié par le festival en octobre 2026, relevé le 30/11/2026. Concerts au Parc Expo (payants), à la Salle de la Cité, à l'Aire Libre, au Liberté et aux Champs Libres (gratuits au Liberté et aux Champs Libres). La répartition jour par jour et les horaires sont sur le site et l'appli officiels. Le festival se présente comme un défricheur de talents depuis 1979 : les artistes y passent souvent avant d'être connus.",
+  "lineup_note": "Programmation de la 48e édition (2 – 6 décembre 2026) d'après le document de programmation publié par le festival en octobre 2026, relevé le 30/11/2026. Le festival se présente comme un défricheur de talents depuis 1979 : les artistes y passent souvent avant d'être connus.",
   "about": "Rendez-vous de décembre à Rennes consacré à la découverte : le festival programme des artistes émergents des musiques actuelles, avec des concerts publics et un volet professionnel (rencontres, conférences-concerts).",
   "access": [
    "Parc Expo à Bruz, à une dizaine de kilomètres du centre de Rennes (édition 2025)",
@@ -3485,8 +3482,7 @@
   "geo": [
    48.1159,
    -1.6884
-  ],
-  "lineup_edition": "2026"
+  ]
  },
  {
   "short": "",
