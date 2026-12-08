@@ -99,6 +99,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Jazz sous les Pommiers](https://lefestiguide.fr/jazz-sous-les-pommiers.html): Coutances, 1er – 8 mai 2027
 - [Nuits sonores](https://lefestiguide.fr/nuits-sonores.html): Lyon (Rhône), 5 – 9 mai 2027
 - [Horst Music Festival](https://lefestiguide.fr/horst-music-festival.html): Bruxelles, 6 – 8 mai 2027
+- [Jazz à Saint-Germain-des-Prés](https://lefestiguide.fr/jazz-a-saint-germain-des-pres.html): Paris, 10 – 22 mai 2027
 - [FIMU - Festival International de Musique de Belfort](https://lefestiguide.fr/fimu.html): Belfort (Territoire de Belfort), 13 au 16 mai 2027
 - [Les Papillons de Nuit](https://lefestiguide.fr/papillons-de-nuit.html): Saint-Laurent-de-Cuves (Manche), 14 – 16 mai 2027
 - [Art Rock](https://lefestiguide.fr/art-rock.html): Saint-Brieuc (Côtes-d'Armor), 14 – 16 mai 2027
@@ -108,7 +109,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Jazz Middelheim](https://lefestiguide.fr/jazz-middelheim.html): Anvers, 15 – 17 mai 2027
 - [Marvellous Island Festival](https://lefestiguide.fr/marvellous-island.html): Paris, 15 – 16 mai 2027
 - [Le Jardin du Michel](https://lefestiguide.fr/le-jardin-du-michel.html): Nancy, 28 – 30 mai 2027
-- [Jazz à Saint-Germain-des-Prés](https://lefestiguide.fr/jazz-a-saint-germain-des-pres.html): Paris, À confirmer
 - [Les 3 Éléphants](https://lefestiguide.fr/les-3-elephants.html): Laval, À confirmer
 - [We Love Green](https://lefestiguide.fr/we-love-green.html): Paris (Bois de Vincennes), 4 – 6 juin 2027
 - [Rio Loco](https://lefestiguide.fr/rio-loco.html): Toulouse, 9 – 13 juin 2027
@@ -157,6 +157,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Cactus Festival](https://lefestiguide.fr/cactus-festival.html): Bruges, 9 – 11 juillet 2027
 - [LaSemo](https://lefestiguide.fr/lasemo.html): Enghien, 9 au 11 juillet 2027
 - [Les Francofolies de La Rochelle](https://lefestiguide.fr/francofolies-de-la-rochelle.html): La Rochelle (Charente-Maritime), 10 – 14 juillet 2027
+- [Les Suds, à Arles](https://lefestiguide.fr/les-suds-a-arles.html): Arles, 12 – 18 juillet 2027
 - [Les Vieilles Charrues](https://lefestiguide.fr/vieilles-charrues.html): Carhaix-Plouguer (Finistère), 15 – 18 juillet 2027
 - [Lovely Brive Festival](https://lefestiguide.fr/lovely-brive-festival.html): Brive-la-Gaillarde (Corrèze), 15 au 18 juillet 2027
 - [Tomorrowland Belgium](https://lefestiguide.fr/tomorrowland-belgium.html): Boom, 16 – 18 juillet et 23 – 25 juillet 2027
@@ -182,7 +183,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Nice Jazz Festival](https://lefestiguide.fr/nice-jazz-festival.html): Nice, À confirmer
 - [Chorégies d'Orange](https://lefestiguide.fr/choregies-d-orange.html): Orange, À confirmer
 - [Festival de La Roque-d'Anthéron](https://lefestiguide.fr/la-roque-d-antheron.html): La Roque-d'Anthéron, À confirmer
-- [Les Suds, à Arles](https://lefestiguide.fr/les-suds-a-arles.html): Arles, À confirmer
 - [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, À confirmer
 - [Nuits de la Guitare de Patrimonio](https://lefestiguide.fr/nuits-de-la-guitare-de-patrimonio.html): Patrimonio, À confirmer
 - [Nuits de la Citadelle](https://lefestiguide.fr/nuits-de-la-citadelle.html): Sisteron, À confirmer

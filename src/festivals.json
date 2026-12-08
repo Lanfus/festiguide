@@ -6896,10 +6896,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : la 31e édition s'est tenue du 13 au 19 juillet 2026.",
+  "dates": "12 – 18 juillet 2027",
+  "iso": [
+   "2027-07-12",
+   "2027-07-18"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 (32e édition) annoncées par le compte Facebook officiel du festival ; la 31e édition s'est tenue du 13 au 19 juillet 2026. Tarifs 2027 non publiés.",
   "price_from": 11.0,
   "price_label": "dès 11 € le concert (2026)",
   "prices": [
@@ -6958,6 +6961,10 @@
    [
     "Les Suds, à Arles : infos pratiques",
     "https://www.suds-arles.com/festival/infos-pratiques"
+   ],
+   [
+    "Facebook officiel Les Suds, à Arles (dates 2027)",
+    "https://www.facebook.com/sudsarles/"
    ]
   ],
   "visiteurs": null,
@@ -8012,10 +8019,13 @@
   "mois": [
    "mai"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : le festival se tient chaque année en mai.",
+  "dates": "10 – 22 mai 2027",
+  "iso": [
+   "2027-05-10",
+   "2027-05-22"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 (26e édition) annoncées le 8 décembre 2026 par le compte Facebook officiel du festival (« Save the date »). Tarifs et programmation 2027 non publiés.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -8036,6 +8046,10 @@
    [
     "Paris Je t'aime",
     "https://parisjetaime.com/evenement/festival-jazz-a-saint-germain-des-pres-e058"
+   ],
+   [
+    "Facebook officiel du festival : annonce des dates 2027",
+    "https://www.facebook.com/festivaljazzsaintgermainparis/posts/save-the-date-du-10-au-22-mai-2027-le-festival-jazz-%C3%A0-saint-germain-des-pr%C3%A9s-par/1786129776687507/"
    ]
   ],
   "visiteurs": null,
