@@ -129,7 +129,7 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
-08/12/2026 (soir) : V and B Fest' ajouté à la demande de Florent (Château-Gontier-sur-Mayenne, 19–22 août 2027, site officiel ; tarifs adultes non relevés car affichés seulement dans le module Weezevent) : 152 festivals, 106 avec des dates confirmées.
+08/12/2026 (soir) : V and B Fest' ajouté à la demande de Florent (Château-Gontier-sur-Mayenne, 19–22 août 2027, site officiel ; tarifs adultes non relevés car affichés seulement dans le module Weezevent) : 152 festivals, 106 avec des dates confirmées. LaSemo passé du 9–11 au 8–11 juillet 2027 (site officiel et DH, confirmé par Florent).
 
 08/12/2026 : 105 festivals sur 151 ont des dates confirmées (Jazz à Saint-Germain-des-Prés 10–22 mai 2027 et Les Suds à Arles 12–18 juillet 2027, annonces des comptes Facebook officiels des festivals). Musiques Métisses : sources contradictoires (office de tourisme : juin 2027 ; agenda d'Angoulême : relance 27–31 janvier 2027), laissé à confirmer. Dream Nation : 2027 non annoncé (un site tiers dit 29–30 octobre, non officiel). La Magnifique Society : rien d'officiel.
 
