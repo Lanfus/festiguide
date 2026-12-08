@@ -4251,7 +4251,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de rock indépendant né à Saint-Malo, avec une édition d'été et une édition d'hiver.",
+  "about": "Rock indépendant : Collection Hiver en mars, Collection Été en août. Festival né à Saint-Malo, l'hiver en salle à Saint-Malo et Rennes, l'été au Fort de Saint-Père.",
   "access": [
    "Saint-Malo en train : 55 min depuis Rennes, 2 h 30 depuis Paris",
    "Collection Été : navettes gratuites entre le Fort de Saint-Père, Saint-Jouan-des-Guérets et Saint-Malo (centre-ville et gare), chaque jour du festival",
@@ -4410,7 +4410,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "L'un des plus gros festivals de musique électronique au monde, au domaine De Schorre à Boom, entre Anvers et Bruxelles.",
+  "about": "Ventes 2027 : prévente mondiale le 6 février, préinscription obligatoire. L'un des plus gros festivals de musique électronique au monde, au domaine De Schorre à Boom, entre Anvers et Bruxelles.",
   "access": [],
   "tips": [],
   "official": "https://www.tomorrowland.com/",
@@ -11421,7 +11421,7 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Billetterie officielle : les pass 2027 donnent accès au festival les 9, 10 et 11 juillet 2027 (édition anniversaire), la billetterie affichant du 8 au 12 juillet avec les jours de camping. Aucun artiste 2027 annoncé pour l'instant.",
+  "status_note": "Billetterie officielle : les pass 2027 donnent accès au festival les 9, 10 et 11 juillet 2027 (édition anniversaire), la billetterie affichant du 8 au 12 juillet avec les jours de camping. Premiers artistes 2027 annoncés (voir la programmation).",
   "price_from": 76.5,
   "price_label": "76,50 € la journée (early bird 2027)",
   "prices": [
@@ -11458,23 +11458,14 @@
   "last_label": "Édition 2026",
   "last_dates": "10 au 12 juillet 2026",
   "lineup": [
-   "Julien Doré",
-   "Nile Rodgers & Chic",
-   "Vanessa Paradis",
-   "Xavier Rudd",
-   "Gaël Faye",
-   "Keny Arkana",
-   "Polo & Pan (DJ set)",
-   "Magic System",
-   "Solann",
-   "Mentissa",
-   "2manydjs (DJ set)",
-   "Youssoupha",
-   "Puggy",
-   "Alice on the Roof",
-   "Orchestra Baobab"
+   "Suzane",
+   "Jean-Louis Aubert",
+   "MC Solaar & Youssoupha",
+   "Supersonic Social Club",
+   "MEUTE",
+   "ENSEMBLE !!!"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026, d'après l'affiche du dossier de presse et le site officiel.",
+  "lineup_note": "Premiers noms de l'édition 2027 (20 ans du festival), dans l'ordre de la rubrique « À l'affiche » du site officiel (relevé du 8 décembre 2026, page mise à jour le 7 décembre). Selon la DH (30 novembre 2026), MEUTE joue le vendredi 9 juillet et Suzane le dimanche 11 juillet. Le reste de l'affiche n'est pas encore annoncé. Pour mémoire, l'édition 2026 accueillait Julien Doré, Nile Rodgers & Chic et Vanessa Paradis.",
   "about": "Festival familial et écoresponsable installé dans le parc du château d'Enghien, à mi-chemin entre Bruxelles et Mons. Les concerts de chanson, pop et musiques du monde y côtoient une vingtaine d'univers à explorer (spectacles, animations pour enfants, Jardins Divers) et plusieurs campings, dont un réservé aux familles.",
   "access": [
    "En train : gare d'Enghien, avec une navette gratuite vers les campings",
@@ -11494,6 +11485,10 @@
     "https://shop.lasemo.be/a51a3d0db0514d03832dcb013dcaa939/tickets-festival"
    ],
    [
+    "LaSemo : site officiel, premiers noms 2027 (rubrique « À l'affiche »)",
+    "https://www.lasemo.be/"
+   ],
+   [
     "LaSemo : site officiel, line-up 2026",
     "https://www.lasemo.be/line-up-2026/"
    ],
@@ -11508,6 +11503,10 @@
    [
     "LaSemo : accessibilité",
     "https://www.lasemo.be/accessibilite/"
+   ],
+   [
+    "DH : MEUTE à l'affiche des 20 ans de LaSemo (30 novembre 2026)",
+    "https://www.dhnet.be/dernieres-depeches/2026/11/30/le-collectif-allemand-meute-a-laffiche-des-20-ans-de-lasemo-en-juillet-2027-VCAJZWRFJBAHVDPV324C4Q6HDA/"
    ]
   ],
   "liens": [
@@ -11531,7 +11530,8 @@
   "geo": [
    50.6957,
    4.0412
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "slug": "la-nuit-de-l-erdre",
