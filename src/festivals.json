@@ -11752,5 +11752,116 @@
    49.8881,
    0.8759
   ]
+ },
+ {
+  "short": "",
+  "region": "Pays de la Loire",
+  "venue": "Domaine de La Maroutière, Château-Gontier-sur-Mayenne",
+  "maps_q": "Domaine de la Maroutière Château-Gontier-sur-Mayenne",
+  "genres": [
+   "Électro",
+   "Pop",
+   "Rap"
+  ],
+  "mois": [
+   "août"
+  ],
+  "dates": "19 – 22 août 2027",
+  "iso": [
+   "2027-08-19",
+   "2027-08-22"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 7e édition (19, 20, 21 et 22 août 2027) publiées sur le site officiel. Billetterie complète ouverte depuis le 4 décembre 2026 (pass 1, 2, 3 et 4 jours, VIP, enfant).",
+  "price_from": null,
+  "price_label": "Voir la billetterie officielle",
+  "prices": [
+   [
+    "Billet enfant 14 ans et moins, 1 jour (2027)",
+    "15 € (acheté par un adulte)"
+   ],
+   [
+    "Camping, tentes uniquement (2027)",
+    "5 € par nuit, option à choisir à l'achat du pass"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la page billetterie du site officiel le 8 décembre 2026. Les prix des pass adultes ne s'affichent que dans le module de billetterie Weezevent et n'ont pas été relevés ici. Billets aussi proposés via le Pass Culture ; revente officielle sur Reelax Tickets.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Black Eyed Peas (dimanche 22 août)",
+   "Martin Garrix (dimanche 22 août)",
+   "Angèle (samedi 21 août)",
+   "Orelsan (jeudi 19 août)",
+   "Armin van Buuren (vendredi 20 août)",
+   "Soprano (dimanche 22 août)",
+   "Theodora (vendredi 20 août)",
+   "Tiakola (samedi 21 août)",
+   "Amelie Lens (samedi 21 août)",
+   "Mosimann (jeudi 19 août)"
+  ],
+  "lineup_edition": "2027",
+  "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel, jour par jour (premiers artistes annoncés le 19 octobre 2026, six autres le 4 décembre 2026 ; relevé du 8 décembre 2026). Têtes d'affiche en premier ; jour de passage d'après la page d'accueil du site. La programmation se complète, notamment la scène Craft.",
+  "about": "Festival de Mayenne créé en 2019 dans les jardins du domaine de La Maroutière, avec des allures de fête de village et une affiche qui mêle électro, pop et rap. Quatre jours fin août, avec camping et village.",
+  "access": [
+   "En train : gares d'Angers ou de Laval, puis navettes du festival (arrêts aussi à Entrammes et au Lion-d'Angers, retours de nuit prévus) ; pas de navette depuis Sablé-sur-Sarthe",
+   "Billet Live TER à 5 € depuis les gares des Pays de la Loire, sur présentation du billet du festival",
+   "En voiture : parkings et dépose-minute près du site ; stationnement gênant en ville verbalisé ; covoiturage via Iko",
+   "À vélo : parking sécurisé de 1 800 places ; à pied, environ 3 km depuis le centre de Château-Gontier par la voie verte"
+  ],
+  "tips": [
+   "Moins de 16 ans : accompagnement par un adulte muni d'un billet et autorisation parentale obligatoires ; de 16 à 18 ans, autorisation parentale seule",
+   "Toute sortie du site des concerts est définitive",
+   "Camping réservé aux tentes : l'option se coche à la deuxième étape de l'achat du pass",
+   "Personnes à mobilité réduite ou en situation de handicap : billets sur la billetterie générale, case dédiée à cocher pour être recontacté par le pôle accessibilité",
+   "Billets non remboursables : n'acheter que sur la billetterie officielle, le Pass Culture ou Reelax Tickets"
+  ],
+  "official": "https://vandbfest.fr/",
+  "sources": [
+   [
+    "V and B Fest' : site officiel (dates et programmation 2027)",
+    "https://vandbfest.fr/"
+   ],
+   [
+    "V and B Fest' : 6 nouveaux noms et ouverture de la billetterie (4 décembre 2026)",
+    "https://vandbfest.fr/blog/2026/12/04/6-nouveaux-noms-rejoignent-la-programmation-2027/"
+   ],
+   [
+    "V and B Fest' : billetterie et FAQ",
+    "https://vandbfest.fr/billetterie/"
+   ],
+   [
+    "V and B Fest' : comment venir",
+    "https://vandbfest.fr/comment-venir/"
+   ],
+   [
+    "Ouest-France : premiers artistes du V and B Fest' 2027",
+    "https://www.ouest-france.fr/festivals/v-and-b-fest/video-theodora-black-eyed-peas-martin-garrix-les-premiers-artistes-du-v-and-b-fest-2027-devoiles-4b40433b-5e8d-3986-a403-35a1eebaafd6"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "v-and-b-fest",
+  "name": "V and B Fest'",
+  "city": "Château-Gontier-sur-Mayenne (Mayenne)",
+  "country": "France",
+  "liens": [
+   [
+    "Comment venir (accès et navettes)",
+    "https://vandbfest.fr/comment-venir/"
+   ],
+   [
+    "Accessibilité",
+    "https://vandbfest.fr/accessibilite/"
+   ],
+   [
+    "Camping",
+    "https://vandbfest.fr/camping/"
+   ]
+  ],
+  "geo": [
+   47.821,
+   -0.701
+  ]
  }
 ]
