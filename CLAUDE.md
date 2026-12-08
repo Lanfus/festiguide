@@ -129,6 +129,12 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+08/12/2026 : 105 festivals sur 151 ont des dates confirmées (Jazz à Saint-Germain-des-Prés 10–22 mai 2027 et Les Suds à Arles 12–18 juillet 2027, annonces des comptes Facebook officiels des festivals). Musiques Métisses : sources contradictoires (office de tourisme : juin 2027 ; agenda d'Angoulême : relance 27–31 janvier 2027), laissé à confirmer. Dream Nation : 2027 non annoncé (un site tiers dit 29–30 octobre, non officiel). La Magnifique Society : rien d'officiel.
+
+07/12/2026 : 103 festivals sur 151 ont des dates confirmées (Les Trans Musicales : édition 2–6 décembre 2026 terminée, passée à confirmer, rien d'officiel pour 2027). Lot du jour vérifié sans changement : Au Foin de la Rue (2–4 juillet 2027, site officiel ; un agenda dit « pause en 2027 », contradictoire), Gent Jazz, Musilac, Les Solidarités, Dour, Le Bon Air, Tomorrowland Winter ; Carcassonne (début/fin toujours non publiés) et Paris Jazz Festival (agrégateurs seulement) laissés à confirmer.
+
+06/12/2026 : 104 festivals sur 151 ont des dates confirmées (Festival international de Colmar 2–11 juillet 2027, site officiel). Les Siestes électroniques, Décibulles, Musiques Métisses, La Magnifique Society, Les 3 Éléphants : rien d'officiel trouvé, inchangés.
+
 03/12/2026 : 103 festivals sur 151 ont des dates confirmées (Couleur Café 25–27 juin 2027, site officiel ; premiers noms 2027 ajoutés). Reggae Geel, Crammerock, Festival Berlioz, Nice Jazz, Ostend Beach : rien d'officiel trouvé, inchangés.
 
 01/12/2026 : 100 festivals sur 151 ont des dates confirmées (Rampage Open Air 1–4 juillet 2027, site officiel). Marktrock : les organisateurs ont annoncé pas d'édition 2026 (Brussels Times), 2027 incertain, laissé à confirmer. Rampage (mars) toujours non officiel, Nice Jazz Festival (« rendez-vous en 2027 », sans date), Les 3 Éléphants (rien publié) inchangés.

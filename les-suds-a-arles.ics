@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:les-suds-a-arles-20270712@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+SUMMARY:Les Suds\, à Arles
+LOCATION:Arles
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/les-suds-a-arles.html
+URL:https://www.suds-arles.com/
+END:VEVENT
+END:VCALENDAR
