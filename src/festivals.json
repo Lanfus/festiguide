@@ -5038,33 +5038,41 @@
   "mois": [
    "juillet"
   ],
-  "dates": "1 – 4 juillet 2027",
-  "iso": [
-   "2027-07-01",
-   "2027-07-04"
-  ],
-  "status": "Dates annoncées",
-  "status_note": "Dates relevées sur France.fr. Le festival avait signalé en 2025 des travaux sur son site, le Théâtre de Verdure : vérifier la confirmation sur le site officiel.",
+  "dates": "Juillet 2027 (dates à confirmer)",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "France.fr annonce le 1er au 4 juillet 2027 en précisant que les dates restent à confirmer, après deux éditions annulées en 2025 et 2026. Le site officiel ne répond plus (erreur 404 le 9 décembre 2026) : suivre le compte Instagram du festival.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
+  "last_label": "Édition 2024",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival d'été à Calvi, en Haute-Corse.",
-  "access": [],
-  "tips": [],
-  "official": "https://www.calviontherocks.com/",
+  "lineup": [
+   "Marco Carola",
+   "The Avener",
+   "DJ Gregory",
+   "Villanova",
+   "Salomé Le Chat"
+  ],
+  "lineup_note": "Artistes de l'édition 2024 cités par France.fr. Pas d'édition en 2025 ni en 2026.",
+  "about": "Festival d'électro et de pop né en 2003 à Calvi, en Haute-Corse : DJ sets gratuits sur les plages, concerts le soir au Théâtre de Verdure, au pied de la citadelle. Réaménagé, le théâtre a pris le nom de Scéléné en 2026 et accueille jusqu'à 3 000 spectateurs.",
+  "access": [
+   "France.fr conseille de venir en ferry sans voiture et de privilégier les transports en commun sur place"
+  ],
+  "tips": [
+   "Une partie du festival est gratuite : les DJ sets sur les plages de Calvi",
+   "Après deux éditions annulées, attendre la confirmation officielle de 2027 avant de réserver le voyage"
+  ],
+  "official": "https://www.instagram.com/calviontherocks/",
   "sources": [
    [
-    "France.fr (dates 2027)",
-    "https://www.france.fr/en/event/calvi-on-the-rocks/"
+    "France.fr (dates 2027 à confirmer, historique, Scéléné)",
+    "https://www.france.fr/fr/evenement/calvi-on-the-rocks/"
    ],
    [
     "Instagram officiel",
-    "https://www.instagram.com/calviontherocks/?hl=en"
+    "https://www.instagram.com/calviontherocks/"
    ]
   ],
   "visiteurs": null,
@@ -6658,8 +6666,8 @@
  {
   "short": "",
   "region": "Bretagne",
-  "venue": "Bobital, Côtes-d'Armor",
-  "maps_q": "Bobital, Côtes-d'Armor Bobital",
+  "venue": "Le Bourillet, Trélivan (près de Dinan), Côtes-d'Armor",
+  "maps_q": "Le Bourillet Trélivan",
   "genres": [
    "Pop",
    "Rock",
@@ -6675,22 +6683,73 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site et le compte Instagram officiels (17e édition).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
+  "price_from": 48,
+  "price_label": "Dès 48 € la journée (tarif 2027)",
+  "prices": [
+   [
+    "Pass 3 jours (2027)",
+    "122 €"
+   ],
+   [
+    "Pass 2 jours (2027)",
+    "84 € (vendredi et samedi, ou samedi et dimanche)"
+   ],
+   [
+    "Billet 1 jour (2027)",
+    "48 €"
+   ],
+   [
+    "Billet PSH (2027)",
+    "48 €"
+   ],
+   [
+    "Enfant de moins de 11 ans (2027)",
+    "5 €, justificatif d'âge demandé"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 9 décembre 2026. Revente officielle par Reelax Ticket.",
+  "last_label": "Édition 2024",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival breton organisé par une association de bénévoles. 17e édition en 2027.",
-  "access": [],
-  "tips": [],
+  "lineup": [
+   "Louise Attaque",
+   "Ninho",
+   "Jain",
+   "MC Solaar",
+   "Charlotte Cardin",
+   "Zola",
+   "Boys Noize"
+  ],
+  "lineup_note": "Quelques noms de l'édition 2024, d'après l'office de tourisme Dinan Cap Fréhel. Le festival annonce sa programmation 2027 le 10 décembre 2026.",
+  "about": "Festival des Côtes-d'Armor organisé depuis 2009 par l'association Bowidel, qui a pris la suite du festival des Terres-Neuvas créé en 1998 à Bobital. 17e édition en 2027.",
+  "access": [
+   "Le site est à Trélivan, au Bourillet, à environ 2 km de l'ancien terrain de Bobital et 5 minutes de Dinan (office de tourisme, depuis 2024)",
+   "Navettes gratuites « Dinamo Festival » depuis Dinan, Caulnes, Broons, Plancoët et Matignon, de jour comme de nuit (office de tourisme, édition 2026)",
+   "Parking gratuit (office de tourisme)"
+  ],
+  "tips": [
+   "Camping gratuit, accessible avec un billet du festival (office de tourisme)",
+   "Moins de 18 ans : un adulte responsable doit être présent",
+   "À partir de 11 ans, l'enfant a besoin d'un billet adulte",
+   "Offre Pass Culture pour les jeunes de 18 ans, tarif préférentiel pour les comités d'entreprise",
+   "Les billets ne se combinent pas entre eux : choisir directement le bon pass"
+  ],
   "official": "https://bobital-festival.fr/",
   "sources": [
    [
-    "Site officiel",
+    "Site officiel (dates 2027)",
     "https://bobital-festival.fr/"
+   ],
+   [
+    "Billetterie officielle 2027",
+    "https://bobital-festival.fr/billetterie"
+   ],
+   [
+    "Office de tourisme Dinan Cap Fréhel (lieu, navettes, camping)",
+    "https://www.dinan-capfrehel.com/en/experiences/leisure-and-discoveries/10-good-reasons-to-take-your-tickets-for-larmor-a-sons/"
+   ],
+   [
+    "Futura (histoire du festival, 2019)",
+    "https://www.futura-sciences.com/planete/questions-reponses/bretagne-origine-festival-bobital-5261/"
    ],
    [
     "Instagram officiel",
@@ -6868,22 +6927,70 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 44,
+  "price_label": "Dès 44 € la journée (tarif 2027)",
+  "prices": [
+   [
+    "Pass 3 jours (2027)",
+    "89 € ; offre Preum's à 80 €, en quantité limitée"
+   ],
+   [
+    "Billet vendredi ou samedi (2027)",
+    "44 € ; offre Preum's à 35 €, en quantité limitée"
+   ],
+   [
+    "Tarif jeune 12-17 ans (2027)",
+    "15 € la journée, 30 € le pass 3 jours"
+   ],
+   [
+    "Enfant de 0 à 11 ans (2027)",
+    "Gratuit, billet obligatoire"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle (Billetweb) le 9 décembre 2026. L'offre Preum's est limitée.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival engagé de Mayenne, porté par des bénévoles.",
-  "access": [],
-  "tips": [],
+  "lineup": [
+   "Suzane (vendredi 2 juillet)",
+   "Médine (samedi 3 juillet)",
+   "TeddyBear (samedi 3 juillet)",
+   "Stand High Patrol DJ set feat. Marina P (vendredi 2 juillet)"
+  ],
+  "lineup_note": "Premiers noms 2027 publiés sur le site officiel, relevés le 9 décembre 2026. Aucun artiste encore annoncé pour le dimanche.",
+  "about": "Festival engagé de Mayenne, porté par une association de bénévoles installée depuis 2000 à Saint-Denis-de-Gastines, commune rurale d'environ 1 500 habitants. Pas d'édition en 2026 : l'association a annoncé une pause, avec un retour du 2 au 4 juillet 2027.",
+  "access": [
+   "Navettes « Navetto-foin » depuis la gare SNCF de Laval et la gare routière de Mayenne, 5 € l'aller (édition 2025)",
+   "Billet TER Live à 5 € depuis toute gare des Pays de la Loire, sur présentation du billet du festival (édition 2025)",
+   "Parkings gratuits près du site, parking vélo et borne de recharge électrique dans le village (édition 2025)",
+   "Covoiturage : groupe Facebook du festival et Mobicoop, sans commission"
+  ],
+  "tips": [
+   "Camping gratuit et sans réservation pour les festivaliers munis d'un billet, avec toilettes sèches et douches gratuites à la salle des sports (édition 2025)",
+   "Carte bancaire acceptée aux bars et stands ; les espèces se changent contre une carte cashless rechargeable (1 € d'activation), solde remboursable jusqu'à trois semaines après",
+   "Pas de distributeur de billets sur le site : le plus proche est dans le bourg, à 5 minutes à pied",
+   "Vaisselle réutilisable ou compostable, consignée"
+  ],
   "official": "https://www.aufoindelarue.com/",
   "sources": [
    [
-    "Site officiel",
+    "Site officiel (dates et premiers noms 2027)",
+    "https://www.aufoindelarue.com/"
+   ],
+   [
+    "Site officiel : annonce des dates 2027",
     "https://www.aufoindelarue.com/rendez-vous-les-234-juillet-2027/"
+   ],
+   [
+    "Billetterie officielle 2027 (Billetweb)",
+    "https://www.billetweb.fr/shop.php?event=festival-au-foin-de-la-rue-2027"
+   ],
+   [
+    "Site officiel : infos pratiques",
+    "https://www.aufoindelarue.com/infos-pratiques"
+   ],
+   [
+    "Site officiel : histoire",
+    "https://www.aufoindelarue.com/histoire"
    ]
   ],
   "visiteurs": null,
@@ -6895,6 +7002,13 @@
   "geo": [
    48.3449,
    -0.8738
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques, accès et camping",
+    "https://www.aufoindelarue.com/infos-pratiques"
+   ]
   ]
  },
  {
