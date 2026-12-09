@@ -875,7 +875,6 @@ def build(fests):
     idx += f'''<main id="contenu">
 <section class="hero"><div class="wrap">
 <h1>Trouve ton festival de musique en France et en Belgique</h1>
-<p>{len(fests)} festivals de France et de Belgique avec leurs dates, leur prix, leur line-up et comment y aller. {nb_annonces} ont déjà leurs dates confirmées par une source officielle, les autres sont marqués « à confirmer ».</p>
 {newsletter_form(None, top_g)}
 </div></section>
 <section class="wrap filters" aria-label="Filtres">
@@ -1605,7 +1604,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin p{margin:0 0 8px}
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
-.hero{position:relative;overflow:hidden;color:#fff;padding:36px 0 92px;background:url(fond-hero.svg?v=@@FOND@@) center bottom/auto 96px no-repeat,linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
+.hero{--scene:clamp(150px,15vw,260px);position:relative;overflow:hidden;color:#fff;padding:36px 0 calc(var(--scene) + 12px);background:linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--scene);background:url(fond-hero.svg?v=@@FOND@@) center bottom/cover no-repeat;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
 .hero::before{content:"";position:absolute;right:-120px;top:-150px;width:480px;height:480px;background:url(trame.svg?v=@@FOND@@) center/contain no-repeat;opacity:.32;pointer-events:none}
 .hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
@@ -1814,7 +1814,7 @@ a:hover{text-decoration-thickness:2px}
 .affiche.vide{width:min(220px,60%)}
 }
 @media (max-width:640px){
-.hero{padding:28px 0 68px;background:url(fond-hero.svg?v=@@FOND@@) center bottom/auto 64px no-repeat,linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
+.hero{--scene:140px;padding:28px 0 calc(var(--scene) + 8px);background:linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
 .hero::before{width:340px;height:340px;right:-130px;top:-120px;opacity:.28}
 .filters input{flex:1 1 100%;min-width:0}
 .filters select{flex:1 1 calc(50% - 4px);min-width:0;height:44px;padding:0 10px;font-size:16px}
@@ -2007,21 +2007,27 @@ JS = r'''
 
 def scene_svg():
     """Décor du bandeau : site de festival à la tombée de la nuit (dessin original, déterministe, sans personnage).
-    Collines, grande scène en treillis avec enceintes suspendues et faisceaux, chapiteau, tours de régie, arbres,
-    grande roue et guirlande d'ampoules au premier plan."""
+    Pensé pour être recadré par le centre (background-size: cover dans une bande en bas du bandeau) :
+    la grande scène est au milieu et reste visible sur téléphone ; grande roue et chapiteau l'encadrent,
+    les tours, arbres et fanions des bords n'apparaissent que sur les écrans larges."""
     import math, random
-    r = random.Random(7)
-    W, H = 2400, 190
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice">']
+    r = random.Random(11)
+    W, H = 2000, 260
+    C = W // 2
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice">',
+           '<defs><radialGradient id="g" cx=".5" cy=".62" r=".5"><stop offset="0" stop-color="#ffb3c9" stop-opacity=".42"/>'
+           '<stop offset=".55" stop-color="#f07aa0" stop-opacity=".12"/><stop offset="1" stop-color="#f07aa0" stop-opacity="0"/></radialGradient>'
+           '<linearGradient id="b" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe3ee" stop-opacity=".22"/>'
+           '<stop offset="1" stop-color="#ffe3ee" stop-opacity="0"/></linearGradient></defs>']
 
     def hill(base, a1, w1, p1, a2, w2, p2):
         return lambda x: base + a1 * math.sin(x / w1 + p1) + a2 * math.sin(x / w2 + p2)
 
     def fill_hill(f, color, op):
-        pts = "L".join(f"{x} {f(x):.1f}" for x in range(0, W + 1, 24))
+        pts = "L".join(f"{x} {f(x):.1f}" for x in range(0, W + 1, 20))
         return f'<path d="M0 {H}L{pts}L{W} {H}Z" fill="{color}" opacity="{op}"/>'
 
-    def truss(x0, y0, x1, y1, w, col, op, sw=1.2):
+    def truss(x0, y0, x1, y1, w, col, op, sw=1.3):
         """Poutre en treillis entre deux points (deux membrures + croisillons)."""
         L = math.hypot(x1 - x0, y1 - y0)
         ux, uy = (x1 - x0) / L, (y1 - y0) / L
@@ -2037,120 +2043,132 @@ def scene_svg():
                   f"L{p[1][0] + (p[1][2] - p[1][0]) * t1:.1f} {p[1][1] + (p[1][3] - p[1][1]) * t1:.1f}")
         return f'<path d="{d}" stroke="{col}" stroke-width="{sw}" fill="none" opacity="{op}"/>'
 
-    far = hill(112, 13, 150, 0.6, 7, 61, 2.0)
-    mid = hill(140, 9, 190, 2.2, 5, 73, 0.7)
-    near = hill(170, 7, 230, 4.0, 4, 90, 1.3)
-    ink = "#4d1a43"
+    far = hill(176, 12, 170, 0.4, 6, 63, 1.7)
+    mid = hill(206, 7, 210, 2.6, 4, 77, 0.3)
+    near = hill(238, 5, 260, 1.1, 3, 95, 2.2)
+    ink = "#3a1234"
 
-    out.append(fill_hill(far, "#9a3a66", .30))
-
-    # faisceaux des projecteurs de la grande scène (derrière tout le reste)
-    sx, sy = 1700, 52
-    beams = ['<g fill="#f6d3e0">']
-    for ang, op in [(-62, .07), (-38, .09), (-14, .06), (12, .08), (36, .07), (58, .09)]:
-        a = math.radians(ang - 90)
-        for spread in (5,):
-            a1, a2 = a - math.radians(spread), a + math.radians(spread)
-            beams.append(f'<path d="M{sx} {sy}L{sx + 260 * math.cos(a1):.0f} {sy + 260 * math.sin(a1):.0f}'
-                         f'L{sx + 260 * math.cos(a2):.0f} {sy + 260 * math.sin(a2):.0f}Z" opacity="{op}"/>')
-    beams.append('</g>')
-    out.append("".join(beams))
-
-    # arbres sur la colline du milieu (houppiers arrondis)
-    trees = [f'<g fill="#5e2050" opacity=".62">']
-    for x in list(range(40, 2400, 1)):
-        if r.random() > .012 or 1480 < x < 1930 or 360 < x < 700:
+    # étoiles discrètes dans le haut du ciel (hors du halo de la scène)
+    stars = ['<g fill="#ffe9f1">']
+    for _ in range(70):
+        x, y = r.uniform(0, W), r.uniform(8, 120)
+        if abs(x - C) < 330 and y > 40:
             continue
-        y = mid(x) + 4
-        h = r.randint(18, 34)
-        trees.append(f'<path d="M{x - 1.5} {y}V{y - h * .45:.0f}h3V{y}Z"/>')
-        for k in range(3):
+        stars.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(.7, 1.6):.1f}" opacity="{r.uniform(.25, .7):.2f}"/>')
+    stars.append('</g>')
+    out.append("".join(stars))
+
+    # halo de lumière derrière la grande scène
+    out.append(f'<ellipse cx="{C}" cy="{H * .72:.0f}" rx="520" ry="210" fill="url(#g)"/>')
+
+    # faisceaux des projecteurs
+    sx, sy = C, 96
+    for ang in (-58, -36, -14, 14, 36, 58):
+        a = math.radians(ang - 90)
+        a1, a2 = a - math.radians(4.5), a + math.radians(4.5)
+        out.append(f'<path d="M{sx} {sy}L{sx + 330 * math.cos(a1):.0f} {sy + 330 * math.sin(a1):.0f}'
+                   f'L{sx + 330 * math.cos(a2):.0f} {sy + 330 * math.sin(a2):.0f}Z" fill="url(#b)"/>')
+
+    out.append(fill_hill(far, "#8a2e5e", .55))
+
+    # arbres sur la colline du milieu, hors du centre (scène, roue, chapiteau)
+    trees = ['<g fill="#4a1640" opacity=".9">']
+    for x in range(20, W, 1):
+        if r.random() > .016 or 560 < x < 1480:
+            continue
+        y = mid(x) + 3
+        h = r.randint(22, 40)
+        trees.append(f'<path d="M{x - 1.6:.1f} {y:.0f}V{y - h * .45:.0f}h3.2V{y:.0f}Z"/>')
+        for _ in range(3):
             cx = x + r.uniform(-h * .22, h * .22)
             cy = y - h * .55 - r.uniform(0, h * .35)
             trees.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{h * r.uniform(.24, .34):.1f}"/>')
     trees.append('</g>')
     out.append("".join(trees))
 
-    out.append(fill_hill(mid, "#6e2350", .45))
+    out.append(fill_hill(mid, "#561a49", .95))
 
-    # chapiteau (toile tendue entre deux mâts, bords en festons)
-    cx0, base = 530, mid(530) + 6
-    tw, th = 150, 46
+    # tours de régie (écrans larges seulement)
+    for tx in (430, 1570):
+        ty = mid(tx) + 3
+        out.append(truss(tx, ty, tx, ty - 92, 8, ink, .85))
+        out.append(f'<rect x="{tx - 11}" y="{ty - 104:.0f}" width="22" height="12" fill="{ink}" opacity=".9"/>')
+        out.append(f'<circle cx="{tx - 5}" cy="{ty - 98:.0f}" r="2.4" fill="#fff4f8"/><circle cx="{tx + 5}" cy="{ty - 98:.0f}" r="2.4" fill="#fff4f8"/>')
+
+    # fanions sur mâts aux deux extrémités
+    for fx in (150, 1850):
+        fy = mid(fx) + 3
+        out.append(f'<path d="M{fx} {fy:.0f}V{fy - 70:.0f}" stroke="{ink}" stroke-width="2.4" opacity=".85"/>'
+                   f'<path d="M{fx} {fy - 70:.0f}l22 6l-22 6Z" fill="#f3a0b8" opacity=".8"/>')
+
+    # chapiteau à droite de la scène
+    cx0, base = 1300, mid(1300) + 4
+    tw, th = 170, 58
     left, right = cx0 - tw / 2, cx0 + tw / 2
-    eave = base - th * .4
-    tent = [f'<g fill="{ink}" opacity=".7">',
-            f'<path d="M{left:.0f} {base:.0f}V{eave:.0f}Q{cx0 - 40:.0f} {eave - 4:.0f} {cx0 - 22:.0f} {base - th:.0f}'
-            f'L{cx0 + 22:.0f} {base - th:.0f}Q{cx0 + 40:.0f} {eave - 4:.0f} {right:.0f} {eave:.0f}V{base:.0f}Z"/>',
-            f'<path d="M{cx0 - 22} {base - th:.0f}V{base - th - 16:.0f}M{cx0 + 22} {base - th:.0f}V{base - th - 16:.0f}" stroke="{ink}" stroke-width="2"/>',
-            f'<path d="M{cx0 - 22} {base - th - 16:.0f}l10 3.5l-10 3.5ZM{cx0 + 22} {base - th - 16:.0f}l10 3.5l-10 3.5Z"/>',
-            '</g>']
-    sc = "".join(f'<path d="M{left + i * tw / 6:.0f} {eave:.0f}q{tw / 12:.1f} 7 {tw / 6:.1f} 0" stroke="#f3c6d6" stroke-width="1.2" fill="none" opacity=".35"/>' for i in range(6))
-    out.append("".join(tent) + sc)
+    eave = base - th * .42
+    out.append(f'<g fill="{ink}" opacity=".95">'
+               f'<path d="M{left:.0f} {base:.0f}V{eave:.0f}Q{cx0 - 50:.0f} {eave - 6:.0f} {cx0 - 26:.0f} {base - th:.0f}'
+               f'L{cx0 + 26:.0f} {base - th:.0f}Q{cx0 + 50:.0f} {eave - 6:.0f} {right:.0f} {eave:.0f}V{base:.0f}Z"/>'
+               f'<path d="M{cx0 - 26} {base - th:.0f}V{base - th - 20:.0f}M{cx0 + 26} {base - th:.0f}V{base - th - 20:.0f}" stroke="{ink}" stroke-width="2.4"/>'
+               f'</g><path d="M{cx0 - 26} {base - th - 20:.0f}l13 4l-13 4ZM{cx0 + 26} {base - th - 20:.0f}l13 4l-13 4Z" fill="#3ee6a8" opacity=".75"/>')
+    out.append("".join(f'<path d="M{left + i * tw / 6:.0f} {eave:.0f}q{tw / 12:.1f} 9 {tw / 6:.1f} 0" stroke="#f3a0b8" stroke-width="1.6" fill="none" opacity=".6"/>' for i in range(6)))
+    out.append(f'<rect x="{cx0 - 16}" y="{base - 26:.0f}" width="32" height="26" fill="#ffcf8a" opacity=".55"/>')
 
-    # tours de régie / projecteurs
-    for tx in (1040, 2120):
-        ty = mid(tx) + 4
-        out.append(truss(tx, ty, tx, ty - 74, 7, ink, .6))
-        out.append(f'<rect x="{tx - 9}" y="{ty - 84:.0f}" width="18" height="10" fill="{ink}" opacity=".7"/>')
-        out.append(f'<circle cx="{tx - 4}" cy="{ty - 79:.0f}" r="2" fill="#fff4f8" opacity=".9"/><circle cx="{tx + 4}" cy="{ty - 79:.0f}" r="2" fill="#fff4f8" opacity=".9"/>')
-
-    # grande scène : plancher, deux tours en treillis, toit en pente, enceintes suspendues, écrans
-    deck = mid(sx) + 2
-    L, R, top = sx - 150, sx + 150, sy
-    st = [f'<g fill="{ink}" opacity=".78">',
-          f'<path d="M{L - 10} {deck:.0f}V{deck - 16:.0f}H{R + 10}V{deck:.0f}Z"/>',
-          f'<path d="M{L - 18} {top + 6}L{sx} {top - 12}L{R + 18} {top + 6}V{top + 14}H{L - 18}Z"/>',
-          '</g>']
-    out.append("".join(st))
-    out.append(truss(L, deck - 16, L, top + 14, 9, ink, .78, 1.4))
-    out.append(truss(R, deck - 16, R, top + 14, 9, ink, .78, 1.4))
-    out.append(truss(L, top + 18, R, top + 18, 7, ink, .6))
-    # ligne d'enceintes en J, de chaque côté
-    for ax in (L + 22, R - 22):
-        arr = [f'<g fill="{ink}" opacity=".85">']
-        for k in range(7):
-            w = 15 - k * .4
-            arr.append(f'<rect x="{ax - w / 2 + (k * k * .12) * (1 if ax < sx else -1):.1f}" y="{top + 24 + k * 6.2:.1f}" width="{w:.1f}" height="5.4" rx=".8"/>')
-        arr.append('</g>')
-        out.append("".join(arr))
-    # écran de fond de scène et rampe de lumières
-    out.append(f'<rect x="{sx - 70}" y="{top + 30}" width="140" height="{deck - top - 52:.0f}" fill="#7a2a5c" opacity=".55"/>')
-    out.append("".join(f'<circle cx="{L + 18 + i * 22}" cy="{top + 22}" r="1.9" fill="#fff4f8" opacity=".85"/>' for i in range(13)))
-
-    # grande roue à l'écart, à gauche
-    cx, cy, rad = 250, 92, 46
-    wheel = [f'<g stroke="{ink}" fill="none" opacity=".55" stroke-width="2.2">',
-             f'<circle cx="{cx}" cy="{cy}" r="{rad}"/><circle cx="{cx}" cy="{cy}" r="{rad * .55:.0f}" stroke-width="1.2"/>']
+    # grande roue à gauche de la scène, nacelles éclairées
+    cx, cy, rad = 714, 122, 62
+    wheel = [f'<g stroke="{ink}" fill="none" opacity=".95" stroke-width="2.6">',
+             f'<circle cx="{cx}" cy="{cy}" r="{rad}"/><circle cx="{cx}" cy="{cy}" r="{rad * .5:.0f}" stroke-width="1.4"/>']
     for k in range(16):
         a = math.radians(k * 22.5)
-        wheel.append(f'<path d="M{cx} {cy}L{cx + rad * math.cos(a):.1f} {cy + rad * math.sin(a):.1f}" stroke-width="1.1"/>')
-    wheel.append(f'<path d="M{cx} {cy}L{cx - 28} {mid(cx - 28) + 6:.0f}M{cx} {cy}L{cx + 28} {mid(cx + 28) + 6:.0f}" stroke-width="3.2"/>')
-    wheel.append(f'</g><g fill="{ink}" opacity=".6">')
+        wheel.append(f'<path d="M{cx} {cy}L{cx + rad * math.cos(a):.1f} {cy + rad * math.sin(a):.1f}" stroke-width="1.2"/>')
+    wheel.append(f'<path d="M{cx} {cy}L{cx - 36} {mid(cx - 36) + 4:.0f}M{cx} {cy}L{cx + 36} {mid(cx + 36) + 4:.0f}" stroke-width="4"/>')
+    wheel.append('</g><g>')
     for k in range(16):
         a = math.radians(k * 22.5 + 11)
-        wheel.append(f'<rect x="{cx + rad * math.cos(a) - 3.2:.1f}" y="{cy + rad * math.sin(a):.1f}" width="6.4" height="6" rx="1.5"/>')
+        x, y = cx + rad * math.cos(a), cy + rad * math.sin(a)
+        wheel.append(f'<rect x="{x - 4:.1f}" y="{y:.1f}" width="8" height="7.5" rx="2" fill="{ink}"/>'
+                     f'<circle cx="{x:.1f}" cy="{y + 3.5:.1f}" r="1.6" fill="#ffd98f" opacity=".9"/>')
     wheel.append('</g>')
     out.append("".join(wheel))
 
-    out.append(fill_hill(near, "#3d1636", .6))
+    # grande scène au centre : plancher, tours en treillis, toit, enceintes suspendues, écran
+    deck = mid(sx) + 3
+    L, R, top = sx - 190, sx + 190, sy
+    out.append(f'<g fill="{ink}"><path d="M{L - 14} {deck:.0f}V{deck - 20:.0f}H{R + 14}V{deck:.0f}Z"/>'
+               f'<path d="M{L - 24} {top + 8}L{sx} {top - 16}L{R + 24} {top + 8}V{top + 18}H{L - 24}Z"/></g>')
+    out.append(f'<rect x="{sx - 96}" y="{top + 38}" width="192" height="{deck - top - 64:.0f}" fill="#c2507f" opacity=".75"/>')
+    out.append(f'<rect x="{sx - 96}" y="{top + 38}" width="192" height="{deck - top - 64:.0f}" fill="none" stroke="#ffd0df" stroke-width="1.2" opacity=".5"/>')
+    out.append(truss(L, deck - 20, L, top + 18, 11, ink, 1, 1.6))
+    out.append(truss(R, deck - 20, R, top + 18, 11, ink, 1, 1.6))
+    out.append(truss(L, top + 23, R, top + 23, 9, ink, .9, 1.4))
+    for ax in (L + 28, R - 28):
+        arr = [f'<g fill="{ink}">']
+        for k in range(8):
+            w = 19 - k * .5
+            arr.append(f'<rect x="{ax - w / 2 + (k * k * .14) * (1 if ax < sx else -1):.1f}" y="{top + 30 + k * 7.2:.1f}" width="{w:.1f}" height="6.4" rx="1"/>')
+        arr.append('</g>')
+        out.append("".join(arr))
+    out.append("".join(f'<circle cx="{L + 22 + i * 24.4:.1f}" cy="{top + 28}" r="2.3" fill="#fff4f8"/>' for i in range(15)))
 
-    # guirlande d'ampoules au premier plan, entre des poteaux en bois
-    poles = [0, 430, 900, 1330, 1880, 2400]
+    out.append(fill_hill(near, "#33102e", .96))
+
+    # guirlande d'ampoules au premier plan
+    poles = [0, 340, 760, 1240, 1660, 2000]
     g = ['<g>']
     for x in poles:
-        g.append(f'<path d="M{x} {near(x) + 6:.0f}V{near(x) - 46:.0f}" stroke="#2f1029" stroke-width="3" opacity=".7"/>')
+        g.append(f'<path d="M{x} {near(x) + 6:.0f}V{near(x) - 54:.0f}" stroke="#2a0b26" stroke-width="3.4"/>')
     for i in range(len(poles) - 1):
         x0, x1 = poles[i], poles[i + 1]
-        y0, y1 = near(x0) - 46, near(x1) - 46
-        mx, my = (x0 + x1) / 2, max(y0, y1) + 24
-        g.append(f'<path d="M{x0} {y0:.0f}Q{mx:.0f} {my:.0f} {x1} {y1:.0f}" stroke="#2f1029" stroke-width="1.2" fill="none" opacity=".7"/>')
-        n = int((x1 - x0) / 30)
+        y0, y1 = near(x0) - 54, near(x1) - 54
+        mx, my = (x0 + x1) / 2, max(y0, y1) + 30
+        g.append(f'<path d="M{x0} {y0:.0f}Q{mx:.0f} {my:.0f} {x1} {y1:.0f}" stroke="#2a0b26" stroke-width="1.4" fill="none"/>')
+        n = int((x1 - x0) / 34)
         for k in range(1, n):
             u = k / n
             x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u ** 2 * x1
             y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u ** 2 * y1
-            g.append(f'<circle cx="{x:.1f}" cy="{y + 4:.1f}" r="4.5" fill="#ffe6a8" opacity=".18"/>'
-                     f'<circle cx="{x:.1f}" cy="{y + 4:.1f}" r="2.1" fill="#fff1c9" opacity=".95"/>')
+            g.append(f'<circle cx="{x:.1f}" cy="{y + 5:.1f}" r="6" fill="#ffd98f" opacity=".2"/>'
+                     f'<circle cx="{x:.1f}" cy="{y + 5:.1f}" r="2.6" fill="#fff1c9"/>')
     g.append('</g>')
     out.append("".join(g))
     out.append('</svg>')
