@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:v-and-b-fest-20270819@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270823
+SUMMARY:V and B Fest'
+LOCATION:Domaine de La Maroutière\, Château-Gontier-sur-Mayenne
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/v-and-b-fest.html
+URL:https://vandbfest.fr/
+END:VEVENT
+END:VCALENDAR

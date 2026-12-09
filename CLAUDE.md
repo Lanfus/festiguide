@@ -129,6 +129,12 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+08/12/2026 (soir) : V and B Fest' ajouté à la demande de Florent (Château-Gontier-sur-Mayenne, 19–22 août 2027, site officiel ; tarifs adultes non relevés car affichés seulement dans le module Weezevent) : 152 festivals, 106 avec des dates confirmées. LaSemo passé du 9–11 au 8–11 juillet 2027 (site officiel et DH, confirmé par Florent).
+
+08/12/2026 : 105 festivals sur 151 ont des dates confirmées (Jazz à Saint-Germain-des-Prés 10–22 mai 2027 et Les Suds à Arles 12–18 juillet 2027, annonces des comptes Facebook officiels des festivals). Musiques Métisses : sources contradictoires (office de tourisme : juin 2027 ; agenda d'Angoulême : relance 27–31 janvier 2027), laissé à confirmer. Dream Nation : 2027 non annoncé (un site tiers dit 29–30 octobre, non officiel). La Magnifique Society : rien d'officiel.
+
+07/12/2026 : 103 festivals sur 151 ont des dates confirmées (Les Trans Musicales : édition 2–6 décembre 2026 terminée, passée à confirmer, rien d'officiel pour 2027). Lot du jour vérifié sans changement : Au Foin de la Rue (2–4 juillet 2027, site officiel ; un agenda dit « pause en 2027 », contradictoire), Gent Jazz, Musilac, Les Solidarités, Dour, Le Bon Air, Tomorrowland Winter ; Carcassonne (début/fin toujours non publiés) et Paris Jazz Festival (agrégateurs seulement) laissés à confirmer.
+
 06/12/2026 : 104 festivals sur 151 ont des dates confirmées (Festival international de Colmar 2–11 juillet 2027, site officiel). Les Siestes électroniques, Décibulles, Musiques Métisses, La Magnifique Society, Les 3 Éléphants : rien d'officiel trouvé, inchangés.
 
 03/12/2026 : 103 festivals sur 151 ont des dates confirmées (Couleur Café 25–27 juin 2027, site officiel ; premiers noms 2027 ajoutés). Reggae Geel, Crammerock, Festival Berlioz, Nice Jazz, Ostend Beach : rien d'officiel trouvé, inchangés.

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jazz-a-saint-germain-des-pres-20270510@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270523
+SUMMARY:Jazz à Saint-Germain-des-Prés
+LOCATION:Saint-Germain-des-Prés\, Paris
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/jazz-a-saint-germain-des-pres.html
+URL:https://festivaljazzsaintgermainparis.com/en/
+END:VEVENT
+END:VCALENDAR
