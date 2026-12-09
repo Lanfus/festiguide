@@ -623,26 +623,13 @@ def nav_groups(defs, current=None):
 
 
 def voir_aussi(f, defs):
-    by_slug = {d["slug"]: d for d in defs}
-    want = []
-    for m in (f.get("mois") or [])[:1]:
-        want.append(f"festivals-musique-{slugify(m)}")
-    n = 0
-    for g in (f.get("genres") or []):
-        if g in GENRE_PAGES and GENRE_PAGES[g][0] in by_slug and n < 2:
-            want.append(GENRE_PAGES[g][0])
-            n += 1
-    if f.get("region"):
-        want.append(f"festivals-musique-{slugify(f['region'])}")
-    if f.get("country") == "Belgique":
-        want.append("festivals-musique-belgique")
-    # Pages d'intention qui contiennent ce festival (maillage interne vers les nouvelles pages), deux au plus
-    want += [d["slug"] for d in defs if d["kind"] in ("budget", "combo") and f in d["list"]][:2]
-    seen, links = set(), []
-    for s in want:
-        if s in by_slug and s not in seen:
-            seen.add(s)
-            links.append(f'<a href="{s}.html">{esc(by_slug[s]["h1"])}</a>')
+    """Liens vers toutes les pages de listes qui contiennent ce festival (mois, styles, lieu, budget, combinaisons).
+    Avant le 04/12/2026 : deux styles et deux pages d'intention au plus. Search Console montrait alors une vingtaine
+    de pages de listes sans aucune impression, peu liées depuis les fiches : on lie désormais chaque page de liste
+    depuis toutes les fiches qu'elle contient, y compris les plus vues (Vieilles Charrues, Hellfest)."""
+    ordre = {"mois": 0, "style": 1, "lieu": 2, "budget": 3, "combo": 4}
+    links = [f'<a href="{d["slug"]}.html">{esc(d["h1"])}</a>'
+             for d in sorted((d for d in defs if f in d["list"]), key=lambda d: ordre.get(d["kind"], 9))]
     return ("<p class=\"small see\">Voir aussi : " + " · ".join(links) + "</p>") if links else ""
 
 
