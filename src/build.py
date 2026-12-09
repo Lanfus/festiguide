@@ -103,23 +103,79 @@ MOIS_COURT = {"janvier": "janv.", "février": "févr.", "mars": "mars", "avril":
               "juillet": "juil.", "août": "août", "septembre": "sept.", "octobre": "oct.", "novembre": "nov.", "décembre": "déc."}
 
 
+_dep = Path(__file__).parent / "departements.json"
+DEPTS = json.loads(_dep.read_text(encoding="utf-8")) if _dep.exists() else {}
+
+
+def dept_html(f):
+    """Numéro de département à côté de la ville (src/departements.json, tiré une fois de geo.api.gouv.fr d'après `geo`)."""
+    d = DEPTS.get(f["slug"])
+    return f' <span class="dp" title="Département {d}">{d}</span>' if d and f.get("country") != "Belgique" else ""
+
+
 def date_block(f):
-    """Colonne de dates de la liste (style programme imprimé).
-    Dates confirmées : jour(s) en gros + mois et année. Sinon : mois habituel + « à confirmer » (rien d'inventé)."""
+    """Colonne de dates de la liste : le mois en haut, le(s) jour(s) en dessous, puis le département, à la même taille.
+    Sans dates confirmées : mois habituel + tiret « à confirmer » (rien d'inventé)."""
     if f.get("iso"):
         a, b = f["iso"]
         ma, mb = MOIS_ORDRE[int(a[5:7]) - 1], MOIS_ORDRE[int(b[5:7]) - 1]
         d1, d2 = int(a[8:10]), int(b[8:10])
-        if ma == mb:
-            big = str(d1) if a == b else f"{d1}–{d2}"
-            sub = f"{MOIS_COURT[ma]} {a[:4]}"
-        else:
-            big = str(d1)
-            sub = f"{MOIS_COURT[ma]} → {d2} {MOIS_COURT[mb]}"
-        return f'<div class="when"><b>{big}</b><span>{esc(sub)}</span></div>'
+        top = MOIS_COURT[ma] if ma == mb else f"{MOIS_COURT[ma]}–{MOIS_COURT[mb]}"
+        big = str(d1) if a == b else f"{d1}–{d2}"
+        return f'<div class="when" title="{esc(f.get("dates") or "")}"><span>{esc(top)}</span><b>{big}</b></div>'
     m = f.get("mois") or []
-    big = MOIS_COURT.get(m[0], m[0]) if m else "—"
-    return f'<div class="when tbc"><b>{esc(big)}</b><span>à confirmer</span></div>'
+    top = MOIS_COURT.get(m[0], m[0]) if m else "—"
+    return (f'<div class="when tbc" title="Dates à confirmer"><span>{esc(top)}</span><b aria-hidden="true">—</b>'
+            f'<span class="sr">dates à confirmer</span></div>')
+
+
+_sp = Path(__file__).parent / "sur_place.json"
+SUR_PLACE = json.loads(_sp.read_text(encoding="utf-8")) if _sp.exists() else {}
+SP_LABELS = [("bar", "Bar"), ("restauration", "Restauration"), ("eau", "Eau potable"), ("animations", "Animations et jeux"),
+             ("camping", "Camping"), ("parking", "Parking"), ("pmr", "Accès PMR"), ("consigne", "Consigne"), ("cashless", "Paiement")]
+
+
+def sur_place_html(f):
+    """« Sur place » : équipements relevés sur le site officiel (src/sur_place.json), chacun avec sa page source.
+    Rien n'est affiché pour une catégorie absente : on n'en déduit jamais qu'elle n'existe pas."""
+    sp = SUR_PLACE.get(f["slug"])
+    if not sp:
+        return ""
+    rows = "".join(f'<div><dt>{lab}</dt><dd>{esc(sp[k][0])} <a href="{esc(sp[k][1])}" target="_blank" rel="noopener">source</a></dd></div>'
+                   for k, lab in SP_LABELS if sp.get(k))
+    if not rows:
+        return ""
+    ed = f", édition {esc(sp['edition'])}" if sp.get("edition") else ""
+    pmr = (" Pour une demande d'accès PMR, passe par la page officielle indiquée." if sp.get("pmr") else "")
+    return (f'<section class="box"><h2>Sur place : équipements et services</h2><dl class="onsite">{rows}</dl>'
+            f'<p class="small">Relevé le {date_fr(sp["releve"])} sur le site officiel{ed}. Une catégorie absente veut dire qu’on ne l’a pas trouvée, pas qu’elle n’existe pas.{pmr}</p></section>')
+
+
+def affiche_src(f):
+    """Chemin versionné de l'affiche officielle déjà présente dans src/affiches, ou None."""
+    a = AFFICHES.get(f["slug"])
+    fp = AFFICHES_DIR / f'{f["slug"]}.webp'
+    if not (a and fp.exists()):
+        return None
+    return f'affiches/{f["slug"]}.webp?v={hashlib.md5(fp.read_bytes()).hexdigest()[:6]}', a["w"], a["h"]
+
+
+def actus_html(fests, LASTMOD):
+    """« Dernières actualités » : les fiches dont les données ont changé le plus récemment (src/lastmod.json),
+    avec la note de programmation ou de dates déjà écrite dans la fiche. Rien d'autre."""
+    def phrase(t):
+        t = (t or "").split(" : ")[0].split(". ")[0].split(" ; ")[0].split(" (relevé")[0].strip().rstrip(".")
+        return t if len(t) <= 80 else t[:77].rsplit(" ", 1)[0] + "…"
+    top = sorted(fests, key=lambda f: (LASTMOD[f["slug"]], f.get("visiteurs") or 0), reverse=True)[:6]
+    li = ""
+    for f in top:
+        d = LASTMOD[f["slug"]]
+        jour = f"{int(d[8:10])} {MOIS_COURT[MOIS_ORDRE[int(d[5:7]) - 1]]}"
+        note = phrase(f.get("lineup_note")) or phrase(f.get("status_note"))
+        li += (f'<li><time datetime="{d}">{jour}</time><a href="{f["slug"]}.html">{esc(f["name"])}</a>'
+               f'{("<p>" + esc(note) + "</p>") if note else ""}</li>')
+    return (f'<aside class="news" aria-labelledby="news-h"><h2 id="news-h">Dernières actualités</h2><ol>{li}</ol>'
+            f'<p class="small">Fiches mises à jour le plus récemment, d\'après leurs sources.</p></aside>')
 
 
 def norm(s):
@@ -512,6 +568,12 @@ def group_defs(fests):
     if len(lst) >= MIN_BUDGET:
         defs.append({"slug": "festivals-pas-chers", "h1": f"Festivals pas chers : billet à {BUDGET_MAX} € ou moins", "kind": "budget",
                      "label": f"{BUDGET_MAX} € ou moins", "list": lst, "ou": f"avec un billet d'entrée à {BUDGET_MAX} € ou moins", "tri": "prix"})
+    # Page « gratuits » demandée par Florent le 04/12/2026 : seulement les festivals dont le libellé de prix dit
+    # « gratuit » ou « entrée libre » (is_free), même s'ils sont peu nombreux.
+    lst = [f for f in fests if is_free(f)]
+    if lst:
+        defs.append({"slug": "festivals-gratuits", "h1": "Festivals de musique gratuits", "kind": "budget", "free": True,
+                     "label": "Gratuits", "list": lst, "ou": "en entrée libre"})
     for m in MOIS_ORDRE:
         for r in sorted({f.get("region") for f in fests if f.get("region")}, key=norm):
             lst = [f for f in fests if m in (f.get("mois") or []) and f.get("region") == r]
@@ -587,6 +649,9 @@ def group_page(d, defs, fests):
         p1 += " Les plus gros d'après la fréquentation publiée de leur dernière édition : " + ", ".join(
             f"{g['name']} (environ {fmt_n(g['visiteurs'])} visiteurs)" for g in gros) + "."
     bits = []
+    if d.get("free"):
+        prix = free = []
+        bits.append("Entrée libre d'après le site officiel ou la dernière édition : vérifie sur la fiche de chaque festival, certains concerts ou espaces peuvent rester payants.")
     if prix:
         pm, fm = min(prix, key=lambda x: x[0])
         bits.append(f"Le ticket d'entrée le plus bas relevé : {fm['name']}, {fm.get('price_label') or str(pm) + ' €'}, d'après la dernière grille tarifaire publiée.")
@@ -776,13 +841,16 @@ def build(fests):
         cd = f'<span class="cd" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else ""
         free = '<span class="free">Entrée libre</span>' if is_free(f) else ""
         visit = f'<span class="vis">≈ {fmt_n(f["visiteurs"])} visiteurs</span>' if f.get("visiteurs") else ""
-        lieu = esc(f.get("city") or "")
+        lieu = esc(f.get("city") or "") + dept_html(f)
         if f.get("region") and f.get("region") not in (f.get("city") or ""):
             lieu += f' <span class="reg">· {esc(f["region"])}</span>'
         styles = " · ".join(esc(g) for g in (f.get("genres") or [])[:3])
+        af = affiche_src(f)
+        thumb = (f'<span class="thumb"><img src="{af[0]}" width="{af[1]}" height="{af[2]}" alt="" loading="lazy" decoding="async"></span>'
+                 if af else '<span class="thumb"></span>')
         geo_attr = f' data-lat="{f["geo"][0]}" data-lon="{f["geo"][1]}"' if f.get("geo") else ""
         cards += f'''<article class="card" data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-visit="{f.get("visiteurs") or ""}" data-price="{"" if pn is None else pn}" data-free="{1 if is_free(f) else 0}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}"{geo_attr}>
-  {date_block(f)}
+  {date_block(f)}{thumb}
   <div class="what"><h3><a href="{f["slug"]}.html">{esc(f["name"])}</a></h3>
   <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}</div>
   <div class="aside"><span class="price">{esc(prix)}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
@@ -824,10 +892,11 @@ def build(fests):
 <div class="months" role="group" aria-label="Filtrer par mois">{months_html}</div>
 <div class="gchips" role="group" aria-label="Filtrer par style">{genres_html}</div>
 </section>
-<section class="wrap"><p id="count" class="count"></p>
+<section class="wrap home"><div class="liste"><p id="count" class="count"></p>
 <div class="grid" id="grid">
 {cards}</div>
-<p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p></section>
+<p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p></div>
+{actus_html(fests, LASTMOD)}</section>
 <section class="wrap note guide-teaser"><h2>Avant d'y aller</h2>
 <p>Faux billets en revente, chaleur, bruit, fouilles à l'entrée : le <a href="guide-securite-festival.html">guide sécurité festival</a> rassemble les règles officielles et les bons réflexes, sources à l'appui.</p></section>
 <section class="wrap note explore"><h2>Explorer par mois, style ou lieu</h2>
@@ -964,6 +1033,7 @@ def build(fests):
 </section>
 <div class="two">
 <section class="box"><h2>Y aller</h2><ul>{acc}</ul>{utiles}</section>
+{sur_place_html(f)}
 <section class="box"><h2>À savoir</h2><ul>{tips}</ul>
 <p class="small">Billets, chaleur, bruit, fouilles : lire le <a href="guide-securite-festival.html">guide sécurité festival</a>.</p></section>
 </div>
@@ -1518,8 +1588,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .nl .btn{border:0;cursor:pointer;font:inherit;font-weight:600;height:46px}
 .nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .fiche .nl{margin-top:28px}
-.hero .nl{margin:30px 0 0;padding:20px 22px;max-width:820px;border:2px solid var(--pop);border-radius:6px;background:rgba(43,14,38,.45);box-shadow:none;color:#fff}
-.hero .nl h2{font-size:1.45rem;color:#fff}
+.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:2px solid var(--pop);border-radius:6px;background:rgba(43,14,38,.45);box-shadow:none;color:#fff}
+.hero .nl h2{font-size:1.2rem;color:#fff}
 .hero .nl .small,.hero .nl-l,.hero .nl-ok{color:#fff}
 .hero .nl-ok a{color:#fff}
 .hero .nl .btn{background:var(--pop);color:var(--plum)!important;font-weight:700}
@@ -1535,11 +1605,11 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin p{margin:0 0 8px}
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
-.hero{position:relative;overflow:hidden;color:#fff;padding:56px 0 160px;background:url(fond-hero.svg?v=@@FOND@@) center bottom/auto 170px no-repeat,linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
+.hero{position:relative;overflow:hidden;color:#fff;padding:36px 0 92px;background:url(fond-hero.svg?v=@@FOND@@) center bottom/auto 96px no-repeat,linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
 .hero .wrap{position:relative;z-index:1}
-.hero::before{content:"";position:absolute;right:-140px;top:-170px;width:620px;height:620px;background:url(trame.svg?v=@@FOND@@) center/contain no-repeat;opacity:.32;pointer-events:none}
-.hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.7rem,7.2vw,5.2rem);line-height:.9;letter-spacing:.005em;max-width:860px}
-.hero h1::after{content:"";display:block;width:88px;height:6px;margin-top:18px;background:var(--pop)}
+.hero::before{content:"";position:absolute;right:-120px;top:-150px;width:480px;height:480px;background:url(trame.svg?v=@@FOND@@) center/contain no-repeat;opacity:.32;pointer-events:none}
+.hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
+.hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:var(--pop)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
 .hero .wrap>*{animation:rise .5s var(--ease) both}
 .hero .wrap>:nth-child(2){animation-delay:60ms}
@@ -1577,15 +1647,37 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 /* liste façon programme */
 .count{position:relative;margin:40px 0 0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase;letter-spacing:.01em}
 .grid{display:block}
-.card{position:relative;display:grid;grid-template-columns:124px minmax(0,1fr) minmax(170px,250px);gap:24px;align-items:center;padding:20px 12px;border-bottom:1px solid var(--line);transition:background-color .15s var(--ease),box-shadow .15s var(--ease)}
+.card{position:relative;display:grid;grid-template-columns:112px 56px minmax(0,1fr) minmax(150px,220px);gap:20px;align-items:center;padding:20px 12px;border-bottom:1px solid var(--line);transition:background-color .15s var(--ease),box-shadow .15s var(--ease)}
 .card[hidden]{display:none}
 .when{position:relative;display:flex;flex-direction:column;line-height:1;align-self:stretch;justify-content:center;padding-right:20px;border-right:2px dashed var(--line-d)}
 .when::before,.when::after{content:"";position:absolute;right:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
 .when::before{top:-28px}
 .when::after{bottom:-28px}
-.when b{font-family:var(--display);font-weight:800;font-size:2.3rem;color:var(--accent);white-space:nowrap}
-.when span{margin-top:4px;font-size:.8rem;color:var(--muted)}
-.when.tbc b{color:#82776e;font-weight:700}
+.when span,.when b{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.08;font-style:normal;white-space:nowrap;text-transform:uppercase}
+.when span{color:var(--ink)}
+.when b{color:var(--accent)}
+.meta .dp{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.when.tbc b{color:#82776e}
+.when .sr,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.thumb{align-self:center}
+.thumb img{display:block;width:56px;height:auto;max-height:84px;object-fit:cover;border-radius:3px;border:1px solid var(--line);background:#fff}
+.rv .thumb img{opacity:0;transform:translateY(8px) scale(.96);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.rv .thumb img.in{opacity:1;transform:none}
+.onsite{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 28px}
+.onsite div{padding:10px 0;border-bottom:1px solid var(--line)}
+.onsite dt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.05rem;letter-spacing:.01em}
+.onsite dd{margin:2px 0 0;font-size:.92rem;line-height:1.45}
+.onsite dd a{font-size:.8rem;color:var(--muted)}
+.home{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;max-width:1260px;align-items:start}
+.news{position:sticky;top:20px;margin-top:40px}
+.news h2{margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase}
+.news ol{list-style:none;margin:0;padding:0}
+.news li{padding:14px 0;border-bottom:1px solid var(--line)}
+.news time{display:block;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.news a{font-family:var(--display);font-weight:800;font-size:1.2rem;line-height:1.05;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.news li p{margin:4px 0 0;font-size:.85rem;line-height:1.4;color:var(--muted)}
+.news .small{margin-top:10px}
+@media (max-width:900px){.home{grid-template-columns:minmax(0,1fr);gap:0}.news{position:static;order:-1}.news li:nth-child(n+4){display:none}}
 .card h3{margin:0;font-family:var(--display);font-weight:800;font-size:1.85rem;line-height:1;text-transform:uppercase;letter-spacing:.01em}
 .card h3 a{color:var(--ink);text-decoration:none}
 .card h3 a::after{content:"";position:absolute;inset:0}
@@ -1722,18 +1814,21 @@ a:hover{text-decoration-thickness:2px}
 .affiche.vide{width:min(220px,60%)}
 }
 @media (max-width:640px){
-.hero{padding:40px 0 108px;background:url(fond-hero.svg?v=@@FOND@@) center bottom/auto 110px no-repeat,linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
+.hero{padding:28px 0 68px;background:url(fond-hero.svg?v=@@FOND@@) center bottom/auto 64px no-repeat,linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
 .hero::before{width:340px;height:340px;right:-130px;top:-120px;opacity:.28}
 .filters input{flex:1 1 100%;min-width:0}
 .filters select{flex:1 1 calc(50% - 4px);min-width:0;height:44px;padding:0 10px;font-size:16px}
 .geo-btn{flex:1 1 100%;justify-content:center;height:44px}
-.card{grid-template-columns:76px minmax(0,1fr);gap:4px 16px;align-items:start;padding:16px 0}
-.when{padding-right:12px;grid-row:span 2}
+.card{grid-template-columns:64px minmax(0,1fr) 44px;gap:4px 14px;align-items:start;padding:16px 0}
+.when{padding-right:10px;grid-row:span 2}
+.thumb{grid-column:3;grid-row:1/span 2;align-self:start}
+.thumb img{width:44px;max-height:66px}
 .when::before{top:-24px}
 .when::after{bottom:-24px}
-.when b{font-size:1.65rem}
+.when span,.when b{font-size:1.15rem}
+.when span{white-space:normal}
 .card h3{font-size:1.5rem}
-.aside{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:baseline;text-align:left;gap:2px 12px;margin-top:6px}
+.aside{grid-column:2/span 2;flex-direction:row;flex-wrap:wrap;align-items:baseline;text-align:left;gap:2px 12px;margin-top:6px}
 .tiles li{flex-basis:45%;padding:12px 14px}
 .tiles li:nth-child(odd){border-left:0}
 .map-ph{padding:20px 16px}
@@ -1742,6 +1837,16 @@ a:hover{text-decoration-thickness:2px}
 '''
 
 JS = r'''
+// Affiches de la liste : elles apparaissent en douceur quand on les fait défiler (sans script, elles restent visibles).
+(function () {
+  var imgs = document.querySelectorAll('.thumb img');
+  if (!imgs.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('rv');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -40px 0px' });
+  imgs.forEach(function (i) { io.observe(i); });
+})();
 // Cartes : rien n'est demandé à Google tant que le visiteur n'a pas cliqué.
 (function () {
   var wrap = document.querySelector('.map-wrap');
@@ -1901,10 +2006,11 @@ JS = r'''
 '''
 
 def scene_svg():
-    """Décor du bandeau : champ de festival au coucher du soleil (dessin original, déterministe).
-    Collines en trois plans, chapiteaux à fanions, grande roue, guirlandes de fanions et d'ampoules."""
+    """Décor du bandeau : site de festival à la tombée de la nuit (dessin original, déterministe, sans personnage).
+    Collines, grande scène en treillis avec enceintes suspendues et faisceaux, chapiteau, tours de régie, arbres,
+    grande roue et guirlande d'ampoules au premier plan."""
     import math, random
-    r = random.Random(5)
+    r = random.Random(7)
     W, H = 2400, 190
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice">']
 
@@ -1915,69 +2021,138 @@ def scene_svg():
         pts = "L".join(f"{x} {f(x):.1f}" for x in range(0, W + 1, 24))
         return f'<path d="M0 {H}L{pts}L{W} {H}Z" fill="{color}" opacity="{op}"/>'
 
+    def truss(x0, y0, x1, y1, w, col, op, sw=1.2):
+        """Poutre en treillis entre deux points (deux membrures + croisillons)."""
+        L = math.hypot(x1 - x0, y1 - y0)
+        ux, uy = (x1 - x0) / L, (y1 - y0) / L
+        nx, ny = -uy * w / 2, ux * w / 2
+        a = (x0 + nx, y0 + ny, x1 + nx, y1 + ny)
+        b = (x0 - nx, y0 - ny, x1 - nx, y1 - ny)
+        d = f"M{a[0]:.1f} {a[1]:.1f}L{a[2]:.1f} {a[3]:.1f}M{b[0]:.1f} {b[1]:.1f}L{b[2]:.1f} {b[3]:.1f}"
+        n = max(2, int(L / w))
+        for k in range(n):
+            t0, t1 = k / n, (k + 1) / n
+            p = (a, b) if k % 2 == 0 else (b, a)
+            d += (f"M{p[0][0] + (p[0][2] - p[0][0]) * t0:.1f} {p[0][1] + (p[0][3] - p[0][1]) * t0:.1f}"
+                  f"L{p[1][0] + (p[1][2] - p[1][0]) * t1:.1f} {p[1][1] + (p[1][3] - p[1][1]) * t1:.1f}")
+        return f'<path d="{d}" stroke="{col}" stroke-width="{sw}" fill="none" opacity="{op}"/>'
+
     far = hill(112, 13, 150, 0.6, 7, 61, 2.0)
-    mid = hill(138, 11, 190, 2.2, 6, 73, 0.7)
-    near = hill(168, 8, 230, 4.0, 4, 90, 1.3)
+    mid = hill(140, 9, 190, 2.2, 5, 73, 0.7)
+    near = hill(170, 7, 230, 4.0, 4, 90, 1.3)
+    ink = "#4d1a43"
 
     out.append(fill_hill(far, "#9a3a66", .30))
-    # guirlandes : poteaux et fanions
-    cols = ["#3ee6a8", "#ffffff", "#b6f5dc", "#f3c6d6", "#3ee6a8"]
-    poles = [60, 520, 940, 1380, 1800, 2250]
-    tops = [58, 50, 62, 52, 60, 54]
-    g = ['<g opacity=".8">']
-    for (x, y) in zip(poles, tops):
-        g.append(f'<path d="M{x} {y}V{far(x) + 10:.0f}" stroke="#8a3a6a" stroke-width="3" opacity=".6"/>')
-    for i in range(len(poles) - 1):
-        x0, y0, x1, y1 = poles[i], tops[i], poles[i + 1], tops[i + 1]
-        cx, cy = (x0 + x1) / 2, max(y0, y1) + 44
-        g.append(f'<path d="M{x0} {y0}Q{cx:.0f} {cy} {x1} {y1}" stroke="#fff" stroke-width="1.6" fill="none" opacity=".6"/>')
-        n = int((x1 - x0) / 24)
-        for k in range(1, n):
-            u = k / n
-            x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * cx + u ** 2 * x1
-            y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * cy + u ** 2 * y1
-            c = cols[(i * 7 + k) % len(cols)]
-            g.append(f'<path d="M{x - 6.5:.1f} {y:.1f}L{x + 6.5:.1f} {y:.1f}L{x:.1f} {y + 15:.1f}Z" fill="{c}"/>')
-            if k % 3 == 0:
-                g.append(f'<circle cx="{x + 12:.1f}" cy="{y + 3:.1f}" r="2.4" fill="#c8ffe9" opacity=".95"/>')
-    g.append('</g>')
-    out.append("".join(g))
+
+    # faisceaux des projecteurs de la grande scène (derrière tout le reste)
+    sx, sy = 1700, 52
+    beams = ['<g fill="#f6d3e0">']
+    for ang, op in [(-62, .07), (-38, .09), (-14, .06), (12, .08), (36, .07), (58, .09)]:
+        a = math.radians(ang - 90)
+        for spread in (5,):
+            a1, a2 = a - math.radians(spread), a + math.radians(spread)
+            beams.append(f'<path d="M{sx} {sy}L{sx + 260 * math.cos(a1):.0f} {sy + 260 * math.sin(a1):.0f}'
+                         f'L{sx + 260 * math.cos(a2):.0f} {sy + 260 * math.sin(a2):.0f}Z" opacity="{op}"/>')
+    beams.append('</g>')
+    out.append("".join(beams))
+
+    # arbres sur la colline du milieu (houppiers arrondis)
+    trees = [f'<g fill="#5e2050" opacity=".62">']
+    for x in list(range(40, 2400, 1)):
+        if r.random() > .012 or 1480 < x < 1930 or 360 < x < 700:
+            continue
+        y = mid(x) + 4
+        h = r.randint(18, 34)
+        trees.append(f'<path d="M{x - 1.5} {y}V{y - h * .45:.0f}h3V{y}Z"/>')
+        for k in range(3):
+            cx = x + r.uniform(-h * .22, h * .22)
+            cy = y - h * .55 - r.uniform(0, h * .35)
+            trees.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{h * r.uniform(.24, .34):.1f}"/>')
+    trees.append('</g>')
+    out.append("".join(trees))
 
     out.append(fill_hill(mid, "#6e2350", .45))
-    # chapiteaux sur la colline du milieu
-    tents = ['<g fill="#5a1f4a" opacity=".72">']
-    x = 70
-    while x < W - 60:
-        w = r.randint(46, 84)
-        h = r.randint(30, 52)
-        if abs(x - 1610) < 110:  # laisse la place à la grande roue
-            x += 130
-            continue
-        yb = mid(x) + 5
-        wall = h * .42
-        tents.append(f'<path d="M{x - w / 2:.0f} {yb:.0f}V{yb - wall:.0f}L{x} {yb - h:.0f}L{x + w / 2:.0f} {yb - wall:.0f}V{yb:.0f}Z"/>')
-        tents.append(f'<path d="M{x} {yb - h:.0f}V{yb - h - 11:.0f}M{x} {yb - h - 11:.0f}l9 3.5l-9 3.5Z" stroke="#5a1f4a" stroke-width="1.6"/>')
-        x += w + r.randint(60, 190)
-    tents.append('</g>')
-    out.append("".join(tents))
 
-    # grande roue
-    cx, cy, rad = 1610, 88, 50
-    wheel = [f'<g stroke="#5a1f4a" fill="none" opacity=".6" stroke-width="2.4">',
-             f'<circle cx="{cx}" cy="{cy}" r="{rad}"/><circle cx="{cx}" cy="{cy}" r="{rad * .55:.0f}" stroke-width="1.4"/>']
-    for k in range(12):
-        a = math.radians(k * 30)
-        px, py = cx + rad * math.cos(a), cy + rad * math.sin(a)
-        wheel.append(f'<path d="M{cx} {cy}L{px:.1f} {py:.1f}" stroke-width="1.6"/>')
-    wheel.append(f'<path d="M{cx} {cy}L{cx - 30} {mid(cx - 30) + 6:.0f}M{cx} {cy}L{cx + 30} {mid(cx + 30) + 6:.0f}" stroke-width="3.4"/>')
-    wheel.append('</g><g fill="#5a1f4a" opacity=".62">')
-    for k in range(12):
-        a = math.radians(k * 30 + 15)
-        wheel.append(f'<circle cx="{cx + rad * math.cos(a):.1f}" cy="{cy + rad * math.sin(a) + 3:.1f}" r="4.4"/>')
+    # chapiteau (toile tendue entre deux mâts, bords en festons)
+    cx0, base = 530, mid(530) + 6
+    tw, th = 150, 46
+    left, right = cx0 - tw / 2, cx0 + tw / 2
+    eave = base - th * .4
+    tent = [f'<g fill="{ink}" opacity=".7">',
+            f'<path d="M{left:.0f} {base:.0f}V{eave:.0f}Q{cx0 - 40:.0f} {eave - 4:.0f} {cx0 - 22:.0f} {base - th:.0f}'
+            f'L{cx0 + 22:.0f} {base - th:.0f}Q{cx0 + 40:.0f} {eave - 4:.0f} {right:.0f} {eave:.0f}V{base:.0f}Z"/>',
+            f'<path d="M{cx0 - 22} {base - th:.0f}V{base - th - 16:.0f}M{cx0 + 22} {base - th:.0f}V{base - th - 16:.0f}" stroke="{ink}" stroke-width="2"/>',
+            f'<path d="M{cx0 - 22} {base - th - 16:.0f}l10 3.5l-10 3.5ZM{cx0 + 22} {base - th - 16:.0f}l10 3.5l-10 3.5Z"/>',
+            '</g>']
+    sc = "".join(f'<path d="M{left + i * tw / 6:.0f} {eave:.0f}q{tw / 12:.1f} 7 {tw / 6:.1f} 0" stroke="#f3c6d6" stroke-width="1.2" fill="none" opacity=".35"/>' for i in range(6))
+    out.append("".join(tent) + sc)
+
+    # tours de régie / projecteurs
+    for tx in (1040, 2120):
+        ty = mid(tx) + 4
+        out.append(truss(tx, ty, tx, ty - 74, 7, ink, .6))
+        out.append(f'<rect x="{tx - 9}" y="{ty - 84:.0f}" width="18" height="10" fill="{ink}" opacity=".7"/>')
+        out.append(f'<circle cx="{tx - 4}" cy="{ty - 79:.0f}" r="2" fill="#fff4f8" opacity=".9"/><circle cx="{tx + 4}" cy="{ty - 79:.0f}" r="2" fill="#fff4f8" opacity=".9"/>')
+
+    # grande scène : plancher, deux tours en treillis, toit en pente, enceintes suspendues, écrans
+    deck = mid(sx) + 2
+    L, R, top = sx - 150, sx + 150, sy
+    st = [f'<g fill="{ink}" opacity=".78">',
+          f'<path d="M{L - 10} {deck:.0f}V{deck - 16:.0f}H{R + 10}V{deck:.0f}Z"/>',
+          f'<path d="M{L - 18} {top + 6}L{sx} {top - 12}L{R + 18} {top + 6}V{top + 14}H{L - 18}Z"/>',
+          '</g>']
+    out.append("".join(st))
+    out.append(truss(L, deck - 16, L, top + 14, 9, ink, .78, 1.4))
+    out.append(truss(R, deck - 16, R, top + 14, 9, ink, .78, 1.4))
+    out.append(truss(L, top + 18, R, top + 18, 7, ink, .6))
+    # ligne d'enceintes en J, de chaque côté
+    for ax in (L + 22, R - 22):
+        arr = [f'<g fill="{ink}" opacity=".85">']
+        for k in range(7):
+            w = 15 - k * .4
+            arr.append(f'<rect x="{ax - w / 2 + (k * k * .12) * (1 if ax < sx else -1):.1f}" y="{top + 24 + k * 6.2:.1f}" width="{w:.1f}" height="5.4" rx=".8"/>')
+        arr.append('</g>')
+        out.append("".join(arr))
+    # écran de fond de scène et rampe de lumières
+    out.append(f'<rect x="{sx - 70}" y="{top + 30}" width="140" height="{deck - top - 52:.0f}" fill="#7a2a5c" opacity=".55"/>')
+    out.append("".join(f'<circle cx="{L + 18 + i * 22}" cy="{top + 22}" r="1.9" fill="#fff4f8" opacity=".85"/>' for i in range(13)))
+
+    # grande roue à l'écart, à gauche
+    cx, cy, rad = 250, 92, 46
+    wheel = [f'<g stroke="{ink}" fill="none" opacity=".55" stroke-width="2.2">',
+             f'<circle cx="{cx}" cy="{cy}" r="{rad}"/><circle cx="{cx}" cy="{cy}" r="{rad * .55:.0f}" stroke-width="1.2"/>']
+    for k in range(16):
+        a = math.radians(k * 22.5)
+        wheel.append(f'<path d="M{cx} {cy}L{cx + rad * math.cos(a):.1f} {cy + rad * math.sin(a):.1f}" stroke-width="1.1"/>')
+    wheel.append(f'<path d="M{cx} {cy}L{cx - 28} {mid(cx - 28) + 6:.0f}M{cx} {cy}L{cx + 28} {mid(cx + 28) + 6:.0f}" stroke-width="3.2"/>')
+    wheel.append(f'</g><g fill="{ink}" opacity=".6">')
+    for k in range(16):
+        a = math.radians(k * 22.5 + 11)
+        wheel.append(f'<rect x="{cx + rad * math.cos(a) - 3.2:.1f}" y="{cy + rad * math.sin(a):.1f}" width="6.4" height="6" rx="1.5"/>')
     wheel.append('</g>')
     out.append("".join(wheel))
 
     out.append(fill_hill(near, "#3d1636", .6))
+
+    # guirlande d'ampoules au premier plan, entre des poteaux en bois
+    poles = [0, 430, 900, 1330, 1880, 2400]
+    g = ['<g>']
+    for x in poles:
+        g.append(f'<path d="M{x} {near(x) + 6:.0f}V{near(x) - 46:.0f}" stroke="#2f1029" stroke-width="3" opacity=".7"/>')
+    for i in range(len(poles) - 1):
+        x0, x1 = poles[i], poles[i + 1]
+        y0, y1 = near(x0) - 46, near(x1) - 46
+        mx, my = (x0 + x1) / 2, max(y0, y1) + 24
+        g.append(f'<path d="M{x0} {y0:.0f}Q{mx:.0f} {my:.0f} {x1} {y1:.0f}" stroke="#2f1029" stroke-width="1.2" fill="none" opacity=".7"/>')
+        n = int((x1 - x0) / 30)
+        for k in range(1, n):
+            u = k / n
+            x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u ** 2 * x1
+            y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u ** 2 * y1
+            g.append(f'<circle cx="{x:.1f}" cy="{y + 4:.1f}" r="4.5" fill="#ffe6a8" opacity=".18"/>'
+                     f'<circle cx="{x:.1f}" cy="{y + 4:.1f}" r="2.1" fill="#fff1c9" opacity=".95"/>')
+    g.append('</g>')
+    out.append("".join(g))
     out.append('</svg>')
     return "".join(out)
 

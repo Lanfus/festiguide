@@ -129,6 +129,8 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+08/12/2026 (soir) : V and B Fest' ajouté à la demande de Florent (Château-Gontier-sur-Mayenne, 19–22 août 2027, site officiel ; tarifs adultes non relevés car affichés seulement dans le module Weezevent) : 152 festivals, 106 avec des dates confirmées. LaSemo passé du 9–11 au 8–11 juillet 2027 (site officiel et DH, confirmé par Florent).
+
 08/12/2026 : 105 festivals sur 151 ont des dates confirmées (Jazz à Saint-Germain-des-Prés 10–22 mai 2027 et Les Suds à Arles 12–18 juillet 2027, annonces des comptes Facebook officiels des festivals). Musiques Métisses : sources contradictoires (office de tourisme : juin 2027 ; agenda d'Angoulême : relance 27–31 janvier 2027), laissé à confirmer. Dream Nation : 2027 non annoncé (un site tiers dit 29–30 octobre, non officiel). La Magnifique Society : rien d'officiel.
 
 07/12/2026 : 103 festivals sur 151 ont des dates confirmées (Les Trans Musicales : édition 2–6 décembre 2026 terminée, passée à confirmer, rien d'officiel pour 2027). Lot du jour vérifié sans changement : Au Foin de la Rue (2–4 juillet 2027, site officiel ; un agenda dit « pause en 2027 », contradictoire), Gent Jazz, Musilac, Les Solidarités, Dour, Le Bon Air, Tomorrowland Winter ; Carcassonne (début/fin toujours non publiés) et Paris Jazz Festival (agrégateurs seulement) laissés à confirmer.
@@ -190,3 +192,8 @@ Rock Werchter (prix 2027, train inclus, Coins, revente), Graspop (billetterie ou
 
 Festival du Roi Arthur (Bréal-sous-Montfort, 27–29 août 2027), Décibulles (Neuve-Église, dates 2027 non publiées), No Logo Festival (déménagé en 2026 à Pont-sur-l'Ognon, 6–8 août 2027), Les Solidarités (Namur, 3–5 septembre 2027), tous depuis leurs sites officiels. Non ajoutés faute de dates lisibles ou d'accès au site : LaSemo (dates 2027 introuvables sur le site), Brussels Summer Festival, Pete the Monkey, Au Fil du Son, Les Nuits de l'Erdre (sites non consultables depuis le navigateur de la session).
 Second lot (140 → 144) : Rock'n Poche (Habère-Poche, 30–31 juillet 2027), Ecaussysteme (Gignac, Lot, 30 juillet – 1er août 2027 ; édition 2026 interdite par arrêté préfectoral pour canicule), Crammerock (Stekene, dates 2027 non publiées, 38 000 en 2026), Reggae Geel (dates 2027 non publiées). Écartés : Retro C Trop (édition 2027 incertaine, appel aux dons), Festival de Thau (pas de date ni de mois 2027 lisible), Inc'Rock (site inaccessible).
+
+## Sur place, départements et décor (04/12/2026)
+- `src/sur_place.json` : équipements relevés sur le site officiel (bar, restauration, eau, animations, camping, parking, pmr, consigne, cashless), une phrase reformulée + l'URL de la page par catégorie, avec `releve` et `edition`. Section « Sur place » de la fiche, affichée seulement si le festival y figure. Une catégorie absente n'est jamais présentée comme inexistante. Gardé hors de `festivals.json`.
+- `src/departements.json` : numéro de département tiré une fois de geo.api.gouv.fr d'après `geo`, affiché à côté de la ville dans la liste (demandé par Florent). Rien pour la Belgique.
+- `scene_svg()` : scène en treillis avec enceintes suspendues, faisceaux, chapiteau arrondi, tours de régie, arbres, grande roue et guirlande d'ampoules. Plus de chapiteaux carrés (« cubes », retirés à la demande de Florent). Toujours sans personnage.

@@ -2080,7 +2080,8 @@
   "geo": [
    45.5221,
    4.8803
-  ]
+  ],
+  "nom_seo": "Festival Jazz à Vienne"
  },
  {
   "short": "",
@@ -3698,14 +3699,15 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Disiz",
-   "The Kooks",
-   "Babyshambles",
-   "Véronique Sanson",
-   "Last Train",
-   "Gaëtan Roussel"
+   "Feu! Chatterton",
+   "Grand Corps Malade",
+   "Jeanne Added",
+   "Stephan Eicher",
+   "TeddyBear",
+   "BEN plg",
+   "Théa"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms issus de la couverture presse de l'édition 2026 (Sortiraparis). Un bilan relayé par info.fr évoque environ 81 000 festivaliers.",
+  "lineup_note": "Premiers noms de la 44e édition annoncés par le festival le 8 décembre 2026, repris par OÜI FM et Sortiraparis (le site officiel ne les affichait pas encore au 9 décembre). OÜI FM cite aussi Juste Shani, Magi Merlin et Stinky Toys, non repris ici faute d'une deuxième source. La suite de la programmation est annoncée pour début 2027.",
   "about": "Festival de centre-ville à Saint-Brieuc, autour du week-end de Pentecôte : grande scène en plein air, salle de La Passerelle pour des concerts plus intimistes, arts de la rue et village gourmand.",
   "access": [
    "Festival au cœur de la ville : privilégier les parkings publics et suivre le plan de circulation officiel"
@@ -3740,6 +3742,14 @@
    [
     "Art Rock : billetterie officielle",
     "https://artrock.org/billetterie/"
+   ],
+   [
+    "OÜI FM : premiers noms d'Art Rock 2027 (9 décembre 2026)",
+    "https://www.ouifm.fr/art-rock-2027-feu-chatterton-jeanne-added-et-stinky-toys-parmi-les-premiers-noms"
+   ],
+   [
+    "Sortiraparis : les 10 premiers noms d'Art Rock 2027 (9 décembre 2026)",
+    "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/50646-art-rock-festival-2027-grand-corps-malade-teddybear-and-feu-chatterton-among-the-first-10-acts-announced"
    ]
   ],
   "visiteurs": 81000,
@@ -3751,7 +3761,8 @@
   "geo": [
    48.5108,
    -2.7657
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -4251,7 +4262,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de rock indépendant né à Saint-Malo, avec une édition d'été et une édition d'hiver.",
+  "about": "Rock indépendant : Collection Hiver en mars, Collection Été en août. Festival né à Saint-Malo, l'hiver en salle à Saint-Malo et Rennes, l'été au Fort de Saint-Père.",
   "access": [
    "Saint-Malo en train : 55 min depuis Rennes, 2 h 30 depuis Paris",
    "Collection Été : navettes gratuites entre le Fort de Saint-Père, Saint-Jouan-des-Guérets et Saint-Malo (centre-ville et gare), chaque jour du festival",
@@ -4410,7 +4421,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "L'un des plus gros festivals de musique électronique au monde, au domaine De Schorre à Boom, entre Anvers et Bruxelles.",
+  "about": "Ventes 2027 : prévente mondiale le 6 février, préinscription obligatoire. L'un des plus gros festivals de musique électronique au monde, au domaine De Schorre à Boom, entre Anvers et Bruxelles.",
   "access": [],
   "tips": [],
   "official": "https://www.tomorrowland.com/",
@@ -5027,33 +5038,41 @@
   "mois": [
    "juillet"
   ],
-  "dates": "1 – 4 juillet 2027",
-  "iso": [
-   "2027-07-01",
-   "2027-07-04"
-  ],
-  "status": "Dates annoncées",
-  "status_note": "Dates relevées sur France.fr. Le festival avait signalé en 2025 des travaux sur son site, le Théâtre de Verdure : vérifier la confirmation sur le site officiel.",
+  "dates": "Juillet 2027 (dates à confirmer)",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "France.fr annonce le 1er au 4 juillet 2027 en précisant que les dates restent à confirmer, après deux éditions annulées en 2025 et 2026. Le site officiel ne répond plus (erreur 404 le 9 décembre 2026) : suivre le compte Instagram du festival.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
+  "last_label": "Édition 2024",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival d'été à Calvi, en Haute-Corse.",
-  "access": [],
-  "tips": [],
-  "official": "https://www.calviontherocks.com/",
+  "lineup": [
+   "Marco Carola",
+   "The Avener",
+   "DJ Gregory",
+   "Villanova",
+   "Salomé Le Chat"
+  ],
+  "lineup_note": "Artistes de l'édition 2024 cités par France.fr. Pas d'édition en 2025 ni en 2026.",
+  "about": "Festival d'électro et de pop né en 2003 à Calvi, en Haute-Corse : DJ sets gratuits sur les plages, concerts le soir au Théâtre de Verdure, au pied de la citadelle. Réaménagé, le théâtre a pris le nom de Scéléné en 2026 et accueille jusqu'à 3 000 spectateurs.",
+  "access": [
+   "France.fr conseille de venir en ferry sans voiture et de privilégier les transports en commun sur place"
+  ],
+  "tips": [
+   "Une partie du festival est gratuite : les DJ sets sur les plages de Calvi",
+   "Après deux éditions annulées, attendre la confirmation officielle de 2027 avant de réserver le voyage"
+  ],
+  "official": "https://www.instagram.com/calviontherocks/",
   "sources": [
    [
-    "France.fr (dates 2027)",
-    "https://www.france.fr/en/event/calvi-on-the-rocks/"
+    "France.fr (dates 2027 à confirmer, historique, Scéléné)",
+    "https://www.france.fr/fr/evenement/calvi-on-the-rocks/"
    ],
    [
     "Instagram officiel",
-    "https://www.instagram.com/calviontherocks/?hl=en"
+    "https://www.instagram.com/calviontherocks/"
    ]
   ],
   "visiteurs": null,
@@ -5145,7 +5164,8 @@
   "geo": [
    47.8076,
    -2.3867
-  ]
+  ],
+  "nom_seo": "Festival Au Pont du Rock"
  },
  {
   "short": "",
@@ -6646,8 +6666,8 @@
  {
   "short": "",
   "region": "Bretagne",
-  "venue": "Bobital, Côtes-d'Armor",
-  "maps_q": "Bobital, Côtes-d'Armor Bobital",
+  "venue": "Le Bourillet, Trélivan (près de Dinan), Côtes-d'Armor",
+  "maps_q": "Le Bourillet Trélivan",
   "genres": [
    "Pop",
    "Rock",
@@ -6663,22 +6683,73 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site et le compte Instagram officiels (17e édition).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
+  "price_from": 48,
+  "price_label": "Dès 48 € la journée (tarif 2027)",
+  "prices": [
+   [
+    "Pass 3 jours (2027)",
+    "122 €"
+   ],
+   [
+    "Pass 2 jours (2027)",
+    "84 € (vendredi et samedi, ou samedi et dimanche)"
+   ],
+   [
+    "Billet 1 jour (2027)",
+    "48 €"
+   ],
+   [
+    "Billet PSH (2027)",
+    "48 €"
+   ],
+   [
+    "Enfant de moins de 11 ans (2027)",
+    "5 €, justificatif d'âge demandé"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 9 décembre 2026. Revente officielle par Reelax Ticket.",
+  "last_label": "Édition 2024",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival breton organisé par une association de bénévoles. 17e édition en 2027.",
-  "access": [],
-  "tips": [],
+  "lineup": [
+   "Louise Attaque",
+   "Ninho",
+   "Jain",
+   "MC Solaar",
+   "Charlotte Cardin",
+   "Zola",
+   "Boys Noize"
+  ],
+  "lineup_note": "Quelques noms de l'édition 2024, d'après l'office de tourisme Dinan Cap Fréhel. Le festival annonce sa programmation 2027 le 10 décembre 2026.",
+  "about": "Festival des Côtes-d'Armor organisé depuis 2009 par l'association Bowidel, qui a pris la suite du festival des Terres-Neuvas créé en 1998 à Bobital. 17e édition en 2027.",
+  "access": [
+   "Le site est à Trélivan, au Bourillet, à environ 2 km de l'ancien terrain de Bobital et 5 minutes de Dinan (office de tourisme, depuis 2024)",
+   "Navettes gratuites « Dinamo Festival » depuis Dinan, Caulnes, Broons, Plancoët et Matignon, de jour comme de nuit (office de tourisme, édition 2026)",
+   "Parking gratuit (office de tourisme)"
+  ],
+  "tips": [
+   "Camping gratuit, accessible avec un billet du festival (office de tourisme)",
+   "Moins de 18 ans : un adulte responsable doit être présent",
+   "À partir de 11 ans, l'enfant a besoin d'un billet adulte",
+   "Offre Pass Culture pour les jeunes de 18 ans, tarif préférentiel pour les comités d'entreprise",
+   "Les billets ne se combinent pas entre eux : choisir directement le bon pass"
+  ],
   "official": "https://bobital-festival.fr/",
   "sources": [
    [
-    "Site officiel",
+    "Site officiel (dates 2027)",
     "https://bobital-festival.fr/"
+   ],
+   [
+    "Billetterie officielle 2027",
+    "https://bobital-festival.fr/billetterie"
+   ],
+   [
+    "Office de tourisme Dinan Cap Fréhel (lieu, navettes, camping)",
+    "https://www.dinan-capfrehel.com/en/experiences/leisure-and-discoveries/10-good-reasons-to-take-your-tickets-for-larmor-a-sons/"
+   ],
+   [
+    "Futura (histoire du festival, 2019)",
+    "https://www.futura-sciences.com/planete/questions-reponses/bretagne-origine-festival-bobital-5261/"
    ],
    [
     "Instagram officiel",
@@ -6856,22 +6927,70 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 44,
+  "price_label": "Dès 44 € la journée (tarif 2027)",
+  "prices": [
+   [
+    "Pass 3 jours (2027)",
+    "89 € ; offre Preum's à 80 €, en quantité limitée"
+   ],
+   [
+    "Billet vendredi ou samedi (2027)",
+    "44 € ; offre Preum's à 35 €, en quantité limitée"
+   ],
+   [
+    "Tarif jeune 12-17 ans (2027)",
+    "15 € la journée, 30 € le pass 3 jours"
+   ],
+   [
+    "Enfant de 0 à 11 ans (2027)",
+    "Gratuit, billet obligatoire"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle (Billetweb) le 9 décembre 2026. L'offre Preum's est limitée.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival engagé de Mayenne, porté par des bénévoles.",
-  "access": [],
-  "tips": [],
+  "lineup": [
+   "Suzane (vendredi 2 juillet)",
+   "Médine (samedi 3 juillet)",
+   "TeddyBear (samedi 3 juillet)",
+   "Stand High Patrol DJ set feat. Marina P (vendredi 2 juillet)"
+  ],
+  "lineup_note": "Premiers noms 2027 publiés sur le site officiel, relevés le 9 décembre 2026. Aucun artiste encore annoncé pour le dimanche.",
+  "about": "Festival engagé de Mayenne, porté par une association de bénévoles installée depuis 2000 à Saint-Denis-de-Gastines, commune rurale d'environ 1 500 habitants. Pas d'édition en 2026 : l'association a annoncé une pause, avec un retour du 2 au 4 juillet 2027.",
+  "access": [
+   "Navettes « Navetto-foin » depuis la gare SNCF de Laval et la gare routière de Mayenne, 5 € l'aller (édition 2025)",
+   "Billet TER Live à 5 € depuis toute gare des Pays de la Loire, sur présentation du billet du festival (édition 2025)",
+   "Parkings gratuits près du site, parking vélo et borne de recharge électrique dans le village (édition 2025)",
+   "Covoiturage : groupe Facebook du festival et Mobicoop, sans commission"
+  ],
+  "tips": [
+   "Camping gratuit et sans réservation pour les festivaliers munis d'un billet, avec toilettes sèches et douches gratuites à la salle des sports (édition 2025)",
+   "Carte bancaire acceptée aux bars et stands ; les espèces se changent contre une carte cashless rechargeable (1 € d'activation), solde remboursable jusqu'à trois semaines après",
+   "Pas de distributeur de billets sur le site : le plus proche est dans le bourg, à 5 minutes à pied",
+   "Vaisselle réutilisable ou compostable, consignée"
+  ],
   "official": "https://www.aufoindelarue.com/",
   "sources": [
    [
-    "Site officiel",
+    "Site officiel (dates et premiers noms 2027)",
+    "https://www.aufoindelarue.com/"
+   ],
+   [
+    "Site officiel : annonce des dates 2027",
     "https://www.aufoindelarue.com/rendez-vous-les-234-juillet-2027/"
+   ],
+   [
+    "Billetterie officielle 2027 (Billetweb)",
+    "https://www.billetweb.fr/shop.php?event=festival-au-foin-de-la-rue-2027"
+   ],
+   [
+    "Site officiel : infos pratiques",
+    "https://www.aufoindelarue.com/infos-pratiques"
+   ],
+   [
+    "Site officiel : histoire",
+    "https://www.aufoindelarue.com/histoire"
    ]
   ],
   "visiteurs": null,
@@ -6883,6 +7002,13 @@
   "geo": [
    48.3449,
    -0.8738
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques, accès et camping",
+    "https://www.aufoindelarue.com/infos-pratiques"
+   ]
   ]
  },
  {
@@ -7370,8 +7496,17 @@
   "prices_note": "Prix des pass relevés dans la FAQ officielle en novembre 2026, hors frais de service : ils peuvent encore être ceux de l'édition 2026. Prix des billets à l'unité sur la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Chilly Gonzales (samedi 10 juillet)",
+   "Thomas Dutronc (mercredi 7 juillet)",
+   "Jeanne Added (jeudi 1er juillet)",
+   "Lizz Wright (mercredi 7 juillet)",
+   "Piers Faccini (vendredi 2 juillet)",
+   "corto.alto (samedi 10 juillet)",
+   "Farah Fersi (vendredi 2 juillet)",
+   "Moustik Haterz (jeudi 1er juillet)"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel, avec leur date (relevé du 9 décembre 2026, annonce relayée par Fréquence Sud). La suite de la programmation n'est pas encore publiée.",
   "about": "Festival de jazz à Marseille, à la Vieille Charité et dans plusieurs lieux de la ville.",
   "access": [
    "Plusieurs lieux de concert dans Marseille : adresses, horaires et accès sur la page « Lieux » du festival"
@@ -7396,6 +7531,14 @@
    [
     "Marseille Jazz des cinq continents : FAQ",
     "https://www.marseillejazz.com/faq/"
+   ],
+   [
+    "Marseille Jazz des cinq continents : site officiel (programmation 2027)",
+    "https://www.marseillejazz.com/"
+   ],
+   [
+    "Fréquence Sud : premiers noms 2027",
+    "https://www.frequence-sud.fr/art-114356-marseille_jazz_des_cinq_continents_2027__chilly_gonzales__thomas_dutronc_et_jeanne_added_parmi_les_premiers_noms_marseille"
    ]
   ],
   "visiteurs": null,
@@ -7425,7 +7568,8 @@
   "geo": [
    43.2803,
    5.3806
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -10366,7 +10510,7 @@
    "2027-08-29"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 publiées sur le site officiel du festival. Billetterie 2027 annoncée comme bientôt ouverte.",
+  "status_note": "Dates 2027 publiées sur le site officiel du festival. Billetterie 2027 ouverte (site officiel, relevé du 9 décembre 2026) ; selon JDS, les premières offres à tarif préférentiel sont déjà épuisées.",
   "price_from": null,
   "price_label": "Tarifs 2027 non publiés",
   "prices": [
@@ -10383,18 +10527,22 @@
     "51 €"
    ]
   ],
-  "prices_note": "Montants hors frais affichés sur le site officiel en novembre 2026, alors que la billetterie 2027 n'était pas encore ouverte : ce sont a priori ceux de l'édition 2026, les tarifs 2027 peuvent changer. Tarif spécial pour les moins de 12 ans et Pass Culture accepté.",
+  "prices_note": "Montants hors frais affichés sur l'accueil du site officiel, déjà en novembre 2026 avant l'ouverture de la billetterie 2027 et toujours au 9 décembre 2026 après son ouverture ; les tarifs du module de billetterie n'ont pas pu être lus, donc ils ne sont pas présentés comme ceux de 2027. Tarif spécial pour les moins de 12 ans et Pass Culture accepté.",
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Disiz",
-   "Louane",
-   "Feu! Chatterton",
-   "Timmy Trumpet",
-   "Matmatah & The Fuzzy Brass Four",
-   "Theodora"
+   "Soprano (dimanche 29 août)",
+   "PLK (vendredi 27 août)",
+   "Jain (vendredi 27 août)",
+   "Vald x Vladimir Cauchemar x Todiefor (samedi 28 août)",
+   "Suzane (dimanche 29 août)",
+   "TeddyBear (vendredi 27 août)",
+   "Mosimann (vendredi 27 août)",
+   "Sam Sauvage (samedi 28 août)",
+   "Perceval (samedi 28 août)",
+   "Nono La Grinta (vendredi 27 août)"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de la programmation 2026 mise en avant sur le site officiel.",
+  "lineup_note": "10 premiers noms de l'édition 2027 publiés sur le site officiel (page « Programmation 2027 », annonce du 8 décembre 2026 relayée par JDS), avec leur jour. D'autres artistes suivront.",
   "about": "Festival associatif et indépendant créé en 2008 à Bréal-sous-Montfort, à une vingtaine de minutes de Rennes, sur la route de Brocéliande. Trois jours de concerts en plein air de la fin août, avec une cinquantaine d'artistes de styles très variés, six espaces scéniques, un village gratuit et un décor de royaume médiéval.",
   "access": [
    "À une vingtaine de minutes de Rennes ; le festival propose voiture, transports en commun, navettes et covoiturage (détails sur la page « Venir » du site officiel)"
@@ -10419,6 +10567,14 @@
    [
     "Festival du Roi Arthur : infos pratiques",
     "https://www.festivalduroiarthur.fr/royaume/pratique/"
+   ],
+   [
+    "Festival du Roi Arthur : programmation 2027",
+    "https://www.festivalduroiarthur.fr/edition/2027/"
+   ],
+   [
+    "JDS : le Festival du Roi Arthur 2027 dévoile ses 10 premiers noms (8 décembre 2026)",
+    "https://www.jds.fr/rennes/actu/soprano-plk-jain-le-festival-du-roi-arthur-2027-devoile-ses-10-premiers-noms-1884685_A"
    ]
   ],
   "liens": [
@@ -10436,7 +10592,8 @@
   "geo": [
    48.0444,
    -1.8733
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "slug": "decibulles",
@@ -11415,13 +11572,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "9 au 11 juillet 2027",
+  "dates": "8 au 11 juillet 2027",
   "iso": [
-   "2027-07-09",
+   "2027-07-08",
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Billetterie officielle : les pass 2027 donnent accès au festival les 9, 10 et 11 juillet 2027 (édition anniversaire), la billetterie affichant du 8 au 12 juillet avec les jours de camping. Aucun artiste 2027 annoncé pour l'instant.",
+  "status_note": "Édition des 20 ans sur quatre jours, du 8 au 11 juillet 2027 : dates annoncées par le site officiel (« 8•9•10•11 juillet 2027 au Parc d'Enghien », relevé du 8 décembre 2026) et par la DH (30 novembre 2026), confirmées par Florent le 8 décembre 2026. Un visuel du site indique encore « 8-10 juillet ». Premiers artistes 2027 annoncés (voir la programmation).",
   "price_from": 76.5,
   "price_label": "76,50 € la journée (early bird 2027)",
   "prices": [
@@ -11458,23 +11615,14 @@
   "last_label": "Édition 2026",
   "last_dates": "10 au 12 juillet 2026",
   "lineup": [
-   "Julien Doré",
-   "Nile Rodgers & Chic",
-   "Vanessa Paradis",
-   "Xavier Rudd",
-   "Gaël Faye",
-   "Keny Arkana",
-   "Polo & Pan (DJ set)",
-   "Magic System",
-   "Solann",
-   "Mentissa",
-   "2manydjs (DJ set)",
-   "Youssoupha",
-   "Puggy",
-   "Alice on the Roof",
-   "Orchestra Baobab"
+   "Suzane",
+   "Jean-Louis Aubert",
+   "MC Solaar & Youssoupha",
+   "Supersonic Social Club",
+   "MEUTE",
+   "ENSEMBLE !!!"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026, d'après l'affiche du dossier de presse et le site officiel.",
+  "lineup_note": "Premiers noms de l'édition 2027 (20 ans du festival), dans l'ordre de la rubrique « À l'affiche » du site officiel (relevé du 8 décembre 2026, page mise à jour le 7 décembre). Selon la DH (30 novembre 2026), MEUTE joue le vendredi 9 juillet et Suzane le dimanche 11 juillet. Le reste de l'affiche n'est pas encore annoncé. Pour mémoire, l'édition 2026 accueillait Julien Doré, Nile Rodgers & Chic et Vanessa Paradis.",
   "about": "Festival familial et écoresponsable installé dans le parc du château d'Enghien, à mi-chemin entre Bruxelles et Mons. Les concerts de chanson, pop et musiques du monde y côtoient une vingtaine d'univers à explorer (spectacles, animations pour enfants, Jardins Divers) et plusieurs campings, dont un réservé aux familles.",
   "access": [
    "En train : gare d'Enghien, avec une navette gratuite vers les campings",
@@ -11494,6 +11642,10 @@
     "https://shop.lasemo.be/a51a3d0db0514d03832dcb013dcaa939/tickets-festival"
    ],
    [
+    "LaSemo : site officiel, premiers noms 2027 (rubrique « À l'affiche »)",
+    "https://www.lasemo.be/"
+   ],
+   [
     "LaSemo : site officiel, line-up 2026",
     "https://www.lasemo.be/line-up-2026/"
    ],
@@ -11508,6 +11660,10 @@
    [
     "LaSemo : accessibilité",
     "https://www.lasemo.be/accessibilite/"
+   ],
+   [
+    "DH : MEUTE à l'affiche des 20 ans de LaSemo (30 novembre 2026)",
+    "https://www.dhnet.be/dernieres-depeches/2026/11/30/le-collectif-allemand-meute-a-laffiche-des-20-ans-de-lasemo-en-juillet-2027-VCAJZWRFJBAHVDPV324C4Q6HDA/"
    ]
   ],
   "liens": [
@@ -11531,7 +11687,8 @@
   "geo": [
    50.6957,
    4.0412
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "slug": "la-nuit-de-l-erdre",
@@ -11751,6 +11908,117 @@
   "geo": [
    49.8881,
    0.8759
+  ]
+ },
+ {
+  "short": "",
+  "region": "Pays de la Loire",
+  "venue": "Domaine de La Maroutière, Château-Gontier-sur-Mayenne",
+  "maps_q": "Domaine de la Maroutière Château-Gontier-sur-Mayenne",
+  "genres": [
+   "Électro",
+   "Pop",
+   "Rap"
+  ],
+  "mois": [
+   "août"
+  ],
+  "dates": "19 – 22 août 2027",
+  "iso": [
+   "2027-08-19",
+   "2027-08-22"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 7e édition (19, 20, 21 et 22 août 2027) publiées sur le site officiel. Billetterie complète ouverte depuis le 4 décembre 2026 (pass 1, 2, 3 et 4 jours, VIP, enfant).",
+  "price_from": null,
+  "price_label": "Voir la billetterie officielle",
+  "prices": [
+   [
+    "Billet enfant 14 ans et moins, 1 jour (2027)",
+    "15 € (acheté par un adulte)"
+   ],
+   [
+    "Camping, tentes uniquement (2027)",
+    "5 € par nuit, option à choisir à l'achat du pass"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la page billetterie du site officiel le 8 décembre 2026. Les prix des pass adultes ne s'affichent que dans le module de billetterie Weezevent et n'ont pas été relevés ici. Billets aussi proposés via le Pass Culture ; revente officielle sur Reelax Tickets.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Black Eyed Peas (dimanche 22 août)",
+   "Martin Garrix (dimanche 22 août)",
+   "Angèle (samedi 21 août)",
+   "Orelsan (jeudi 19 août)",
+   "Armin van Buuren (vendredi 20 août)",
+   "Soprano (dimanche 22 août)",
+   "Theodora (vendredi 20 août)",
+   "Tiakola (samedi 21 août)",
+   "Amelie Lens (samedi 21 août)",
+   "Mosimann (jeudi 19 août)"
+  ],
+  "lineup_edition": "2027",
+  "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel, jour par jour (premiers artistes annoncés le 19 octobre 2026, six autres le 4 décembre 2026 ; relevé du 8 décembre 2026). Têtes d'affiche en premier ; jour de passage d'après la page d'accueil du site. La programmation se complète, notamment la scène Craft.",
+  "about": "Festival de Mayenne créé en 2019 dans les jardins du domaine de La Maroutière, avec des allures de fête de village et une affiche qui mêle électro, pop et rap. Quatre jours fin août, avec camping et village.",
+  "access": [
+   "En train : gares d'Angers ou de Laval, puis navettes du festival (arrêts aussi à Entrammes et au Lion-d'Angers, retours de nuit prévus) ; pas de navette depuis Sablé-sur-Sarthe",
+   "Billet Live TER à 5 € depuis les gares des Pays de la Loire, sur présentation du billet du festival",
+   "En voiture : parkings et dépose-minute près du site ; stationnement gênant en ville verbalisé ; covoiturage via Iko",
+   "À vélo : parking sécurisé de 1 800 places ; à pied, environ 3 km depuis le centre de Château-Gontier par la voie verte"
+  ],
+  "tips": [
+   "Moins de 16 ans : accompagnement par un adulte muni d'un billet et autorisation parentale obligatoires ; de 16 à 18 ans, autorisation parentale seule",
+   "Toute sortie du site des concerts est définitive",
+   "Camping réservé aux tentes : l'option se coche à la deuxième étape de l'achat du pass",
+   "Personnes à mobilité réduite ou en situation de handicap : billets sur la billetterie générale, case dédiée à cocher pour être recontacté par le pôle accessibilité",
+   "Billets non remboursables : n'acheter que sur la billetterie officielle, le Pass Culture ou Reelax Tickets"
+  ],
+  "official": "https://vandbfest.fr/",
+  "sources": [
+   [
+    "V and B Fest' : site officiel (dates et programmation 2027)",
+    "https://vandbfest.fr/"
+   ],
+   [
+    "V and B Fest' : 6 nouveaux noms et ouverture de la billetterie (4 décembre 2026)",
+    "https://vandbfest.fr/blog/2026/12/04/6-nouveaux-noms-rejoignent-la-programmation-2027/"
+   ],
+   [
+    "V and B Fest' : billetterie et FAQ",
+    "https://vandbfest.fr/billetterie/"
+   ],
+   [
+    "V and B Fest' : comment venir",
+    "https://vandbfest.fr/comment-venir/"
+   ],
+   [
+    "Ouest-France : premiers artistes du V and B Fest' 2027",
+    "https://www.ouest-france.fr/festivals/v-and-b-fest/video-theodora-black-eyed-peas-martin-garrix-les-premiers-artistes-du-v-and-b-fest-2027-devoiles-4b40433b-5e8d-3986-a403-35a1eebaafd6"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "v-and-b-fest",
+  "name": "V and B Fest'",
+  "city": "Château-Gontier-sur-Mayenne (Mayenne)",
+  "country": "France",
+  "liens": [
+   [
+    "Comment venir (accès et navettes)",
+    "https://vandbfest.fr/comment-venir/"
+   ],
+   [
+    "Accessibilité",
+    "https://vandbfest.fr/accessibilite/"
+   ],
+   [
+    "Camping",
+    "https://vandbfest.fr/camping/"
+   ]
+  ],
+  "geo": [
+   47.821,
+   -0.701
   ]
  }
 ]
