@@ -280,6 +280,12 @@ def make_title(f):
     noms = [f"{n} {an}", n] if an and an not in n else [n]
     if f.get("iso"):
         gabarits = (f" : dates, prix des billets, {lu}", f" : dates, prix, {lu}", " : dates, prix, line-up", " : dates et prix")
+        # Requête la plus fréquente dans Search Console (relevé du 10/12/2026) : « <festival> 2027 prix ».
+        # Le prix minimum va dans le titre seulement s'il est celui de l'édition annoncée et pas épuisé.
+        if (f.get("price_from") and float(f["price_from"]) > 0 and not is_free(f)
+                and tarif_annee(f) == edition_annee(f) and disponibilite(f) != "SoldOut"):
+            p = fmt_prix(f["price_from"])
+            gabarits = (f" : prix des billets dès {p}, dates", f" : billets dès {p}, dates") + gabarits
     else:
         gabarits = (f" : dates à confirmer, prix, {lu}", " : dates à confirmer, prix", f" : dates, prix, {lu}", " : dates et prix")
     for nom in noms:
