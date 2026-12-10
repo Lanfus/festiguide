@@ -4022,8 +4022,44 @@
   "prices_note": "Édition 2027, tarifs relevés le 18/11/2026 sur la billetterie officielle. Prix TTC avec frais de service, contribution mobilité et éco-contribution. Les billets 1 jour et les parkings sont vendus séparément : voir la billetterie.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Tame Impala (dimanche 4 juillet)",
+   "Muse (vendredi 2 juillet)",
+   "Massive Attack (jeudi 1er juillet)",
+   "ADÉLA (dimanche 4 juillet)",
+   "Amelie Lens pres. AURA (vendredi 2 juillet)",
+   "Angèle (dimanche 4 juillet)",
+   "Bleech 9:3 (vendredi 2 juillet)",
+   "Bonobo (vendredi 2 juillet)",
+   "Boys Noize (jeudi 1er juillet)",
+   "DIIV (jeudi 1er juillet)",
+   "Dinosaur Jr. (dimanche 4 juillet)",
+   "Froukje (samedi 3 juillet)",
+   "Gurriers (vendredi 2 juillet)",
+   "Interpol (jeudi 1er juillet)",
+   "James Blake (dimanche 4 juillet)",
+   "JUNGLE (samedi 3 juillet)",
+   "KALEO (samedi 3 juillet)",
+   "Keo (dimanche 4 juillet)",
+   "mgk (samedi 3 juillet)",
+   "Myles Smith (dimanche 4 juillet)",
+   "The Neighbourhood (jeudi 1er juillet)",
+   "Nothing But Thieves (vendredi 2 juillet)",
+   "Pommelien Thijs (samedi 3 juillet)",
+   "Pond (dimanche 4 juillet)",
+   "Royal Blood (vendredi 2 juillet)",
+   "Sam Fender (samedi 3 juillet)",
+   "Sofia Isella (vendredi 2 juillet)",
+   "SOMBR (dimanche 4 juillet)",
+   "Suki Waterhouse (dimanche 4 juillet)",
+   "Tricky (samedi 3 juillet)",
+   "Turnstile (jeudi 1er juillet)",
+   "Warhaus (vendredi 2 juillet)",
+   "Wilco (samedi 3 juillet)",
+   "WILLOW (jeudi 1er juillet)",
+   "5 Seconds of Summer (samedi 3 juillet)"
+  ],
+  "lineup_note": "Line-up de l'édition 2027 publié sur la page Line-up du site officiel (35 artistes, relevé du 10 décembre 2026 ; dernière annonce du 25 novembre 2026). Tame Impala, présenté par le festival comme première tête d'affiche, clôture le dimanche 4 juillet ; Muse et Massive Attack (soirée d'ouverture) sont annoncés comme têtes d'affiche par la presse (VRT, Brussels Times, DH). Les autres noms suivent l'ordre alphabétique de la page officielle. D'autres artistes seront annoncés.",
   "about": "L'un des plus gros festivals de rock et de pop d'Europe, organisé à Werchter, entre Louvain et Malines. Quatre jours de concerts avec camping sur place.",
   "access": [
    "Chaque billet comprend l'aller-retour en train (2de classe) depuis n'importe quelle gare belge jusqu'à Louvain ou Aarschot, plus la navette du festival entre ces gares et Werchter.",
@@ -4044,6 +4080,22 @@
    [
     "Billetterie officielle",
     "https://www.rockwerchter.be/en/info/tickets"
+   ],
+   [
+    "Line-up 2027 (site officiel, relevé du 10/12/2026)",
+    "https://www.rockwerchter.be/en/line-up"
+   ],
+   [
+    "Tame Impala, première tête d'affiche 2027 (site officiel, 24/08/2026)",
+    "https://www.rockwerchter.be/en/news/tame-impala-first-headliner-for-rock-werchter-2027"
+   ],
+   [
+    "Muse tête d'affiche (VRT, 13/10/2026)",
+    "https://www.vrt.be/vrtnws/nl/2026/10/13/muse-headliner-rock-werchter/"
+   ],
+   [
+    "Massive Attack en ouverture (DH, 28/10/2026)",
+    "https://www.dhnet.be/dernieres-depeches/2026/10/28/massive-attack-tete-daffiche-de-la-journee-douverture-de-rock-werchter-P3OBFAQBQBHYZPRZXIFVJDBJR4/"
    ]
   ],
   "visiteurs": null,
@@ -4065,7 +4117,8 @@
   "geo": [
    50.9706,
    4.6938
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
