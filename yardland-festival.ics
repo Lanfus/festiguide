@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:yardland-festival-20270702@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:Yardland Festival
+LOCATION:Hippodrome Paris-Vincennes
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/yardland-festival.html
+URL:https://yardland.paris
+END:VEVENT
+END:VCALENDAR

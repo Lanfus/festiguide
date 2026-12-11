@@ -15,6 +15,8 @@ ICONS = {
     "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     "alert": '<path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.01"/>',
     "share": '<path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"/>',
+    "ext": '<path d="M9 6h9v9M18 6 6 18"/>',
+    "retour": '<path d="M19 12H5M11 6l-6 6 6 6"/>',
     "image": '<rect x="4" y="3" width="16" height="18" rx="1.5"/><circle cx="9.5" cy="8.5" r="1.8"/><path d="M4 17l5-5 4 4 2.5-2.5L20 18"/>',
 }
 
@@ -22,6 +24,7 @@ ICONS = {
 def ic(name):
     """Icône en trait fin (une seule taille et une seule épaisseur pour tout le site)."""
     return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{ICONS[name]}</svg>'
+EXT = ic("ext").replace('class="i"', 'class="i ext"')  # lien vers un autre site
 SITE = "FestiGuide"
 UPDATED = "17 novembre 2026"  # remplacé dans build() par la date de la fiche la plus récemment modifiée
 LASTMOD_FILE = Path(__file__).resolve().parent / "lastmod.json"
@@ -85,9 +88,10 @@ def affiche_html(f):
     a = AFFICHES.get(f["slug"])
     if a and (AFFICHES_DIR / f'{f["slug"]}.webp').exists():
         v = hashlib.md5((AFFICHES_DIR / f'{f["slug"]}.webp').read_bytes()).hexdigest()[:6]
+        ed = f" {a['edition']}" if a.get("edition") else ""  # facultatif dans affiches.json
         return (f'<figure class="affiche"><img src="affiches/{f["slug"]}.webp?v={v}" width="{a["w"]}" height="{a["h"]}" '
-                f'alt="Affiche officielle de {esc(f["name"])}" loading="eager" decoding="async">'
-                f'<figcaption>Visuel officiel © {esc(f["name"])}</figcaption></figure>')
+                f'alt="{"Logo :" if a.get("logo") else "Affiche officielle de"} {esc(f["name"])}" loading="eager" decoding="async">'
+                f'<figcaption>Visuel officiel{ed} © {esc(f["name"])}</figcaption></figure>')
     return (f'<figure class="affiche vide" aria-label="Affiche non disponible"><div class="aff-ph">{ic("image")}'
             f'<b>Affiche non disponible</b><span>{esc(f["name"])}</span></div>'
             f'<figcaption>Le visuel officiel sera ajouté dès sa publication</figcaption></figure>')
@@ -700,12 +704,11 @@ def group_page(d, defs, fests):
     p2 = " ".join(bits)
     rows = ""
     for f in lst:
-        badge = "ok" if f.get("status") == "Dates annoncées" else "warn"
         tags = "".join(f'<span class="tag">{esc(g)}</span>' for g in (f.get("genres") or [])[:3])
         visit = f' · environ {fmt_n(f["visiteurs"])} visiteurs' if f.get("visiteurs") else ""
         rows += (f'<li class="gl"><a class="gl-name" href="{f["slug"]}.html">{esc(f["name"])}</a>'
                  f'<span class="gl-meta">{esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""} · {esc(f.get("dates") or "À confirmer")}{visit}</span>'
-                 f'<span class="gl-meta"><span class="badge {badge}">{esc(f.get("status") or "")}</span> {esc(f.get("price_label") or "Tarifs non publiés")}</span>'
+                 f'<span class="gl-meta">{esc(f.get("price_label") or "Tarifs non publiés")}</span>'
                  f'<span class="tags">{tags}</span></li>\n')
     an = annee_cible(d["list"])
     tete = f"{n} festivals de musique {d['ou']}" + (f" ({zone})" if zone else "") + (f" {an}" if an else "")
@@ -747,8 +750,7 @@ def group_page(d, defs, fests):
 
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b1e3a"/><stop offset=".55" stop-color="#5f1c40"/><stop offset="1" stop-color="#4a1d42"/></linearGradient></defs>
-<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<rect width="64" height="64" rx="14" fill="#7b1e3a"/>
 <path d="M32 10l5.5 16.5L54 32l-16.5 5.5L32 54l-5.5-16.5L10 32l16.5-5.5z" fill="#3ee6a8"/>
 </svg>
 """
@@ -871,7 +873,7 @@ def build(fests):
         prix = f.get("price_label") or "Tarifs non publiés"
         pn = prix_num(f)
         cd = f'<span class="cd" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else ""
-        free = '<span class="free">Entrée libre</span>' if is_free(f) else ""
+        free = '<span class="free">Entrée libre</span>' if is_free(f) and not re.search("gratuit|libre", prix, re.I) else ""
         visit = f'<span class="vis">≈ {fmt_n(f["visiteurs"])} visiteurs</span>' if f.get("visiteurs") else ""
         lieu = esc(f.get("city") or "") + dept_html(f)
         if f.get("region") and f.get("region") not in (f.get("city") or ""):
@@ -920,7 +922,7 @@ def build(fests):
 <select id="type" aria-label="Type d'évènement"><option value="">Tous les types</option>{types_opt}</select>
 <select id="genre" aria-label="Genre"><option value="">Tous les genres</option>{opt(genres)}</select>
 <select id="budget" aria-label="Budget"><option value="">Tous les budgets</option><option value="free">Entrée libre</option><option value="30">Dès 30 € ou moins</option><option value="80">Dès 80 € ou moins</option></select>
-<select id="tri" aria-label="Trier"><option value="date">Tri : date de début</option><option value="gros">Tri : les plus gros d'abord</option><option value="prix">Tri : prix croissant</option><option value="az">Tri : A → Z</option><option value="proche">Tri : près de chez moi</option></select>
+<select id="tri" aria-label="Trier"><option value="date">Tri : date de début</option><option value="gros">Tri : les plus gros d'abord</option><option value="prix">Tri : prix croissant</option><option value="az">Tri : A à Z</option><option value="proche">Tri : près de chez moi</option></select>
 <button type="button" id="geo" class="geo-btn" aria-pressed="false" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</button>
 </section>
 <p id="geo-msg" class="wrap geo-msg" role="status" data-def="Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.">Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.</p>
@@ -993,7 +995,7 @@ def build(fests):
         prices = f.get("prices") or []
         rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in prices) \
             or '<tr><td colspan="2">Tarifs pas encore publiés pour la prochaine édition.</td></tr>'
-        acts = "".join(f'<span class="act">{esc(a)}</span>' for a in (f.get("lineup") or []))
+        acts = " ".join(f'<span class="act">{esc(a)}</span>' for a in (f.get("lineup") or []))
         chips = f'<p class="lineup">{acts}</p>' if acts else '<p class="small">Programmation pas encore annoncée.</p>'
         acc = "".join(f"<li>{esc(a)}</li>" for a in (f.get("access") or [])) or "<li>Voir le site officiel.</li>"
         tips = "".join(f"<li>{esc(a)}</li>" for a in (f.get("tips") or [])) or "<li>Rien de particulier à signaler.</li>"
@@ -1003,20 +1005,19 @@ def build(fests):
         plans = [(t, u) for t, u in liens if norm(t).startswith("plan")]
         autres = [(t, u) for t, u in liens if not norm(t).startswith("plan")]
         plan_html = ('<p class="plan-links">' + "".join(
-            f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}{esc(t)} ↗</a>'
+            f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}{esc(t)}{EXT}</a>'
             for t, u in plans) + '</p><p class="small">Plan publié par le festival, sur son site officiel : il peut changer d\'une édition à l\'autre.</p>') if plans \
             else '<p class="small">Le festival n\'a pas encore publié de plan du site : il paraît en général quelques semaines avant l\'édition, sur le site officiel.</p>'
         utiles = ('<h3 class="utiles">Pages utiles du festival</h3><ul class="src">' + "".join(
-            f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)} ↗</a></li>' for t, u in autres) + '</ul>') if autres else ""
+            f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in autres) + '</ul>') if autres else ""
         gen = "".join(f'<span class="tag">{esc(g)}</span>' for g in (f.get("genres") or []))
         q = html.escape((f.get("maps_q") or f.get("city") or "").replace(" ", "+"), quote=True)
-        badge = "ok" if f.get("status") == "Dates annoncées" else "warn"
         official = f.get("official") or ""
         dj = duree(f)
         cdt = f'<span class="cd big" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else "<b>À confirmer</b>"
         tiles = f'''<ul class="tiles">
 <li><small>Départ</small>{cdt}</li>
-<li><small>Durée</small><b>{(str(dj) + (" jours" if dj > 1 else " jour")) if dj else "À confirmer"}</b></li>
+<li><small>Durée</small><b>{("Saison de " + str(round(dj / 30.4)) + " mois" if dj > 60 else str(dj) + (" jours" if dj > 1 else " jour")) if dj else "À confirmer"}</b></li>
 <li><small>Budget</small><b>{esc(f.get("price_label") or "Non publié")}</b></li>
 <li><small>Où</small><b>{esc(f.get("city") or "")}</b></li>
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}
@@ -1025,7 +1026,7 @@ def build(fests):
 <p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}">{ic("share")}Partager</button><span class="small share-msg" aria-live="polite"></span></p>'''
         if f.get("iso"):
             (OUT / f'{f["slug"]}.ics').write_text(ics(f), encoding="utf-8", newline="")
-        lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie ↗</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
+        lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
         p += f'''<main id="contenu" class="wrap fiche">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
 <div class="fiche-top">
@@ -1040,7 +1041,7 @@ def build(fests):
 <div class="two">
 <section class="box"><h2>{("Dates " + f["iso"][0][:4] + " et lieu") if f.get("iso") else "Prochaine édition : dates à confirmer"}</h2>
 <ul class="facts">
-<li><strong>Dates :</strong> {esc(f.get("dates") or "À confirmer")} <span class="badge {badge}">{esc(f.get("status") or "")}</span></li>
+<li><strong>Dates :</strong> {esc(f.get("dates") or "À confirmer")}</li>
 <li><strong>Lieu :</strong> {esc(f.get("venue") or f.get("city") or "")}</li>
 <li><strong>Ville :</strong> {esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""}, {esc(f.get("country") or "France")}</li>
 <li><strong>Type :</strong> {esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</li>
@@ -1064,7 +1065,7 @@ def build(fests):
     <p class="map-ph-title">{ic("map")}Carte non chargée</p>
     <p class="small">Cette carte est fournie par Google Maps. En l'affichant, vous autorisez Google à recevoir votre adresse IP et à déposer des cookies sur votre appareil. Rien n'est envoyé à Google tant que vous ne cliquez pas.</p>
     <button type="button" class="btn map-btn">Afficher la carte</button>
-    <p class="small">Vous pouvez aussi <a href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener">ouvrir le lieu dans Google Maps ↗</a> — ou lire notre <a href="cookies.html">politique de cookies</a>.</p>
+    <p class="small">Vous pouvez aussi <a href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener">ouvrir le lieu dans Google Maps{EXT}</a> — ou lire notre <a href="cookies.html">politique de cookies</a>.</p>
   </div>
 </div>
 {plan_html}
@@ -1178,7 +1179,7 @@ def build_guide(fests):
     ex_chaleur = "".join(f'<p>Ce n\'est pas théorique : {lien(f)} — {esc(f["status_note"])}</p>' for f in canicule[:1])
     temoin = (f'<blockquote class="temoin"><p>{esc(GUIDE_TEMOIGNAGE)}</p><footer>— {EDITEUR}, sécurité événementielle en festival</footer></blockquote>'
               if GUIDE_TEMOIGNAGE else "")
-    src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)} ↗</a></li>' for t, u in GUIDE_SOURCES)
+    src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in GUIDE_SOURCES)
     url = f"{BASE_URL}/{GUIDE_SLUG}"
     title = "Sécurité en festival : billets, bruit, chaleur | " + SITE
     desc = "Éviter les faux billets, passer les fouilles, protéger ses oreilles, tenir sous la chaleur : les règles officielles et les bons réflexes avant un festival."
@@ -1315,7 +1316,7 @@ def build_404(fests):
 def legal_page(slug, title, desc, body):
     p = head(f"{title} | {SITE}", desc, f"{BASE_URL}/{slug}")
     p += f'''<main id="contenu" class="wrap legal">
-<p class="crumb"><a href="index.html">← Retour au site</a></p>
+<p class="crumb"><a href="index.html">{ic("retour")}Retour au site</a></p>
 <h1>{esc(title)}</h1>
 {body}
 <p class="small upd">Dernière mise à jour : {UPDATED}.</p>
@@ -1344,7 +1345,7 @@ def build_legal(nb):
 <li><strong>Base légale :</strong> intérêt légitime de l'éditeur (article 6.1.f du RGPD) ; outil sans cookie, configuré pour se limiter à la mesure d'audience</li>
 <li><strong>Destinataire :</strong> GoatCounter, en sous-traitant ; le script est hébergé sur {SITE} lui-même</li>
 </ul>
-<p class="small">Détails : <a href="{gc_privacy}" target="_blank" rel="noopener">politique de confidentialité de GoatCounter ↗</a>.</p>'''
+<p class="small">Détails : <a href="{gc_privacy}" target="_blank" rel="noopener">politique de confidentialité de GoatCounter{EXT}</a>.</p>'''
     else:
         audience += "<p>Aucun outil de mesure d'audience de type Google Analytics n'est installé. Si cela devait changer, cette page serait mise à jour avant la mise en ligne.</p>"
     newsletter = ""
@@ -1509,7 +1510,7 @@ def build_legal(nb):
 <li><strong>Destinataire :</strong> GitHub, Inc., en sa qualité d'hébergeur</li>
 <li><strong>Transfert hors Union européenne :</strong> oui, vers les États-Unis, encadré notamment par des clauses contractuelles types, selon la déclaration de confidentialité de GitHub</li>
 </ul>
-<p class="small">L'éditeur n'a pas accès à ces journaux et ne peut pas les exploiter. Pour en savoir plus : <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub ↗</a>.</p>
+<p class="small">L'éditeur n'a pas accès à ces journaux et ne peut pas les exploiter. Pour en savoir plus : <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub{EXT}</a>.</p>
 </section>
 
 <section class="box"><h2>Cartes Google Maps</h2>
@@ -1520,7 +1521,7 @@ def build_legal(nb):
 <li><strong>Retrait :</strong> rechargez la page, la carte redevient inactive</li>
 <li><strong>Responsable :</strong> Google Ireland Limited et Google LLC</li>
 </ul>
-<p class="small">Détails sur la page <a href="cookies.html">cookies</a> et dans les <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">règles de confidentialité de Google ↗</a>.</p>
+<p class="small">Détails sur la page <a href="cookies.html">cookies</a> et dans les <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">règles de confidentialité de Google{EXT}</a>.</p>
 </section>
 
 <section class="box"><h2>Mesure d'audience</h2>
@@ -1544,7 +1545,7 @@ def build_legal(nb):
 <section class="box"><h2>Vos droits</h2>
 <p>Le RGPD vous donne un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité sur vos données personnelles.</p>
 <p>Pour les exercer, écrivez à <a href="mailto:{CONTACT}">{CONTACT}</a>. {"Pour l'alerte e-mail, l'éditeur traite votre demande avec Brevo. " if NEWSLETTER_ACTION else "L'éditeur ne détenant aucune donnée vous concernant, "}une demande portant sur les journaux de connexion doit être adressée à GitHub, et une demande portant sur les cartes à Google.</p>
-<p>Vous pouvez aussi définir des directives relatives au sort de vos données après votre décès (loi Informatique et Libertés, article 85). Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la <strong>CNIL</strong> : <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">cnil.fr/fr/plaintes ↗</a>, ou 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07.</p>
+<p>Vous pouvez aussi définir des directives relatives au sort de vos données après votre décès (loi Informatique et Libertés, article 85). Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la <strong>CNIL</strong> : <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">cnil.fr/fr/plaintes{EXT}</a>, ou 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07.</p>
 </section>
 
 <section class="box"><h2>Mineurs</h2>
@@ -1568,7 +1569,7 @@ def build_legal(nb):
 <li><strong>Pour revenir en arrière :</strong> rechargez la page. La carte redevient inactive et ne se chargera pas tant que vous ne cliquerez pas à nouveau.</li>
 </ul>
 <p>Ce choix n'est pas mémorisé d'une page à l'autre, précisément parce que mémoriser votre choix supposerait de déposer un cookie.</p>
-<p class="small">Durée de vie et finalité des cookies Google : <a href="https://policies.google.com/technologies/cookies?hl=fr" target="_blank" rel="noopener">règles de Google relatives aux cookies ↗</a>.</p>
+<p class="small">Durée de vie et finalité des cookies Google : <a href="https://policies.google.com/technologies/cookies?hl=fr" target="_blank" rel="noopener">règles de Google relatives aux cookies{EXT}</a>.</p>
 </section>
 
 {cookies_gc}<section class="box"><h2>Liens vers des sites tiers</h2>
@@ -1578,10 +1579,10 @@ def build_legal(nb):
 <section class="box"><h2>Gérer les cookies dans votre navigateur</h2>
 <p>Vous pouvez à tout moment bloquer ou supprimer les cookies déjà déposés depuis les réglages de votre navigateur :</p>
 <ul>
-<li><a href="https://support.google.com/chrome/answer/95647?hl=fr" target="_blank" rel="noopener">Google Chrome ↗</a></li>
-<li><a href="https://support.mozilla.org/fr/kb/protection-renforcee-contre-suivi-firefox-ordinateur" target="_blank" rel="noopener">Mozilla Firefox ↗</a></li>
-<li><a href="https://support.apple.com/fr-fr/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari ↗</a></li>
-<li><a href="https://support.microsoft.com/fr-fr/microsoft-edge/supprimer-les-cookies-dans-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener">Microsoft Edge ↗</a></li>
+<li><a href="https://support.google.com/chrome/answer/95647?hl=fr" target="_blank" rel="noopener">Google Chrome{EXT}</a></li>
+<li><a href="https://support.mozilla.org/fr/kb/protection-renforcee-contre-suivi-firefox-ordinateur" target="_blank" rel="noopener">Mozilla Firefox{EXT}</a></li>
+<li><a href="https://support.apple.com/fr-fr/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari{EXT}</a></li>
+<li><a href="https://support.microsoft.com/fr-fr/microsoft-edge/supprimer-les-cookies-dans-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener">Microsoft Edge{EXT}</a></li>
 </ul>
 <p class="small">Bloquer tous les cookies n'empêche pas de consulter {SITE}, puisqu'il n'en utilise aucun.</p>
 </section>
@@ -1608,15 +1609,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;transition:color .15s var(--ease),text-decoration-color .15s var(--ease)}
 .i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px;margin-right:8px;color:var(--muted)}
 .btn .i{color:inherit;margin-right:8px}
+.i.ext,.btn .i.ext{width:14px;height:14px;margin:0 0 0 5px;vertical-align:-2px;color:inherit}
 /* en-tête */
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
 .brand{font-family:var(--display);font-weight:800;font-size:1.75rem;line-height:1;text-transform:uppercase;letter-spacing:.01em;color:var(--brand);text-decoration:none}
-.brand span{color:var(--plum)}
 .top nav{display:flex;gap:20px}
 .top nav a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s var(--ease),border-color .15s var(--ease)}
 /* alerte e-mail */
-.nl{margin:48px 0 0;padding:20px;border:2px solid var(--plum);border-radius:6px;background:#fff;box-shadow:6px 6px 0 var(--pop)}
+.nl{margin:48px 0 0;padding:20px;border:2px solid var(--plum);border-radius:6px;background:#fff}
 .nl h2{margin:0 0 4px;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
 .nl form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:12px}
 .nl-l{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--muted);flex:1 1 220px}
@@ -1626,7 +1627,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .nl .btn{border:0;cursor:pointer;font:inherit;font-weight:600;height:46px}
 .nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .fiche .nl{margin-top:28px}
-.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:2px solid var(--pop);border-radius:6px;background:rgba(43,14,38,.45);box-shadow:none;color:#fff}
+.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:2px solid var(--pop);border-radius:6px;background:rgba(43,14,38,.45);color:#fff}
 .hero .nl h2{font-size:1.2rem;color:#fff}
 .hero .nl .small,.hero .nl-l,.hero .nl-ok{color:#fff}
 .hero .nl-ok a{color:#fff}
@@ -1643,10 +1644,9 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin p{margin:0 0 8px}
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
-.hero{--scene:clamp(150px,15vw,260px);position:relative;overflow:hidden;color:#fff;padding:36px 0 calc(var(--scene) + 12px);background:linear-gradient(120deg,#7b1e3a 0%,#6a1c3e 45%,#4a1d42 100%)}
+.hero{--scene:clamp(150px,15vw,260px);position:relative;overflow:hidden;color:#fff;padding:36px 0 calc(var(--scene) + 12px);background:#7b1e3a}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--scene);background:url(fond-hero.svg?v=@@FOND@@) center bottom/cover no-repeat;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
-.hero::before{content:"";position:absolute;right:-120px;top:-150px;width:480px;height:480px;background:url(trame.svg?v=@@FOND@@) center/contain no-repeat;opacity:.32;pointer-events:none}
 .hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
 .hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:var(--pop)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
@@ -1666,8 +1666,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .geo-btn:focus-visible{outline:3px solid rgba(74,29,66,.35);outline-offset:2px}
 .geo-msg{margin-top:12px;color:var(--muted);font-size:.92rem}
 .km{color:var(--ink);font-weight:600;font-size:.84rem}
-.filters input,.filters select,.nl-l input,.nl-l select{transition:border-color .15s var(--ease),box-shadow .15s var(--ease)}
-.filters input:focus,.filters select:focus,.nl-l input:focus,.nl-l select:focus{border-color:var(--plum);box-shadow:0 0 0 3px rgba(74,29,66,.12)}
+.filters input,.filters select,.nl-l input,.nl-l select{transition:border-color .15s var(--ease)}
+.filters input:focus,.filters select:focus,.nl-l input:focus,.nl-l select:focus{border-color:var(--plum)}
 .quick{margin-top:20px}
 .months{scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;display:flex;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .mt{scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border:0;border-left:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
@@ -1743,9 +1743,6 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .btn:active,.mt:active:not(:disabled),.gc:active{transform:scale(.97)}
 .btn.ghost{background:transparent;color:var(--accent)!important;border:1px solid var(--accent);cursor:pointer;font:inherit;font-weight:600}
 .linkbtn{background:none;border:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline}
-.badge{font-size:.76rem;padding:1px 6px;border-radius:4px;font-weight:500;margin-left:4px;white-space:nowrap}
-.badge.ok{background:#e6f2ec;color:var(--ok)}
-.badge.warn{background:#f8eddc;color:var(--warn)}
 .empty{color:var(--muted);text-align:center;padding:40px}
 /* titres de section */
 .note{margin:64px auto 0}
@@ -1762,13 +1759,13 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .crumb{margin:0 0 12px;font-size:.92rem;color:var(--muted)}
 .fiche h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.7rem,7.5vw,5rem);line-height:.9;letter-spacing:.005em;color:var(--ink);max-width:900px}
 .lead{color:#4a423c;font-size:1.1rem;max-width:720px;margin:0 0 8px}
-.fiche-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px);grid-template-areas:"titre affiche" "intro affiche";column-gap:40px;align-items:start}
+.fiche-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px);grid-template-areas:"titre affiche" "intro affiche";grid-template-rows:auto 1fr;column-gap:40px;align-items:start}
 .fiche-top h1{grid-area:titre}
 .fiche-intro{grid-area:intro;min-width:0}
 .affiche{grid-area:affiche;margin:0;align-self:start}
-.affiche img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);box-shadow:0 10px 24px -14px rgba(43,38,35,.45);background:#fff}
+.affiche img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff}
 .affiche figcaption{margin-top:8px;font-size:.78rem;color:var(--muted);line-height:1.35}
-.aff-ph{aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;border-radius:6px;border:1px dashed var(--line-d);color:var(--muted);background:repeating-linear-gradient(135deg,#f5efe8 0 10px,#fbf8f4 10px 20px)}
+.aff-ph{aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;border-radius:6px;border:1px dashed var(--line-d);color:var(--muted);background:#f5efe8}
 .aff-ph .i{width:34px;height:34px;opacity:.7}
 .aff-ph b{font-family:var(--display);font-size:1.35rem;font-weight:700;text-transform:uppercase;line-height:1;color:var(--ink)}
 .aff-ph span{font-size:.85rem}
@@ -1859,8 +1856,7 @@ a:hover{text-decoration-thickness:2px}
 .affiche.vide{width:min(220px,60%)}
 }
 @media (max-width:640px){
-.hero{--scene:140px;padding:28px 0 calc(var(--scene) + 8px);background:linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
-.hero::before{width:340px;height:340px;right:-130px;top:-120px;opacity:.28}
+.hero{--scene:140px;padding:28px 0 calc(var(--scene) + 8px)}
 .filters input{flex:1 1 100%;min-width:0}
 .tchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin:0 -20px 14px;padding:0 20px}
 .tc{flex:0 0 auto;white-space:nowrap}
@@ -2066,11 +2062,7 @@ def scene_svg():
     r = random.Random(11)
     W, H = 2000, 260
     C = W // 2
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice">',
-           '<defs><radialGradient id="g" cx=".5" cy=".62" r=".5"><stop offset="0" stop-color="#ffb3c9" stop-opacity=".42"/>'
-           '<stop offset=".55" stop-color="#f07aa0" stop-opacity=".12"/><stop offset="1" stop-color="#f07aa0" stop-opacity="0"/></radialGradient>'
-           '<linearGradient id="b" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe3ee" stop-opacity=".22"/>'
-           '<stop offset="1" stop-color="#ffe3ee" stop-opacity="0"/></linearGradient></defs>']
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice">']
 
     def hill(base, a1, w1, p1, a2, w2, p2):
         return lambda x: base + a1 * math.sin(x / w1 + p1) + a2 * math.sin(x / w2 + p2)
@@ -2100,7 +2092,7 @@ def scene_svg():
     near = hill(238, 5, 260, 1.1, 3, 95, 2.2)
     ink = "#3a1234"
 
-    # étoiles discrètes dans le haut du ciel (hors du halo de la scène)
+    # étoiles discrètes dans le haut du ciel (hors du soleil)
     stars = ['<g fill="#ffe9f1">']
     for _ in range(70):
         x, y = r.uniform(0, W), r.uniform(8, 120)
@@ -2110,16 +2102,9 @@ def scene_svg():
     stars.append('</g>')
     out.append("".join(stars))
 
-    # halo de lumière derrière la grande scène
-    out.append(f'<ellipse cx="{C}" cy="{H * .72:.0f}" rx="520" ry="210" fill="url(#g)"/>')
-
-    # faisceaux des projecteurs
-    sx, sy = C, 96
-    for ang in (-58, -36, -14, 14, 36, 58):
-        a = math.radians(ang - 90)
-        a1, a2 = a - math.radians(4.5), a + math.radians(4.5)
-        out.append(f'<path d="M{sx} {sy}L{sx + 330 * math.cos(a1):.0f} {sy + 330 * math.sin(a1):.0f}'
-                   f'L{sx + 330 * math.cos(a2):.0f} {sy + 330 * math.sin(a2):.0f}Z" fill="url(#b)"/>')
+    sx, sy = C, 96  # axe et toit de la grande scène
+    # soleil couchant en aplat derrière la grande scène (ni dégradé ni halo, demandé le 11/12/2026)
+    out.append(f'<circle cx="{C}" cy="{H * .74:.0f}" r="165" fill="#a13a5f"/>')
 
     out.append(fill_hill(far, "#8a2e5e", .55))
 
@@ -2219,8 +2204,7 @@ def scene_svg():
             u = k / n
             x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u ** 2 * x1
             y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u ** 2 * y1
-            g.append(f'<circle cx="{x:.1f}" cy="{y + 5:.1f}" r="6" fill="#ffd98f" opacity=".2"/>'
-                     f'<circle cx="{x:.1f}" cy="{y + 5:.1f}" r="2.6" fill="#fff1c9"/>')
+            g.append(f'<circle cx="{x:.1f}" cy="{y + 5:.1f}" r="2.6" fill="#fff1c9"/>')
     g.append('</g>')
     out.append("".join(g))
     out.append('</svg>')

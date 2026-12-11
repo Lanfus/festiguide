@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ostend-beach-festival-20270709@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Ostend Beach Festival
+LOCATION:Plage d'Ostende
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/ostend-beach-festival.html
+URL:https://www.ostendbeach.be/en/
+END:VEVENT
+END:VCALENDAR

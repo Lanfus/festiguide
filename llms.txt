@@ -52,7 +52,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique dans les Pays de la Loire](https://lefestiguide.fr/festivals-musique-pays-de-la-loire.html): 9 festivals
 - [Festivals de musique en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-musique-provence-alpes-cote-d-azur.html): 15 festivals
 - [Festivals de musique en Wallonie](https://lefestiguide.fr/festivals-musique-wallonie.html): 10 festivals
-- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 51 festivals
+- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 59 festivals
 - [Festivals de musique gratuits](https://lefestiguide.fr/festivals-gratuits.html): 4 festivals
 - [Festivals en mars en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-mars-auvergne-rhone-alpes.html): 5 festivals
 - [Festivals en juin en Île-de-France](https://lefestiguide.fr/festivals-juin-ile-de-france.html): 6 festivals
@@ -99,9 +99,9 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Snowboxx](https://lefestiguide.fr/snowboxx.html): Avoriaz, 13 – 20 mars 2027
 - [Rock the Pistes](https://lefestiguide.fr/rock-the-pistes.html): Châtel, 14 – 21 mars 2027
 - [Tomorrowland Winter](https://lefestiguide.fr/tomorrowland-winter.html): L'Alpe d'Huez, 20 – 27 mars 2027
+- [Festival d'Auvers-sur-Oise](https://lefestiguide.fr/festival-d-auvers-sur-oise.html): Auvers-sur-Oise, 25 mars – 23 septembre 2027
 - [Chamonix Unlimited Festival](https://lefestiguide.fr/chamonix-unlimited.html): Chamonix, 25 – 29 mars 2027
 - [Positive Education Festival](https://lefestiguide.fr/positive-education-festival.html): Saint-Étienne (Loire), 26 – 27 mars 2027
-- [Festival d'Auvers-sur-Oise](https://lefestiguide.fr/festival-d-auvers-sur-oise.html): Auvers-sur-Oise, 26 mars – 23 septembre 2027
 - [Panoramas Festival](https://lefestiguide.fr/panoramas-festival.html): Morlaix, 14 – 17 avril 2027
 - [Gracie Abrams à l'AFAS Dome](https://lefestiguide.fr/gracie-abrams-afas-dome-2027.html): Anvers, 15 et 16 avril 2027
 - [Djadja & Dinaz à la Plenitude Arena](https://lefestiguide.fr/djadja-dinaz-plenitude-arena-2027.html): Nanterre, 16 et 17 avril 2027
@@ -111,6 +111,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [U2 au Stade de France](https://lefestiguide.fr/u2-stade-de-france-2027.html): Saint-Denis, 5, 8 et 9 mai 2027
 - [Horst Music Festival](https://lefestiguide.fr/horst-music-festival.html): Vilvoorde, 6 – 8 mai 2027
 - [Jazz à Saint-Germain-des-Prés](https://lefestiguide.fr/jazz-a-saint-germain-des-pres.html): Paris, 10 – 22 mai 2027
+- [Les 3 Éléphants](https://lefestiguide.fr/les-3-elephants.html): Laval, 13 – 17 mai 2027
 - [FIMU - Festival International de Musique de Belfort](https://lefestiguide.fr/fimu.html): Belfort (Territoire de Belfort), 13 au 16 mai 2027
 - [Les Papillons de Nuit](https://lefestiguide.fr/papillons-de-nuit.html): Saint-Laurent-de-Cuves (Manche), 14 – 16 mai 2027
 - [Art Rock](https://lefestiguide.fr/art-rock.html): Saint-Brieuc (Côtes-d'Armor), 14 – 16 mai 2027
@@ -122,7 +123,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Le Jardin du Michel](https://lefestiguide.fr/le-jardin-du-michel.html): Toul, 28 – 30 mai 2027
 - [Durbuy Rock Festival](https://lefestiguide.fr/durbuy-rock-festival.html): Bomal-sur-Ourthe (Durbuy), 28 – 29 mai 2027
 - [SDM au Stade de France](https://lefestiguide.fr/sdm-stade-de-france-2027.html): Saint-Denis, 29 et 30 mai 2027
-- [Les 3 Éléphants](https://lefestiguide.fr/les-3-elephants.html): Laval, À confirmer
 - [We Love Green](https://lefestiguide.fr/we-love-green.html): Paris (Bois de Vincennes), 4 – 6 juin 2027
 - [Rio Loco](https://lefestiguide.fr/rio-loco.html): Toulouse, 9 – 13 juin 2027
 - [Marsatac](https://lefestiguide.fr/marsatac.html): Marseille (Bouches-du-Rhône), 10 – 13 juin 2027
@@ -135,6 +135,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Gims au CEPAC Vélodrome](https://lefestiguide.fr/gims-cepac-velodrome-2027.html): Marseille, 19 juin 2027
 - [Fête de la Musique](https://lefestiguide.fr/fete-de-la-musique.html): Partout en France, 21 juin 2027
 - [Aluna Festival](https://lefestiguide.fr/aluna-festival.html): Ruoms, 24 – 26 juin 2027
+- [Festival Django Reinhardt](https://lefestiguide.fr/festival-django-reinhardt.html): Fontainebleau, 24 – 27 juin 2027
 - [Garorock](https://lefestiguide.fr/garorock.html): Marmande (Lot-et-Garonne), 25 – 27 juin 2027
 - [Jazz à Vienne](https://lefestiguide.fr/jazz-a-vienne.html): Vienne (Isère), 25 juin – 10 juillet 2027
 - [Europavox](https://lefestiguide.fr/europavox.html): Clermont-Ferrand, 25 – 27 juin 2027
@@ -152,7 +153,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festival de Saint-Denis](https://lefestiguide.fr/festival-de-saint-denis.html): Saint-Denis, À confirmer
 - [Musiques Métisses](https://lefestiguide.fr/musiques-metisses.html): Angoulême, À confirmer
 - [Paris Jazz Festival](https://lefestiguide.fr/paris-jazz-festival.html): Paris, À confirmer
-- [Festival Django Reinhardt](https://lefestiguide.fr/festival-django-reinhardt.html): Fontainebleau, À confirmer
 - [Les Ardentes](https://lefestiguide.fr/les-ardentes.html): Liège (Rocourt), 1er – 4 juillet 2027
 - [Festival d'Aix-en-Provence](https://lefestiguide.fr/festival-d-aix-en-provence.html): Aix-en-Provence (Bouches-du-Rhône), 1er – 20 juillet 2027
 - [Rock Werchter](https://lefestiguide.fr/rock-werchter.html): Werchter, 1er – 4 juillet 2027
@@ -161,6 +161,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [La Nuit de l'Erdre](https://lefestiguide.fr/la-nuit-de-l-erdre.html): Nort-sur-Erdre, 1er au 4 juillet 2027
 - [Les Eurockéennes de Belfort](https://lefestiguide.fr/eurockeennes-de-belfort.html): Belfort (Territoire de Belfort), 2 – 5 juillet 2027
 - [Main Square Festival](https://lefestiguide.fr/main-square-festival.html): Arras (Pas-de-Calais), 2 – 4 juillet 2027
+- [Yardland Festival](https://lefestiguide.fr/yardland-festival.html): Paris (Bois de Vincennes), 2 – 4 juillet 2027
 - [Au Foin de la Rue](https://lefestiguide.fr/au-foin-de-la-rue.html): Saint-Denis-de-Gastines, 2 – 4 juillet 2027
 - [Festival international de Colmar](https://lefestiguide.fr/festival-international-de-colmar.html): Colmar, 2 – 11 juillet 2027
 - [Brosella](https://lefestiguide.fr/brosella.html): Bruxelles, 2 – 4 juillet 2027
@@ -175,6 +176,8 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Déferlantes Sud de France](https://lefestiguide.fr/les-deferlantes.html): Le Barcarès (Pyrénées-Orientales), 9 – 11 juillet 2027
 - [Terres du Son](https://lefestiguide.fr/terres-du-son.html): Monts (Indre-et-Loire), 9 – 11 juillet 2027
 - [Cactus Festival](https://lefestiguide.fr/cactus-festival.html): Bruges, 9 – 11 juillet 2027
+- [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, 9 – 11 juillet 2027
+- [Ostend Beach Festival](https://lefestiguide.fr/ostend-beach-festival.html): Ostende, 9 – 11 juillet 2027
 - [Les Francofolies de La Rochelle](https://lefestiguide.fr/francofolies-de-la-rochelle.html): La Rochelle (Charente-Maritime), 10 – 14 juillet 2027
 - [Soprano au Groupama Stadium](https://lefestiguide.fr/soprano-groupama-stadium-2027.html): Décines-Charpieu, 10 juillet 2027
 - [Les Suds, à Arles](https://lefestiguide.fr/les-suds-a-arles.html): Arles, 12 – 18 juillet 2027
@@ -200,18 +203,15 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Lollapalooza Paris](https://lefestiguide.fr/lollapalooza-paris.html): Paris (Hippodrome ParisLongchamp), Juillet 2027 (retour non confirmé)
 - [Jazz in Marciac](https://lefestiguide.fr/jazz-in-marciac.html): Marciac (Gers), Juillet – août 2027 (dates à confirmer)
 - [Peacock Society](https://lefestiguide.fr/peacock-society.html): Paris (Paris), Juillet 2027 (jours exacts à confirmer)
-- [Yardland Festival](https://lefestiguide.fr/yardland-festival.html): Paris (Bois de Vincennes), Juillet 2027 (dates à confirmer)
 - [Festival de Carcassonne](https://lefestiguide.fr/festival-de-carcassonne.html): Carcassonne (Aude), Dates 2027 à confirmer
 - [Calvi on the Rocks](https://lefestiguide.fr/calvi-on-the-rocks.html): Calvi, Juillet 2027 (dates à confirmer)
 - [Nice Jazz Festival](https://lefestiguide.fr/nice-jazz-festival.html): Nice, À confirmer
 - [Chorégies d'Orange](https://lefestiguide.fr/choregies-d-orange.html): Orange, À confirmer
 - [Festival de La Roque-d'Anthéron](https://lefestiguide.fr/la-roque-d-antheron.html): La Roque-d'Anthéron, À confirmer
-- [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, À confirmer
 - [Nuits de la Guitare de Patrimonio](https://lefestiguide.fr/nuits-de-la-guitare-de-patrimonio.html): Patrimonio, À confirmer
 - [Nuits de la Citadelle](https://lefestiguide.fr/nuits-de-la-citadelle.html): Sisteron, À confirmer
 - [Nuits du Sud](https://lefestiguide.fr/nuits-du-sud.html): Vence, À confirmer
 - [Festival de Saint-Céré](https://lefestiguide.fr/festival-de-saint-cere.html): Saint-Céré, À confirmer
-- [Ostend Beach Festival](https://lefestiguide.fr/ostend-beach-festival.html): Ostende, À confirmer
 - [Décibulles](https://lefestiguide.fr/decibulles.html): Neuve-Église (Bas-Rhin), À confirmer
 - [Reggae Geel](https://lefestiguide.fr/reggae-geel.html): Geel, À confirmer
 - [Chauffer dans la noirceur](https://lefestiguide.fr/chauffer-dans-la-noirceur.html): Montmartin-sur-Mer, À confirmer
@@ -227,9 +227,11 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festival du Chant de Marin](https://lefestiguide.fr/festival-du-chant-de-marin.html): Paimpol, 6 – 8 août 2027
 - [Ronquières Festival](https://lefestiguide.fr/ronquieres-festival.html): Ronquières, 6 – 8 août 2027
 - [No Logo Festival](https://lefestiguide.fr/no-logo-festival.html): Pont-sur-l'Ognon (Haute-Saône), 6 – 8 août 2027
+- [Festival des Filets Bleus](https://lefestiguide.fr/festival-des-filets-bleus.html): Concarneau, 11 – 15 août 2027
 - [Antilliaanse Feesten](https://lefestiguide.fr/antilliaanse-feesten.html): Hoogstraten, 12 – 14 août 2027
 - [Positiv Festival](https://lefestiguide.fr/positiv-festival.html): Orange, 13 – 15 août 2027
 - [Gaume Jazz Festival](https://lefestiguide.fr/gaume-jazz-festival.html): Rossignol, 13 – 15 août 2027
+- [WeCanDance](https://lefestiguide.fr/wecandance.html): Zeebrugge, 14 – 15 août 2027
 - [Festival de La Chaise-Dieu](https://lefestiguide.fr/festival-de-la-chaise-dieu.html): La Chaise-Dieu, 17 – 29 août 2027
 - [Le Cabaret Vert](https://lefestiguide.fr/cabaret-vert.html): Charleville-Mézières (Ardennes), 19 – 22 août 2027
 - [Pukkelpop](https://lefestiguide.fr/pukkelpop.html): Hasselt, 19 – 22 août 2027
@@ -242,15 +244,13 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Jazz à la Villette](https://lefestiguide.fr/jazz-a-la-villette.html): Paris, À confirmer
 - [Family Piknik](https://lefestiguide.fr/family-piknik.html): Montpellier, À confirmer
 - [Festival Berlioz](https://lefestiguide.fr/festival-berlioz.html): La Côte-Saint-André, À confirmer
-- [Festival des Filets Bleus](https://lefestiguide.fr/festival-des-filets-bleus.html): Concarneau, À confirmer
 - [Marktrock](https://lefestiguide.fr/marktrock.html): Louvain, À confirmer
 - [BrakRock](https://lefestiguide.fr/brakrock.html): Duffel, À confirmer
-- [WeCanDance](https://lefestiguide.fr/wecandance.html): Zeebrugge, À confirmer
 - [Les Solidarités](https://lefestiguide.fr/les-solidarites.html): Namur, 3 – 5 septembre 2027
-- [Fête de l'Humanité](https://lefestiguide.fr/fete-de-l-humanite.html): Le Plessis-Pâté (Essonne), Septembre 2027 (dates à confirmer)
+- [Crammerock](https://lefestiguide.fr/crammerock.html): Stekene, 3 – 4 septembre 2027
+- [Fête de l'Humanité](https://lefestiguide.fr/fete-de-l-humanite.html): Le Plessis-Pâté (Essonne), 10 – 12 septembre 2027
 - [Festival d'Ambronay](https://lefestiguide.fr/festival-d-ambronay.html): Ambronay, À confirmer
 - [Festival van Vlaanderen Gand](https://lefestiguide.fr/festival-van-vlaanderen-gent.html): Gand, À confirmer
-- [Crammerock](https://lefestiguide.fr/crammerock.html): Stekene, À confirmer
 - [Nancy Jazz Pulsations](https://lefestiguide.fr/nancy-jazz-pulsations.html): Nancy, 2 – 16 octobre 2027
 - [Fiesta des Suds](https://lefestiguide.fr/fiesta-des-suds.html): Marseille, 7 – 10 octobre 2027
 - [MaMA Music & Convention](https://lefestiguide.fr/mama-festival.html): Paris, À confirmer
