@@ -8046,7 +8046,7 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Les 9, 10 et 11 juillet 2027, d'après le site officiel. Relevé le 11/12/2026.",
+  "status_note": "Dates 2027 annoncées par l'organisateur sur la page d'accueil de son site officiel (« RZ 2027 vindt plaats op 9, 10 & 11 juli », relevé du 11/12/2026), à la fin du remerciement de l'édition 2026. Pas encore de line-up ni de billetterie 2027.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -8061,8 +8061,8 @@
   "official": "https://www.rock-zottegem.be/",
   "sources": [
    [
-    "Rock Zottegem : site officiel",
-    "https://www.rock-zottegem.be/"
+    "Site officiel : RZ 2027 les 9, 10 et 11 juillet",
+    "https://rock-zottegem.be/"
    ]
   ],
   "visiteurs": null,
@@ -8591,22 +8591,33 @@
    "2027-08-15"
   ],
   "status": "Dates annoncées",
-  "status_note": "Les 13, 14 et 15 août 2027 au Théâtre antique d'Orange, d'après la billetterie officielle. Relevé le 11/12/2026.",
+  "status_note": "Dates 2027 annoncées sur la page officielle de billetterie du festival (relevée le 11/12/2026), après l'édition 2026 du 14 au 16 août.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Tarifs 2027 non relevés (la page officielle n'affiche pas de prix, billetterie via Weezevent) : se reporter à la billetterie officielle.",
   "last_label": "Édition 2026",
   "last_dates": "14 – 16 août 2026",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Amelie Lens",
+   "KI/KI",
+   "Anetha",
+   "Mau P",
+   "Mosimann",
+   "Volkoder",
+   "Funk Tribu"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur la page officielle de billetterie le 11/12/2026 (vendredi : KI/KI, Mau P, Volkoder ; samedi : Amelie Lens, Anetha, Funk Tribu ; dimanche : Mosimann). Programmation partielle.",
   "about": "Festival de musique électronique dans le Théâtre antique d'Orange.",
-  "access": [],
+  "access": [
+   "Théâtre antique d'Orange, gare d'Orange à environ 15 min à pied (d'après la page officielle)",
+   "Voiture : A7, sortie Orange Nord ou Orange Centre"
+  ],
   "tips": [],
   "official": "https://positivfestival.fr/",
   "sources": [
    [
-    "Positiv Festival : billetterie 2027",
+    "Page officielle de billetterie POSITIV Electronic Festival 2027",
     "https://positivfestival.fr/billetterie/pef-2027/"
    ],
    [
@@ -8623,7 +8634,8 @@
   "geo": [
    44.1264,
    4.8031
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -9718,20 +9730,30 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Du 2 au 4 juillet 2027 au Théâtre de Verdure du parc d'Osseghem, d'après le site officiel. Relevé le 11/12/2026.",
+  "status_note": "Dates 2027 (50e édition, Théâtre de Verdure, parc d'Osseghem) annoncées sur le site officiel, relevé du 11/12/2026, après l'édition 2026 du 3 au 5 juillet.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Tarifs 2027 non relevés : billetterie Ticketmatic officielle, prix libre (Pay What You Can) avec prix suggéré, gratuit jusqu'à 12 ans, tarifs Paspartoe annoncés plus tard (site officiel, 11/12/2026).",
   "last_label": "Édition 2026",
   "last_dates": "3 – 5 juillet 2026",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Fat Freddy's Drop"
+  ],
+  "lineup_note": "Seul nom 2027 affiché sur la page d'accueil officielle le 11/12/2026 (concert d'ouverture le vendredi 2 juillet) ; programmation complète à venir.",
   "about": "Festival de jazz et de musiques du monde dans le parc d'Osseghem.",
   "access": [],
   "tips": [],
   "official": "https://www.brosellafestival.be/en/brosella/homepage",
   "sources": [
+   [
+    "Site officiel : dates 2 – 4 juillet 2027",
+    "https://www.brosellafestival.be/fr"
+   ],
+   [
+    "Billetterie officielle",
+    "https://www.brosellafestival.be/fr/brosella/tickets"
+   ],
    [
     "Site officiel",
     "https://www.brosellafestival.be/en/brosella/homepage"
@@ -9746,7 +9768,8 @@
   "geo": [
    50.8551,
    4.3511
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
