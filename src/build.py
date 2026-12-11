@@ -279,7 +279,11 @@ def make_title(f):
     lu = mot_lineup(f)
     noms = [f"{n} {an}", n] if an and an not in n else [n]
     if f.get("iso"):
-        gabarits = (f" : dates, prix des billets, {lu}", f" : dates, prix, {lu}", " : dates, prix, line-up", " : dates et prix")
+        gabarits = (f" : dates, prix des billets, {lu}", f" : dates, prix, {lu}", " : dates, prix, programme",
+                    " : dates, prix, line-up", " : dates et prix")
+        # « programme » avant « line-up » quand « programmation » ne tient pas (Search Console, 02–08/12/2026 :
+        # « programme vieilles charrues 2027 » en position 3 et « programmation vieilles charrues 2027 » en
+        # position 8, 0 clic ; « line-up » ne figure dans aucune de ces requêtes).
         # Requête la plus fréquente dans Search Console (relevé du 10/12/2026) : « <festival> 2027 prix ».
         # Le prix minimum va dans le titre seulement s'il est celui de l'édition annoncée et pas épuisé.
         if (f.get("price_from") and float(f["price_from"]) > 0 and not is_free(f)
