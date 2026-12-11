@@ -20,7 +20,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en avril](https://lefestiguide.fr/festivals-musique-avril.html): 3 festivals
 - [Festivals de musique en mai](https://lefestiguide.fr/festivals-musique-mai.html): 16 festivals
 - [Festivals de musique en juin](https://lefestiguide.fr/festivals-musique-juin.html): 29 festivals
-- [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 74 festivals
+- [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 73 festivals
 - [Festivals de musique en août](https://lefestiguide.fr/festivals-musique-aout.html): 43 festivals
 - [Festivals de musique en septembre](https://lefestiguide.fr/festivals-musique-septembre.html): 8 festivals
 - [Festivals de musique en octobre](https://lefestiguide.fr/festivals-musique-octobre.html): 3 festivals
@@ -60,7 +60,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals en juillet en Bretagne](https://lefestiguide.fr/festivals-juillet-bretagne.html): 6 festivals
 - [Festivals en juillet en Flandre](https://lefestiguide.fr/festivals-juillet-flandre.html): 10 festivals
 - [Festivals en juillet en Île-de-France](https://lefestiguide.fr/festivals-juillet-ile-de-france.html): 5 festivals
-- [Festivals en juillet en Occitanie](https://lefestiguide.fr/festivals-juillet-occitanie.html): 11 festivals
+- [Festivals en juillet en Occitanie](https://lefestiguide.fr/festivals-juillet-occitanie.html): 10 festivals
 - [Festivals en juillet en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-juillet-provence-alpes-cote-d-azur.html): 10 festivals
 - [Festivals en juillet en Wallonie](https://lefestiguide.fr/festivals-juillet-wallonie.html): 6 festivals
 - [Festivals en août en Bretagne](https://lefestiguide.fr/festivals-aout-bretagne.html): 7 festivals
@@ -69,7 +69,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals électro en juin](https://lefestiguide.fr/festivals-electro-juin.html): 10 festivals
 - [Festivals pop en juin](https://lefestiguide.fr/festivals-pop-juin.html): 12 festivals
 - [Festivals rock en juin](https://lefestiguide.fr/festivals-rock-juin.html): 11 festivals
-- [Festivals électro en juillet](https://lefestiguide.fr/festivals-electro-juillet.html): 26 festivals
+- [Festivals électro en juillet](https://lefestiguide.fr/festivals-electro-juillet.html): 25 festivals
 - [Festivals pop en juillet](https://lefestiguide.fr/festivals-pop-juillet.html): 32 festivals
 - [Festivals rock en juillet](https://lefestiguide.fr/festivals-rock-juillet.html): 31 festivals
 - [Festivals rap en juillet](https://lefestiguide.fr/festivals-rap-juillet.html): 13 festivals
@@ -202,7 +202,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Peacock Society](https://lefestiguide.fr/peacock-society.html): Paris (Paris), Juillet 2027 (jours exacts à confirmer)
 - [Yardland Festival](https://lefestiguide.fr/yardland-festival.html): Paris (Bois de Vincennes), Juillet 2027 (dates à confirmer)
 - [Festival de Carcassonne](https://lefestiguide.fr/festival-de-carcassonne.html): Carcassonne (Aude), Dates 2027 à confirmer
-- [Electrobeach Music Festival](https://lefestiguide.fr/electrobeach.html): Le Barcarès, À confirmer
 - [Calvi on the Rocks](https://lefestiguide.fr/calvi-on-the-rocks.html): Calvi, Juillet 2027 (dates à confirmer)
 - [Nice Jazz Festival](https://lefestiguide.fr/nice-jazz-festival.html): Nice, À confirmer
 - [Chorégies d'Orange](https://lefestiguide.fr/choregies-d-orange.html): Orange, À confirmer
@@ -257,4 +256,5 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [MaMA Music & Convention](https://lefestiguide.fr/mama-festival.html): Paris, À confirmer
 - [Rock en Seine](https://lefestiguide.fr/rock-en-seine.html): Saint-Cloud (Hauts-de-Seine), 23 – 27 août 2028 (pas d'édition en 2027)
 - [Dream Nation](https://lefestiguide.fr/dream-nation.html): Villepinte (Seine-Saint-Denis), Dates 2027 à confirmer
+- [Electrobeach Music Festival](https://lefestiguide.fr/electrobeach.html): Le Barcarès, À confirmer
 - [Jazzdor Strasbourg-Berlin](https://lefestiguide.fr/jazzdor.html): Strasbourg, À confirmer

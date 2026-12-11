@@ -4884,22 +4884,20 @@
    "House"
   ],
   "type": "plein-air",
-  "mois": [
-   "juillet"
-  ],
+  "mois": [],
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
   "status_note": "Aucune édition officielle trouvée depuis 2024 : l'édition 2024 a été annulée une semaine avant son ouverture et la société organisatrice a été placée en liquidation judiciaire le 4 septembre 2024 (20 Minutes, 05/09/2024). Le site officiel ne répondait pas le 11/12/2026. Fiche à surveiller.",
   "price_from": null,
-  "price_label": "Voir la billetterie officielle",
+  "price_label": "Aucune billetterie ouverte",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Aucun tarif : pas d'édition annoncée depuis l'annulation de 2024.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musique électronique sur la plage du Barcarès, dans les Pyrénées-Orientales, organisé chaque été.",
+  "about": "Festival de musique électronique organisé sur la plage du Barcarès, dans les Pyrénées-Orientales. L'édition 2024 a été annulée et aucune nouvelle édition n'a été annoncée depuis.",
   "access": [],
   "tips": [],
   "official": "https://www.electrobeach.com/",
@@ -10542,7 +10540,7 @@
    "2027-10-16"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 données par le titre du site officiel : du 2 au 16 octobre.",
+  "status_note": "Édition 2027 du samedi 2 au samedi 16 octobre 2027 : dates du titre du site officiel, confirmées par le bilan de l'édition 2026 publié sur la page Facebook officielle du festival, qui donne rendez-vous du 2 au 16 octobre 2027. Certains blocs du site (accueil, espace partenaires) affichent encore les dates 2026 (3–17 octobre 2026).",
   "price_from": 12.0,
   "price_label": "dès 12 € la soirée au Magic (tarif 2026)",
   "prices": [
@@ -10629,6 +10627,10 @@
    [
     "Site officiel : à propos",
     "https://nancyjazzpulsations.com/a-propos/"
+   ],
+   [
+    "Page Facebook officielle : bilan 2026 et rendez-vous 2027",
+    "https://www.facebook.com/nancyjazzpulsationsfestival/posts/%C3%A7a-y-est-octobre-est-pass%C3%A9-et-njp-avec-pendant-deux-belles-semaines-le-festival/1636387327956670/"
    ]
   ],
   "visiteurs": null,
