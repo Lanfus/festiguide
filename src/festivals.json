@@ -4289,8 +4289,18 @@
   "prices_note": "Tarifs de l'édition 2027 publiés sur la page billetterie officielle (mise en vente le 14 novembre 2026). Pas de tarif enfant.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "110 groupes confirmés pour 2027 d'après l'annonce du 14 novembre 2026 (dont 38 en première à Graspop). Liste complète sur le site officiel.",
+  "lineup": [
+   "Amon Amarth",
+   "Bad Religion",
+   "Body Count ft. Ice-T",
+   "Arch Enemy",
+   "Beartooth",
+   "Angus McSix",
+   "Armored Saint",
+   "A.A. Williams",
+   "After The Burial"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Grand rendez-vous européen du metal, à Dessel en province d'Anvers, sur quatre jours.",
   "access": [
    "Quatre jours et cinq scènes à Dessel : le billet de train n'est pas inclus dans le prix d'entrée (billetterie Ticketmaster).",
@@ -4319,6 +4329,10 @@
    [
     "Graspop : billetterie officielle 2027",
     "https://www.graspop.be/en/tickets"
+   ],
+   [
+    "Graspop Metal Meeting : programmation (site officiel)",
+    "https://www.graspop.be/nl/nieuws/101-nieuwe-namen-voor-gmm-2027"
    ]
   ],
   "visiteurs": null,
@@ -4340,7 +4354,8 @@
   "geo": [
    51.2391,
    5.1128
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -4368,8 +4383,21 @@
   "prices_note": "Tarifs de l'édition 2027 non publiés au 18/11/2026. Informations pratiques ci-dessous d'après la page billetterie officielle (édition 2026, 65e) : elles peuvent évoluer.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Seal",
+   "Tom Jones",
+   "Marcus Miller",
+   "Thomas Dutronc",
+   "Morcheeba",
+   "Goran Bregović",
+   "Samara Joy",
+   "Fatoumata Diawara",
+   "Keziah Jones",
+   "Dhafer Youssef",
+   "José James feat. China Moses",
+   "Fearless Flyers"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de jazz en bord de mer, dans la pinède Gould de Juan-les-Pins. 66e édition en 2027.",
   "access": [
    "Les portes de la Pinède Gould ouvrent à 18 h 30. Deux entrées : boulevard Baudoin côté Juan-les-Pins, et dans les jardins de la Pinède près du parc d'enfants.",
@@ -4405,7 +4433,8 @@
   "geo": [
    43.5823,
    7.1048
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -4428,14 +4457,44 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Les dates 10–13 mars 2027 sont celles de la Collection Hiver (Saint-Malo et Rennes), affichées par le site officiel. La Collection Été 2027 est annoncée par le festival sur ses réseaux du 11 au 14 août 2027 à Saint-Malo.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 24,
+  "price_label": "dès 24 € la soirée à Saint-Malo (2027)",
+  "prices": [
+   [
+    "Jeudi 11 mars, Antipode (Rennes)",
+    "5,50 € à 20 € (complet)"
+   ],
+   [
+    "Vendredi 12 ou samedi 13 mars, La Nouvelle Vague (Saint-Malo)",
+    "24 € à 30 € (samedi complet)"
+   ],
+   [
+    "Forfait 2 jours vendredi et samedi",
+    "44 € à 50 €"
+   ],
+   [
+    "Film du mercredi 10 mars, Arvor (Rennes)",
+    "3,50 € à 10,50 €"
+   ]
+  ],
+  "prices_note": "Tarifs de la collection hiver 2027 relevés sur la billetterie officielle le 11/12/2026, hors frais de location. Sur place, compter 2 à 3 € de plus. Le forfait Early Bird à 35 € est épuisé.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "The Notwist",
+   "Girls in Hawaii",
+   "Gans",
+   "Man/Woman/Chainsaw",
+   "Mattiel",
+   "Jonathan Personne",
+   "Makeshift Art Bar",
+   "Enemies Etc.",
+   "Wishy",
+   "A Ghost Column",
+   "Dentdelion",
+   "Teethpark DJ set"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Rock indépendant : Collection Hiver en mars, Collection Été en août. Festival né à Saint-Malo, l'hiver en salle à Saint-Malo et Rennes, l'été au Fort de Saint-Père.",
   "access": [
    "Saint-Malo en train : 55 min depuis Rennes, 2 h 30 depuis Paris",
@@ -4460,6 +4519,10 @@
    [
     "La Route du Rock sur Threads (Collection Hiver 2027)",
     "https://www.threads.com/@laroutedurock"
+   ],
+   [
+    "La Route du Rock : tarifs (site officiel)",
+    "https://www.laroutedurock.com/collection-hiver/billetterie/"
    ]
   ],
   "visiteurs": null,
@@ -4471,7 +4534,8 @@
   "geo": [
    48.6465,
    -2.0066
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -5262,8 +5326,16 @@
   "prices_note": "Festival entièrement gratuit, présenté par Le Voyage à Nantes comme le seul grand festival de jazz gratuit en France.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Sophie Bernado",
+   "Hawaiian Pistoleros",
+   "Hot Swing Sextet",
+   "Nuca Swing Gang",
+   "Melaine Dalibert",
+   "Séverine Morfin",
+   "Skyler Saufley"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival gratuit au bord de l'Erdre, à Nantes. 41e édition en 2027 (la 40e s'est terminée fin août 2026).",
   "access": [
    "Tram et bus : arrêts 50 Otages (ligne 2, C2), Motte Rouge (ligne 2), Bretagne (ligne 3) et Foch Cathédrale (ligne 4, C1, C6)",
@@ -5288,6 +5360,10 @@
    [
     "Le Voyage à Nantes : Rendez-vous de l'Erdre",
     "https://www.levoyageanantes.fr/evenements/les-rendez-vous-de-lerdre/"
+   ],
+   [
+    "Les Rendez-vous de l'Erdre : programmation (site officiel)",
+    "https://www.rendezvouserdre.com/programmation/"
    ]
   ],
   "visiteurs": null,
@@ -5299,7 +5375,8 @@
   "geo": [
    47.2382,
    -1.5603
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -5476,10 +5553,28 @@
   "prices_note": "Le site officiel publiait en 2026 des billets à la soirée, des pass et des tarifs jeunes, sans grille lisible depuis notre recherche ; seule la formule VIP est chiffrée. Tarifs 2027 non annoncés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Sting",
+   "Busta Rhymes",
+   "Lola Young",
+   "Cymande",
+   "Kassa Overall",
+   "Noga Erez",
+   "Durand Bernarr",
+   "Naïka",
+   "The Getdown",
+   "Biréli Lagrène",
+   "The James Carter Quintet",
+   "Obongjayar"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de jazz de Nice, organisé en juillet.",
-  "access": [],
+  "access": [
+   "Tram : ligne 1 station Masséna, lignes 2 et 3 station Jean Médecin",
+   "Train : descendre à la gare SNCF Nice Ville",
+   "Voiture : A8 sortie 50 (Nice - Promenade des Anglais) ; 5 parkings-relais Parcazur gardés",
+   "Dernier tram depuis Masséna vers Hôpital Pasteur à 1h06"
+  ],
   "tips": [
    "Toute sortie est définitive",
    "Pique-niques, sièges pliables, appareils photo et caméras sont refusés à l'entrée",
@@ -5499,6 +5594,14 @@
    [
     "Nice Jazz Fest : expérience VIP",
     "https://nicejazzfest.fr/en/vip"
+   ],
+   [
+    "Nice Jazz Festival : programmation (site officiel)",
+    "https://www.nicejazzfest.fr/en/programmation/2026"
+   ],
+   [
+    "Nice Jazz Festival : accès (site officiel)",
+    "https://www.nicejazzfest.fr/en/venir"
    ]
   ],
   "visiteurs": null,
@@ -5510,7 +5613,8 @@
   "geo": [
    43.7032,
    7.2528
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -5554,8 +5658,21 @@
   "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur le site officiel : le prix du pass 4 jours monte par paliers, mieux vaut l'acheter tôt.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Helloween",
+   "Saxon",
+   "Halestorm",
+   "Avatar",
+   "Alestorm",
+   "The HU",
+   "Turbonegro",
+   "Wind Rose",
+   "Cavalera Chaos A.D.",
+   "Gogol Bordello",
+   "DevilDriver",
+   "Gloryhammer"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de metal en Bretagne, à Saint-Nolff, dans le Morbihan.",
   "access": [
    "Gare de Carhaix à environ 10 minutes à pied du site",
@@ -5594,7 +5711,8 @@
   "geo": [
    47.7066,
    -2.6681
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -5616,10 +5734,15 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Date fixe : le 21 juin. Les informations d'organisation 2027 ne sont pas encore publiées.",
-  "price_from": null,
-  "price_label": "Gratuit (principe de la fête)",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 0,
+  "price_label": "Entrée libre et gratuite",
+  "prices": [
+   [
+    "Entrée",
+    "Gratuit"
+   ]
+  ],
+  "prices_note": "Les concerts sont gratuits, d'après le site officiel du ministère de la Culture.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -5674,12 +5797,19 @@
   "lineup_note": "Premier nom annoncé relevé : Bryan Adams.",
   "about": "Dix jours de concerts à Lokeren, en Flandre-Orientale.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Festival cashless",
+   "Billets camping commandables avec les billets classiques ou séparément"
+  ],
   "official": "https://www.lokersefeesten.be/",
   "sources": [
    [
     "Billetterie (Live Nation)",
     "https://www.livenation.com/event/intl_1704753/lokerse-feesten-2027"
+   ],
+   [
+    "Lokerse Feesten : infos pratiques (site officiel)",
+    "https://tickets.lokersefeesten.be/"
    ]
   ],
   "visiteurs": null,
@@ -5730,10 +5860,23 @@
   "prices_note": "Tarifs de l'édition 2026 publiés sur le site officiel ; ceux de 2027 ne sont pas encore annoncés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Michel Polnareff",
+   "Asaf Avidan",
+   "Gaëtan Roussel",
+   "Morcheeba",
+   "Lou Doillon",
+   "Pacôme Rotondo",
+   "Lebron Johnson",
+   "Gaelle Buswel"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de blues et de musiques afro-américaines, à Cognac et à Jarnac, en Charente.",
-  "access": [],
+  "access": [
+   "La gare de Cognac est à 10 min à pied du Jardin Public ; celle de Jarnac à 10 min de l'île Madame",
+   "TER Nouvelle-Aquitaine : Petit Prix Événement dès 5 € l'aller",
+   "Navettes Cognac-Jarnac avec Transdev le soir d'ouverture"
+  ],
   "tips": [
    "Le festival se répartit entre Cognac (Jardin public, place François-Ier, château) et Jarnac : vérifier le lieu de chaque soirée avant de partir",
    "Le pass 4 jours revient moins cher que quatre billets jour"
@@ -5751,6 +5894,14 @@
    [
     "Cognac Blues Passions : programmation et tarifs 2026",
     "https://bluespassions.com/programmation-2026/"
+   ],
+   [
+    "Cognac Blues Passions : programmation (site officiel)",
+    "https://bluespassions.com/"
+   ],
+   [
+    "Cognac Blues Passions : accès (site officiel)",
+    "https://bluespassions.com/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -5762,7 +5913,8 @@
   "geo": [
    45.696,
    -0.3376
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "Couleur Café",
@@ -5857,12 +6009,21 @@
   "lineup_note": "",
   "about": "Festival de musiques du monde et de musiques actuelles à Marseille, organisé en octobre.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Gratuit pour les enfants jusqu'à 9 ans inclus, accompagnés d'un responsable légal (billet à retirer au guichet Invitations)",
+   "Interdit aux moins de 2 ans ; poussettes interdites, sauf lors de la Fiesta du dimanche",
+   "Pass Culture accepté dès 15 ans, pièce d'identité à présenter",
+   "Accompagnant gratuit et plateforme PMR réservée pour les personnes en situation de handicap"
+  ],
   "official": "https://fiestadessuds.com/",
   "sources": [
    [
     "Site officiel (dates 2027)",
     "https://fiestadessuds.com/"
+   ],
+   [
+    "Fiesta des Suds : infos pratiques (site officiel)",
+    "https://fiestadessuds.com/billetterie/"
    ]
   ],
   "visiteurs": null,
@@ -5899,16 +6060,39 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Nadine Sierra",
+   "Philippe Katerine",
+   "Renaud Capuçon",
+   "Les Ballets de Monte-Carlo"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival d'opéra et de musique classique dans le Théâtre antique d'Orange, l'un des plus anciens de France.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "En voiture : A7 sortie 22 (Orange sud) ou 21 (Orange centre), A9 sortie 21 (Orange centre)",
+   "Parkings en ville : Cours Pourtoules (dont Parking Théâtre Antique), Office de tourisme, Sully, 1er Rec",
+   "Grand parking des halls des expositions à côté de la sortie 21 (plus de 800 places)",
+   "Covoiturage possible via BlaBlaCar ou la plateforme du festival"
+  ],
+  "tips": [
+   "Aucune réservation n'est enregistrée sans paiement",
+   "Frais de réservation : 1 € par billet",
+   "Envoi postal en recommandé : 6 €, jusqu'à 15 jours ouvrables avant la représentation",
+   "PMR/PSH : contacter la billetterie à l'avance pour un placement adapté"
+  ],
   "official": "https://www.choregies.fr/",
   "sources": [
    [
     "Site officiel",
     "https://www.choregies.fr/"
+   ],
+   [
+    "Chorégies d'Orange : accès (site officiel)",
+    "https://www.choregies.fr/venir-a-orange.html"
+   ],
+   [
+    "Chorégies d'Orange : infos pratiques (site officiel)",
+    "https://www.choregies.fr/modalites-de-reservation.html"
    ]
   ],
   "visiteurs": null,
@@ -5920,7 +6104,8 @@
   "geo": [
    44.1264,
    4.8031
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -5978,7 +6163,12 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival international de piano créé en 1981, en Provence.",
-  "access": [],
+  "access": [
+   "Navette Aix-en-Provence / La Roque-d'Anthéron pour les concerts du soir au Parc de Florans : 6 €, sur réservation",
+   "Gare d'Aix-en-Provence TGV à 40 km (45 min) ; gare d'Avignon TGV à 57,5 km (1h)",
+   "Parking réservé et gardé à l'extérieur nord du parc pendant les concerts",
+   "Parking PMR/PSH dans le parc avec navette électrique jusqu'à la scène"
+  ],
   "tips": [
    "Moins de 30 ans : moitié prix sur tout, soit un concert du soir au parc dès 10 €",
    "Un enfant de moins de 18 ans entre gratuitement avec chaque place plein tarif (sur justificatif)",
@@ -5993,6 +6183,10 @@
    [
     "Festival de La Roque-d'Anthéron : informations billetterie (2026)",
     "https://www.festival-piano.com/fpr_editorial/informations-billetterie-2/"
+   ],
+   [
+    "Festival de La Roque-d'Anthéron : accès (site officiel)",
+    "https://www.festival-piano.com/fpr_editorial/venir-au-festival/"
    ]
   ],
   "visiteurs": null,
@@ -6058,8 +6252,18 @@
   "prices_note": "Tarifs de l'édition 2026 annoncés par le festival et relayés par la RTBF. Les tarifs 2027 ne sont pas encore publiés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Mariah Carey",
+   "Soprano",
+   "PLK",
+   "Christophe Maé",
+   "Loïc Nottet",
+   "Marguerite",
+   "Bamby",
+   "Juste Shani",
+   "Zélie"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de chanson francophone et de musiques actuelles, à Spa.",
   "access": [],
   "tips": [
@@ -6087,7 +6291,8 @@
   "geo": [
    50.4921,
    5.8628
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -6261,20 +6466,75 @@
   "status_note": "Dates 2027 pas encore confirmées par l'organisateur : l'édition 2026 s'est tenue du 28 août au 6 septembre ; les dates 2027 ne sont pas annoncées.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices": [
+   [
+    "Snarky Puppy (Grande Halle)",
+    "50 €"
+   ],
+   [
+    "Kokoroko / Venna",
+    "40 €"
+   ],
+   [
+    "Roberto Fonseca & Vincent Segal",
+    "35 €"
+   ],
+   [
+    "GoGo Penguin (cat. 1)",
+    "45 €"
+   ],
+   [
+    "Jazz à la Villette for kids",
+    "16 €"
+   ],
+   [
+    "Under the Radar",
+    "dès 22 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 relevés sur le site officiel le 11/12/2026. Tarifs 2027 non publiés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Snarky Puppy & Metropole Orkest",
+   "Brian Jackson & Yasiin Bey",
+   "Cymande",
+   "Kokoroko",
+   "GoGo Penguin",
+   "Roberto Fonseca & Vincent Segal",
+   "Selah Sue",
+   "Emma-Jean Thackray",
+   "The Getdown",
+   "Mammal Hands"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de jazz et de musiques afro-américaines au parc de la Villette, en fin d'été.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Métro ligne 5, station Porte de Pantin",
+   "Tram T3b : Porte de Pantin ou Porte de la Villette",
+   "Bus 75 (Porte de Pantin) et 151",
+   "RER E : Pantin, puis bus 151 vers la Philharmonie"
+  ],
+  "tips": [
+   "Tarif réduit sur justificatif : chômeurs, RSA, personnes handicapées, groupes de 10, abonnés Philharmonie"
+  ],
   "official": "https://jazzalavillette.com/en/",
   "sources": [
    [
     "Site officiel",
     "https://jazzalavillette.com/en/"
+   ],
+   [
+    "Jazz à la Villette : tarifs (site officiel)",
+    "https://jazzalavillette.com/en/booking"
+   ],
+   [
+    "Jazz à la Villette : programmation (site officiel)",
+    "https://jazzalavillette.com/en/line-up"
+   ],
+   [
+    "Jazz à la Villette : accès (site officiel)",
+    "https://jazzalavillette.com/en/pratical-info"
    ]
   ],
   "visiteurs": null,
@@ -6286,7 +6546,8 @@
   "geo": [
    48.8589,
    2.347
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -6336,8 +6597,14 @@
   "prices_note": "Tarifs early bird de l'édition 2027, hors frais de service, publiés sur la billetterie officielle : ils augmentent par paliers. Tarifs réduits pour les habitants d'Aulnoye-Aymeries et remise pour les groupes de 4 à 6.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Theodora",
+   "Nico Moreno",
+   "Ino Casablanca",
+   "Ben plg",
+   "Ensemble !!!"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de découvertes musicales à Aulnoye-Aymeries, dans le Nord.",
   "access": [],
   "tips": [
@@ -6355,6 +6622,10 @@
    [
     "Les Nuits Secrètes : billetterie officielle 2027",
     "https://lesnuitssecretes.com/billetterie/"
+   ],
+   [
+    "Les Nuits Secrètes : programmation (site officiel)",
+    "https://lesnuitssecretes.com/programme/"
    ]
   ],
   "visiteurs": null,
@@ -6366,7 +6637,8 @@
   "geo": [
    50.2036,
    3.8312
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -6502,7 +6774,12 @@
   ],
   "lineup_note": "Premiers noms annoncés par le festival pour 2027.",
   "about": "Festival du Botanique, au cœur de Bruxelles, depuis 1988. 34e édition en 2027.",
-  "access": [],
+  "access": [
+   "Le Botanique est à 10-15 min à pied de la gare de Bruxelles-Nord ou 20 min de Bruxelles-Central",
+   "Métro lignes 2 et 6, trams 92 et 93, bus 61 (aussi 270, 271, 272, 470, 620)",
+   "Bravo!Ticket Botanique : -40 % sur l'aller-retour en train depuis toute gare belge",
+   "Collecto de 23 h à 6 h : -30 % avec le code BOTA30"
+  ],
   "tips": [
    "Un seul billet par jour donne accès à toutes les salles et au chapiteau ce jour-là",
    "Les billets se vendent jour par jour : les soirées des têtes d'affiche partent en premier"
@@ -6524,6 +6801,10 @@
    [
     "Les Nuits Botanique : tickets",
     "https://www.lesnuits.be/tickets"
+   ],
+   [
+    "Les Nuits Botanique : accès (site officiel)",
+    "https://www.lesnuits.be/info"
    ]
   ],
   "visiteurs": null,
@@ -6630,16 +6911,38 @@
   "status_note": "Site officiel : 42e édition du 4 au 17 juillet 2027.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices": [
+   [
+    "Moins de 28 ans : 3 concerts (2026)",
+    "21 €"
+   ],
+   [
+    "Formule 3 concerts et plus (2026)",
+    "15 % de réduction"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 relevés sur le site officiel le 11/12/2026. Tarifs 2027 non publiés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Renaud Capuçon",
+   "Hilary Hahn",
+   "Mikhaïl Pletnev",
+   "Iván Fischer",
+   "Matthias Goerne",
+   "Marie-Nicole Lemieux",
+   "Bertrand Chamayou",
+   "Bill Frisell",
+   "Kenny Garrett",
+   "Camille",
+   "Vanessa Wagner",
+   "Orchestre National de France"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de musique classique et de jazz à Montpellier, organisé en juillet.",
   "access": [],
   "tips": [],
-  "official": "https://www.montpellier-france.com/discover/festive/not-to-miss-events/festival-radio-france-occitanie-montpellier/",
+  "official": "https://lefestival.eu/",
   "sources": [
    [
     "Festival Radio France Montpellier : site officiel",
@@ -6648,6 +6951,14 @@
    [
     "Office de tourisme de Montpellier",
     "https://www.montpellier-france.com/discover/festive/not-to-miss-events/festival-radio-france-occitanie-montpellier/"
+   ],
+   [
+    "Festival Radio France Occitanie Montpellier : tarifs (site officiel)",
+    "https://lefestival.eu/reservations/"
+   ],
+   [
+    "Festival Radio France Occitanie Montpellier : programmation (site officiel)",
+    "https://lefestival.eu/artistes/"
    ]
   ],
   "visiteurs": null,
@@ -6659,7 +6970,8 @@
   "geo": [
    43.61,
    3.8742
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -6847,14 +7159,36 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Le site officiel annonce deux temps forts en 2027 : Astropolis l'Hiver du 18 au 21 février, Astropolis l'Été du 2 au 4 juillet. La date retenue est celle de la prochaine édition.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non publiés. En 2026, la soirée du Manoir de Keroual avait un tarif réduit (étudiants de moins de 26 ans, demandeurs d'emploi, minima sociaux) et un tarif moins cher pour une entrée avant 20 h 30 ; toute l'offre était aussi sur le Pass Culture.",
+  "price_from": 8,
+  "price_label": "dès 8 € la soirée (édition d'hiver 2027)",
+  "prices": [
+   [
+    "Soirée La Carène (19 février 2027)",
+    "28 € à 32 €"
+   ],
+   [
+    "Soirée La Suite (20 février 2027)",
+    "8 € à 15 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition d'hiver 2027 relevés sur le site officiel le 11/12/2026. Tarifs de l'édition d'été non publiés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Kevin Saunderson",
+   "Kode9 B2B Nikki Nair",
+   "Jakojako B2B Wata Igarashi",
+   "Coco Parker",
+   "Ceephax Acid Crew",
+   "Camille Doe",
+   "Alex Wilcox",
+   "Amne",
+   "Brava",
+   "Dica",
+   "Vel",
+   "Iambp"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de musiques électroniques à Brest, avec une édition d'hiver et une édition d'été.",
   "access": [
    "Offre TER BreizhGo Astropolis : 19 € l'aller-retour vers Brest depuis toute la Bretagne (édition d'été 2026), en ligne uniquement",
@@ -6885,6 +7219,14 @@
    [
     "Astropolis : infos pratiques (été)",
     "https://astropolis.org/infos-pratiques-ete/"
+   ],
+   [
+    "Astropolis : tarifs (site officiel)",
+    "https://astropolis.org/programmation/"
+   ],
+   [
+    "Astropolis : programmation (site officiel)",
+    "https://astropolis.org/artistes/"
    ]
   ],
   "visiteurs": null,
@@ -6896,7 +7238,8 @@
   "geo": [
    48.4085,
    -4.4996
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -6941,16 +7284,43 @@
   "prices_note": "Tarifs affichés sur la billetterie officielle pour l'édition 2027 (24–26 juin), dans la limite des places disponibles ; majoration de 2 € à la billetterie sur place. Gratuit pour les moins de 8 ans sur préinscription.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Sting",
+   "Orelsan",
+   "PLK",
+   "Vianney",
+   "Bob Sinclar",
+   "Lost Frequencies",
+   "Hoshi",
+   "Bon Entendeur",
+   "Superbus",
+   "Suzane",
+   "Pierre de Maere",
+   "Flo Delavega"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival en Ardèche, à Ruoms.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Réseau de 19 lignes de navettes : 1 ligne en rotation continue entre le centre de Ruoms et le site, 18 lignes depuis des villes et villages d'Ardèche",
+   "Navettes ouvertes à tous les festivaliers"
+  ],
+  "tips": [
+   "Consigne payante à l'entrée du festival",
+   "Tarif réduit à 26 € sur le billet journée pour les moins de 12 ans, avec pièce d'identité"
+  ],
   "official": "https://aluna-festival.fr/",
   "sources": [
    [
     "Aluna Festival : billetterie officielle 2027 (dates et tarifs)",
     "https://aluna-festival.fr/billetterie-festival-ardeche/"
+   ],
+   [
+    "Aluna Festival : programmation (site officiel)",
+    "https://aluna-festival.fr/programmation-festival-ardeche/"
+   ],
+   [
+    "Aluna Festival : accès (site officiel)",
+    "https://aluna-festival.fr/navettes-aluna/"
    ]
   ],
   "visiteurs": null,
@@ -6962,7 +7332,8 @@
   "geo": [
    44.4506,
    4.347
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -7603,13 +7974,23 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique classique à La Côte-Saint-André, la ville natale de Berlioz, avec environ 50 événements.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Stationnement interdit au Château Louis XI : se garer uniquement sur les parkings prévus",
+   "Navettes en place ; la dernière part à 20h40",
+   "Accès en train et covoiturage conseillé"
+  ],
+  "tips": [
+   "Dès 19h, les Terrasses du Château Louis XI proposent restauration et boissons avant le concert"
+  ],
   "official": "https://www.festivalberlioz.com/",
   "sources": [
    [
     "Site officiel",
     "https://www.festivalberlioz.com/"
+   ],
+   [
+    "Festival Berlioz : accès (site officiel)",
+    "https://www.festivalberlioz.com/venir-au-festival/"
    ]
   ],
   "visiteurs": null,
@@ -7653,8 +8034,13 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival engagé de musiques du monde, qui s'installe en 2027 au parc Nelson Mandela à Charleroi.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Des parkings vélo gratuits sont prévus à l'entrée 1 du festival et à l'entrée de chaque camping, avec agents de sécurité à proximité"
+  ],
+  "tips": [
+   "Robinets d'eau potable gratuits près de tous les bars et dans les deux campings",
+   "Camping uniquement dans les espaces organisés : camping Famille (calme) ou camping Festif"
+  ],
   "official": "https://www.esperanzah.be/",
   "sources": [
    [
@@ -7668,6 +8054,10 @@
    [
     "VISITWallonia",
     "https://visitwallonia.com/en-gb/content/esperanzah-festival-floreffe-abbey"
+   ],
+   [
+    "Esperanzah! : accès (site officiel)",
+    "https://www.esperanzah.be/faq"
    ]
   ],
   "visiteurs": null,
@@ -8001,17 +8391,51 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 publiées sur la page d'accueil du site officiel du festival (programmation à venir). Pour mémoire, l'édition 2026 s'est tenue du 28 juillet au 8 août.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 20,
+  "price_label": "dès 20 € le concert",
+  "prices": [
+   [
+    "Concert du soir",
+    "25 € à 45 €"
+   ],
+   [
+    "Soirée orchestre",
+    "40 € à 65 €"
+   ],
+   [
+    "Concert Jeunes Talents",
+    "20 €"
+   ],
+   [
+    "Pass journée",
+    "50 €"
+   ],
+   [
+    "Pass soirées",
+    "440 €"
+   ],
+   [
+    "Pass festival complet",
+    "550 €"
+   ]
+  ],
+  "prices_note": "Relevé sur le site officiel le 11/12/2026 ; la page ne précise pas l'édition.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Ana Carla Maza",
+   "Pablo Ferrández",
+   "Kian Soltani",
+   "Anastasia Kobekina",
+   "Jean-Guihen Queyras",
+   "Lisa Strauss"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de musique classique à Prades, dans les Pyrénées-Orientales.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Entrée gratuite sur tous les concerts pour les enfants de moins de 12 ans"
+  ],
   "official": "https://www.festivalpablocasals.fr/",
   "sources": [
    [
@@ -8021,6 +8445,14 @@
    [
     "Tourisme Conflent Canigó",
     "https://www.tourisme-canigo.com/en/esprit-festif/grands-evenements/festival-pablo-casals/"
+   ],
+   [
+    "Festival Pablo Casals : tarifs (site officiel)",
+    "https://www.festivalpablocasals.fr/tarifs/"
+   ],
+   [
+    "Festival Pablo Casals : programmation (site officiel)",
+    "https://www.festivalpablocasals.fr/programmation/"
    ]
   ],
   "visiteurs": null,
@@ -8032,7 +8464,8 @@
   "geo": [
    42.6107,
    2.4276
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -8060,16 +8493,38 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "Édition 2026",
   "last_dates": "10 – 12 juillet 2026",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Kraftwerk",
+   "Snow Patrol",
+   "dEUS",
+   "OMD",
+   "Steel Panther",
+   "Clouseau",
+   "Pommelien Thijs",
+   "Kraantje Pappie",
+   "Etienne de Crécy",
+   "Channel Zero",
+   "Sylvie Kreusch",
+   "The Scabs"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de rock et de pop de trois jours, à Zottegem.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Interdits sur le site : bouteilles (verre et plastique), canettes, objets tranchants ou dangereux, armes, alcool, pointeurs laser",
+   "Palpation possible à l'entrée ; refus = accès interdit",
+   "Casiers à louer via l'appli Mobile Locker",
+   "Camping : 5 € de caution propreté (Trashpass) par personne"
+  ],
   "official": "https://www.rock-zottegem.be/",
   "sources": [
    [
     "Site officiel : RZ 2027 les 9, 10 et 11 juillet",
     "https://rock-zottegem.be/"
+   ],
+   [
+    "Rock Zottegem : infos pratiques (site officiel)",
+    "https://rock-zottegem.be/praktische-info/"
    ]
   ],
   "visiteurs": null,
@@ -8081,7 +8536,8 @@
   "geo": [
    50.8642,
    3.8103
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "Nuits de la Guitare",
@@ -8120,8 +8576,20 @@
   "prices_note": "Tarifs de l'édition 2026 (20 – 27 juillet) publiés sur le site officiel ; ceux de 2027 ne sont pas encore connus.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Calogero",
+   "Benjamin Biolay",
+   "Tommy Emmanuel",
+   "Superbus",
+   "John Butler",
+   "Julian Marley",
+   "Last Train",
+   "Feu! Chatterton",
+   "Yamandu Costa",
+   "Antoine Boyer & Yeore Kim",
+   "Yarol Poupaud"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de guitare au pied du Cap Corse, à Patrimonio.",
   "access": [
    "Patrimonio, entre Bastia (16 km, 20 minutes) et Saint-Florent (6 km) ; parkings aménagés sur la route de Saint-Florent",
@@ -8160,7 +8628,8 @@
   "geo": [
    42.7092,
    9.3647
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "MaMA Festival",
@@ -8366,22 +8835,72 @@
   "iso": null,
   "status": "Dates à confirmer",
   "status_note": "Dates 2027 non confirmées par une source officielle : l'office de tourisme annonce la prochaine édition en juin 2027, sans programme ni jours précis.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 28,
+  "price_label": "dès 28 € / jour (tarif 2026)",
+  "prices": [
+   [
+    "Pass 3 jours plein tarif",
+    "70 €"
+   ],
+   [
+    "Pass 3 jours tarif réduit",
+    "58 €"
+   ],
+   [
+    "Pass 1 jour plein tarif",
+    "30 €"
+   ],
+   [
+    "Pass 1 jour tarif réduit",
+    "28 €"
+   ],
+   [
+    "Enfants de moins de 15 ans",
+    "Gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 relevés sur le site officiel le 11/12/2026. Tarifs 2027 non publiés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Sniper",
+   "Fatoumata Diawara",
+   "Groundation",
+   "Danyèl Waro",
+   "ALA.NI",
+   "David Walters",
+   "Ana Carla Maza",
+   "Piers Faccini & Christine Zayed"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de musiques du monde à Angoulême.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Festival sur l'esplanade des Chais Magelis, à Angoulême",
+   "Parking de Bourgine à 700 m (9 min à pied)",
+   "Gare d'Angoulême desservie depuis Bordeaux, La Rochelle, Poitiers, Saintes et Paris"
+  ],
+  "tips": [
+   "Pique-niques et bouteilles interdits sur le site",
+   "Gourdes vides autorisées, fontaines à eau sur place",
+   "Parking vélos et parking PMR près de l'entrée"
+  ],
   "official": "https://www.angouleme-tourisme.com/en/agenda/les-festivals/musiques-metisses/",
   "sources": [
    [
     "Office de tourisme d'Angoulême",
     "https://www.angouleme-tourisme.com/en/agenda/les-festivals/musiques-metisses/"
+   ],
+   [
+    "Musiques Métisses : tarifs (site officiel)",
+    "https://www.musiques-metisses.com/billetterie/"
+   ],
+   [
+    "Musiques Métisses : programmation (site officiel)",
+    "https://www.musiques-metisses.com/programmation/"
+   ],
+   [
+    "Musiques Métisses : accès (site officiel)",
+    "https://www.musiques-metisses.com/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -8393,7 +8912,8 @@
   "geo": [
    45.6458,
    0.145
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -8553,8 +9073,16 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Poets of Forest (Arnaud Dolmen, Jowee Omicil, Michel Alibo)",
+   "Melissa Aldana",
+   "Kyoto Jazz Massive",
+   "Lea Maria Fries",
+   "Tomoki Sanders",
+   "AMG",
+   "Célia Kameni"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de jazz dans le cadre verdoyant du Parc floral de Paris.",
   "access": [],
   "tips": [],
@@ -8578,7 +9106,8 @@
   "geo": [
    48.8589,
    2.347
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -8620,7 +9149,10 @@
    "Théâtre antique d'Orange, gare d'Orange à environ 15 min à pied (d'après la page officielle)",
    "Voiture : A7, sortie Orange Nord ou Orange Centre"
   ],
-  "tips": [],
+  "tips": [
+   "PMR/PSH : justificatif exigé au contrôle, sinon accès refusé sans remboursement",
+   "À Orange, utiliser les places PMR du centre-ville (placette des Romains, parking Pourtoules)"
+  ],
   "official": "https://positivfestival.fr/",
   "sources": [
    [
@@ -8630,6 +9162,10 @@
    [
     "Billetterie officielle",
     "https://positivfestival.fr/billetterie-pef/"
+   ],
+   [
+    "Positiv Festival : infos pratiques (site officiel)",
+    "https://positivfestival.fr/pmr/"
    ]
   ],
   "visiteurs": null,
@@ -8722,8 +9258,19 @@
   "prices_note": "Tarifs 2027 non publiés. En 2026, le festival proposait des concerts « prestige » le soir, des concerts à 18 h et des concerts « Jeunes Talents » à 12 h 30 : tarifs par concert sur la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Grigory Sokolov",
+   "Renaud Capuçon",
+   "Guillaume Bellom",
+   "Alexandra Dariescu",
+   "Wanderer Trio",
+   "Akilone",
+   "Zeliha Trio",
+   "Anastasia Magamedova",
+   "Masaki Morishita",
+   "Anchi Mai"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de musique classique à Colmar, chaque début juillet.",
   "access": [
    "Théâtre municipal (3 rue des Unterlinden) : A35 sortie « Colmar Centre », parking Rapp à 5 minutes à pied ; bus A, B, C, D ou F arrêt Théâtre (8 minutes depuis la gare)",
@@ -8748,6 +9295,10 @@
    [
     "Festival international de Colmar : programme 2026",
     "https://www.festival-colmar.com/fr/billetterie"
+   ],
+   [
+    "Festival international de Colmar : programmation (site officiel)",
+    "https://www.festival-colmar.com/en/the-festival/the-artistic-director"
    ]
   ],
   "visiteurs": null,
@@ -8769,7 +9320,8 @@
   "geo": [
    48.1115,
    7.3924
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -8790,17 +9342,42 @@
   ],
   "status": "Dates annoncées",
   "status_note": "46e édition : saison étalée du 25 mars au 23 septembre 2027, d'après le site officiel. Le calendrier des concerts n'est pas encore publié : il n'y a pas de concert tous les jours. Relevé le 11/12/2026.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 5,
+  "price_label": "de 5 € à 55 € le concert (2027)",
+  "prices": [
+   [
+    "Concerts du festival IN",
+    "5 € à 55 €"
+   ],
+   [
+    "Concerts du festival OFF",
+    "Gratuit"
+   ],
+   [
+    "Pass Campus",
+    "5 €"
+   ],
+   [
+    "Offre étudiante Opus 46",
+    "15 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "Édition 2026",
   "last_dates": "12 mars – 11 septembre 2026",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique classique à Auvers-sur-Oise, près de Paris. 45e édition en 2026.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Parking gratuit de 200 places au Château d'Auvers (chemin des Berthelées)",
+   "En voiture depuis Paris : environ 35 min (A15 puis A115, sortie Méry-sur-Oise Centre)",
+   "En RER A jusqu'à Cergy-Préfecture, puis bus 95-07 vers Parmain / Jouy-le-Comte"
+  ],
+  "tips": [
+   "Billets définitifs : ni remboursés ni échangés",
+   "Justificatif demandé pour les tarifs réduits (sur place, ou par mail en cas de réservation en ligne ou par téléphone)",
+   "Tarif groupe à partir de 20 personnes, sur bon de commande avec 50 % d'acompte"
+  ],
   "official": "https://festival-auvers.com/en/",
   "sources": [
    [
@@ -8810,6 +9387,10 @@
    [
     "Site officiel",
     "https://festival-auvers.com/en/"
+   ],
+   [
+    "Festival d'Auvers-sur-Oise : tarifs (site officiel)",
+    "https://festival-auvers.com/en/practical-information/"
    ]
   ],
   "visiteurs": null,
@@ -8850,13 +9431,24 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival d'arts lyriques et d'opéra à Saint-Céré, dans le Lot.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Gare la plus proche : Bretenoux-Biars, à 4 km de Saint-Céré (ligne Brive-Aurillac)",
+   "Navettes depuis les parkings vers les châteaux de Castelnau-Bretenoux et de Montal",
+   "Covoiturage proposé via une plateforme partenaire"
+  ],
+  "tips": [
+   "Prévoir sa gourde",
+   "Repas sur place : réservation conseillée ou obligatoire selon la formule, auprès de la billetterie"
+  ],
   "official": "https://www.vallee-dordogne.com/agenda/festivals/festival-dopera-de-saint-cere",
   "sources": [
    [
     "Vallée de la Dordogne tourisme",
     "https://www.vallee-dordogne.com/agenda/festivals/festival-dopera-de-saint-cere"
+   ],
+   [
+    "Festival de Saint-Céré : accès (site officiel)",
+    "https://festival-saint-cere.com/infos-tarifs/"
    ]
   ],
   "visiteurs": null,
@@ -8893,16 +9485,29 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Matthias Goerne",
+   "Moor Mother",
+   "Razen",
+   "Camerata RCO"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de musique classique et de spectacle vivant à Gand.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Billets payés ni échangeables ni remboursables",
+   "Réservations non payées annulées après 7 jours",
+   "Les réductions ne se cumulent pas"
+  ],
   "official": "https://www.gentfestival.be/en/",
   "sources": [
    [
     "Site officiel",
     "https://www.gentfestival.be/en/"
+   ],
+   [
+    "Festival van Vlaanderen Gand : infos pratiques (site officiel)",
+    "https://www.gentfestival.be/en/tickets"
    ]
   ],
   "visiteurs": null,
@@ -8914,7 +9519,8 @@
   "geo": [
    51.0538,
    3.725
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -8944,16 +9550,41 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Shabaka",
+   "Moor Mother",
+   "Marc Ribot",
+   "Anouar Brahem",
+   "Immanuel Wilkins",
+   "Joëlle Léandre & Fred Frith",
+   "Peter Evans",
+   "Eric Bibb",
+   "Tyshawn Sorey & Pat Thomas",
+   "Damon Locks",
+   "Joachim Kühn",
+   "Pierre Bastien & Louis Laurain"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de jazz et de musiques actuelles dans le Val-de-Marne et en Île-de-France.",
-  "access": [],
+  "access": [
+   "Plusieurs salles du Val-de-Marne, desservies par métro, RER, tram et bus",
+   "Créteil : métro ligne 8 Créteil-Préfecture ; parking gratuit à l'Hôtel de Ville",
+   "Navette gratuite après certains concerts vers la place de la Nation à Paris 12e, dans la limite des places"
+  ],
   "tips": [],
-  "official": "https://parisjetaime.com/eng/event/sons-d-hiver-festival-e1286",
+  "official": "https://www.sonsdhiver.org/",
   "sources": [
    [
     "Paris Je t'aime",
     "https://parisjetaime.com/eng/event/sons-d-hiver-festival-e1286"
+   ],
+   [
+    "Sons d'Hiver : programmation (site officiel)",
+    "https://www.sonsdhiver.org/"
+   ],
+   [
+    "Sons d'Hiver : accès (site officiel)",
+    "https://www.sonsdhiver.org/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -8961,7 +9592,8 @@
   "slug": "sons-d-hiver",
   "name": "Sons d'Hiver",
   "city": "Val-de-Marne",
-  "country": "France"
+  "country": "France",
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -8993,13 +9625,29 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musiques actuelles dans le centre-ville de Laval, en Mayenne.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Ticket Live à 5 € au départ de toutes les gares des Pays de la Loire pour venir ou repartir de Laval (13 au 18 mai)",
+   "Stationnement conseillé au parking Jean Macé ou sur une place PMR de la ville ; places PMR aussi près du 6PAR4"
+  ],
+  "tips": [
+   "Interdits : casques de moto, objets tranchants, alcool, bouteilles en verre, canettes, parapluies, instruments de musique",
+   "Tolérés : nourriture personnelle, petites bouteilles scellées sans alcool, gourdes vides",
+   "Moins de 16 ans : adulte référent obligatoire, sinon accès refusé",
+   "Gobelets consignés 1 € ; finir ou vider sa boisson avant de quitter l'enceinte"
+  ],
   "official": "https://www.les3elephants.com/",
   "sources": [
    [
     "Les 3 Éléphants : site officiel",
     "https://www.les3elephants.com/"
+   ],
+   [
+    "Les 3 Éléphants : accès (site officiel)",
+    "https://www.les3elephants.com/pratique/"
+   ],
+   [
+    "Les 3 Éléphants : infos pratiques (site officiel)",
+    "https://www.les3elephants.com/reglement/"
    ]
   ],
   "visiteurs": null,
@@ -9226,8 +9874,21 @@
   "prices_note": "Tarifs 2027 non publiés. Le festival vend des billets 1 jour et des forfaits 3 jours, qui donnent accès à tous les concerts et animations des jours choisis.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Deluxe",
+   "Shantel",
+   "Dubioza Kolektiv",
+   "Antti Paalanen",
+   "Gipsy Kings by Diego Baliardo",
+   "Fleuves",
+   "Balkan Paradise Orchestra",
+   "Dafné Kritharas",
+   "Lavinia Mancusi",
+   "Pêr-Vari Kervarec",
+   "Klara Ninn",
+   "Haïdouti Orkestar"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de chants de marins à Paimpol. 17e édition en 2027, sur le thème « de la mer Noire à la Baltique ».",
   "access": [
    "Train : TGV jusqu'à Guingamp (depuis Paris ou Brest), puis TER Guingamp – Paimpol en 30 minutes",
@@ -9258,6 +9919,10 @@
    [
     "Festival du Chant de Marin : venir à Paimpol",
     "https://www.paimpol-festival.bzh/infos-pratiques/venir-a-paimpol/"
+   ],
+   [
+    "Festival du Chant de Marin : programmation (site officiel)",
+    "https://www.paimpol-festival.bzh/"
    ]
   ],
   "visiteurs": null,
@@ -9269,7 +9934,8 @@
   "geo": [
    48.7789,
    -3.0472
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -9292,9 +9958,18 @@
   "status": "Dates annoncées",
   "status_note": "105e édition du 11 au 15 août 2027 à Concarneau, d'après le site officiel, avec des concerts gratuits quai Carnot. Relevé le 11/12/2026.",
   "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "La plupart des animations sont en accès libre ; la Grande Parade du dimanche est payante, avec des billets vendus uniquement sur place (offices de tourisme du secteur, Espace Culturel E.Leclerc de Concarneau, Chalet des Filets Bleus), jamais en ligne. Tarifs 2027 non publiés.",
+  "price_label": "Concerts gratuits quai Carnot (2027)",
+  "prices": [
+   [
+    "Concerts du quai Carnot",
+    "Gratuit"
+   ],
+   [
+    "Grande Parade du dimanche",
+    "Payante, tarif 2027 non publié"
+   ]
+  ],
+  "prices_note": "Concerts gratuits annoncés pour 2027 sur le site officiel (11/12/2026). La Grande Parade du dimanche est payante : billets vendus uniquement sur place (offices de tourisme du secteur, Espace Culturel E.Leclerc de Concarneau, Chalet des Filets Bleus), jamais en ligne.",
   "last_label": "Édition 2026",
   "last_dates": "12 – 16 août 2026",
   "lineup": [],
@@ -9580,8 +10255,18 @@
   "prices_note": "Tarifs 2027 non relevés. En 2026, billets vendus par vagues (Early Bird, Regular, Final Wave) de plus en plus chères ; enfants gratuits jusqu'à 3 ans, 25 € jusqu'à 12 ans ; billets aussi en vente sur place sauf journée complète.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Wyclef Jean's Q Theory",
+   "Fred Wesley & the New J.B.'s",
+   "Makaya McCraven",
+   "Lakecia Benjamin",
+   "José James sings Sinatra",
+   "Gil Scott-Heron by Brian Jackson & yasiin bey",
+   "aja monet",
+   "daoud",
+   "Naima Joris"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de jazz à Anvers, dans le parc Den Brandt.",
   "access": [
    "Parc Den Brandt, Anvers : tram 6 (P+R Olympiade) ou tram 2 (Olympiade), bus 17, 18, 21 et 33",
@@ -9604,6 +10289,10 @@
    [
     "Jazz Middelheim : FAQ (édition 2026)",
     "https://www.jazzmiddelheim.eu/en/faq"
+   ],
+   [
+    "Jazz Middelheim : programmation (site officiel)",
+    "https://www.jazzmiddelheim.eu/"
    ]
   ],
   "visiteurs": null,
@@ -9621,7 +10310,8 @@
   "geo": [
    51.2211,
    4.3997
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -9689,22 +10379,38 @@
   "iso": null,
   "status": "Dates à confirmer",
   "status_note": "Dates 2027 non confirmées par une source officielle : VISITWallonia annonce août 2027, sans jours confirmés.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 90,
+  "price_label": "dès 90 € le pass 3 jours (2027)",
+  "prices": [
+   [
+    "Pass Early Bird 3 jours (jusqu'au 31/01/2027)",
+    "90 €"
+   ],
+   [
+    "Pass 3 jours (dès le 01/02/2027)",
+    "98 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de jazz dans le village de Rossignol, en Gaume.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Étudiants 13-18 ans : -50 %",
+   "Enfants de moins de 12 ans : gratuit"
+  ],
   "official": "https://visitwallonia.com/en-gb/content/gaume-jazz-festival-rossignol",
   "sources": [
    [
     "VISITWallonia",
     "https://visitwallonia.com/en-gb/content/gaume-jazz-festival-rossignol"
+   ],
+   [
+    "Gaume Jazz Festival : tarifs (site officiel)",
+    "https://www.gaume-jazz.com/billetterie/"
    ]
   ],
   "visiteurs": null,
@@ -9910,7 +10616,9 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique électronique à la montagne, aux Deux Alpes.",
-  "access": [],
+  "access": [
+   "Transport en bus inclus dans le prix du séjour, avec l'hébergement et le forfait de ski"
+  ],
   "tips": [],
   "official": "https://snowattack.com/",
   "sources": [
@@ -10045,11 +10753,30 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Skip the Use",
+   "Deluxe",
+   "Marlon Magnée",
+   "Mosimann",
+   "Passi",
+   "Rim'K",
+   "DJ Cut Killer",
+   "Pony Pony Run Run",
+   "The Molotovs",
+   "Beatrice Berrut & Skye Edwards"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de concerts en station, à Châtel.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Le domaine est proche de plusieurs gares SNCF et CFF desservies par TGV et TGV Lyria",
+   "Des navettes déposent au cœur des villages",
+   "Depuis l'aéroport, des navettes rejoignent les villages de montagne en 1 heure"
+  ],
+  "tips": [
+   "Gobelets (25 cl ou 40 cl) et carafes de 1,5 L consignés et réutilisables",
+   "Dépose des skis obligatoire sur les sites de concert, racks gratuits non gardés",
+   "Sites de concert majoritairement accessibles via une remontée adaptée Handiski"
+  ],
   "official": "https://www.rockthepistes.com/",
   "sources": [
    [
@@ -10059,6 +10786,10 @@
    [
     "Office de tourisme Morzine-Avoriaz",
     "https://en.morzine-avoriaz.com/events-visits/rock-the-pistes-festival/"
+   ],
+   [
+    "Rock the Pistes : infos pratiques (site officiel)",
+    "https://www.rockthepistes.com/faq/"
    ]
   ],
   "visiteurs": null,
@@ -10070,7 +10801,8 @@
   "geo": [
    46.2479,
    6.8188
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "Chamonix Unlimited",
@@ -10302,8 +11034,18 @@
   ],
   "lineup_note": "Programmation (presque) complète de l'édition 2027 : 21 artistes publiés sur le site officiel (relevé du 3 décembre 2026), sur la Scène du Michel et à La Cabane. Têtes d'affiche en premier, puis ordre du site. La programmation de la Michellaneous sera dévoilée début 2027.",
   "about": "Festival de musiques actuelles à Nancy.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Gare SNCF de Toul à 30 min à pied du site, ou 20 min en transport en commun",
+   "Bus Colibri (lignes 10 et 20) gratuits vendredi et samedi, pas de service le dimanche",
+   "Ligne Fluo 54R410 jusqu'à l'arrêt Maréchal Foch, devant le festival, 4 €",
+   "Parking principal sur place en face du camping ; parking à vélos à l'entrée (prévoir son cadenas)"
+  ],
+  "tips": [
+   "Cashless et carte bancaire acceptés partout ; aucun remboursement du solde cashless",
+   "Enfants jusqu'à 10 ans inclus : gratuit sur justificatif (livret de famille ou CNI) ; billet obligatoire pour tous, PMR compris",
+   "Moins de 16 ans : accompagnés d'un adulte ; déconseillé aux moins de 6 ans",
+   "Billets ni échangeables ni remboursables, sauf annulation"
+  ],
   "official": "https://jardin-du-michel.fr/",
   "sources": [
    [
@@ -10313,6 +11055,14 @@
    [
     "Le Jardin du Michel : billetterie 2027",
     "https://jardin-du-michel.fr/billetterie-2027/"
+   ],
+   [
+    "Le Jardin du Michel : accès (site officiel)",
+    "https://jardin-du-michel.fr/venir-chez-michel/"
+   ],
+   [
+    "Le Jardin du Michel : infos pratiques (site officiel)",
+    "https://jardin-du-michel.fr/foire-aux-questions/"
    ]
   ],
   "visiteurs": null,
@@ -10347,22 +11097,65 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Vendredi 5 et samedi 6 mars 2027 à l'AFAS Dome (Sportpaleis) d'Anvers, de 21 h à 6 h, d'après la FAQ officielle. L'agenda de l'organisateur affiche « 5 – 7 mars » parce que la seconde nuit finit le dimanche matin. Relevé le 11/12/2026.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 44.9,
+  "price_label": "dès 44,90 € la soirée (2027)",
+  "prices": [
+   [
+    "Vendredi",
+    "44,90 €"
+   ],
+   [
+    "Samedi",
+    "49,90 €"
+   ],
+   [
+    "Week-end",
+    "84,90 €"
+   ],
+   [
+    "Vendredi VIP",
+    "73,63 €"
+   ],
+   [
+    "Samedi VIP",
+    "76,35 €"
+   ],
+   [
+    "Week-end VIP",
+    "141,81 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de drum and bass en salle, à Anvers.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Bus Maximal Trips depuis plusieurs villes de départ",
+   "Train jusqu'à Anvers-Central, puis tram 3 vers Merksem, sortie « Sport »",
+   "Avec le billet, transports De Lijn gratuits dans Anvers les jours de concert",
+   "Pas de tram depuis Anvers Linkeroever jusqu'à fin mars 2027"
+  ],
+  "tips": [
+   "Pièce d'identité valide obligatoire : sans elle, pas d'entrée et pas de remboursement",
+   "Horaires : 21h à 6h, l'entrée ferme à 1h",
+   "Casiers inclus ; entrée VIP séparée avec bracelet VIP",
+   "Billets envoyés le 26 février 2027"
+  ],
   "official": "https://www.rampage-weekend.eu/",
   "sources": [
    [
     "Rampage Weekend : FAQ officielle",
     "https://www.rampage-weekend.eu/faq"
+   ],
+   [
+    "Rampage : tarifs (site officiel)",
+    "https://www.rampage-weekend.eu/tickets"
+   ],
+   [
+    "Rampage : accès (site officiel)",
+    "https://www.rampage-weekend.eu/travel"
    ]
   ],
   "visiteurs": null,
@@ -10405,13 +11198,21 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de techno et de musique électronique à Bruxelles.",
-  "access": [],
+  "access": [
+   "Le festival a lieu à Asiat Park, à Vilvoorde, au nord de Bruxelles",
+   "Train : gare de Vilvoorde ; bus 1 ou 82 depuis la gare jusqu'à l'arrêt Vilvoorde Kerkhof",
+   "À vélo : le long de la Senne, parking vélos près de l'entrée (Mechelsesteenweg 255)"
+  ],
   "tips": [],
   "official": "https://www.horstartsandmusic.com/",
   "sources": [
    [
     "Horst Arts & Music : site officiel",
     "https://www.horstartsandmusic.com/festival"
+   ],
+   [
+    "Horst Music Festival : accès (site officiel)",
+    "https://www.horstartsandmusic.com/park"
    ]
   ],
   "visiteurs": null,
@@ -10445,17 +11246,38 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Site officiel et billetterie Ticketmaster : samedi 26 juin 2027 (un seul jour, Festivalpark Werchter).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 136,
+  "price_label": "136 € (2027)",
+  "prices": [
+   [
+    "General Admission",
+    "136 €"
+   ],
+   [
+    "Plateforme PMR",
+    "136 €"
+   ],
+   [
+    "Parking PMR",
+    "25 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "David Guetta",
+   "RAYE"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Journée de concerts sur le site de Rock Werchter.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Festival cashless : on paie avec des Coins, la monnaie digitale du festival",
+   "Fauteuils roulants et chaises pliantes interdits dans le Golden Circle",
+   "Revente ou transfert de billet possible via Ticketmaster jusqu'à 8h le jour du festival",
+   "Les tickets de parking sont mis en vente environ un mois avant le festival"
+  ],
   "official": "https://www.werchterboutique.be/nl/",
   "sources": [
    [
@@ -10465,6 +11287,18 @@
    [
     "Ticketmaster Belgique",
     "https://www.ticketmaster.be/event/129853619"
+   ],
+   [
+    "Werchter Boutique : tarifs (site officiel)",
+    "https://www.werchterboutique.be/nl/"
+   ],
+   [
+    "Werchter Boutique : programmation (site officiel)",
+    "https://www.werchterboutique.be/nl/line-up/overzicht"
+   ],
+   [
+    "Werchter Boutique : infos pratiques (site officiel)",
+    "https://www.werchterboutique.be/nl/info/tickets"
    ]
   ],
   "visiteurs": null,
@@ -10476,7 +11310,8 @@
   "geo": [
    50.9706,
    4.6938
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -10504,16 +11339,42 @@
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Floating Points",
+   "Richie Hawtin",
+   "Modeselektor (live)",
+   "Eris Drew & Helena Hauff",
+   "Mall Grab",
+   "Cassius (live A/V)",
+   "Octo Octa (live)",
+   "LTJ Bukem",
+   "Weval (live)",
+   "Horse Meat Disco",
+   "SHERELLE",
+   "Myd (live)"
+  ],
+  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival de musique électronique dans un cadre de château.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Festival 100 % cashless : on recharge son bracelet par carte ou appli de paiement",
+   "Nourriture et boissons extérieures interdites ; fontaines d'eau potable gratuites, bouteille plastique réutilisable vide acceptée",
+   "Consignes près de l'entrée : 7 € petit casier, 9 € grand",
+   "Écocups et écoassiettes rapportés aux zones de recup pour être remboursés"
+  ],
   "official": "https://www.paradisecity.be/en/",
   "sources": [
    [
     "Paradise City : site officiel",
     "https://www.paradisecity.be/en/"
+   ],
+   [
+    "Paradise City : programmation (site officiel)",
+    "https://www.paradisecity.be/en/line-up/list"
+   ],
+   [
+    "Paradise City : infos pratiques (site officiel)",
+    "https://www.paradisecity.be/en/faq"
    ]
   ],
   "visiteurs": null,
@@ -10525,7 +11386,8 @@
   "geo": [
    50.9332,
    4.4961
-  ]
+  ],
+  "lineup_edition": "2026"
  },
  {
   "short": "",
@@ -10547,17 +11409,56 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 annoncées sur le site officiel de l'organisateur le 1er décembre 2026 (prévente ouverte le 2 décembre).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 43,
+  "price_label": "dès 43 € / jour (2027)",
+  "prices": [
+   [
+    "Pass week-end",
+    "159,99 €"
+   ],
+   [
+    "Jeudi",
+    "43 €"
+   ],
+   [
+    "Vendredi",
+    "70 €"
+   ],
+   [
+    "Samedi",
+    "72 €"
+   ],
+   [
+    "Week-end + camping 4 nuits",
+    "217,99 €"
+   ],
+   [
+    "Week-end + camping 3 nuits",
+    "207,99 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "A.M.C B2B Koven",
+   "Andy C",
+   "Excision",
+   "Camo & Krooked B2B SOTA",
+   "Metrik B2B Grafix",
+   "Virtual Riot Live",
+   "GriZ",
+   "Fox Stevenson Live",
+   "Macky Gee",
+   "Kanine",
+   "Bou"
+  ],
+  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Version estivale du festival de drum and bass.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Pas de billet camping seul : il faut un billet festival + camping pour toute option d'hébergement (sauf Hotel & Resort)"
+  ],
   "official": "https://www.rampageopenair.eu/",
   "sources": [
    [
@@ -10567,6 +11468,10 @@
    [
     "Fiche Music Festival Wizard (non officiel)",
     "https://www.musicfestivalwizard.com/festivals/rampage-open-air-2027/"
+   ],
+   [
+    "Rampage Open Air : tarifs (site officiel)",
+    "https://www.rampageopenair.eu/tickets"
    ]
   ],
   "visiteurs": null,
@@ -10578,7 +11483,8 @@
   "geo": [
    51.2306,
    5.3077
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -10599,22 +11505,46 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Du 9 au 11 juillet 2027 au Klein Strand d'Ostende, d'après le site officiel. Relevé le 11/12/2026.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 129,
+  "price_label": "129 € le pass 3 jours, premier tarif (2027)",
+  "prices": [
+   [
+    "Pass 3 jours (Super Early Bird)",
+    "129 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique électronique sur la plage d'Ostende.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Le festival a lieu sur la plage, à quelques minutes à pied de la gare d'Ostende",
+   "Train, tram, bus, vélo ou voiture sont possibles"
+  ],
+  "tips": [
+   "Nourriture et boissons extérieures interdites sur le site",
+   "Casiers à louer sur place, surveillés pendant les heures d'ouverture",
+   "Retour possible avec motif valable, mais après 00h (ven/sam) ou 22h (dim) la sortie est définitive"
+  ],
   "official": "https://www.ostendbeach.be/en/",
   "sources": [
    [
     "Ostend Beach : site officiel",
     "https://www.ostendbeach.be/en/"
+   ],
+   [
+    "Ostend Beach Festival : tarifs (site officiel)",
+    "https://www.ostendbeach.be/en/tickets"
+   ],
+   [
+    "Ostend Beach Festival : accès (site officiel)",
+    "https://www.ostendbeach.be/en/info"
+   ],
+   [
+    "Ostend Beach Festival : infos pratiques (site officiel)",
+    "https://www.ostendbeach.be/en/faq"
    ]
   ],
   "visiteurs": null,
@@ -10718,6 +11648,10 @@
    [
     "WECANDANCE : FAQ officielle",
     "https://www.wecandance.be/info-faq"
+   ],
+   [
+    "WeCanDance : programmation (site officiel)",
+    "https://www.wecandance.be/artists"
    ]
   ],
   "visiteurs": null,
@@ -10784,7 +11718,12 @@
   ],
   "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026.",
   "about": "Festival lancé en 2022 par le duo toulousain Bigflo & Oli, coproduit avec La Dépêche du Midi et Bleu Citron. Il réunit rap, pop et électro sur quatre scènes au parc des expositions de Toulouse, dont une réservée aux jeunes talents, et s'appuie sur une association qui mène des actions de médiation culturelle.",
-  "access": [],
+  "access": [
+   "Le festival se tient au MEETT, à 20 minutes de Toulouse, accessible par le périphérique et les grands axes",
+   "Tram T1 renforcé (toutes les 6 min), dernier départ du MEETT vers Arènes à 2h30",
+   "Navettes bus spéciales et correspondance avec les lignes A et B du métro pour le retour",
+   "Covoiturage conseillé (Covoitéo par Karos) ; parkings à proximité du site"
+  ],
   "tips": [
    "Les premiers pass 3 jours partent vite : surveille les ouvertures de billetterie annoncées sur le site et les réseaux officiels",
    "Public très jeune : 84 % des festivaliers 2026 avaient moins de 30 ans selon le bilan publié",
@@ -10811,6 +11750,10 @@
    [
     "La Vie économique : bilan de la 5e édition",
     "https://www.vie-economique.com/actualites/rose-festival-120-000-festivaliers-pour-la-cinquieme-edition/"
+   ],
+   [
+    "Rose Festival : accès (site officiel)",
+    "https://rosefestival.fr/infos-pratiques/"
    ]
   ],
   "visiteurs": 120000,
@@ -10853,10 +11796,19 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 publiées sur le site officiel du festival et reprises par l'office de tourisme de Jonzac Haute-Saintonge. Billetterie et premiers artistes pas encore annoncés.",
-  "price_from": null,
-  "price_label": "",
-  "prices": [],
-  "prices_note": "Aucun tarif 2027 publié : la billetterie ouvre prochainement selon le site officiel. Les montants de l'édition 2026 n'apparaissent pas sur la page billetterie officielle (vente via Weezevent), ils ne sont donc pas repris ici.",
+  "price_from": 39,
+  "price_label": "dès 39 € le pass vendredi (2027)",
+  "prices": [
+   [
+    "Pass 1 jour vendredi",
+    "39 €"
+   ],
+   [
+    "Pass vendredi + camping + soundsystem",
+    "51 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "Édition 2026",
   "last_dates": "19 et 20 juin 2026",
   "lineup": [
@@ -10872,7 +11824,11 @@
   ],
   "lineup_note": "Aucun artiste 2027 annoncé. Noms de la grande scène de l'édition 2026, d'après l'affiche officielle.",
   "about": "Festival de Charente-Maritime né en 2001, installé au bord du lac de Montendre, à environ une heure de Bordeaux. Deux jours de concerts sur deux scènes, avec une affiche qui mêle reggae, rap, électro, rock et chanson, et une plage ouverte l'après-midi.",
-  "access": [],
+  "access": [
+   "La gare de Montendre est à deux pas de l'entrée ; TER à partir de 5 € (Petit Prix Événement)",
+   "Navettes toutes les 15 min entre la gare, les parkings de Montendre et le festival",
+   "Parking voitures à environ 10 min à pied de l'entrée ; parking PMR près de l'entrée"
+  ],
   "tips": [
    "Le camping « au cœur du festival » est réservé aux 16 ans et plus et interdit aux véhicules ; les campings du Domaine du Lac, à 5 minutes à pied, accueillent les familles et les vans (complets en 2026)",
    "Paiement sur place en cashless : recharger son compte avant d'arriver",
@@ -10899,6 +11855,10 @@
    [
     "Sud Ouest : bilan de l'édition 2024",
     "https://www.sudouest.fr/culture/festival/free-music/montendre-le-freemusic-revient-sur-le-devant-de-la-scene-20219068.php"
+   ],
+   [
+    "Freemusic Festival : accès (site officiel)",
+    "https://freemusic-festival.com/infos-pratiques/"
    ]
   ],
   "visiteurs": 15000,
@@ -11326,17 +12286,30 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates de la 35e édition publiées sur le site officiel. Programmation 2027 annoncée pour avril 2027.",
-  "price_from": null,
-  "price_label": "Tarifs 2027 non publiés",
-  "prices": [],
-  "prices_note": "Aucun tarif 2027 publié sur le site officiel (novembre 2026).",
+  "price_from": 48,
+  "price_label": "48 € le pass 2 jours (2027)",
+  "prices": [
+   [
+    "Blind Pass 2 jours (avant la programmation)",
+    "48 €"
+   ],
+   [
+    "Enfants jusqu'à 10 ans",
+    "Gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "Programmation 2027 annoncée par le festival pour avril 2027.",
   "about": "Festival associatif créé en 1992 au pied des alpages, à Habère-Poche, entre Genève et les stations du Chablais. Deux jours et seize concerts sur deux scènes, une programmation éclectique du local à l'international et plus de 200 bénévoles. Il accueille aussi une scène régionale ouverte aux groupes d'Auvergne-Rhône-Alpes et de Suisse romande.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Camping gratuit pour tout possesseur d'un billet, sans réservation (tentes, vans, camions aménagés)",
+   "Accompagnant d'une personne en situation de handicap gratuit (invitation à récupérer à l'entrée)",
+   "Cashless : possibilité de le préacheter en ligne"
+  ],
   "official": "https://www.rocknpoche.com/",
   "sources": [
    [
@@ -11346,6 +12319,10 @@
    [
     "Rock'n Poche : programmation 2027",
     "https://www.rocknpoche.com/le-festival/programmation-2/"
+   ],
+   [
+    "Rock'n Poche : infos pratiques (site officiel)",
+    "https://www.rocknpoche.com/jachete-en-ligne/"
    ]
   ],
   "visiteurs": 11000,
@@ -11382,10 +12359,35 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates de la 25e édition publiées sur le site officiel le 7 octobre 2026. L'édition 2026 avait été interdite par arrêté préfectoral à cause de la canicule.",
-  "price_from": null,
-  "price_label": "Tarifs 2027 non publiés",
-  "prices": [],
-  "prices_note": "Billetterie 2027 pas encore ouverte : ouverture annoncée par le site officiel le 2 décembre 2026 à 20 h. Aucun tarif publié.",
+  "price_from": 52,
+  "price_label": "dès 52 € / jour (2027)",
+  "prices": [
+   [
+    "Pass 1 jour - Prévoyant",
+    "48 € (épuisé)"
+   ],
+   [
+    "Pass 1 jour - Organisé",
+    "52 €"
+   ],
+   [
+    "Pass 1 jour - Sur le fil",
+    "56 €"
+   ],
+   [
+    "Pass 2 jours (dès)",
+    "86 €"
+   ],
+   [
+    "Pass 3 jours (dès)",
+    "116 €"
+   ],
+   [
+    "Billet 1 jour sur place",
+    "60 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -11393,7 +12395,10 @@
   ],
   "lineup_note": "Premier nom de l'édition 2027, annoncé sur le site officiel le 25 novembre 2026. Programmation complète et billetterie annoncées pour le 2 décembre 2026 à 20 h.",
   "about": "Festival du nord du Lot qui mêle ruralité, musique et développement durable, à Gignac près de Brive et Souillac. La 25e édition, en 2027, fêtera son anniversaire après l'annulation de 2026, interdite par la préfecture pendant un épisode de canicule.",
-  "access": [],
+  "access": [
+   "Parking dédié PMR/PSH : billet du festival et justificatif de situation exigés",
+   "Espace de stationnement PMR sur les parkings fourgons, près de toilettes sèches accessibles"
+  ],
   "tips": [
    "Les questions sur l'édition 2026 annulée (remboursements) se règlent par e-mail auprès du festival, voir la page « Remboursement » du site officiel"
   ],
@@ -11414,6 +12419,10 @@
    [
     "Ecaussysteme : Jean-Louis Aubert en 2027 (25/11/2026)",
     "https://www.ecaussysteme.com/jean-louis-aubert/"
+   ],
+   [
+    "Ecaussysteme : accès (site officiel)",
+    "https://www.ecaussysteme.com/accessibilite/"
    ]
   ],
   "liens": [
@@ -11473,7 +12482,9 @@
   ],
   "lineup_note": "Aucun artiste 2027 annoncé. Têtes d'affiche de l'édition 2026, d'après le line-up officiel.",
   "about": "Festival flamand de fin d'été à Stekene, entre Gand et Anvers, sur deux jours début septembre. L'affiche mélange têtes d'affiche internationales et noms de la scène belge, rock, pop et électro.",
-  "access": [],
+  "access": [
+   "Chaque billet donne droit à un ticket gratuit de bus festival De Lijn, aller-retour vers Stekene (info édition 2026)"
+  ],
   "tips": [
    "Revente et rachat de billets via la page officielle « Tickets verkopen of overkopen »",
    "Formules de camping « Easy Camping » et glamping proposées par le festival"
@@ -11491,6 +12502,10 @@
    [
     "Crammerock : bilan 2026 (« 38.000x Bedankt »)",
     "https://www.crammerock.be/nieuws/38000x-bedankt"
+   ],
+   [
+    "Crammerock : accès (site officiel)",
+    "https://www.crammerock.be/info"
    ]
   ],
   "liens": [
@@ -12805,7 +13820,10 @@
   ],
   "lineup_note": "Noms annoncés pour 2027 dans les actualités du site officiel du 17/11/2026 (relevé du 11/12/2026). Stratovarius et Amaranthe sont présentés comme têtes d'affiche ; Stratovarius y fête les 30 ans de l'album Visions. 22 groupes sont prévus au total.",
   "about": "Festival metal, stoner et hardcore organisé par une asbl dans la commune de Durbuy, sur la plaine du Sassin à Bomal, en bord d'Ourthe. Il fêtera sa 30e édition en 2027 avec 22 groupes belges et internationaux répartis sur deux scènes en plein air.",
-  "access": [],
+  "access": [
+   "Gare SNCB de Bomal-sur-Ourthe à 100 m du festival",
+   "Covoiturage encouragé via l'application ComeOn"
+  ],
   "tips": [
    "Le combi 2 jours (99 €) revient moins cher que vendredi + samedi achetés séparément (120 €).",
    "Les places early bird sont déjà épuisées : les tarifs peuvent encore évoluer, achète tôt si ton choix est fait.",
@@ -12832,6 +13850,10 @@
    [
     "RTBF Classic 21, 29e édition 2026",
     "https://www.rtbf.be/article/le-durbuy-rock-festival-2026-exclusivites-et-nouvelles-tendances-record-d-affluence-11710284"
+   ],
+   [
+    "Durbuy Rock Festival : accès (site officiel)",
+    "https://www.durbuyrock.be/infos/"
    ]
   ],
   "visiteurs": null,
