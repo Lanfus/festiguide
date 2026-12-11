@@ -791,6 +791,7 @@ def head(title, desc, canonical, extra=""):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v={CSS_V}">
+<script>(function(){{function r(a){{return a&&a.navigationType==="traverse"&&a.from&&a.entry&&a.entry.index<a.from.index}}addEventListener("pageswap",function(e){{if(e.viewTransition&&r(e.activation))e.viewTransition.types.add("retour")}});addEventListener("pagereveal",function(e){{if(e.viewTransition&&window.navigation&&r(navigation.activation))e.viewTransition.types.add("retour")}})}})();</script>
 {extra}</head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -1858,6 +1859,18 @@ a:hover{text-decoration-thickness:2px}
 .bf{font-size:.92rem;margin-top:8px}
 .bi{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
 .budget-total{margin:16px 0 0;font-size:1.1rem;min-height:1.6em}
+@view-transition{navigation:auto}
+.top{view-transition-name:entete}
+::view-transition-old(root){animation:vt-sortie .38s var(--ease) both}
+::view-transition-new(root){animation:vt-entree .38s var(--ease) both}
+html:active-view-transition-type(retour)::view-transition-old(root){animation-name:vt-sortie-retour}
+html:active-view-transition-type(retour)::view-transition-new(root){animation-name:vt-entree-retour}
+@keyframes vt-entree{from{transform:translateX(100%)}}
+@keyframes vt-sortie{to{transform:translateX(-30%);opacity:.4}}
+@keyframes vt-entree-retour{from{transform:translateX(-30%);opacity:.4}}
+@keyframes vt-sortie-retour{to{transform:translateX(100%)}}
+html:active-view-transition-type(retour)::view-transition-old(root){z-index:2}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
 @media (max-width:820px){
 .fiche-top{grid-template-columns:minmax(0,1fr);grid-template-areas:"titre" "affiche" "intro"}
