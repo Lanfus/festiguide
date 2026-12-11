@@ -10,6 +10,7 @@
    "Rap",
    "Écoresponsable"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -175,6 +176,7 @@
    "Électro",
    "Solidaire"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -275,6 +277,7 @@
    "Hip-hop",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -409,6 +412,7 @@
    "Folk",
    "Fest-noz"
   ],
+  "type": "ville",
   "mois": [
    "juillet",
    "août"
@@ -516,6 +520,7 @@
    "Rap",
    "Débats"
   ],
+  "type": "plein-air",
   "mois": [
    "septembre"
   ],
@@ -618,6 +623,7 @@
    "Hard rock",
    "Musiques extrêmes"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -735,6 +741,7 @@
    "Rock",
    "Musiques actuelles"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -890,6 +897,7 @@
    "Pop",
    "Rap"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -986,6 +994,7 @@
    "Pop",
    "Rap"
   ],
+  "type": "ville",
   "mois": [
    "juillet"
   ],
@@ -1087,6 +1096,7 @@
    "Indie",
    "Pop"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -1179,6 +1189,7 @@
    "Électro",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -1266,6 +1277,7 @@
    "Rap",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -1354,6 +1366,7 @@
    "Rap",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juin",
    "juillet"
@@ -1468,6 +1481,7 @@
    "Dancehall",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "mai"
   ],
@@ -1573,6 +1587,7 @@
    "Électro",
    "Hip-hop"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -1683,6 +1698,7 @@
    "Électro",
    "Metal"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -1800,6 +1816,7 @@
    "Rock",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -1900,6 +1917,7 @@
    "Théâtre",
    "Cirque"
   ],
+  "type": "saison",
   "mois": [
    "juin",
    "juillet"
@@ -2004,6 +2022,7 @@
    "Funk",
    "Musiques du monde"
   ],
+  "type": "saison",
   "mois": [
    "juin",
    "juillet"
@@ -2160,6 +2179,7 @@
    "Soul",
    "Musiques du monde"
   ],
+  "type": "saison",
   "mois": [
    "juillet",
    "août"
@@ -2270,6 +2290,7 @@
    "Rap",
    "Musiques actuelles"
   ],
+  "type": "ville",
   "mois": [
    "avril"
   ],
@@ -2367,6 +2388,7 @@
    "House",
    "Expérimental"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -2471,6 +2493,7 @@
    "Musiques celtiques",
    "Danse"
   ],
+  "type": "ville",
   "mois": [
    "juillet"
   ],
@@ -2566,6 +2589,7 @@
    "Pop",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -2658,6 +2682,7 @@
    "Ambient",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -2752,6 +2777,7 @@
    "Drum & bass",
    "Trance"
   ],
+  "type": "ville",
   "mois": [],
   "dates": "Dates 2027 à confirmer",
   "iso": null,
@@ -2847,6 +2873,7 @@
    "Hip-hop",
    "Cultures urbaines"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -2939,6 +2966,7 @@
    "Musiques urbaines",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -3031,6 +3059,7 @@
    "Techno",
    "Électro"
   ],
+  "type": "ville",
   "mois": [
    "mars"
   ],
@@ -3113,6 +3142,7 @@
    "Hip-hop",
    "Expérimental"
   ],
+  "type": "ville",
   "mois": [
    "juin"
   ],
@@ -3191,6 +3221,7 @@
    "Musique classique",
    "Musique contemporaine"
   ],
+  "type": "classique",
   "mois": [
    "juillet"
   ],
@@ -3278,6 +3309,7 @@
    "Pop",
    "Chanson"
   ],
+  "type": "saison",
   "mois": [
    "juin",
    "juillet"
@@ -3387,6 +3419,7 @@
    "Rap",
    "Découvertes"
   ],
+  "type": "ville",
   "mois": [
    "décembre"
   ],
@@ -3563,6 +3596,7 @@
    "Reggae",
    "Musiques alternatives"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -3735,6 +3769,7 @@
    "Hip-hop",
    "Arts de la rue"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -3841,6 +3876,7 @@
    "Rap",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -3952,6 +3988,7 @@
    "Rap",
    "Musique classique"
   ],
+  "type": "saison",
   "mois": [
    "juillet"
   ],
@@ -4055,6 +4092,7 @@
    "Pop",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -4195,6 +4233,7 @@
    "Metal",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -4298,6 +4337,7 @@
    "Jazz",
    "Soul"
   ],
+  "type": "saison",
   "mois": [
    "juillet"
   ],
@@ -4363,6 +4403,7 @@
    "Indie",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "mars"
   ],
@@ -4428,6 +4469,7 @@
    "Pop",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet",
    "août"
@@ -4522,6 +4564,7 @@
    "House",
    "Techno"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -4577,6 +4620,7 @@
    "Électro",
    "Hip-hop"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -4684,6 +4728,7 @@
    "Électro",
    "House"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -4730,6 +4775,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "ville",
   "mois": [
    "juillet"
   ],
@@ -4843,6 +4889,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "ville",
   "mois": [
    "juillet"
   ],
@@ -4913,6 +4960,7 @@
    "Rock",
    "Électro"
   ],
+  "type": "ville",
   "mois": [
    "juin",
    "juillet"
@@ -4995,6 +5043,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -5085,6 +5134,7 @@
    "Jazz",
    "Musiques actuelles"
   ],
+  "type": "ville",
   "mois": [
    "août"
   ],
@@ -5155,6 +5205,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -5217,6 +5268,7 @@
    "Électro",
    "Hip-hop"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -5295,6 +5347,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -5361,6 +5414,7 @@
   "genres": [
    "Metal"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -5445,6 +5499,7 @@
    "Fête populaire",
    "Musique"
   ],
+  "type": "ville",
   "mois": [
    "juin"
   ],
@@ -5489,6 +5544,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "saison",
   "mois": [
    "juillet",
    "août"
@@ -5541,6 +5597,7 @@
    "Soul",
    "Rock"
   ],
+  "type": "ville",
   "mois": [
    "juin",
    "juillet"
@@ -5611,6 +5668,7 @@
    "Reggae",
    "Hip-hop"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -5672,6 +5730,7 @@
    "Électro",
    "Hip-hop"
   ],
+  "type": "ville",
   "mois": [
    "octobre"
   ],
@@ -5720,6 +5779,7 @@
    "Opéra",
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "juillet"
   ],
@@ -5765,6 +5825,7 @@
    "Musique classique",
    "Piano"
   ],
+  "type": "classique",
   "mois": [
    "juillet",
    "août"
@@ -5849,6 +5910,7 @@
    "Pop",
    "Rap"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -5930,6 +5992,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -6006,6 +6069,7 @@
    "Pop",
    "Humour"
   ],
+  "type": "saison",
   "mois": [
    "juin",
    "juillet"
@@ -6080,6 +6144,7 @@
    "Hip-hop",
    "Soul"
   ],
+  "type": "ville",
   "mois": [
    "août",
    "septembre"
@@ -6127,6 +6192,7 @@
    "Rock",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -6204,6 +6270,7 @@
   "genres": [
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "juin"
   ],
@@ -6250,6 +6317,7 @@
    "Soul",
    "Rock"
   ],
+  "type": "saison",
   "mois": [
    "juillet"
   ],
@@ -6305,6 +6373,7 @@
    "Rock",
    "Indie"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -6371,6 +6440,7 @@
    "Musiques du monde",
    "Musiques actuelles"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -6441,6 +6511,7 @@
    "Musique classique",
    "Jazz"
   ],
+  "type": "classique",
   "mois": [
    "juillet"
   ],
@@ -6494,6 +6565,7 @@
    "Pop",
    "Folk"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -6555,6 +6627,7 @@
   "genres": [
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "janvier"
   ],
@@ -6656,6 +6729,7 @@
    "Électro",
    "Techno"
   ],
+  "type": "ville",
   "mois": [
    "février",
    "juillet"
@@ -6727,6 +6801,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -6793,6 +6868,7 @@
    "Rock",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -6896,6 +6972,7 @@
    "Rap",
    "Électro"
   ],
+  "type": "ville",
   "mois": [
    "avril"
   ],
@@ -6988,6 +7065,7 @@
    "Rock",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -7037,6 +7115,7 @@
    "Rock",
    "Éthique"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -7139,6 +7218,7 @@
   "genres": [
    "Musiques du monde"
   ],
+  "type": "ville",
   "mois": [
    "juillet"
   ],
@@ -7247,6 +7327,7 @@
    "Techno",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -7304,6 +7385,7 @@
   "genres": [
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -7353,6 +7435,7 @@
    "Musique baroque",
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "septembre"
   ],
@@ -7397,6 +7480,7 @@
   "genres": [
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "août"
   ],
@@ -7442,6 +7526,7 @@
    "Musiques du monde",
    "Festival engagé"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet",
    "août"
@@ -7495,6 +7580,7 @@
    "Folk",
    "Musiques du monde"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -7586,6 +7672,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "ville",
   "mois": [
    "juin",
    "juillet"
@@ -7700,6 +7787,7 @@
    "Électro",
    "Festival en montagne"
   ],
+  "type": "montagne",
   "mois": [
    "mars"
   ],
@@ -7795,6 +7883,7 @@
   "genres": [
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "juillet",
    "août"
@@ -7848,6 +7937,7 @@
    "Rock",
    "Pop"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -7894,6 +7984,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "saison",
   "mois": [
    "juillet"
   ],
@@ -7971,6 +8062,7 @@
    "Musiques actuelles",
    "Convention professionnelle"
   ],
+  "type": "ville",
   "mois": [
    "octobre"
   ],
@@ -8020,6 +8112,7 @@
    "Spectacle vivant",
    "Musique"
   ],
+  "type": "saison",
   "mois": [
    "juillet",
    "août"
@@ -8113,6 +8206,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "ville",
   "mois": [],
   "dates": "À confirmer",
   "iso": null,
@@ -8155,6 +8249,7 @@
   "genres": [
    "Musiques du monde"
   ],
+  "type": "ville",
   "mois": [
    "juin"
   ],
@@ -8199,6 +8294,7 @@
   "genres": [
    "Musiques du monde"
   ],
+  "type": "saison",
   "mois": [
    "juillet"
   ],
@@ -8280,6 +8376,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -8335,6 +8432,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "saison",
   "mois": [],
   "dates": "À confirmer",
   "iso": null,
@@ -8381,6 +8479,7 @@
   "genres": [
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -8426,6 +8525,7 @@
    "Musique classique",
    "Musique sacrée"
   ],
+  "type": "classique",
   "mois": [
    "août"
   ],
@@ -8477,6 +8577,7 @@
   "genres": [
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "juillet"
   ],
@@ -8550,6 +8651,7 @@
   "genres": [
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [],
   "dates": "À confirmer",
   "iso": null,
@@ -8593,6 +8695,7 @@
    "Opéra",
    "Musique classique"
   ],
+  "type": "classique",
   "mois": [
    "juillet",
    "août"
@@ -8639,6 +8742,7 @@
    "Musique classique",
    "Spectacle vivant"
   ],
+  "type": "classique",
   "mois": [
    "septembre"
   ],
@@ -8685,6 +8789,7 @@
    "Électro",
    "Musiques actuelles"
   ],
+  "type": "ville",
   "mois": [
    "janvier",
    "février"
@@ -8731,6 +8836,7 @@
    "Rock",
    "Musiques actuelles"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -8777,6 +8883,7 @@
    "Pop",
    "Rap"
   ],
+  "type": "plein-air",
   "mois": [
    "janvier"
   ],
@@ -8823,6 +8930,7 @@
    "Chanson",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet",
    "août"
@@ -8961,6 +9069,7 @@
    "Chants de marins",
    "Musiques du monde"
   ],
+  "type": "ville",
   "mois": [
    "août"
   ],
@@ -9031,6 +9140,7 @@
    "Traditions bretonnes",
    "Musiques celtiques"
   ],
+  "type": "ville",
   "mois": [
    "août"
   ],
@@ -9089,6 +9199,7 @@
    "Metal",
    "Hard rock"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -9180,6 +9291,7 @@
    "Techno",
    "Hard music"
   ],
+  "type": "plein-air",
   "mois": [
    "mai"
   ],
@@ -9229,6 +9341,7 @@
    "Rock",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -9307,6 +9420,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "plein-air",
   "mois": [
    "mai"
   ],
@@ -9375,6 +9489,7 @@
    "Rock",
    "Pop"
   ],
+  "type": "ville",
   "mois": [
    "août"
   ],
@@ -9423,6 +9538,7 @@
   "genres": [
    "Jazz"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -9468,6 +9584,7 @@
    "Jazz",
    "Folk"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -9514,6 +9631,7 @@
    "Blues",
    "Musiques actuelles"
   ],
+  "type": "ville",
   "mois": [
    "octobre"
   ],
@@ -9562,6 +9680,7 @@
    "Électro",
    "Festival en montagne"
   ],
+  "type": "montagne",
   "mois": [
    "décembre"
   ],
@@ -9614,6 +9733,7 @@
    "Électro",
    "Festival en montagne"
   ],
+  "type": "montagne",
   "mois": [
    "janvier"
   ],
@@ -9667,6 +9787,7 @@
    "Électro",
    "Festival en montagne"
   ],
+  "type": "montagne",
   "mois": [
    "mars"
   ],
@@ -9746,6 +9867,7 @@
    "Rock",
    "Festival en montagne"
   ],
+  "type": "montagne",
   "mois": [
    "mars"
   ],
@@ -9798,6 +9920,7 @@
    "Électro",
    "Festival en montagne"
   ],
+  "type": "montagne",
   "mois": [
    "mars"
   ],
@@ -9850,6 +9973,7 @@
    "Techno",
    "Électro"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -9901,6 +10025,7 @@
   "genres": [
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "mai"
   ],
@@ -9953,6 +10078,7 @@
    "Électro",
    "Pop"
   ],
+  "type": "plein-air",
   "mois": [
    "mai"
   ],
@@ -10049,6 +10175,7 @@
    "Drum & bass",
    "Bass"
   ],
+  "type": "ville",
   "mois": [
    "mars"
   ],
@@ -10094,6 +10221,7 @@
    "Techno",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "mai"
   ],
@@ -10142,6 +10270,7 @@
    "Pop",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -10194,6 +10323,7 @@
    "Électro",
    "Indie"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -10242,6 +10372,7 @@
    "Drum & bass",
    "Dubstep"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -10293,6 +10424,7 @@
   "genres": [
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -10338,6 +10470,7 @@
    "Punk",
    "Rock"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -10382,6 +10515,7 @@
   "genres": [
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -10428,6 +10562,7 @@
    "Pop",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -10527,6 +10662,7 @@
    "Rock",
    "Chanson"
   ],
+  "type": "plein-air",
   "mois": [
    "juin"
   ],
@@ -10621,6 +10757,7 @@
    "Électro",
    "Chanson"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -10729,6 +10866,7 @@
    "Rap",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -10815,6 +10953,7 @@
    "Reggae",
    "Musiques du monde"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -10908,6 +11047,7 @@
    "Rock",
    "Chanson"
   ],
+  "type": "plein-air",
   "mois": [
    "septembre"
   ],
@@ -10995,6 +11135,7 @@
    "Pop",
    "Festival en montagne"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -11049,6 +11190,7 @@
    "Chanson",
    "Écoresponsable"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet",
    "août"
@@ -11120,6 +11262,7 @@
    "Indie",
    "Électro"
   ],
+  "type": "plein-air",
   "mois": [
    "septembre"
   ],
@@ -11193,6 +11336,7 @@
    "Musiques du monde",
    "Dancehall"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet",
    "août"
@@ -11272,6 +11416,7 @@
    "Chanson",
    "Rap"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -11394,6 +11539,7 @@
    "Rap",
    "Hip-hop"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -11493,6 +11639,7 @@
    "Électro",
    "Chanson"
   ],
+  "type": "ville",
   "mois": [
    "mai"
   ],
@@ -11582,6 +11729,7 @@
    "Musiques caribéennes",
    "Musiques latines"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],
@@ -11689,6 +11837,7 @@
    "Musiques du monde",
    "Écoresponsable"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -11825,6 +11974,7 @@
    "Électro",
    "Chanson"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -11962,6 +12112,7 @@
    "Indie",
    "Écoresponsable"
   ],
+  "type": "plein-air",
   "mois": [
    "juillet"
   ],
@@ -12040,6 +12191,7 @@
    "Pop",
    "Rap"
   ],
+  "type": "plein-air",
   "mois": [
    "août"
   ],

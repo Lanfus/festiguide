@@ -50,7 +50,8 @@ def fiche_dates(fests):
     today = datetime.date.today().isoformat()
     new = {}
     for f in fests:
-        h = hashlib.sha1(json.dumps(f, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+        # « type » (classement éditorial) est exclu : le changer ne modifie pas les infos de la fiche.
+        h = hashlib.sha1(json.dumps({k: v for k, v in f.items() if k != "type"}, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
         prev = old.get(f["slug"])
         new[f["slug"]] = {"h": h, "d": prev["d"] if prev and prev.get("h") == h else today}
     LASTMOD_FILE.write_text(json.dumps(new, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
@@ -93,6 +94,17 @@ def affiche_html(f):
 
 MOIS_ORDRE = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
               "août", "septembre", "octobre", "novembre", "décembre"]
+
+
+# Types d'évènement (demandé par Florent le 11/12/2026, pour distinguer les formats et faciliter la recherche).
+# Clé stockée dans festivals.json (champ « type »), libellé court des filtres, phrase d'explication.
+TYPES = {
+    "plein-air": ("Grand festival en plein air", "Plusieurs scènes sur un site en plein air, souvent avec camping."),
+    "ville": ("En ville et en salles", "Concerts répartis dans une ville, ses salles, ses rues ou ses places."),
+    "saison": ("Saison de concerts", "Un lieu, un ou deux concerts par soir pendant plusieurs semaines."),
+    "classique": ("Classique et opéra", "Musique classique, baroque, sacrée ou lyrique."),
+    "montagne": ("Au ski et en montagne", "Concerts en station, souvent avec forfait et hébergement."),
+}
 
 
 ABBR = {"janvier": "janv.", "février": "févr.", "avril": "avr.", "juillet": "juil.", "septembre": "sept.",
@@ -859,7 +871,7 @@ def build(fests):
         thumb = (f'<span class="thumb"><img src="{af[0]}" width="{af[1]}" height="{af[2]}" alt="" loading="lazy" decoding="async"></span>'
                  if af else '<span class="thumb"></span>')
         geo_attr = f' data-lat="{f["geo"][0]}" data-lon="{f["geo"][1]}"' if f.get("geo") else ""
-        cards += f'''<article class="card" data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-visit="{f.get("visiteurs") or ""}" data-price="{"" if pn is None else pn}" data-free="{1 if is_free(f) else 0}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}"{geo_attr}>
+        cards += f'''<article class="card" data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-visit="{f.get("visiteurs") or ""}" data-price="{"" if pn is None else pn}" data-free="{1 if is_free(f) else 0}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}" data-type="{esc(f.get("type") or "")}"{geo_attr}>
   {date_block(f)}{thumb}
   <div class="what"><h3><a href="{f["slug"]}.html">{esc(f["name"])}</a></h3>
   <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}</div>
@@ -873,6 +885,10 @@ def build(fests):
             gcount[g] = gcount.get(g, 0) + 1
     top_g = sorted(gcount, key=lambda g: (-gcount[g], norm(g)))[:8]
     months_html = "".join(f'<button type="button" class="mt" data-m="{m}"><span>{ABBR.get(m, m)}</span><b>{mcount[m]}</b></button>' for m in mois_dispo)
+    tcount = {t: sum(1 for f in fests if f.get("type") == t) for t in TYPES}
+    types_html = "".join(f'<button type="button" class="tc" data-t="{t}" title="{esc(TYPES[t][1])}">{esc(TYPES[t][0])} <b>{tcount[t]}</b></button>'
+                         for t in TYPES if tcount[t])
+    types_opt = "".join(f'<option value="{t}">{esc(TYPES[t][0])}</option>' for t in TYPES if tcount[t])
     genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{esc(g)} <b>{gcount[g]}</b></button>' for g in top_g)
     nb_free = sum(1 for f in fests if is_free(f))
     opt = lambda vals: "".join(f"<option>{esc(v)}</option>" for v in vals)
@@ -891,6 +907,7 @@ def build(fests):
 <input id="q" type="search" placeholder="Festival, ville ou région" aria-label="Rechercher">
 <select id="mois" aria-label="Mois"><option value="">Tous les mois</option>{opt(mois_dispo)}</select>
 <select id="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
+<select id="type" aria-label="Type d'évènement"><option value="">Tous les types</option>{types_opt}</select>
 <select id="genre" aria-label="Genre"><option value="">Tous les genres</option>{opt(genres)}</select>
 <select id="budget" aria-label="Budget"><option value="">Tous les budgets</option><option value="free">Entrée libre</option><option value="30">Dès 30 € ou moins</option><option value="80">Dès 80 € ou moins</option></select>
 <select id="tri" aria-label="Trier"><option value="date">Tri : date de début</option><option value="gros">Tri : les plus gros d'abord</option><option value="prix">Tri : prix croissant</option><option value="az">Tri : A → Z</option><option value="proche">Tri : près de chez moi</option></select>
@@ -898,6 +915,7 @@ def build(fests):
 </section>
 <p id="geo-msg" class="wrap geo-msg" role="status" data-def="Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.">Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.</p>
 <section class="wrap quick" aria-label="Raccourcis">
+<div class="tchips" role="group" aria-label="Filtrer par type d'évènement">{types_html}</div>
 <div class="months" role="group" aria-label="Filtrer par mois">{months_html}</div>
 <div class="gchips" role="group" aria-label="Filtrer par style">{genres_html}</div>
 </section>
@@ -1015,6 +1033,7 @@ def build(fests):
 <li><strong>Dates :</strong> {esc(f.get("dates") or "À confirmer")} <span class="badge {badge}">{esc(f.get("status") or "")}</span></li>
 <li><strong>Lieu :</strong> {esc(f.get("venue") or f.get("city") or "")}</li>
 <li><strong>Ville :</strong> {esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""}, {esc(f.get("country") or "France")}</li>
+<li><strong>Type :</strong> {esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</li>
 <li><strong>Style :</strong> {gen}</li>
 </ul>
 <p class="small">{esc(f.get("status_note") or "")}</p>
@@ -1570,7 +1589,7 @@ CSS = r'''
 html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
 ::selection{background:var(--pop);color:var(--ink)}
 button,a,[role=button],summary{touch-action:manipulation}
-button,.btn,.mt,.gc{-webkit-user-select:none;user-select:none}
+button,.btn,.mt,.gc,.tc{-webkit-user-select:none;user-select:none}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-variant-numeric:tabular-nums}
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--accent);padding:8px 16px;border-radius:6px;font-weight:600}
 .skip:focus{left:8px;outline:3px solid var(--pop-d)}
@@ -1649,6 +1668,12 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .mt[aria-pressed=true] b{color:var(--pop)}
 .mt[aria-pressed=true] span{color:#fff}
 .mt:disabled{opacity:.4;cursor:default}
+.tchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tc{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease),transform .12s var(--ease)}
+.tc b{color:var(--muted);font-weight:400;font-size:.82em;margin-left:3px}
+.tc[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.tc[aria-pressed=true] b{color:var(--pop)}
+.tc:active{transform:scale(.97)}
 .gchips{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px}
 .gc{transition:color .15s var(--ease),border-color .15s var(--ease),transform .12s var(--ease);background:none;border:0;border-bottom:2px solid transparent;padding:8px 0 6px;color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer}
 .gc b{color:var(--muted);font-weight:400;font-size:.82em;margin-left:3px}
@@ -1827,6 +1852,8 @@ a:hover{text-decoration-thickness:2px}
 .hero{--scene:140px;padding:28px 0 calc(var(--scene) + 8px);background:linear-gradient(160deg,#7b1e3a 0%,#5f1c40 60%,#4a1d42 100%)}
 .hero::before{width:340px;height:340px;right:-130px;top:-120px;opacity:.28}
 .filters input{flex:1 1 100%;min-width:0}
+.tchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin:0 -20px 14px;padding:0 20px}
+.tc{flex:0 0 auto;white-space:nowrap}
 .filters select{flex:1 1 calc(50% - 4px);min-width:0;height:44px;padding:0 10px;font-size:16px}
 .geo-btn{flex:1 1 100%;justify-content:center;height:44px}
 .card{grid-template-columns:64px minmax(0,1fr) 44px;gap:4px 14px;align-items:start;padding:16px 0}
@@ -1883,29 +1910,33 @@ JS = r'''
   var mois = document.getElementById('mois');
   var region = document.getElementById('region');
   var genre = document.getElementById('genre');
+  var type = document.getElementById('type');
   var budget = document.getElementById('budget');
   var tri = document.getElementById('tri');
   var grid = document.getElementById('grid');
   var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
   var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
+  var tcs = Array.prototype.slice.call(document.querySelectorAll('.tc'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var count = document.getElementById('count');
   var empty = document.getElementById('empty');
   var reset = document.getElementById('reset');
   function norm(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   function apply() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, b = budget.value, n = 0;
+    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, b = budget.value, n = 0;
     cards.forEach(function (c) {
       var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
                (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
                (!r || c.dataset.region === r) &&
                (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
+               (!t || c.dataset.type === t) &&
                (!b || (b === 'free' ? c.dataset.free === '1' : (c.dataset.price !== '' && parseFloat(c.dataset.price) <= parseFloat(b))));
       c.hidden = !ok;
       if (ok) n++;
     });
     mts.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.m === m ? 'true' : 'false'); });
     gcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.g === g ? 'true' : 'false'); });
+    tcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.t === t ? 'true' : 'false'); });
     count.textContent = n + (n > 1 ? ' festivals' : ' festival');
     empty.hidden = n !== 0;
   }
@@ -1964,12 +1995,13 @@ JS = r'''
   });
   mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
   gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
-  [q, mois, region, genre, budget].forEach(function (el) {
+  tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
+  [q, mois, region, type, genre, budget].forEach(function (el) {
     el.addEventListener('input', apply);
     el.addEventListener('change', apply);
   });
   if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; genre.value = ''; budget.value = ''; apply();
+    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; budget.value = ''; apply();
   });
   apply();
 })();
