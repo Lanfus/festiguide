@@ -1660,5 +1660,811 @@
    "Food trucks et stands de restauration.",
    "https://yardland.paris/infos-pratiques/"
   ]
+ },
+ "esperanzah": {
+  "bar": [
+   "Boissons sans alcool proposées, bar à cocktails dans les Jardins suspendus près de la Tente berbère.",
+   "https://www.esperanzah.be/faq"
+  ],
+  "restauration": [
+   "Le Comptoir des Saveurs réunit des restaurateurs avec options végé, vegan, sans gluten et halal.",
+   "https://www.esperanzah.be/faq"
+  ],
+  "eau": [
+   "Des robinets d'eau potable gratuits se trouvent près de tous les bars et dans les deux campings.",
+   "https://www.esperanzah.be/faq"
+  ],
+  "animations": [
+   "Un village enfants et le Baz'Art d'artisans et créateurs complètent la musique.",
+   "https://www.esperanzah.be/faq"
+  ],
+  "camping": [
+   "Deux campings organisés : camping famille pour dormir au calme, camping festif pour faire la fête toute la nuit.",
+   "https://www.esperanzah.be/faq"
+  ],
+  "parking": [
+   "Des parkings vélo gratuits sont à l'entrée 1 et à l'entrée de chaque camping, avec des agents de sécurité à proximité.",
+   "https://www.esperanzah.be/faq"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "jazz-a-junas": {
+  "restauration": [
+   "Alimentation en produits bio avec moins de viande et des repas végétariens.",
+   "https://www.jazzajunas.fr/infos/"
+  ],
+  "parking": [
+   "Un parking à vélo est prévu et le covoiturage est encouragé.",
+   "https://www.jazzajunas.fr/infos/"
+  ],
+  "pmr": [
+   "Accès adapté aux PMR et boucle magnétique pour les personnes malentendantes.",
+   "https://www.jazzajunas.fr/infos/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "lasemo": {
+  "camping": [
+   "Camping festif au Champ, camping calme et famille à Brunehault, et camping Cocon.",
+   "https://www.lasemo.be/faq/"
+  ],
+  "parking": [
+   "Le parking se réserve selon la formule : P1 pour un jour, P2 pour les campeurs, P3 pour le pass 3 jours sans camping.",
+   "https://www.lasemo.be/faq/"
+  ],
+  "pmr": [
+   "Équipe accessibilité en chasubles bleues, toilettes PMR, plaques de roulage, dépose-minute et places de parking PMR sur réservation.",
+   "https://www.lasemo.be/accessibilite/"
+  ],
+  "cashless": [
+   "Le paiement se fait en Pépettes chargées sur le bracelet ; le solde se fait rembourser après le festival, sauf Pépettes de prévente.",
+   "https://www.lasemo.be/faq/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "les-3-elephants": {
+  "bar": [
+   "Les verres du festival sont consignés 1 €, rendus aux points de collecte.",
+   "https://www.les3elephants.com/reglement/"
+  ],
+  "restauration": [
+   "Plusieurs foodtrucks nourrissent les festivaliers chaque année.",
+   "https://www.les3elephants.com/pratique/"
+  ],
+  "eau": [
+   "Les gourdes vides sont tolérées à l'entrée.",
+   "https://www.les3elephants.com/reglement/"
+  ],
+  "pmr": [
+   "Plateforme surélevée PMR à la Scène du Square, toilettes adaptées, borne de recharge pour fauteuils électriques et prise en charge sur appel.",
+   "https://www.les3elephants.com/accessibilite/"
+  ],
+  "consigne": [
+   "Pas de vestiaire au festival : chacun garde ses effets personnels.",
+   "https://www.les3elephants.com/reglement/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "nuits-de-la-guitare-de-patrimonio": {
+  "restauration": [
+   "Des professionnels locaux proposent une restauration variée à l'intérieur du site.",
+   "https://www.festival-guitare-patrimonio.com/informations.php"
+  ],
+  "parking": [
+   "Des parkings sont aménagés sur la route en direction de Saint-Florent.",
+   "https://www.festival-guitare-patrimonio.com/informations.php"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "festival-de-saint-cere": {
+  "bar": [
+   "Le bar du Bistrot de l'Usine ouvre 2 h avant les concerts du soir et ferme à 2 h du matin.",
+   "https://festival-saint-cere.com/infos-tarifs/"
+  ],
+  "restauration": [
+   "Repas de saison sur réservation (12 € à l'Usine, 17 € à Montal, 24 € à Castelnau) et food trucks dans la cour de l'Usine.",
+   "https://festival-saint-cere.com/infos-tarifs/"
+  ],
+  "eau": [
+   "Apportez une gourde : tous les lieux n'ont pas de point d'eau, mais des toilettes publiques avec points d'eau sont proches.",
+   "https://festival-saint-cere.com/infos-tarifs/"
+  ],
+  "parking": [
+   "Des navettes relient les parkings aux châteaux de Castelnau-Bretenoux et de Montal.",
+   "https://festival-saint-cere.com/infos-tarifs/"
+  ],
+  "pmr": [
+   "Théâtre de l'Usine aménagé pour la mobilité réduite avec dépose-minute ; accès variable selon les lieux (marches à Montal).",
+   "https://festival-saint-cere.com/infos-tarifs/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "festival-django-reinhardt": {
+  "bar": [
+   "Les bars du festival sont tenus par des bénévoles.",
+   "https://www.festivaldjangoreinhardt.com/informations-pratiques/benevoles/"
+  ],
+  "camping": [
+   "Pas de camping sur le site : le camping de Samoreau est relié au festival par une navette gratuite toutes les heures ; celui de Samois est fermé au public.",
+   "https://www.festivaldjangoreinhardt.com/informations-pratiques/ou-dormir/"
+  ],
+  "parking": [
+   "Un parking à vélo gratuit et surveillé, avec racks pour les antivols.",
+   "https://www.festivaldjangoreinhardt.com/informations-pratiques/festival-django-reinhardt/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "festival-des-filets-bleus": {
+  "bar": [
+   "Des bars et des stands de nourriture sont installés sur le festival.",
+   "https://www.festivaldesfiletsbleus.bzh/"
+  ],
+  "restauration": [
+   "Restauration midi et soir : crêpes, galettes saucisses, frites, burgers, moules, soupe de poisson.",
+   "https://www.festivaldesfiletsbleus.bzh/"
+  ],
+  "animations": [
+   "Le Village de la mer fait découvrir la pêche et ses métiers.",
+   "https://www.festivaldesfiletsbleus.bzh/"
+  ],
+  "parking": [
+   "Parking relais P1 avec navette gratuite vers le centre-ville ; parkings bleus gratuits, jaunes payants.",
+   "https://www.festivaldesfiletsbleus.bzh/infos.html"
+  ],
+  "pmr": [
+   "Le parking du Lin est réservé aux PMR et aux détenteurs d'une carte mobilité.",
+   "https://www.festivaldesfiletsbleus.bzh/infos.html"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "nuits-du-sud": {
+  "restauration": [
+   "Les restaurants de la place du Grand Jardin sont dans l'enceinte ; d'autres adresses dans la cité historique.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "eau": [
+   "Un point d'eau, la fontaine, se trouve au milieu de la place du Grand Jardin.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "camping": [
+   "Pas de camping festivalier : le festival est en plein centre-ville de Vence.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "parking": [
+   "Parkings à 2 € le soir (E.Leclerc dès 19h, les autres dès 20h) ; navette depuis le parking Saint-Anne certains soirs de juillet.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "pmr": [
+   "Partenariat avec Handica Service et places de parking dédiées.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "consigne": [
+   "Un vestiaire-consigne garde les objets interdits jusqu'à la dernière note de la soirée.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "cashless": [
+   "Paiement sur place en espèces ou en carte bancaire.",
+   "https://www.nuitsdusud.com/faq/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "jazz-middelheim": {
+  "bar": [
+   "Boissons proposées par des partenaires locaux ; gobelets réutilisables avec 1,5 € de consigne.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "restauration": [
+   "Plusieurs partenaires food locaux proposent un grand choix de nourriture et de boissons.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "eau": [
+   "Apportez une bouteille vide à remplir d'eau sur place ; nourriture et boissons personnelles interdites.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "parking": [
+   "Pas de parking proposé par le festival ; environ 2 500 places vélo dans le parc.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "pmr": [
+   "Chemins pavés vers les scènes, toilettes adaptées et places de parking spéciales sur demande préalable.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "consigne": [
+   "Des casiers sont disponibles sur le festival, moyennant une petite participation.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "cashless": [
+   "Paiement surtout cashless avec bracelet rechargeable via Bancontact Pay ou aux caisses ; pas de retrait d'espèces sur place.",
+   "https://www.jazzmiddelheim.eu/faq"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "chauffer-dans-la-noirceur": {
+  "bar": [
+   "Le bar et la restauration fonctionnent jusqu'à la fin des concerts.",
+   "https://association.chaufferdanslanoirceur.org/infos-pratiques/"
+  ],
+  "restauration": [
+   "L'Épicerie sert des petits déjeuners dès 10h ; foodtrucks et rôtisserie ouvrent dès midi.",
+   "https://association.chaufferdanslanoirceur.org/infos-pratiques/"
+  ],
+  "camping": [
+   "Camping gratuit sans réservation, adossé au site, avec douches et toilettes sèches, ouvert dès le jeudi soir.",
+   "https://association.chaufferdanslanoirceur.org/infos-pratiques/"
+  ],
+  "parking": [
+   "Un parking à vélo sécurisé se trouve à l'entrée du festival ; navettes gratuites sur réservation.",
+   "https://association.chaufferdanslanoirceur.org/venir-au-festival/"
+  ],
+  "cashless": [
+   "La carte bancaire est privilégiée ; les espèces peuvent être créditées sur une carte cashless.",
+   "https://association.chaufferdanslanoirceur.org/infos-pratiques/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "pete-the-monkey": {
+  "restauration": [
+   "De nombreux stands food sont présents sur le festival.",
+   "https://petethemonkeyfestival.org/infos"
+  ],
+  "animations": [
+   "Espace saunas et bains froids, Cosmic Cocoon (yoga, massage, art-thérapie), activités en plein air et parade le samedi.",
+   "https://petethemonkeyfestival.org/line-up"
+  ],
+  "camping": [
+   "Le camping est à 5 minutes à pied du festival, avec un tipi village ; pass camping et tipi uniques.",
+   "https://petethemonkeyfestival.org/infos"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "durbuy-rock-festival": {
+  "bar": [
+   "Le bar ferme à 1h30 le vendredi et à 1h le samedi.",
+   "https://www.durbuyrock.be/programmation/"
+  ],
+  "restauration": [
+   "Au camping : deux ou trois stands (burgers artisanaux, pita, végé), boissons, café et petits déjeuners.",
+   "https://www.durbuyrock.be/camping/"
+  ],
+  "camping": [
+   "Camping sur place avec droit d'entrée de 10 € en cash, bracelet camping obligatoire ; feu, véhicules et verre interdits.",
+   "https://www.durbuyrock.be/camping/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "golden-coast": {
+  "camping": [
+   "Un camping est installé aux abords du festival et se réserve en ligne ; les détails pratiques seront publiés plus tard.",
+   "https://goldencoastfestival.com/billetterie/"
+  ],
+  "cashless": [
+   "Le compte cashless se précharge à l'achat du pass, entre 10 € et 60 €.",
+   "https://goldencoastfestival.com/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "werchter-parklife": {
+  "parking": [
+   "Les tickets de parking sont vendus environ un mois avant le festival.",
+   "https://www.werchterparklife.be/nl/info/tickets"
+  ],
+  "pmr": [
+   "Plateforme surélevée pour fauteuils roulants sur billet spécifique ; parking PMR payant et entrée adaptée sur demande.",
+   "https://www.werchterparklife.be/nl/info/tickets"
+  ],
+  "cashless": [
+   "Le festival est cashless : on paie nourriture et boissons avec des Coins, achetables via QR code, appli ou caisses.",
+   "https://www.werchterparklife.be/nl/info/tickets"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "ronquieres-festival": {
+  "eau": [
+   "Seules sont admises à l'entrée une bouteille d'eau de 1,5 L pleine et scellée et une gourde vide de 500 ml maximum.",
+   "https://ronquieresfestival.be/infos/f-a-q/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "musicalarue": {
+  "camping": [
+   "Un camping accueille les festivaliers, avec un stand bracelets pour les pass 2 et 3 jours le vendredi.",
+   "https://www.musicalarue.com/le-festival/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "la-nuit-de-l-erdre": {
+  "camping": [
+   "Un camping au sein du festival propose des formules Standard, Tout Confort (tente 2 ou 4 personnes) et Vans.",
+   "https://lanuitdelerdre.fr/"
+  ],
+  "parking": [
+   "Un grand parking est ouvert aux festivaliers ; les campeurs ont un parking surveillé près du camping, du jeudi au dimanche.",
+   "https://lanuitdelerdre.fr/infos-pratiques/venir/"
+  ],
+  "pmr": [
+   "Accès prioritaire, parking réservé, navette adaptée, plateforme surélevée avec boissons et restauration, boucles magnétiques et gilets vibrants.",
+   "https://lanuitdelerdre.fr/accessibilite/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "rock-zottegem": {
+  "bar": [
+   "Boissons et repas s'achètent avec des bons dans l'appli Swipedrinks, à scanner au bar.",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
+  "restauration": [
+   "Une zone de restauration propose des plats à tarifs démocratiques ; les barbecues personnels sont interdits.",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
+  "camping": [
+   "Camping sur place : caution de 5 € contre un Trashpass et un sac poubelle, rendue au départ.",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
+  "consigne": [
+   "Des casiers se louent sur place et se partagent via la webapp Mobile Locker.",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "paradise-city": {
+  "bar": [
+   "Plusieurs bars sont présents sur le site et au camping ; l'alcool personnel est interdit.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "restauration": [
+   "Nombreux food trucks sur le site ; nourriture et boissons personnelles interdites.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "eau": [
+   "Des fontaines d'eau potable gratuites sont installées sur le site ; les gourdes en plastique réutilisable vides sont admises.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "camping": [
+   "Le camping ouvre dès 11h le vendredi.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "pmr": [
+   "L'accès en fauteuil roulant n'est pas garanti : le terrain n'est pas pavé et peut devenir impraticable sous la pluie.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "consigne": [
+   "Des casiers payants sont disponibles près de l'entrée (7 € petit, 9 € grand).",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "cashless": [
+   "Le festival est cashless : on recharge son bracelet par carte ou paiement mobile.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "sons-d-hiver": {
+  "parking": [
+   "Parking gratuit les soirs de spectacle près du Théâtre Jacques Carat à Cachan, et à l'Hôtel de Ville de Créteil.",
+   "https://www.sonsdhiver.org/infos-pratiques/"
+  ],
+  "releve": "2026-12-11"
+ },
+ "ostend-beach-festival": {
+  "bar": [
+   "Une large offre de boissons est disponible toute la journée et la nuit ; boissons extérieures interdites.",
+   "https://www.ostendbeach.be/en/faq"
+  ],
+  "restauration": [
+   "De nombreux vendeurs proposent à manger toute la journée et la nuit ; nourriture extérieure interdite.",
+   "https://www.ostendbeach.be/en/faq"
+  ],
+  "camping": [
+   "Un camping du festival est proposé sur la côte, à côté d'hôtels et d'appartements à Ostende.",
+   "https://www.ostendbeach.be/en/info"
+  ],
+  "pmr": [
+   "Le sol sableux rend l'entrée difficile en fauteuil roulant.",
+   "https://www.ostendbeach.be/en/faq"
+  ],
+  "consigne": [
+   "Des casiers surveillés se louent sur le site, en plusieurs tailles.",
+   "https://www.ostendbeach.be/en/faq"
+  ],
+  "releve": "2026-12-11"
+ },
+ "festival-du-chant-de-marin": {
+  "bar": [
+   "Des buvettes sont tenues sur le site par les bénévoles.",
+   "https://www.paimpol-festival.bzh/infos-pratiques/benevoles/"
+  ],
+  "restauration": [
+   "Des stands de restauration sont présents sur le site.",
+   "https://www.paimpol-festival.bzh/infos-pratiques/benevoles/"
+  ],
+  "animations": [
+   "Environ 200 bateaux du patrimoine font escale dans le port de Paimpol.",
+   "https://www.paimpol-festival.bzh/"
+  ],
+  "camping": [
+   "Le festival n'a pas de camping ; Paimpol dispose d'un camping municipal.",
+   "https://www.paimpol-festival.bzh/infos-pratiques/f-a-q/"
+  ],
+  "parking": [
+   "Parkings en périphérie avec navettes vers le site, et parkings dédiés aux camping-cars.",
+   "https://www.paimpol-festival.bzh/infos-pratiques/f-a-q/"
+  ],
+  "pmr": [
+   "Parking PMR à la Corne de la Gare, plateforme PMR devant la Scène Stan Hugill et guichet adapté place de la République.",
+   "https://www.paimpol-festival.bzh/infos-pratiques/f-a-q/"
+  ],
+  "consigne": [
+   "Une consigne pour casques et batteries est au stand prévention (Quai Neuf).",
+   "https://www.paimpol-festival.bzh/infos-pratiques/f-a-q/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "rock-n-poche": {
+  "camping": [
+   "Camping gratuit pour tout détenteur d'un billet, sans réservation pour les tentes ni les vans et camions aménagés.",
+   "https://www.rocknpoche.com/jachete-en-ligne/"
+  ],
+  "pmr": [
+   "Gratuité pour l'accompagnant d'une personne en situation de handicap, avec invitation à récupérer à l'entrée.",
+   "https://www.rocknpoche.com/jachete-en-ligne/"
+  ],
+  "cashless": [
+   "Il est possible de précharger son cashless avant le festival.",
+   "https://www.rocknpoche.com/jachete-en-ligne/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "festival-van-vlaanderen-gent": {
+  "pmr": [
+   "Les accompagnateurs de personnes titulaires de la European Disability Card entrent gratuitement avec un billet valide ; un accompagnement adapté est proposé pour certains concerts.",
+   "https://www.gentfestival.be/en/tickets"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "lovely-brive-festival": {
+  "pmr": [
+   "Les personnes à mobilité réduite passent par une entrée dédiée, au niveau de l'entrée grand public, avec une file séparée.",
+   "https://lovelybrivefestival.com/accessibilite/"
+  ],
+  "cashless": [
+   "Plus de carte cashless à recharger : on paie directement par carte bancaire, avec ou sans contact, à tous les points de vente.",
+   "https://lovelybrivefestival.com/billetterie-2027/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "antilliaanse-feesten": {
+  "eau": [
+   "Points d'eau potable au camping près du coin vaisselle des douches, et sur le site à l'entrée des deux blocs de toilettes.",
+   "https://antilliaansefeesten.be/nl/faq"
+  ],
+  "camping": [
+   "Grand camping avec une tente à grande piste de danse, boissons, repas, petit-déjeuner, recharge, ombre et boutique ; il faut un billet festival pour chaque jour de séjour.",
+   "https://antilliaansefeesten.be/nl/camping"
+  ],
+  "parking": [
+   "Parking gratuit à proximité immédiate du site ; navette gratuite depuis la mairie de Hoogstraten (vendredi et samedi).",
+   "https://antilliaansefeesten.be/nl/bereikbaarheid"
+  ],
+  "pmr": [
+   "Parking réservé, portail élargissable à l'entrée, rampes sur toutes les tentes-scènes et toilettes adaptées.",
+   "https://antilliaansefeesten.be/nl/faq"
+  ],
+  "releve": "2026-12-11"
+ },
+ "marseille-jazz-des-cinq-continents": {
+  "pmr": [
+   "Avec la Carte Mobilité Inclusion : tarif réduit sur tous les concerts, et accompagnateur gratuit si la carte mentionne « besoin d'accompagnement » (à réserver à l'avance).",
+   "https://www.marseillejazz.com/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "papillons-de-nuit": {
+  "camping": [
+   "L'accès au camping est offert avec tous les billets ; une contremarque est nécessaire pour le parking camping-cars.",
+   "https://papillonsdenuit.com/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "reggae-geel": {
+  "camping": [
+   "Pour camper sans stress, on peut louer une FestTent.",
+   "https://www.reggaegeel.com/"
+  ],
+  "consigne": [
+   "Des casiers sont à louer pour ranger ses objets de valeur.",
+   "https://www.reggaegeel.com/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "les-nuits-secretes": {
+  "pmr": [
+   "Entrée gratuite pour la personne qui accompagne une personne en situation de handicap, billet exonéré à demander par e-mail avec la carte mobilité inclusion.",
+   "https://lesnuitssecretes.com/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "cabourg-mon-amour": {
+  "camping": [
+   "Camping à 5 minutes à pied du festival, 5 € la nuit ; le bracelet camping se retire à la billetterie, à l'entrée du festival.",
+   "https://cabourgmonamour.fr/infos-pratiques"
+  ],
+  "releve": "2026-12-11"
+ },
+ "musiques-metisses": {
+  "bar": [
+   "Le bar du festival s'appelle Le Shebeen et se règle par carte cashless.",
+   "https://www.musiques-metisses.com/cashless/"
+  ],
+  "restauration": [
+   "Les foodtrucks acceptent la carte cashless du festival.",
+   "https://www.musiques-metisses.com/cashless/"
+  ],
+  "eau": [
+   "Les gourdes vides sont autorisées et se remplissent aux fontaines à eau réparties sur le site.",
+   "https://www.musiques-metisses.com/infos-pratiques/"
+  ],
+  "camping": [
+   "Il n'y a pas d'aire de camping sur le site ni à proximité immédiate.",
+   "https://www.musiques-metisses.com/infos-pratiques/"
+  ],
+  "parking": [
+   "Le grand parking de Bourgine est à 9 minutes à pied (700 m) ; un parking vélos et un parking PMR sont proches de l'entrée.",
+   "https://www.musiques-metisses.com/infos-pratiques/"
+  ],
+  "pmr": [
+   "Tout le site est accessible aux personnes à mobilité réduite, avec un stand APF France handicap et des gilets vibrants pour sourds et malentendants.",
+   "https://www.musiques-metisses.com/infos-pratiques/"
+  ],
+  "cashless": [
+   "Paiement dématérialisé pour le bar, la restauration et la boutique ; la carte se charge à l'avance ou sur place.",
+   "https://www.musiques-metisses.com/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "rose-festival": {
+  "bar": [
+   "Les bars ouvrent environ 14h-1h45 selon les jours du festival.",
+   "https://rosefestival.fr/infos-pratiques/"
+  ],
+  "restauration": [
+   "Des foodtrucks sont ouverts sur le site, aux mêmes horaires que les bars.",
+   "https://rosefestival.fr/infos-pratiques/"
+  ],
+  "pmr": [
+   "L'accueil PSH se réserve sur demande, avec des plateformes et places assises en nombre limité.",
+   "https://tickets.rosefestival.fr/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "les-gens-d-ere": {
+  "bar": [
+   "Plusieurs bars sont répartis sur la plaine du festival.",
+   "https://www.lesgensdere.be/infospratiques"
+  ],
+  "restauration": [
+   "Des espaces de restauration et des foodtrucks se trouvent sur la plaine.",
+   "https://www.lesgensdere.be/infospratiques"
+  ],
+  "animations": [
+   "Un chapiteau entier est dédié aux enfants jusqu'à 12 ans, avec châteaux gonflables et jeux.",
+   "https://www.lesgensdere.be/infospratiques"
+  ],
+  "camping": [
+   "Camping sur place à 16 € par personne, avec douches, sanitaires et point d'eau potable.",
+   "https://www.lesgensdere.be/infospratiques"
+  ],
+  "parking": [
+   "Les parkings du festival sont gratuits, avec navettes gratuites depuis Tournai.",
+   "https://www.lesgensdere.be/infospratiques"
+  ],
+  "pmr": [
+   "Un parking PMR fait face à l'entrée et des allées dallées facilitent les déplacements en fauteuil.",
+   "https://www.lesgensdere.be/infospratiques"
+  ],
+  "cashless": [
+   "Les bars et foodtrucks fonctionnent avec un bracelet cashless rechargeable par appli ou aux caisses.",
+   "https://www.lesgensdere.be/paiement-cahless"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "le-chien-a-plumes": {
+  "camping": [
+   "Le camping ouvre le vendredi 31 juillet à 12h et ferme le lundi 3 août à 12h ; les allers-retours avec le site sont interdits.",
+   "https://www.chienaplumes.fr/infos-pratiques/"
+  ],
+  "parking": [
+   "Un parking vélo surveillé est prévu à côté du site.",
+   "https://www.chienaplumes.fr/infos-pratiques/"
+  ],
+  "pmr": [
+   "L'accompagnateur d'une personne en situation de handicap bénéficie d'un pass gratuit.",
+   "https://www.chienaplumes.fr/billetterie/"
+  ],
+  "cashless": [
+   "Un système de paiement cashless est proposé sur le festival.",
+   "https://www.chienaplumes.fr/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "wecandance": {
+  "cashless": [
+   "Le festival est entièrement cashless : le bracelet sert d'entrée et de porte-monnaie pour boissons, nourriture et merchandising.",
+   "https://www.wecandance.be/info-faq"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "alcatraz-festival": {
+  "bar": [
+   "Les boissons se paient avec des jetons (drink coins) vendus au tarif normal du festival dès l'ouverture.",
+   "https://www.alcatraz.be/en/tickets"
+  ],
+  "camping": [
+   "Camping Graveyard ouvert du jeudi 9h au lundi midi, sanitaires et douches gratuits à moins de 400 m (billet camping obligatoire).",
+   "https://www.alcatraz.be/en/camping"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "rock-the-pistes": {
+  "bar": [
+   "Les buvettes servent en gobelets consignés (25 cl ou 40 cl) et carafes de 1,5 L.",
+   "https://www.rockthepistes.com/"
+  ],
+  "animations": [
+   "Le matin on skie sur les pistes, l'après-midi on assiste aux concerts en plein air.",
+   "https://www.rockthepistes.com/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "festival-radio-france-montpellier": {
+  "pmr": [
+   "Toutes les salles de spectacle sont accessibles aux personnes à mobilité réduite.",
+   "https://lefestival.eu/reservations/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "festival-dranouter": {
+  "bar": [
+   "Des bars à thème jalonnent le site.",
+   "http://www.festivaldranouter.be/nl"
+  ],
+  "restauration": [
+   "Des foodtrucks colorés proposent de quoi manger sur le site.",
+   "http://www.festivaldranouter.be/nl"
+  ],
+  "animations": [
+   "Le festival dispose d'une grande aire de jeux pour les enfants.",
+   "http://www.festivaldranouter.be/nl"
+  ],
+  "camping": [
+   "À partir de 2027, zone silencieuse réservée aux tentes et Mobilhome Camping séparé.",
+   "http://www.festivaldranouter.be/nl/tickets"
+  ],
+  "pmr": [
+   "Un camping d'assistance avec aide aux gestes quotidiens est ouvert aux personnes handicapées.",
+   "http://www.festivaldranouter.be/nl"
+  ],
+  "cashless": [
+   "Les consommations se paient avec des bongs, bons repas et boissons numériques.",
+   "http://www.festivaldranouter.be/nl/praktisch/ticketvragen"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "les-solidarites": {
+  "parking": [
+   "Parking festivaliers payant : 12 € le vendredi, 27 € le pass 3 jours, 45 € en parking mobilhome.",
+   "https://lessolidarites.be/tickets/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "v-and-b-fest": {
+  "pmr": [
+   "Les billets PMR/PSH s'achètent sur la billetterie générale ; le pôle accessibilité recontacte ensuite les personnes concernées.",
+   "https://vandbfest.fr/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "rampage-open-air": {
+  "bar": [
+   "Un bon boissons à 50 € se vend avec les billets, avec aussi un bon BBQ.",
+   "https://www.rampageopenair.eu/tickets"
+  ],
+  "restauration": [
+   "Un espace food & drinks permet de manger entre les sets.",
+   "https://www.rampageopenair.eu/"
+  ],
+  "animations": [
+   "Attractions, jeux et rencontres sont proposés autour du festival, et des activités au camping.",
+   "https://www.rampageopenair.eu/"
+  ],
+  "camping": [
+   "Camping classique avec location de tentes, glamping et zone calme en option.",
+   "https://www.rampageopenair.eu/"
+  ],
+  "parking": [
+   "Voiture et parking à préparer en amont ; navette Rampage Express et navettes gare-site jusqu'à 23h.",
+   "https://www.rampageopenair.eu/travel"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "main-square-festival": {
+  "pmr": [
+   "Places de stationnement et plateformes PMR en nombre limité, sur formulaire d'accueil PMR/PSH.",
+   "https://mainsquarefestival.fr/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "nuits-de-la-citadelle": {
+  "bar": [
+   "Une buvette (boissons uniquement) ouvre avant le spectacle, dès 20h.",
+   "https://www.nuitsdelacitadelle.fr/tarifs-et-reservations/"
+  ],
+  "pmr": [
+   "Une navette gratuite, sur réservation, dessert le Théâtre de la Citadelle et le Cloître Saint-Dominique.",
+   "https://www.nuitsdelacitadelle.fr/tarifs-et-reservations/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "snowboxx": {
+  "restauration": [
+   "Des brunchs à volonté lancent la journée.",
+   "https://www.snowboxx.com/faq"
+  ],
+  "animations": [
+   "Des soirées après-ski ont lieu chaque jour dès midi à La Folie Douce.",
+   "https://www.snowboxx.com/faq"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
+ "mama-festival": {
+  "pmr": [
+   "Entrée gratuite pour un accompagnateur de personne à mobilité réduite ou handicapée (convention).",
+   "https://mama-musicandconvention.com/en/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
+ },
+ "jazz-a-saint-germain-des-pres": {
+  "pmr": [
+   "Places adaptées dans tous les lieux, sauf à l'Arlequin (accès non adapté).",
+   "https://festivaljazzsaintgermainparis.com/ticket-office/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-11"
  }
 }
