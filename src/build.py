@@ -965,7 +965,7 @@ def build(fests):
         prices = f.get("prices") or []
         rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in prices) \
             or '<tr><td colspan="2">Tarifs pas encore publiés pour la prochaine édition.</td></tr>'
-        acts = "".join(f'<span class="act">{esc(a)}</span>' for a in (f.get("lineup") or []))
+        acts = " ".join(f'<span class="act">{esc(a)}</span>' for a in (f.get("lineup") or []))
         chips = f'<p class="lineup">{acts}</p>' if acts else '<p class="small">Programmation pas encore annoncée.</p>'
         acc = "".join(f"<li>{esc(a)}</li>" for a in (f.get("access") or [])) or "<li>Voir le site officiel.</li>"
         tips = "".join(f"<li>{esc(a)}</li>" for a in (f.get("tips") or [])) or "<li>Rien de particulier à signaler.</li>"
