@@ -4,15 +4,43 @@
   "h": 781,
   "source": "https://www.alcatraz.be/img/poster.jpg"
  },
+ "aluna-festival": {
+  "w": 300,
+  "h": 400,
+  "source": "https://aluna-festival.fr/wp-content/uploads/2026/10/visuel_billetterie_3jours-1.png",
+  "edition": "2027"
+ },
+ "antilliaanse-feesten": {
+  "w": 360,
+  "h": 450,
+  "source": "https://assets.antilliaansefeesten.be/uploads/legacy/image/57/5657f792-fac3-4d4c-a558-654ac7239794.jpg"
+ },
  "art-rock": {
   "w": 640,
   "h": 853,
   "source": "https://artrock.org/wp-content/uploads/2025/11/AR26-PUBLICATION-1080x1440px-2-scaled.jpg"
  },
+ "astropolis": {
+  "w": 640,
+  "h": 640,
+  "source": "https://astropolis.org/wp-content/uploads/2024/07/logo-noir-sur-blanc.jpg",
+  "logo": true
+ },
+ "au-pont-du-rock": {
+  "w": 640,
+  "h": 360,
+  "source": "https://aupontdurock.com/wp-content/uploads/2026/12/WEB-5-dec.png",
+  "edition": "2027"
+ },
  "bobital": {
   "w": 640,
   "h": 630,
   "source": "https://bobital-festival.fr/wp-content/themes/nc/static/img/2027/bm.png"
+ },
+ "brosella": {
+  "w": 640,
+  "h": 335,
+  "source": "https://www.brosellafestival.be/sites/default/files/styles/facebook_share/public/2027/og-2027.jpg?h=ec041e41&itok=kG2lcmMT"
  },
  "cabaret-vert": {
   "w": 640,
@@ -24,6 +52,23 @@
   "h": 640,
   "source": "https://www.choregies.fr/img/f62f374cddc2e5a2c14ad39963789cb7.jpg"
  },
+ "cognac-blues-passions": {
+  "w": 640,
+  "h": 853,
+  "source": "https://bluespassions.com/wp-content/uploads/cbp-2027-v2/5d8efd8263.webp",
+  "edition": "2027"
+ },
+ "couleur-cafe": {
+  "w": 640,
+  "h": 336,
+  "source": "https://www.couleurcafe.be/assets/website/images/og-image.860a406c.webp",
+  "edition": "2027"
+ },
+ "decibulles": {
+  "w": 590,
+  "h": 645,
+  "source": "https://www.decibulles.com/wp-content/themes/studiometa/static/img/prog/illus-mobile.png"
+ },
  "dour-festival": {
   "w": 640,
   "h": 800,
@@ -34,20 +79,67 @@
   "h": 360,
   "source": "https://dreamnation.fr/wp-content/uploads/2026/04/DN26-GAL-SITE.jpg"
  },
+ "ecaussysteme": {
+  "w": 640,
+  "h": 800,
+  "source": "https://cdn.laetis.fr/i/brive/large/www.brive-tourisme.com/uploads/2025/12/ecaussysteme-2026.jpg",
+  "edition": "2026"
+ },
+ "esperanzah": {
+  "w": 640,
+  "h": 851,
+  "source": "https://www.info-lux.com/wp-content/uploads/2026/03/bALSnFgmylJN-770x1024.jpeg",
+  "edition": "2026"
+ },
  "eurockeennes-de-belfort": {
   "w": 640,
   "h": 800,
   "source": "https://campusbesancon.fr/wp-content/uploads/2026/07/affiche-26.jpg"
+ },
+ "europavox": {
+  "w": 640,
+  "h": 640,
+  "source": "https://europavox.soticket.net/sites/europavox.soticket.net/files/styles/ratio_auto_1000/public/theme/logo_billetterie.jpg?itok=G8--HHg7"
+ },
+ "extrema-outdoor": {
+  "w": 640,
+  "h": 336,
+  "source": "https://cdn.prod.website-files.com/6ae215779dbfcd0195886e46/6ae316cb1b200d2504c775f9_9f6070816deca2ddcd1a8069e22a28b2_share-image.jpg",
+  "logo": true
  },
  "family-piknik": {
   "w": 640,
   "h": 360,
   "source": "https://static.wixstatic.com/media/c4cc2d_85c796d7ea0d4efcacc9f8de0fe7f839~mv2.jpg/v1/fill/w_2500,h_1406,al_c/c4cc2d_85c796d7ea0d4efcacc9f8de0fe7f839~mv2.jpg"
  },
+ "festival-beauregard": {
+  "w": 640,
+  "h": 336,
+  "source": "https://www.festivalbeauregard.com/media/beauregard-og-image.png",
+  "edition": "2027"
+ },
  "festival-berlioz": {
   "w": 640,
   "h": 276,
   "source": "https://www.festivalberlioz.com/wp-content/uploads/2023/04/Sans-titre-1.jpg"
+ },
+ "festival-d-aix-en-provence": {
+  "w": 636,
+  "h": 900,
+  "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/145/170/41921169.jpg",
+  "edition": "2026"
+ },
+ "festival-de-cornouaille": {
+  "w": 480,
+  "h": 360,
+  "source": "https://www.festival-cornouaille.bzh/wp-content/uploads/2026/06/Exe-Kemper-2026-Aff400x300-480x360.png",
+  "edition": "2026"
+ },
+ "festival-de-poupet": {
+  "w": 640,
+  "h": 796,
+  "source": "https://www.vendeebocage.fr/app/uploads/2024/02/623304507_1487522553380450_3621083618752794567_n.jpg",
+  "edition": "2026"
  },
  "festival-de-saint-denis": {
   "w": 640,
@@ -59,15 +151,57 @@
   "h": 396,
   "source": "https://www.festivaldesfiletsbleus.bzh/images/affiches/affiche_2026.jpg"
  },
+ "festival-dranouter": {
+  "w": 640,
+  "h": 310,
+  "source": "http://www.festivaldranouter.be/themes/custom/festivaldranouter/images/logo_sm_2026.png",
+  "edition": "2026",
+  "logo": true
+ },
  "festival-du-chant-de-marin": {
   "w": 640,
   "h": 276,
   "source": "https://www.paimpol-festival.bzh/wp-content/uploads/2025/09/landing-desktop-2048x883.jpg"
  },
+ "festival-du-roi-arthur": {
+  "w": 640,
+  "h": 374,
+  "source": "https://www.festivalduroiarthur.fr/wp-content/uploads/2019/07/Roi_Arthur_logo_RVB.png",
+  "logo": true
+ },
  "festival-interceltique-de-lorient": {
   "w": 640,
   "h": 320,
   "source": "https://www.festival-interceltique.bzh/wp-content/uploads/2023/12/nuage-de-noms-2024-1000x500-OK-V2-.jpg"
+ },
+ "festival-international-de-colmar": {
+  "w": 640,
+  "h": 849,
+  "source": "https://www.festival-colmar.com/images/2026/FIC2026_Affiche_sans_logos.jpg",
+  "edition": "2026"
+ },
+ "festival-pablo-casals": {
+  "w": 640,
+  "h": 640,
+  "source": "https://www.festivalpablocasals.fr/wp-content/uploads/2026/01/FPC.jpg"
+ },
+ "festival-radio-france-montpellier": {
+  "w": 635,
+  "h": 900,
+  "source": "https://lefestival.eu/wp-content/uploads/2026/03/AFFICHE-MONTPELLIER-RADIO-FRANCE.png",
+  "edition": "2026"
+ },
+ "festival-van-vlaanderen-gent": {
+  "w": 640,
+  "h": 336,
+  "source": "https://www.gentfestival.be/assets/website/images/og-image.b508db89.jpg",
+  "logo": true
+ },
+ "fete-de-l-humanite": {
+  "w": 640,
+  "h": 640,
+  "source": "https://media.timeout.com/images/106418636/image.webp",
+  "edition": "2026"
  },
  "fete-de-la-musique": {
   "w": 640,
@@ -78,6 +212,11 @@
   "w": 640,
   "h": 336,
   "source": "https://fiestadessuds.com/wp-content/themes/fiesta-des-suds/assets/img/partage.jpg"
+ },
+ "fimu": {
+  "w": 636,
+  "h": 900,
+  "source": "https://drive.google.com/drive/folders/1vDM5K5Sjkf27C25EBJW5EPjX07BOFfk1"
  },
  "francofolies-de-la-rochelle": {
   "w": 533,
@@ -94,6 +233,17 @@
   "h": 336,
   "source": "https://www.garorock.com/assets/images/landing-2027/ogimg-KJQtTFn.jpg"
  },
+ "gent-jazz": {
+  "w": 640,
+  "h": 800,
+  "source": "https://www.gentjazz.com/files/images/GJ27-wave2-newnames-MORE_TBA_Portrait.jpg",
+  "edition": "2027"
+ },
+ "golden-coast": {
+  "w": 640,
+  "h": 638,
+  "source": "https://goldencoastfestival.com/wp-content/uploads/2026/06/LINE-UP-GOCO26-V5-1.png"
+ },
  "graspop": {
   "w": 640,
   "h": 336,
@@ -103,6 +253,11 @@
   "w": 636,
   "h": 900,
   "source": "https://en.concerts-metal.com/images/flyers/202606/1781939045--Hellfest-2026.webp"
+ },
+ "jazz-a-vienne": {
+  "w": 640,
+  "h": 360,
+  "source": "https://www.jazzavienne.com/sites/default/files/styles/card_4col_16_9_extra_large_desktop/public/uploads/images/2026-11/Jav27_Mockup_Affiche.jpg?h=f5aa6ddf&itok=1NQi_03b"
  },
  "jazz-in-marciac": {
   "w": 600,
@@ -119,25 +274,94 @@
   "h": 586,
   "source": "https://www.jazzsouslespommiers.com/wp-content/uploads/2021/11/AFFICHEJAZZSOUSLESPOMMIERS-FINALE-40X60-NEW-DATE-crop.jpg"
  },
+ "jazzdor": {
+  "w": 360,
+  "h": 510,
+  "source": "https://jazzdor.com/sites/default/files/jazzdor/styles/a4_360/public/ged/affiche_berlin26_rvb_sansprog.png?itok=9yhhbkI_",
+  "edition": "2026 (Berlin)"
+ },
+ "la-folle-journee-de-nantes": {
+  "w": 603,
+  "h": 853,
+  "source": "https://www.follejournee.fr/files/1796227651_Capture-d-ecran-2026-12-02-170623.png",
+  "edition": "2027"
+ },
+ "la-nuit-de-l-erdre": {
+  "w": 640,
+  "h": 356,
+  "source": "https://lanuitdelerdre.fr/wp-content/uploads/2026/10/share.jpg"
+ },
  "la-route-du-rock": {
   "w": 640,
   "h": 427,
   "source": "https://www.laroutedurock.com/wp-content/uploads/2024/02/la-route-du-rock.webp"
+ },
+ "lasemo": {
+  "w": 640,
+  "h": 800,
+  "source": "https://drive.google.com/file/d/1KC3wElsj8PaO7njY9jdHLFyP85xpFVJb/view"
+ },
+ "le-jardin-du-michel": {
+  "w": 600,
+  "h": 837,
+  "source": "https://jardin-du-michel.fr/wp-content/uploads/2026/08/jdm2026-affiche-600x837.png",
+  "edition": "2026"
  },
  "les-ardentes": {
   "w": 640,
   "h": 336,
   "source": "https://lesardentes.be/wp-content/uploads/2025/11/partage.png"
  },
+ "les-deferlantes": {
+  "w": 640,
+  "h": 354,
+  "source": "https://www.tribudenuit.com/img/les-deferlantes-2027-le-sud-se-prepare-a-une-nouvelle-vague-musicale-1360w-63a2f40507.webp",
+  "edition": "2027"
+ },
+ "les-nuits-botanique": {
+  "w": 640,
+  "h": 469,
+  "source": "https://botanique.be/sites/default/files/styles/event_overview/public/2026-10/nuits27_banner.jpg?itok=Fr_3_pd3",
+  "edition": "2027"
+ },
  "les-nuits-secretes": {
   "w": 441,
   "h": 900,
   "source": "https://lesnuitssecretes.com/wp-content/uploads/2026/11/lns-affiche-bas-gauche.webp"
  },
+ "les-siestes-electroniques": {
+  "w": 450,
+  "h": 330,
+  "source": "https://www.hit-occitanie.com/media/hit/ois/FMAMIP0310046059/images/900-Les-Siestes-Toulouse-2025.jpg",
+  "edition": "2025"
+ },
+ "les-solidarites": {
+  "w": 640,
+  "h": 336,
+  "source": "https://lessolidarites.be/wp-content/uploads/2025/12/LESSOLIDARITES-251210-Bannerspartage.png",
+  "edition": "2026"
+ },
+ "les-suds-a-arles": {
+  "w": 400,
+  "h": 582,
+  "source": "https://www.suds-arles.com/wp-content/uploads/2026/06/SUDS26_AFFICHE.jpg",
+  "edition": "2026"
+ },
+ "les-trans-musicales": {
+  "w": 350,
+  "h": 271,
+  "source": "https://cdn.lestrans.com/wp-content/uploads/2026/09/site-ban-article-affiche-350x271.jpg?ver=1796302732",
+  "edition": "2026"
+ },
  "lollapalooza-paris": {
   "w": 640,
   "h": 640,
   "source": "https://cdn.prod.website-files.com/616ee9a6ca0a92c43c8929b6/66ee6afed17f8a9ceda9d50b_partage-rs%20(1).jpg"
+ },
+ "lovely-brive-festival": {
+  "w": 640,
+  "h": 640,
+  "source": "https://lovelybrivefestival.billetterie-event.fr/home"
  },
  "main-square-festival": {
   "w": 640,
@@ -149,6 +373,12 @@
   "h": 360,
   "source": "https://mama-musicandconvention.com/wp-content/uploads/2026/05/mama26-share-1024x576.png"
  },
+ "marsatac": {
+  "w": 640,
+  "h": 336,
+  "source": "https://www.marsatac.com/media/decembre/og-2027.jpg",
+  "edition": "2027"
+ },
  "marseille-jazz-des-cinq-continents": {
   "w": 640,
   "h": 479,
@@ -158,6 +388,12 @@
   "w": 640,
   "h": 800,
   "source": "https://www.motocultor-festival.com/_astro/affiche-2027_annonce3.LaMOZ7KZ_2hRwI0.webp"
+ },
+ "musiques-metisses": {
+  "w": 640,
+  "h": 800,
+  "source": "https://www.musiques-metisses.com/wp-content/uploads/2026/01/AFFICHE-MUSIQUES_METISSES2026.jpeg",
+  "edition": "2026"
  },
  "nancy-jazz-pulsations": {
   "w": 636,
@@ -169,15 +405,33 @@
   "h": 336,
   "source": "https://www.nicejazzfest.fr/bundles/nmljazz/images/njf_visuel_partage.png"
  },
+ "no-logo-festival": {
+  "w": 640,
+  "h": 800,
+  "source": "https://nologofestival.fr/wp-content/uploads/2026/08/AFFICHE-INSTA-1120x1400.png",
+  "edition": "2026"
+ },
  "nuits-de-fourviere": {
   "w": 640,
   "h": 336,
   "source": "https://www.nuitsdefourviere.com/share.jpg"
  },
+ "nuits-de-la-guitare-de-patrimonio": {
+  "w": 640,
+  "h": 360,
+  "source": "https://www.festival-guitare-patrimonio.com/uploads/sliders/100/1-z.jpg",
+  "edition": "2026"
+ },
  "nuits-sonores": {
   "w": 640,
   "h": 800,
   "source": "https://nuits-sonores.com/wp-content/uploads/2025/12/visuel-FIXE-annonce-prog-Nuit-sonores-2026-1st-dec-2025-v2-768x960.png"
+ },
+ "ostend-beach-festival": {
+  "w": 636,
+  "h": 900,
+  "source": "https://www.ostendbeach.be/media/cache/default_poster/uploads/media/default/b819/3f/65411c75491ff84df0cff3738697e6f9effa314c.png",
+  "edition": "2026"
  },
  "panoramas-festival": {
   "w": 640,
@@ -189,25 +443,89 @@
   "h": 336,
   "source": "https://papillonsdenuit.com/wp-content/uploads/2026/11/share.jpg"
  },
+ "paradise-city": {
+  "w": 640,
+  "h": 336,
+  "source": "https://www.paradisecity.be/assets/website/images/og-image.2621d6cd.jpg"
+ },
+ "paris-jazz-festival": {
+  "w": 636,
+  "h": 900,
+  "source": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1000,h_1414/https://festivalsduparcfloral.paris/wp-content/uploads/2026/04/Affiche-principale-FdPF-26_rvb-scaled-e1777450150922.jpg",
+  "edition": "2026 (Festivals du Parc Floral)"
+ },
  "pause-guitare": {
   "w": 640,
   "h": 798,
   "source": "https://www.pauseguitare.net/wp-content/uploads/sites/5/2026/11/affiche-film-821x1024.png"
+ },
+ "peacock-society": {
+  "w": 512,
+  "h": 512,
+  "source": "https://peacocksociety.fr/app/uploads/2025/01/cropped-logo-peacock.png",
+  "logo": true
+ },
+ "pete-the-monkey": {
+  "w": 640,
+  "h": 479,
+  "source": "https://petethemonkeyfestival.org/assets/img/ptm2026-fond.jpg"
+ },
+ "positiv-festival": {
+  "w": 640,
+  "h": 275,
+  "source": "https://positivfestival.fr/wp-content/uploads/2026/12/1200x516_PEF_lineup2027_v2.png",
+  "edition": "2027"
  },
  "printemps-de-bourges": {
   "w": 600,
   "h": 900,
   "source": "https://www.bourgesberrytourisme.com/wp-content/uploads/2026/01/affiche-pdb-2026-800x1200.jpg"
  },
+ "pukkelpop": {
+  "w": 640,
+  "h": 336,
+  "source": "https://www.pukkelpop.be/assets/website/images/og-image.bc36e6e3.webp",
+  "edition": "2026"
+ },
+ "rampage": {
+  "w": 640,
+  "h": 800,
+  "source": "https://www.rampage.eu/content/img/1712-42088-main-portrait-1350-4e1a396787c9a797.jpg",
+  "edition": "2027"
+ },
+ "rampage-open-air": {
+  "w": 640,
+  "h": 853,
+  "source": "https://www.rampage.eu/content/img/1712-42471-wave1-v09-portrait-a0652ce4f6686023.jpg",
+  "edition": "2027"
+ },
+ "reggae-geel": {
+  "w": 640,
+  "h": 800,
+  "source": "https://www.reggaegeel.com/_next/image?url=https%3A%2F%2Fcms.reggaegeel.com%2Fwp-content%2Fuploads%2F2026%2F04%2FRG-2026-full-line-up-1350x1080-BEENIE-819x1024.png&w=3840&q=75",
+  "edition": "2026"
+ },
  "rio-loco": {
   "w": 640,
   "h": 895,
   "source": "https://rio-loco.org/wp-content/uploads/2026/02/Affiche_A2_small-scaled.png"
  },
+ "rise-festival": {
+  "w": 636,
+  "h": 900,
+  "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/243/37/35792371.png",
+  "edition": "2025"
+ },
  "rock-en-seine": {
   "w": 640,
   "h": 640,
   "source": "https://d15rnha35qn8ml.cloudfront.net/images/news/11190/RES2026_annonce5_nouveauxArtistes_meta_1080x1080_EN.jpg"
+ },
+ "rock-the-pistes": {
+  "w": 640,
+  "h": 360,
+  "source": "https://cdn.iris-etourism.io/media/ot_morzine_avoriaz/5888671/dc3b505e0db6ff8f.webp",
+  "edition": "2027"
  },
  "rock-werchter": {
   "w": 640,
@@ -219,15 +537,38 @@
   "h": 357,
   "source": "https://events.europa.tips/uploads/events/rock-zottegem-full.webp"
  },
+ "ronquieres-festival": {
+  "w": 640,
+  "h": 360,
+  "source": "https://ronquieresfestival.be/wp-content/uploads/2026/04/PartageRonquieres.jpg",
+  "logo": true
+ },
  "rose-festival": {
   "w": 640,
   "h": 347,
   "source": "https://tickets.rosefestival.fr/static/img/share-2.jpg"
  },
+ "snowattack": {
+  "w": 640,
+  "h": 335,
+  "source": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/205/160/43294925.jpg",
+  "edition": "2027"
+ },
+ "snowboxx": {
+  "w": 640,
+  "h": 336,
+  "source": "https://cdn.prod.website-files.com/68b5a62aac56e3bf2542109b/69b3eef16fc87584dc0caefa_SB-OPENGRAPH.jpg",
+  "logo": true
+ },
  "solidays": {
   "w": 640,
   "h": 320,
   "source": "https://www.solidays.org/wp-content/uploads/2026/06/s26_headerbesoindevous_v2-1140x570.webp"
+ },
+ "sons-d-hiver": {
+  "w": 640,
+  "h": 425,
+  "source": "https://www.sonsdhiver.org/wp-content/uploads/2026/11/SDH27-visuel-Horzontal-Sans-1024x680.jpg"
  },
  "suikerrock": {
   "w": 640,
@@ -254,44 +595,15 @@
   "h": 800,
   "source": "https://crackmagazine.net/wp-content/uploads/2026/05/We-Love-Green-26-Lineup-Poster-scaled.png"
  },
+ "werchter-boutique": {
+  "w": 640,
+  "h": 360,
+  "source": "https://www.werchterboutique.be/media/cache/resolve/ogimage/upload/media/default/8b75/a5/cd27f341307a35806398326e0b25444a758b8729.jpg",
+  "edition": "2027"
+ },
  "yardland-festival": {
   "w": 640,
   "h": 349,
   "source": "https://yardland.paris/images/YARDLAND_2027_PARTAGE.jpg"
- },
- "lovely-brive-festival": {
-  "w": 640,
-  "h": 640,
-  "source": "https://lovelybrivefestival.billetterie-event.fr/home"
- },
- "golden-coast": {
-  "w": 640,
-  "h": 638,
-  "source": "https://goldencoastfestival.com/wp-content/uploads/2026/06/LINE-UP-GOCO26-V5-1.png"
- },
- "fimu": {
-  "w": 636,
-  "h": 900,
-  "source": "https://drive.google.com/drive/folders/1vDM5K5Sjkf27C25EBJW5EPjX07BOFfk1"
- },
- "antilliaanse-feesten": {
-  "w": 360,
-  "h": 450,
-  "source": "https://assets.antilliaansefeesten.be/uploads/legacy/image/57/5657f792-fac3-4d4c-a558-654ac7239794.jpg"
- },
- "lasemo": {
-  "w": 640,
-  "h": 800,
-  "source": "https://drive.google.com/file/d/1KC3wElsj8PaO7njY9jdHLFyP85xpFVJb/view"
- },
- "la-nuit-de-l-erdre": {
-  "w": 640,
-  "h": 356,
-  "source": "https://lanuitdelerdre.fr/wp-content/uploads/2026/10/share.jpg"
- },
- "pete-the-monkey": {
-  "w": 640,
-  "h": 479,
-  "source": "https://petethemonkeyfestival.org/assets/img/ptm2026-fond.jpg"
  }
 }

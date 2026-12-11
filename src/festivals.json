@@ -4480,36 +4480,59 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Premiers artistes 2027 annoncés le vendredi 11 décembre 2026 à 11 h.",
-  "price_from": 43.0,
-  "price_label": "dès 43 € le billet jour (2026)",
+  "status_note": "Dates 2027 (30, 31 juillet et 1er août) et 14 premiers artistes publiés sur le site officiel le 11 décembre 2026. La billetterie 2027 ouvre le samedi 12 décembre 2026 à 9 h, avec des « prix d'amis » au lancement.",
+  "price_from": 44.0,
+  "price_label": "dès 44 € le billet jour (tarif 2027)",
   "prices": [
    [
-    "Pass 3 jours 2026",
-    "89 €"
+    "Pass 3 jours 2027",
+    "92 €"
    ],
    [
-    "Pass 2 jours 2026 (samedi + dimanche)",
-    "74 €"
-   ],
-   [
-    "Billet 1 jour 2026",
-    "43 €"
-   ],
-   [
-    "Pass 3 jours « prix d'amis » (2 200 places, première vente)",
+    "Pass 3 jours 2027, « prix d'amis » à l'ouverture",
     "55 €"
    ],
    [
-    "Camping",
-    "gratuit avec le billet, sans réservation"
+    "Pass 2 jours 2027 (samedi + dimanche)",
+    "76 €"
+   ],
+   [
+    "Billet 1 jour 2027",
+    "44 €"
+   ],
+   [
+    "Billet 1 jour 2027, « prix d'amis » à l'ouverture",
+    "23 €"
+   ],
+   [
+    "Moins de 12 ans accompagnés d'un adulte",
+    "gratuit"
+   ],
+   [
+    "Camping et parkings",
+    "inclus dans le billet"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 relevés par l'agenda JDS ; la billetterie 2027 est ouverte sur le site officiel mais ses prix n'ont pas pu être lus.",
+  "prices_note": "Tarifs de l'édition 2027 hors frais de location, affichés sur l'accueil du site officiel le 11 décembre 2026 ; la billetterie ouvre le samedi 12 décembre 2026 à 9 h. Les « prix d'amis » sont réservés au lancement de la vente. Pour mémoire, 2026 : billet jour 43 €, pass 3 jours 89 €.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Jain (vendredi 30 juillet)",
+   "The Stranglers (vendredi 30 juillet)",
+   "MC Solaar & Youssoupha • Supersonic Social Club (samedi 31 juillet)",
+   "Bernard Lavilliers (dimanche 1er août)",
+   "Dionysos (samedi 31 juillet)",
+   "Tinariwen (vendredi 30 juillet)",
+   "Biga*Ranx (vendredi 30 juillet)",
+   "L'Entourloop (dimanche 1er août)",
+   "La Maison Tellier (samedi 31 juillet)",
+   "Souad Massi (dimanche 1er août)",
+   "Bongeziwe Mabandla",
+   "Lemon Bucket Orchestra (dimanche 1er août)",
+   "Fulu Miziki (samedi 31 juillet)",
+   "Thanda Choir (vendredi 30 juillet)"
+  ],
+  "lineup_note": "14 premiers noms de l'édition 2027 publiés sur le site officiel le 11 décembre 2026 (annonce relayée par Ouest-France), avec leur jour d'après la page Programmation ; Bongeziwe Mabandla figure sur l'accueil du site mais pas encore sur cette page, donc sans jour. La suite de la programmation est annoncée pour le 19 mars 2027.",
   "about": "Festival en plein air sur la presqu'île de Crozon, dans le Finistère. 27e édition en 2027.",
   "access": [
    "Train jusqu'à Brest ou Quimper (offre festival TER BreizhGo : 19 € l'aller-retour depuis toute la Bretagne, en ligne), puis car ou bateau",
@@ -4541,6 +4564,14 @@
    [
     "JDS : tarifs 2026",
     "https://www.jds.fr/crozon/manifestations/festival/festival-du-bout-du-monde-267280_A"
+   ],
+   [
+    "Festival du Bout du Monde : programmation 2027",
+    "https://www.festivalduboutdumonde.com/programmation"
+   ],
+   [
+    "Ouest-France : les 14 premiers noms 2027 (11/12/2026)",
+    "https://www.ouest-france.fr/festivals/bout-du-monde/jain-the-stranglers-mc-solaar-dionysos-bernard-lavilliers-le-festival-du-bout-du-monde-devoile-les-14-premiers-noms-de-son-edition-2027-e82b6c66-f3be-11f1-9da8-b471bf7a4477"
    ]
   ],
   "visiteurs": null,
@@ -4552,7 +4583,8 @@
   "geo": [
    48.2396,
    -4.4679
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -4882,8 +4914,8 @@
  {
   "short": "",
   "region": "Occitanie",
-  "venue": "Albi",
-  "maps_q": "Albi Albi",
+  "venue": "Site de Pratgraussals et centre-ville, Albi",
+  "maps_q": "Base de loisirs de Pratgraussals Albi",
   "genres": [
    "Chanson",
    "Pop",
@@ -4899,26 +4931,69 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "L'office de tourisme d'Albi donne les 7 au 11 juillet ; le site du festival affiche « du 6 au 11 juillet » (probablement une soirée d'ouverture).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non relevés. En 2026, le festival proposait des forfaits jour, des tarifs réduits pour étudiants et demandeurs d'emploi (aux bureaux du festival) et acceptait le Pass Culture dès 18 ans.",
+  "status_note": "Du 7 au 11 juillet selon l'annonce de programmation du site officiel et l'office de tourisme d'Albi ; le bandeau d'accueil du site affiche encore « du 6 au 11 juillet ». Les soirées payantes de Pratgraussals ont lieu les 8, 9 et 10 juillet.",
+  "price_from": 64.0,
+  "price_label": "dès 64 € le pass 1 jour (2027)",
+  "prices": [
+   [
+    "Pass 1 jour 2027 (8, 9 ou 10 juillet)",
+    "64 €"
+   ],
+   [
+    "Forfait 2 jours 2027",
+    "112 €"
+   ],
+   [
+    "Forfait 3 jours 2027",
+    "159 €"
+   ],
+   [
+    "Enfant de 3 à 12 ans",
+    "tarif enfant, montant non affiché"
+   ],
+   [
+    "Moins de 3 ans",
+    "gratuit"
+   ],
+   [
+    "Scènes du off en centre-ville",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 11 décembre 2026, billetterie ouverte. Les tarifs réduits (étudiants, demandeurs d'emploi, comités d'entreprise) se prennent uniquement au bureau du festival, sur justificatif et pour les pass 1 jour. Pass Culture accepté.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de chanson et de musiques actuelles à Albi. 31e édition en 2027.",
+  "lineup": [
+   "Christophe Maé",
+   "Vianney",
+   "Feu! Chatterton",
+   "Grand Corps Malade",
+   "MC Solaar & Youssoupha",
+   "FOALS",
+   "IDLES",
+   "UB40",
+   "Gaëtan Roussel",
+   "Marine",
+   "Caravan Palace",
+   "Naïka",
+   "Beatrice Deer",
+   "Oscar les Vacances"
+  ],
+  "lineup_note": "Grande Scène de Pratgraussals, annoncée complète par le festival. Jeudi 8 juillet : Feu! Chatterton, MC Solaar & Youssoupha, IDLES. Vendredi 9 : Christophe Maé, Gaëtan Roussel, UB40. Samedi 10 : Vianney, Grand Corps Malade, Marine. Parmi les cinq derniers noms, Beatrice Deer, Caravan Palace, FOALS et Oscar les Vacances sont annoncés le jeudi 8, Naïka le vendredi 9 ; la billetterie affiche encore un artiste à venir chaque soir. Les concerts gratuits du centre-ville seront dévoilés au printemps 2027.",
+  "about": "Festival de chanson, pop et rock né en 1997 à Monestiés, dans le Tarn, et installé à Albi depuis 2006. Les têtes d'affiche jouent en plein air sur la Grande Scène de Pratgraussals, sous les pins. En parallèle, le off propose des concerts gratuits en centre-ville, dont une scène au pied de la cathédrale Sainte-Cécile. 31e édition en 2027.",
   "access": [
-   "Navettes liO à 4 € l'aller-retour : 9 lignes de car vers le site de Pratgraussals, à réserver en ligne",
-   "Parking de Pélissier (chemin de Gaillagues) avec navettes gratuites toutes les 10 minutes pendant les soirées",
-   "Gare d'Albi proche du centre-ville ; covoiturage conseillé, parking deux-roues avec consigne à casques gratuite"
+   "À pied : Pratgraussals est à 10 minutes du centre-ville d'Albi par la nouvelle passerelle",
+   "Train : gare d'Albi Madeleine à 15 minutes à pied de Pratgraussals ; gare d'Albi Ville à 15 minutes de la cathédrale pour les scènes gratuites",
+   "Car : navettes liO à 4 € l'aller-retour depuis une cinquantaine de villes du Tarn, Toulouse, Montauban, Rodez et Millau, à réserver en ligne",
+   "Voiture : parking de Pélissier (3 rue Gaston Bouteiller) avec navettes gratuites toutes les 10 minutes pendant les soirées (horaires de 2026 encore en ligne)",
+   "Deux-roues : parking gratuit rue de la Gravière, parkings vélos près des entrées et consigne à casques gratuite"
   ],
   "tips": [
    "Paiement par carte cashless rechargeable sur place ; le solde non utilisé se rembourse en ligne après le festival",
    "Interdits : verre, canettes, glacières, alcool, petites chaises de camping, perches à selfie et parapluies",
    "Gourde vide et crème solaire bienvenues ; revente officielle des billets sur Reelax Tickets",
-   "Entrée gratuite jusqu'à 3 ans"
+   "Dès deux soirées, le forfait revient moins cher (112 € au lieu de 128 €), mais il ne peut pas être partagé entre plusieurs personnes",
+   "Pas de budget ? Les scènes du centre-ville (place Sainte-Cécile, place de la Trébaille, place du Vigan) sont gratuites"
   ],
   "official": "https://www.pauseguitare.net/",
   "sources": [
@@ -4937,6 +5012,22 @@
    [
     "liO Occitanie : navettes Pause Guitare",
     "https://www.lio-occitanie.fr/navette-festival-pause-guitare/"
+   ],
+   [
+    "Pause Guitare : billetterie officielle (tarifs 2027)",
+    "https://www.pauseguitare.net/billetterie/"
+   ],
+   [
+    "Pause Guitare : programmation 2027 de Pratgraussals (dates et artistes)",
+    "https://www.pauseguitare.net/programmation-pratgraussals-2027/"
+   ],
+   [
+    "Pause Guitare : comment venir",
+    "https://www.pauseguitare.net/infos-pratiques/comment-venir/"
+   ],
+   [
+    "Pause Guitare : les scènes",
+    "https://www.pauseguitare.net/le-festival/les-scenes/"
    ]
   ],
   "visiteurs": null,
@@ -4948,7 +5039,8 @@
   "geo": [
    43.929,
    2.1323
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
