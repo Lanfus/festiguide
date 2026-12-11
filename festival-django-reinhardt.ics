@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-django-reinhardt-20270624@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:Festival Django Reinhardt
+LOCATION:Prairie du Bois d'Hyver\, parc du château de Fontainebleau
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/festival-django-reinhardt.html
+URL:https://www.festivaldjangoreinhardt.com
+END:VEVENT
+END:VCALENDAR
