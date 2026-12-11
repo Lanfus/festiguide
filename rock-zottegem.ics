@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:rock-zottegem-20270709@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Rock Zottegem
+LOCATION:Bevegemse Vijvers\, Zottegem
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/rock-zottegem.html
+URL:https://www.rock-zottegem.be/
+END:VEVENT
+END:VCALENDAR

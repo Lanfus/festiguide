@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:brosella-20270702@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:Brosella
+LOCATION:Parc d'Osseghem\, Bruxelles
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/brosella.html
+URL:https://www.brosellafestival.be/en/brosella/homepage
+END:VEVENT
+END:VCALENDAR
