@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:u2-stade-de-france-2027-20270505@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:U2 au Stade de France
+LOCATION:Stade de France
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/u2-stade-de-france-2027.html
+URL:https://www.u2.com/pages/tours
+END:VEVENT
+END:VCALENDAR

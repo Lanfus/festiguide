@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:gracie-abrams-afas-dome-2027-20270415@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:Gracie Abrams à l'AFAS Dome
+LOCATION:AFAS Dome (ex-Sportpaleis)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/gracie-abrams-afas-dome-2027.html
+URL:https://www.livenation.be/event/gracie-abrams-the-look-at-my-life-tour-antwerpen-tickets-edp1677456
+END:VEVENT
+END:VCALENDAR

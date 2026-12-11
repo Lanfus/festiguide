@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:oasis-stade-de-france-2027-20270720@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270724
+SUMMARY:Oasis au Stade de France
+LOCATION:Stade de France
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/oasis-stade-de-france-2027.html
+URL:https://oasisinet.com/live/
+END:VEVENT
+END:VCALENDAR

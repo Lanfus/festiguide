@@ -1,6 +1,6 @@
 # FestiGuide
 
-> Annuaire gratuit de 162 festivals de musique en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
+> Annuaire gratuit de 172 festivals de musique en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
 
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
@@ -17,11 +17,12 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en janvier](https://lefestiguide.fr/festivals-musique-janvier.html): 4 festivals
 - [Festivals de musique en février](https://lefestiguide.fr/festivals-musique-fevrier.html): 3 festivals
 - [Festivals de musique en mars](https://lefestiguide.fr/festivals-musique-mars.html): 8 festivals
-- [Festivals de musique en mai](https://lefestiguide.fr/festivals-musique-mai.html): 15 festivals
-- [Festivals de musique en juin](https://lefestiguide.fr/festivals-musique-juin.html): 27 festivals
-- [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 72 festivals
-- [Festivals de musique en août](https://lefestiguide.fr/festivals-musique-aout.html): 41 festivals
-- [Festivals de musique en septembre](https://lefestiguide.fr/festivals-musique-septembre.html): 6 festivals
+- [Festivals de musique en avril](https://lefestiguide.fr/festivals-musique-avril.html): 3 festivals
+- [Festivals de musique en mai](https://lefestiguide.fr/festivals-musique-mai.html): 16 festivals
+- [Festivals de musique en juin](https://lefestiguide.fr/festivals-musique-juin.html): 29 festivals
+- [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 73 festivals
+- [Festivals de musique en août](https://lefestiguide.fr/festivals-musique-aout.html): 43 festivals
+- [Festivals de musique en septembre](https://lefestiguide.fr/festivals-musique-septembre.html): 8 festivals
 - [Festivals de musique en octobre](https://lefestiguide.fr/festivals-musique-octobre.html): 3 festivals
 - [Festivals électro](https://lefestiguide.fr/festivals-electro.html): 66 festivals
 - [Festivals pop](https://lefestiguide.fr/festivals-pop.html): 60 festivals
@@ -42,7 +43,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en Belgique](https://lefestiguide.fr/festivals-musique-belgique.html): 40 festivals
 - [Festivals de musique en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-musique-auvergne-rhone-alpes.html): 17 festivals
 - [Festivals de musique en Bretagne](https://lefestiguide.fr/festivals-musique-bretagne.html): 16 festivals
-- [Festivals de musique en Flandre](https://lefestiguide.fr/festivals-musique-flandre.html): 26 festivals
+- [Festivals de musique en Flandre](https://lefestiguide.fr/festivals-musique-flandre.html): 27 festivals
 - [Festivals de musique dans le Grand Est](https://lefestiguide.fr/festivals-musique-grand-est.html): 8 festivals
 - [Festivals de musique en Île-de-France](https://lefestiguide.fr/festivals-musique-ile-de-france.html): 18 festivals
 - [Festivals de musique en Normandie](https://lefestiguide.fr/festivals-musique-normandie.html): 6 festivals
@@ -51,13 +52,15 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique dans les Pays de la Loire](https://lefestiguide.fr/festivals-musique-pays-de-la-loire.html): 9 festivals
 - [Festivals de musique en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-musique-provence-alpes-cote-d-azur.html): 15 festivals
 - [Festivals de musique en Wallonie](https://lefestiguide.fr/festivals-musique-wallonie.html): 10 festivals
-- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 55 festivals
+- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 59 festivals
 - [Festivals de musique gratuits](https://lefestiguide.fr/festivals-gratuits.html): 4 festivals
 - [Festivals en mars en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-mars-auvergne-rhone-alpes.html): 5 festivals
+- [Festivals en juin en Île-de-France](https://lefestiguide.fr/festivals-juin-ile-de-france.html): 6 festivals
 - [Festivals en juillet en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-juillet-auvergne-rhone-alpes.html): 5 festivals
 - [Festivals en juillet en Bretagne](https://lefestiguide.fr/festivals-juillet-bretagne.html): 6 festivals
 - [Festivals en juillet en Flandre](https://lefestiguide.fr/festivals-juillet-flandre.html): 10 festivals
-- [Festivals en juillet en Occitanie](https://lefestiguide.fr/festivals-juillet-occitanie.html): 11 festivals
+- [Festivals en juillet en Île-de-France](https://lefestiguide.fr/festivals-juillet-ile-de-france.html): 5 festivals
+- [Festivals en juillet en Occitanie](https://lefestiguide.fr/festivals-juillet-occitanie.html): 10 festivals
 - [Festivals en juillet en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-juillet-provence-alpes-cote-d-azur.html): 10 festivals
 - [Festivals en juillet en Wallonie](https://lefestiguide.fr/festivals-juillet-wallonie.html): 6 festivals
 - [Festivals en août en Bretagne](https://lefestiguide.fr/festivals-aout-bretagne.html): 7 festivals
@@ -66,12 +69,12 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals électro en juin](https://lefestiguide.fr/festivals-electro-juin.html): 10 festivals
 - [Festivals pop en juin](https://lefestiguide.fr/festivals-pop-juin.html): 12 festivals
 - [Festivals rock en juin](https://lefestiguide.fr/festivals-rock-juin.html): 11 festivals
-- [Festivals électro en juillet](https://lefestiguide.fr/festivals-electro-juillet.html): 26 festivals
+- [Festivals électro en juillet](https://lefestiguide.fr/festivals-electro-juillet.html): 25 festivals
 - [Festivals pop en juillet](https://lefestiguide.fr/festivals-pop-juillet.html): 32 festivals
 - [Festivals rock en juillet](https://lefestiguide.fr/festivals-rock-juillet.html): 31 festivals
 - [Festivals rap en juillet](https://lefestiguide.fr/festivals-rap-juillet.html): 13 festivals
-- [Festivals de jazz en juillet](https://lefestiguide.fr/festivals-jazz-juillet.html): 9 festivals
-- [Festivals de musique classique en juillet](https://lefestiguide.fr/festivals-musique-classique-juillet.html): 8 festivals
+- [Festivals de jazz en juillet](https://lefestiguide.fr/festivals-jazz-juillet.html): 10 festivals
+- [Festivals de musique classique en juillet](https://lefestiguide.fr/festivals-musique-classique-juillet.html): 9 festivals
 - [Festivals de musiques du monde en juillet](https://lefestiguide.fr/festivals-musiques-du-monde-juillet.html): 13 festivals
 - [Festivals de chanson en juillet](https://lefestiguide.fr/festivals-chanson-juillet.html): 13 festivals
 - [Festivals électro en août](https://lefestiguide.fr/festivals-electro-aout.html): 13 festivals
@@ -100,10 +103,13 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Chamonix Unlimited Festival](https://lefestiguide.fr/chamonix-unlimited.html): Chamonix, 25 – 29 mars 2027
 - [Positive Education Festival](https://lefestiguide.fr/positive-education-festival.html): Saint-Étienne (Loire), 26 – 27 mars 2027
 - [Panoramas Festival](https://lefestiguide.fr/panoramas-festival.html): Morlaix, 14 – 17 avril 2027
+- [Gracie Abrams à l'AFAS Dome](https://lefestiguide.fr/gracie-abrams-afas-dome-2027.html): Anvers, 15 et 16 avril 2027
+- [Djadja & Dinaz à la Plenitude Arena](https://lefestiguide.fr/djadja-dinaz-plenitude-arena-2027.html): Nanterre, 16 et 17 avril 2027
 - [Le Printemps de Bourges](https://lefestiguide.fr/printemps-de-bourges.html): Bourges (Cher), 20 – 25 avril 2027
 - [Jazz sous les Pommiers](https://lefestiguide.fr/jazz-sous-les-pommiers.html): Coutances, 1er – 8 mai 2027
 - [Nuits sonores](https://lefestiguide.fr/nuits-sonores.html): Lyon (Rhône), 5 – 9 mai 2027
-- [Horst Music Festival](https://lefestiguide.fr/horst-music-festival.html): Bruxelles, 6 – 8 mai 2027
+- [U2 au Stade de France](https://lefestiguide.fr/u2-stade-de-france-2027.html): Saint-Denis, 5, 8 et 9 mai 2027
+- [Horst Music Festival](https://lefestiguide.fr/horst-music-festival.html): Vilvoorde, 6 – 8 mai 2027
 - [Jazz à Saint-Germain-des-Prés](https://lefestiguide.fr/jazz-a-saint-germain-des-pres.html): Paris, 10 – 22 mai 2027
 - [Les 3 Éléphants](https://lefestiguide.fr/les-3-elephants.html): Laval, 13 – 17 mai 2027
 - [FIMU - Festival International de Musique de Belfort](https://lefestiguide.fr/fimu.html): Belfort (Territoire de Belfort), 13 au 16 mai 2027
@@ -114,8 +120,9 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Nuits Botanique](https://lefestiguide.fr/les-nuits-botanique.html): Bruxelles, 15 – 30 mai 2027
 - [Jazz Middelheim](https://lefestiguide.fr/jazz-middelheim.html): Anvers, 15 – 17 mai 2027
 - [Marvellous Island Festival](https://lefestiguide.fr/marvellous-island.html): Paris, 15 – 16 mai 2027
-- [Le Jardin du Michel](https://lefestiguide.fr/le-jardin-du-michel.html): Nancy, 28 – 30 mai 2027
+- [Le Jardin du Michel](https://lefestiguide.fr/le-jardin-du-michel.html): Toul, 28 – 30 mai 2027
 - [Durbuy Rock Festival](https://lefestiguide.fr/durbuy-rock-festival.html): Bomal-sur-Ourthe (Durbuy), 28 – 29 mai 2027
+- [SDM au Stade de France](https://lefestiguide.fr/sdm-stade-de-france-2027.html): Saint-Denis, 29 et 30 mai 2027
 - [We Love Green](https://lefestiguide.fr/we-love-green.html): Paris (Bois de Vincennes), 4 – 6 juin 2027
 - [Rio Loco](https://lefestiguide.fr/rio-loco.html): Toulouse, 9 – 13 juin 2027
 - [Marsatac](https://lefestiguide.fr/marsatac.html): Marseille (Bouches-du-Rhône), 10 – 13 juin 2027
@@ -125,6 +132,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Cabourg, Mon Amour](https://lefestiguide.fr/cabourg-mon-amour.html): Cabourg, 17 – 19 juin 2027
 - [Freemusic Festival](https://lefestiguide.fr/freemusic-festival.html): Montendre (Charente-Maritime), 18 et 19 juin 2027
 - [Werchter Parklife](https://lefestiguide.fr/werchter-parklife.html): Werchter, 19 juin 2027
+- [Gims au CEPAC Vélodrome](https://lefestiguide.fr/gims-cepac-velodrome-2027.html): Marseille, 19 juin 2027
 - [Fête de la Musique](https://lefestiguide.fr/fete-de-la-musique.html): Partout en France, 21 juin 2027
 - [Aluna Festival](https://lefestiguide.fr/aluna-festival.html): Ruoms, 24 – 26 juin 2027
 - [Festival Django Reinhardt](https://lefestiguide.fr/festival-django-reinhardt.html): Fontainebleau, 24 – 27 juin 2027
@@ -133,6 +141,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Europavox](https://lefestiguide.fr/europavox.html): Clermont-Ferrand, 25 – 27 juin 2027
 - [Couleur Café](https://lefestiguide.fr/couleur-cafe.html): Bruxelles, 25 – 27 juin 2027
 - [Bobital L'Armor à Sons](https://lefestiguide.fr/bobital.html): Bobital, 25 – 27 juin 2027
+- [DJ Snake à Chambord Live](https://lefestiguide.fr/dj-snake-chambord-live-2027.html): Chambord, 25 juin 2027
 - [Werchter Boutique](https://lefestiguide.fr/werchter-boutique.html): Werchter, 26 juin 2027
 - [Festival Beauregard](https://lefestiguide.fr/festival-beauregard.html): Hérouville-Saint-Clair (Calvados), 30 juin – 4 juillet 2027
 - [Cognac Blues Passions](https://lefestiguide.fr/cognac-blues-passions.html): Cognac et Jarnac, 30 juin – 3 juillet 2027
@@ -143,6 +152,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Siestes Électroniques](https://lefestiguide.fr/les-siestes-electroniques.html): Toulouse (Haute-Garonne), Fin juin 2027 (dates à confirmer)
 - [Festival de Saint-Denis](https://lefestiguide.fr/festival-de-saint-denis.html): Saint-Denis, À confirmer
 - [Musiques Métisses](https://lefestiguide.fr/musiques-metisses.html): Angoulême, À confirmer
+- [Paris Jazz Festival](https://lefestiguide.fr/paris-jazz-festival.html): Paris, À confirmer
 - [Les Ardentes](https://lefestiguide.fr/les-ardentes.html): Liège (Rocourt), 1er – 4 juillet 2027
 - [Festival d'Aix-en-Provence](https://lefestiguide.fr/festival-d-aix-en-provence.html): Aix-en-Provence (Bouches-du-Rhône), 1er – 20 juillet 2027
 - [Rock Werchter](https://lefestiguide.fr/rock-werchter.html): Werchter, 1er – 4 juillet 2027
@@ -169,11 +179,14 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, 9 – 11 juillet 2027
 - [Ostend Beach Festival](https://lefestiguide.fr/ostend-beach-festival.html): Ostende, 9 – 11 juillet 2027
 - [Les Francofolies de La Rochelle](https://lefestiguide.fr/francofolies-de-la-rochelle.html): La Rochelle (Charente-Maritime), 10 – 14 juillet 2027
+- [Soprano au Groupama Stadium](https://lefestiguide.fr/soprano-groupama-stadium-2027.html): Décines-Charpieu, 10 juillet 2027
 - [Les Suds, à Arles](https://lefestiguide.fr/les-suds-a-arles.html): Arles, 12 – 18 juillet 2027
 - [Les Vieilles Charrues](https://lefestiguide.fr/vieilles-charrues.html): Carhaix-Plouguer (Finistère), 15 – 18 juillet 2027
 - [Lovely Brive Festival](https://lefestiguide.fr/lovely-brive-festival.html): Brive-la-Gaillarde (Corrèze), 15 au 18 juillet 2027
 - [Tomorrowland Belgium](https://lefestiguide.fr/tomorrowland-belgium.html): Boom, 16 – 18 juillet et 23 – 25 juillet 2027
 - [Les Francofolies de Spa](https://lefestiguide.fr/francofolies-de-spa.html): Spa, 16 – 18 juillet 2027
+- [Harry Styles à la Plenitude Arena](https://lefestiguide.fr/harry-styles-plenitude-arena-2027.html): Nanterre, 16, 17, 23 et 24 juillet 2027
+- [Oasis au Stade de France](https://lefestiguide.fr/oasis-stade-de-france-2027.html): Saint-Denis, 20 et 23 juillet 2027
 - [Les Escales](https://lefestiguide.fr/les-escales.html): Saint-Nazaire, 21 – 25 juillet 2027
 - [Festival de Cornouaille](https://lefestiguide.fr/festival-de-cornouaille.html): Quimper (Finistère), 22 – 25 juillet 2027
 - [Les Gens d'Ere](https://lefestiguide.fr/les-gens-d-ere.html): Tournai, 22 – 25 juillet 2027
@@ -191,7 +204,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Jazz in Marciac](https://lefestiguide.fr/jazz-in-marciac.html): Marciac (Gers), Juillet – août 2027 (dates à confirmer)
 - [Peacock Society](https://lefestiguide.fr/peacock-society.html): Paris (Paris), Juillet 2027 (jours exacts à confirmer)
 - [Festival de Carcassonne](https://lefestiguide.fr/festival-de-carcassonne.html): Carcassonne (Aude), Dates 2027 à confirmer
-- [Electrobeach Music Festival](https://lefestiguide.fr/electrobeach.html): Le Barcarès, À confirmer
 - [Calvi on the Rocks](https://lefestiguide.fr/calvi-on-the-rocks.html): Calvi, Juillet 2027 (dates à confirmer)
 - [Nice Jazz Festival](https://lefestiguide.fr/nice-jazz-festival.html): Nice, À confirmer
 - [Chorégies d'Orange](https://lefestiguide.fr/choregies-d-orange.html): Orange, À confirmer
@@ -206,9 +218,11 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Jazz à Junas](https://lefestiguide.fr/jazz-a-junas.html): Junas, À confirmer
 - [Kolorz Festival](https://lefestiguide.fr/kolorz-festival.html): Carpentras, À confirmer
 - [Le Chien à Plumes](https://lefestiguide.fr/le-chien-a-plumes.html): Villegusien-le-Lac, À confirmer
+- [Clouseau au stade Roi Baudouin](https://lefestiguide.fr/clouseau-stade-roi-baudouin-2027.html): Bruxelles, 4, 6 et 7 août 2027
 - [Alcatraz](https://lefestiguide.fr/alcatraz-festival.html): Courtrai, 5 – 8 août 2027
 - [Suikerrock](https://lefestiguide.fr/suikerrock.html): Tirlemont (Tienen), 6 – 8 août 2027
 - [Fête du Bruit](https://lefestiguide.fr/fete-du-bruit.html): Landerneau, 6 – 8 août 2027
+- [Les Plages Électroniques](https://lefestiguide.fr/les-plages-electroniques.html): Cannes, 6 – 8 août 2027
 - [Festival Dranouter](https://lefestiguide.fr/festival-dranouter.html): Dranouter (Heuvelland), 6 – 8 août 2027
 - [Festival du Chant de Marin](https://lefestiguide.fr/festival-du-chant-de-marin.html): Paimpol, 6 – 8 août 2027
 - [Ronquières Festival](https://lefestiguide.fr/ronquieres-festival.html): Ronquières, 6 – 8 août 2027
@@ -216,6 +230,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festival des Filets Bleus](https://lefestiguide.fr/festival-des-filets-bleus.html): Concarneau, 11 – 15 août 2027
 - [Antilliaanse Feesten](https://lefestiguide.fr/antilliaanse-feesten.html): Hoogstraten, 12 – 14 août 2027
 - [Positiv Festival](https://lefestiguide.fr/positiv-festival.html): Orange, 13 – 15 août 2027
+- [Gaume Jazz Festival](https://lefestiguide.fr/gaume-jazz-festival.html): Rossignol, 13 – 15 août 2027
 - [WeCanDance](https://lefestiguide.fr/wecandance.html): Zeebrugge, 14 – 15 août 2027
 - [Festival de La Chaise-Dieu](https://lefestiguide.fr/festival-de-la-chaise-dieu.html): La Chaise-Dieu, 17 – 29 août 2027
 - [Le Cabaret Vert](https://lefestiguide.fr/cabaret-vert.html): Charleville-Mézières (Ardennes), 19 – 22 août 2027
@@ -228,10 +243,8 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Golden Coast](https://lefestiguide.fr/golden-coast.html): Dijon (Côte-d'Or), 27 – 29 août 2027
 - [Jazz à la Villette](https://lefestiguide.fr/jazz-a-la-villette.html): Paris, À confirmer
 - [Family Piknik](https://lefestiguide.fr/family-piknik.html): Montpellier, À confirmer
-- [Les Plages Électroniques](https://lefestiguide.fr/les-plages-electroniques.html): Cannes, À confirmer
 - [Festival Berlioz](https://lefestiguide.fr/festival-berlioz.html): La Côte-Saint-André, À confirmer
 - [Marktrock](https://lefestiguide.fr/marktrock.html): Louvain, À confirmer
-- [Gaume Jazz Festival](https://lefestiguide.fr/gaume-jazz-festival.html): Rossignol, À confirmer
 - [BrakRock](https://lefestiguide.fr/brakrock.html): Duffel, À confirmer
 - [Les Solidarités](https://lefestiguide.fr/les-solidarites.html): Namur, 3 – 5 septembre 2027
 - [Crammerock](https://lefestiguide.fr/crammerock.html): Stekene, 3 – 4 septembre 2027
@@ -243,5 +256,5 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [MaMA Music & Convention](https://lefestiguide.fr/mama-festival.html): Paris, À confirmer
 - [Rock en Seine](https://lefestiguide.fr/rock-en-seine.html): Saint-Cloud (Hauts-de-Seine), 23 – 27 août 2028 (pas d'édition en 2027)
 - [Dream Nation](https://lefestiguide.fr/dream-nation.html): Villepinte (Seine-Saint-Denis), Dates 2027 à confirmer
+- [Electrobeach Music Festival](https://lefestiguide.fr/electrobeach.html): Le Barcarès, À confirmer
 - [Jazzdor Strasbourg-Berlin](https://lefestiguide.fr/jazzdor.html): Strasbourg, À confirmer
-- [Paris Jazz Festival](https://lefestiguide.fr/paris-jazz-festival.html): Paris, À confirmer

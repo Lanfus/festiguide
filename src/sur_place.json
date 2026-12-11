@@ -103,6 +103,18 @@
    "https://bobital-festival.fr/foire-aux-questions/"
   ]
  },
+ "brosella": {
+  "edition": "2027",
+  "parking": [
+   "Parking vélo à l'entrée ; aucun parking voiture du festival en dehors de la zone PMR.",
+   "https://www.brosellafestival.be/en/brosella/about"
+  ],
+  "pmr": [
+   "Toilettes et parking réservés aux personnes à mobilité réduite, trois scènes accessibles en fauteuil, bénévoles disponibles pour aider (réservation du parking par téléphone).",
+   "https://www.brosellafestival.be/en/brosella/about"
+  ],
+  "releve": "2026-12-11"
+ },
  "cabaret-vert": {
   "animations": [
    "Espace d'animations dans les deux campings, avec jeux et espace détente au Camping 1.",
@@ -294,6 +306,30 @@
    "https://dreamnation.fr/faq-2/"
   ]
  },
+ "ecaussysteme": {
+  "animations": [
+   "Journées Ecaussitoyennes et scène Off The Système dans le village en journée, accessibles gratuitement.",
+   "https://www.ecaussysteme.com/accessibilite/"
+  ],
+  "bar": [
+   "Deux bars sur le site, avec des comptoirs abaissés pour les personnes à mobilité réduite.",
+   "https://www.ecaussysteme.com/accessibilite/"
+  ],
+  "camping": [
+   "Camping gratuit pour les détenteurs d'un billet 2027, avec sanitaires et toilettes sèches, ouvert du vendredi 14 h au lundi midi.",
+   "https://www.ecaussysteme.com/billetterie/"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Une plateforme surélevée et partiellement couverte devant chaque scène, entrée et parking dédiés, espace de repos, borne de recharge pour fauteuils, boucles magnétiques et gilets vibrants ; douches et toilettes adaptées au camping.",
+   "https://www.ecaussysteme.com/accessibilite/"
+  ],
+  "releve": "2026-12-11",
+  "restauration": [
+   "Une sandwicherie et des stands de restauration sur le site.",
+   "https://www.ecaussysteme.com/accessibilite/"
+  ]
+ },
  "eurockeennes-de-belfort": {
   "animations": [
    "Au camping : espace détente, jeux de société, tournoi de foot, yoga le matin.",
@@ -402,6 +438,46 @@
    "https://www.festivalbeauregard.com/infos-pratiques"
   ]
  },
+ "festival-berlioz": {
+  "bar": [
+   "Après les concerts, la Taverne sous les arcades du château sert boissons et assiettes de produits locaux.",
+   "https://www.festivalberlioz.com/venir-au-festival/"
+  ],
+  "edition": "2026",
+  "parking": [
+   "Parkings fléchés en ville et navette gratuite vers le château, où le stationnement est interdit.",
+   "https://www.festivalberlioz.com/venir-au-festival/"
+  ],
+  "releve": "2026-12-11",
+  "restauration": [
+   "Restauration et boissons aux Terrasses du château Louis XI dès 19 h avant les concerts.",
+   "https://www.festivalberlioz.com/venir-au-festival/"
+  ]
+ },
+ "festival-d-ambronay": {
+  "edition": "2026",
+  "parking": [
+   "Deux parkings fléchés : celui de l'Abbaye et celui de l'espace D. Bénassy (salle polyvalente).",
+   "https://www.ambronay.org/infos-pratiques"
+  ],
+  "pmr": [
+   "Accès parfois difficile selon le handicap : l'accueil billetterie (location@ambronay.org, 04 74 38 74 04) organise la venue sur demande.",
+   "https://www.ambronay.org/infos-pratiques"
+  ],
+  "releve": "2026-12-11"
+ },
+ "festival-d-auvers-sur-oise": {
+  "bar": [
+   "Les soirs de concert, petite restauration (sandwichs, en-cas, boissons) à partir de 19 h à l'église Notre-Dame.",
+   "https://festival-auvers.com/en/practical-information/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings fléchés à chaque lieu, dont un parking gratuit de 200 places au château d'Auvers.",
+   "https://festival-auvers.com/en/practical-information/"
+  ],
+  "releve": "2026-12-11"
+ },
  "festival-de-carcassonne": {
   "edition": "2026",
   "parking": [
@@ -438,6 +514,14 @@
    "https://www.festival-cornouaille.bzh/infos-pratiques/"
   ]
  },
+ "festival-de-la-chaise-dieu": {
+  "edition": "2027",
+  "pmr": [
+   "Certains lieux de concert sont accessibles en fauteuil, avec peu de places : réservation obligatoire pour être bien accueilli.",
+   "https://www.myhauteloire.fr/en/party-diary/god-chair-music-festival/"
+  ],
+  "releve": "2026-12-11"
+ },
  "festival-de-nimes": {
   "consigne": [
    "Consigne gratuite pour les casques de moto.",
@@ -454,19 +538,43 @@
   ],
   "releve": "2026-12-04"
  },
+ "festival-de-poupet": {
+  "bar": [
+   "Un bar est installé dans l'enceinte.",
+   "https://www.festival-poupet.com/poupet-pratique/"
+  ],
+  "eau": [
+   "Eau gratuite en libre accès : le festival conseille de venir avec une gourde.",
+   "https://www.festival-poupet.com/poupet-pratique/"
+  ],
+  "edition": "2027",
+  "pmr": [
+   "Plateforme réservée aux personnes en fauteuil, ne pouvant pas rester debout ou craignant la foule, avec une place pour un accompagnateur, à réserver via la billetterie PMR.",
+   "https://www.festival-poupet.com/billetterie-pmr/"
+  ],
+  "releve": "2026-12-11",
+  "restauration": [
+   "Restauration rapide (sandwichs) et plat du jour dans l'enceinte.",
+   "https://www.festival-poupet.com/poupet-pratique/"
+  ]
+ },
  "festival-de-saint-denis": {
   "bar": [
    "Bar et boutique du festival sur le parvis pendant les concerts à la Basilique.",
    "https://festival-saint-denis.com/infos-pratiques/"
   ],
-  "edition": "2026",
+  "edition": "2027",
   "parking": [
-   "Parking public à proximité, sortie possible à toute heure.",
+   "Parking public Indigo Carrefour-Basilique à proximité, sortie possible à toute heure.",
    "https://festival-saint-denis.com/infos-pratiques/"
   ],
-  "releve": "2026-12-04",
+  "pmr": [
+   "Tous les concerts sont accessibles ; emplacement réservé aux fauteuils roulants pour la Grande scène de la Basilique, sauf dans le Chœur haut.",
+   "https://festival-saint-denis.com/billetterie/"
+  ],
+  "releve": "2026-12-11",
   "restauration": [
-   "Plusieurs restaurants partenaires proches, les jours de concert.",
+   "Le festival recommande plusieurs restaurants du centre de Saint-Denis les soirs de concert.",
    "https://festival-saint-denis.com/infos-pratiques/"
   ]
  },
@@ -606,6 +714,18 @@
   ],
   "releve": "2026-12-04"
  },
+ "gent-jazz": {
+  "edition": "2027",
+  "parking": [
+   "Pas de parking au festival : le site conseille le B-parking de Gent-Sint-Pieters, à 20 minutes à pied.",
+   "https://www.gentjazz.com/en/info/mobility"
+  ],
+  "pmr": [
+   "Entrée alternative, plateforme pour fauteuil roulant (une personne et un accompagnant, sur justificatif), zones de repos, sanitaires adaptés et parking réservé ; chiens d'assistance acceptés.",
+   "https://gentjazz.com/en/info/tickets"
+  ],
+  "releve": "2026-12-11"
+ },
  "graspop": {
   "camping": [
    "Camping adapté sur demande, places limitées.",
@@ -630,6 +750,26 @@
   ],
   "releve": "2026-12-04"
  },
+ "horst-music-festival": {
+  "animations": [
+   "Espace calme avec l'équipe Collective Care et du matériel de prévention (en partenariat avec Safe 'n Sound).",
+   "https://www.horstartsandmusic.com/faq/festival"
+  ],
+  "camping": [
+   "Camping payant au Park Rolleveld, ouvert du jeudi 11 h au dimanche 12 h 30 ; pas de camping-car ni de van.",
+   "https://www.horstartsandmusic.com/faq/festival"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Stationnement gratuit dans les rues voisines du parc et parking vélo à l'entrée.",
+   "https://www.horstartsandmusic.com/park"
+  ],
+  "pmr": [
+   "Au moins une toilette adaptée dans chaque zone sanitaire ; le plan d'accessibilité des scènes doit être publié mi-avril.",
+   "https://www.horstartsandmusic.com/faq/festival"
+  ],
+  "releve": "2026-12-11"
+ },
  "jazz-a-juan": {
   "edition": "2026",
   "parking": [
@@ -641,22 +781,34 @@
  "jazz-a-la-villette": {
   "edition": "2026",
   "parking": [
-   "Parking Philharmonie accessible depuis le périphérique, avec quelques places pour personnes handicapées.",
+   "Parking Philharmonie accessible depuis le périphérique, avec quelques places pour personnes handicapées ; parkings Cité de la musique et Cité des sciences à proximité, réservables en ligne.",
    "https://jazzalavillette.com/en/pratical-info"
   ],
   "pmr": [
    "Billetteries et toilettes accessibles, prêt gratuit de fauteuil roulant à la Grande Halle.",
    "https://jazzalavillette.com/en/accessibility"
   ],
-  "releve": "2026-12-04"
+  "releve": "2026-12-11"
  },
  "jazz-a-vienne": {
+  "animations": [
+   "Au jardin de Cybèle, en accès libre : concerts dès midi, jam sessions et DJ sets au Kiosque le soir, émission de radio en public, ateliers et spectacles pour les 4-14 ans (spectacles Jazz for Kids à 6 €).",
+   "https://www.jazzavienne.com/en/jardin-de-cybele"
+  ],
   "bar": [
    "Bar à vin au jardin de Cybèle, verres consignés.",
    "https://www.jazzavienne.com/fr/bar-restauration"
   ],
+  "cashless": [
+   "Bars et restauration payables uniquement par carte bancaire ou sans contact (téléphone compris) ; les espèces s'échangent contre une carte cashless aux points info de Cybèle et du Théâtre antique.",
+   "https://jazzavienne.com/en/cashless"
+  ],
+  "consigne": [
+   "Pas de consigne au Théâtre antique (sauf casques de moto, au bâtiment d'accueil) ; bagagerie à la boutique de Cybèle, 2 € par objet déposé.",
+   "https://www.jazzavienne.com/fr/securite"
+  ],
   "eau": [
-   "Fontaines d'eau fraîche gratuites au Théâtre antique et au jardin de Cybèle.",
+   "Fontaines d'eau fraîche gratuites au Théâtre antique et au jardin de Cybèle ; gourdes réutilisables autorisées.",
    "https://www.jazzavienne.com/fr/faq"
   ],
   "edition": "2026 et 2027",
@@ -665,12 +817,12 @@
    "https://www.jazzavienne.com/fr/handi-accueil"
   ],
   "pmr": [
-   "Formulaire handi-accueil à remplir avant l'achat des billets, avec justificatif pour les places dédiées.",
+   "Formulaire handi-accueil à remplir avant l'achat des billets, avec justificatif : plateforme pour fauteuils et gradins réservés au Théâtre antique, accompagnateur gratuit si la carte le mentionne, gilets vibrants et boucles auditives, accueil possible à la gare de Vienne.",
    "https://www.jazzavienne.com/fr/handi-accueil"
   ],
-  "releve": "2026-12-04",
+  "releve": "2026-12-11",
   "restauration": [
-   "Deux espaces de restauration éphémères avec des produits locaux, en démarche zéro déchet.",
+   "Deux espaces de restauration éphémères avec des produits locaux, en démarche zéro déchet. Comptoirs abaissés et file prioritaire pour les personnes handicapées.",
    "https://www.jazzavienne.com/fr/bar-restauration"
   ]
  },
@@ -752,6 +904,54 @@
   "restauration": [
    "Food trucks et spécialités régionales sur la placette, deux heures avant le concert du soir.",
    "https://www.festival-piano.com/fpr_editorial/votre-sejour/"
+  ]
+ },
+ "la-route-du-rock": {
+  "consigne": [
+   "L'Antipode (Rennes) ouvre un vestiaire certains soirs, annoncé sur la page de la soirée ; La Nouvelle Vague n'en a pas (Collection Hiver).",
+   "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11",
+  "restauration": [
+   "À La Nouvelle Vague (Saint-Malo), on peut manger sur place le vendredi et le samedi dès l'ouverture des portes (Collection Hiver).",
+   "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
+  ]
+ },
+ "le-jardin-du-michel": {
+  "animations": [
+   "Stand de prévention, exposants, animations et recharge de téléphone dans l'espace Michellaneous.",
+   "https://jardin-du-michel.fr/dormir-chez-michel/"
+  ],
+  "bar": [
+   "Un bar dans l'espace Michellaneous, près du camping, ouvert dès 10 h le samedi et le dimanche pour le petit-déjeuner.",
+   "https://jardin-du-michel.fr/dormir-chez-michel/"
+  ],
+  "camping": [
+   "Camping payant accolé au site (8 € pour 1 à 3 nuits, tentes uniquement), avec douches, lavabos, toilettes sèches et allers-retours possibles vers le festival.",
+   "https://jardin-du-michel.fr/dormir-chez-michel/"
+  ],
+  "cashless": [
+   "Cashless et carte bancaire acceptés partout ; espèces seulement à la billetterie et au bar VIP, avec une banque sur place pour charger le cashless. Le solde n'est pas remboursé.",
+   "https://jardin-du-michel.fr/foire-aux-questions/"
+  ],
+  "consigne": [
+   "Pas de consigne : casiers en libre-service près des entrées et au camping, avec ton propre cadenas.",
+   "https://jardin-du-michel.fr/foire-aux-questions/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking principal sur le site, face au camping, et parking secondaire en face ; dépose-minute rue du Stade.",
+   "https://jardin-du-michel.fr/venir-chez-michel/"
+  ],
+  "pmr": [
+   "Entrée gratuite pour les personnes en situation de handicap sur demande, accueil personnalisé, parking, toilettes et plateforme dédiés ; contact accessibilité à prévenir à l'avance car le terrain peut être difficile.",
+   "https://jardin-du-michel.fr/foire-aux-questions/"
+  ],
+  "releve": "2026-12-11",
+  "restauration": [
+   "Des foodtrucks dans l'espace Michellaneous (détails annoncés plus tard).",
+   "https://jardin-du-michel.fr/dormir-chez-michel/"
   ]
  },
  "les-ardentes": {
@@ -946,6 +1146,22 @@
    "https://www.musilac.com/infos/le-village"
   ]
  },
+ "nancy-jazz-pulsations": {
+  "animations": [
+   "Stand prévention devant le Chapiteau, avec bouchons d'oreilles gratuits.",
+   "https://nancyjazzpulsations.com/prevention/"
+  ],
+  "cashless": [
+   "Paiement par bracelet cashless ; le solde non utilisé se fait rembourser en ligne, sans frais, pendant quelques semaines après le festival (19 octobre – 9 novembre en 2026).",
+   "https://nancyjazzpulsations.com/cashless/"
+  ],
+  "edition": "2026",
+  "pmr": [
+   "Plateforme réservée sous le Chapiteau avec bracelet à retirer au point info et équipe de bénévoles dédiée ; places adaptées à réserver auprès de la salle Poirel et du théâtre de la Manufacture ; stationnement PMR gratuit sur demande et dépose-minute.",
+   "https://nancyjazzpulsations.com/accessibilite/"
+  ],
+  "releve": "2026-12-11"
+ },
  "nice-jazz-festival": {
   "bar": [
    "Stands de boissons sur le site.",
@@ -1065,6 +1281,26 @@
    "https://www.festivalpanoramas.com/informations/"
   ]
  },
+ "paris-jazz-festival": {
+  "animations": [
+   "Un point info vend le merchandising des artistes après certains concerts, ainsi que les affiches et gourdes du festival.",
+   "https://festivalsduparcfloral.paris/infos-pratiques/"
+  ],
+  "bar": [
+   "Un bar près de la scène Delta, ouvert seulement les samedis et dimanches.",
+   "https://festivalsduparcfloral.paris/infos-pratiques/"
+  ],
+  "eau": [
+   "Fontaines à eau dans le parc.",
+   "https://festivalsduparcfloral.paris/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "pmr": [
+   "File d'entrée réservée aux personnes à mobilité réduite et espace accessible en fauteuil roulant, avec plus de 21 emplacements réservés.",
+   "https://festivalsduparcfloral.paris/infos-pratiques/"
+  ],
+  "releve": "2026-12-11"
+ },
  "pause-guitare": {
   "consigne": [
    "Stand de consigne à toutes les entrées.",
@@ -1108,6 +1344,22 @@
    "Nourriture et boissons extérieures interdites.",
    "https://peacocksociety.fr/faq/"
   ]
+ },
+ "positiv-festival": {
+  "animations": [
+   "Before l'après-midi sur le parvis du théâtre et after de nuit au Parc Expo, en plus de la scène principale.",
+   "https://positivfestival.fr/billetterie/pef-2027/"
+  ],
+  "camping": [
+   "Camping du festival, le POSITIV Camp, réservable séparément, annoncé agrandi pour 2027.",
+   "https://positivfestival.fr/billetterie/pef-2027/"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parkings gratuits conseillés autour du Théâtre antique, recensés sur une carte en ligne du festival.",
+   "https://positivfestival.fr/billetterie/pef-2027/"
+  ],
+  "releve": "2026-12-11"
  },
  "printemps-de-bourges": {
   "consigne": [
@@ -1168,6 +1420,14 @@
    "Food trucks, traiteur et stand de petit-déjeuner.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
   ]
+ },
+ "rampage": {
+  "consigne": [
+   "Casier gratuit inclus dans le billet VIP.",
+   "https://www.rampage-weekend.eu/tickets"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
  },
  "rendez-vous-de-l-erdre": {
   "camping": [
@@ -1269,6 +1529,14 @@
    "https://www.terresduson.com/infos-pratiques/camping/"
   ]
  },
+ "tomorrowland-belgium": {
+  "camping": [
+   "Camping officiel DreamVille, accessible uniquement avec un package DreamVille ou Global Journey qui inclut le pass du week-end.",
+   "https://belgium.tomorrowland.com/en/sales-info/how-to-order"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-11"
+ },
  "vieilles-charrues": {
   "bar": [
    "Bars avec bière bretonne, cidre et jus de pomme locaux, vins et champagne ; gobelet consigné 1 €.",
@@ -1328,6 +1596,30 @@
    "Restauration entièrement végétarienne avec une soixantaine de stands ; nourriture et boissons extérieures interdites.",
    "https://www.welovegreen.fr/food/"
   ]
+ },
+ "werchter-boutique": {
+  "animations": [
+   "Espace d'allaitement (The Milk Factory) sur le site.",
+   "https://www.werchterboutique.be/en/info/frequently-asked-questions"
+  ],
+  "camping": [
+   "Pas de camping ouvert pour ce festival d'un jour ; le camping sauvage est interdit.",
+   "https://www.werchterboutique.be/en/info/frequently-asked-questions"
+  ],
+  "eau": [
+   "Eau potable gratuite dans les blocs sanitaires et aux points d'eau près du stand info et devant The Barn.",
+   "https://www.werchterboutique.be/en/info/frequently-asked-questions"
+  ],
+  "edition": "2027",
+  "parking": [
+   "Parking payant à réserver avec le billet (25 €).",
+   "https://www.werchterboutique.be/en/info/werchter-boutique-for-festivalgoers-with-a-disability"
+  ],
+  "pmr": [
+   "Plateformes surélevées devant la grande scène (billet spécifique, un accompagnant), entrée alternative, toilettes adaptées et parking réservé sur demande via un formulaire à remplir avant fin mai / début juin.",
+   "https://www.werchterboutique.be/en/info/werchter-boutique-for-festivalgoers-with-a-disability"
+  ],
+  "releve": "2026-12-11"
  },
  "yardland-festival": {
   "animations": [
