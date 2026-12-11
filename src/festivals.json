@@ -10677,7 +10677,7 @@
  {
   "short": "",
   "region": "Flandre",
-  "venue": "Plage de Zeebrugge",
+  "venue": "Plage de Zeebrugge (entrée Zeedijk 1, 8380 Zeebrugge)",
   "maps_q": "Plage de Zeebrugge Zeebrugge",
   "genres": [
    "Électro"
@@ -10696,14 +10696,23 @@
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Tarifs 2027 non relevés (aucun prix sur les pages officielles lues). D'après la FAQ officielle, prévente le 2 décembre 2026 à 11h45 (inscrits) et vente générale le 3 décembre à 11h45 ; billets non remboursables.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Chris Stassy B2B Job Jobse"
+  ],
+  "lineup_note": "Seul nom 2027 relevé sur la page artistes officielle (copie du 07/12/2026) ; la FAQ officielle indique que le line-up complet n'est pas encore annoncé.",
   "about": "Festival de musique électronique sur la plage de Zeebrugge.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Gare de Zeebrugge-Strand à quelques minutes à pied de l'entrée (FAQ officielle)",
+   "Parking public, navettes de nuit et taxis : informations pas encore publiées",
+   "Pas de camping sur place ; le billet n'inclut pas le transport"
+  ],
+  "tips": [
+   "Samedi 14 h – 1 h, dimanche 14 h – 0 h ; dernière entrée à 23 h (billets jour et week-end), sortie définitive avec un billet jour",
+   "Seul à partir de 18 ans (ou si tu as 18 ans en 2027) ; mineurs accompagnés d'un adulte, qui peut en accompagner deux au maximum"
+  ],
   "official": "https://www.wecandance.be/",
   "sources": [
    [
@@ -10720,7 +10729,8 @@
   "geo": [
    51.3312,
    3.2076
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
