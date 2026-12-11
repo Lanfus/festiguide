@@ -524,10 +524,13 @@
   "mois": [
    "septembre"
   ],
-  "dates": "Septembre 2027 (dates à confirmer)",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "La fête a lieu en général le deuxième week-end de septembre. Aucune date 2027 officielle retrouvée pour l'instant.",
+  "dates": "10 – 12 septembre 2027",
+  "iso": [
+   "2027-09-10",
+   "2027-09-12"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 92e édition annoncées dans la bio du compte Instagram officiel de la Fête de l'Humanité (relevé du 11/12/2026), après la 91e édition du 11 au 13 septembre 2026. Le site officiel n'était pas consultable depuis la session ; lieu 2027 non précisé par cette source. Pas de line-up ni de billetterie 2027 pour l'instant.",
   "price_from": 55.0,
   "price_label": "dès 55 € le pass 3 jours (tarif 2026)",
   "prices": [
@@ -571,6 +574,10 @@
   ],
   "official": "https://fete.humanite.fr",
   "sources": [
+   [
+    "Compte Instagram officiel : 92e édition les 10, 11 et 12 septembre 2027",
+    "https://www.instagram.com/fetedelhumanite/"
+   ],
    [
     "Festival en France : édition 2026",
     "https://www.festivalenfrance.com/festival/fete-de-lhumanite"
@@ -11600,7 +11607,7 @@
  {
   "short": "",
   "region": "Flandre",
-  "venue": "Plage de Zeebrugge",
+  "venue": "Plage de Zeebrugge (entrée Zeedijk 1, 8380 Zeebrugge)",
   "maps_q": "Plage de Zeebrugge Zeebrugge",
   "genres": [
    "Électro"
@@ -11619,19 +11626,22 @@
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Tarifs 2027 non relevés (aucun prix sur les pages officielles lues). D'après la FAQ officielle, prévente le 2 décembre 2026 à 11h45 (inscrits) et vente générale le 3 décembre à 11h45 ; billets non remboursables.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Chris Stassy b2b Job Jobse"
+   "Chris Stassy B2B Job Jobse"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Seul nom 2027 relevé sur la page artistes officielle (copie du 07/12/2026) ; la FAQ officielle indique que le line-up complet n'est pas encore annoncé.",
   "about": "Festival de musique électronique sur la plage de Zeebrugge.",
-  "access": [],
+  "access": [
+   "Gare de Zeebrugge-Strand à quelques minutes à pied de l'entrée (FAQ officielle)",
+   "Parking public, navettes de nuit et taxis : informations pas encore publiées",
+   "Pas de camping sur place ; le billet n'inclut pas le transport"
+  ],
   "tips": [
-   "Billets journée : une fois entré, pas de ré-entrée possible",
-   "Festival entièrement cashless : le bracelet sert d'entrée et de portefeuille, remis après scan du billet",
-   "Billets non remboursables et non échangeables contre un autre jour"
+   "Samedi 14 h – 1 h, dimanche 14 h – 0 h ; dernière entrée à 23 h (billets jour et week-end), sortie définitive avec un billet jour",
+   "Seul à partir de 18 ans (ou si tu as 18 ans en 2027) ; mineurs accompagnés d'un adulte, qui peut en accompagner deux au maximum"
   ],
   "official": "https://www.wecandance.be/",
   "sources": [
