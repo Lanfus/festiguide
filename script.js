@@ -34,29 +34,33 @@
   var mois = document.getElementById('mois');
   var region = document.getElementById('region');
   var genre = document.getElementById('genre');
+  var type = document.getElementById('type');
   var budget = document.getElementById('budget');
   var tri = document.getElementById('tri');
   var grid = document.getElementById('grid');
   var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
   var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
+  var tcs = Array.prototype.slice.call(document.querySelectorAll('.tc'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var count = document.getElementById('count');
   var empty = document.getElementById('empty');
   var reset = document.getElementById('reset');
   function norm(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   function apply() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, b = budget.value, n = 0;
+    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, b = budget.value, n = 0;
     cards.forEach(function (c) {
       var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
                (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
                (!r || c.dataset.region === r) &&
                (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
+               (!t || c.dataset.type === t) &&
                (!b || (b === 'free' ? c.dataset.free === '1' : (c.dataset.price !== '' && parseFloat(c.dataset.price) <= parseFloat(b))));
       c.hidden = !ok;
       if (ok) n++;
     });
     mts.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.m === m ? 'true' : 'false'); });
     gcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.g === g ? 'true' : 'false'); });
+    tcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.t === t ? 'true' : 'false'); });
     count.textContent = n + (n > 1 ? ' festivals' : ' festival');
     empty.hidden = n !== 0;
   }
@@ -115,12 +119,13 @@
   });
   mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
   gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
-  [q, mois, region, genre, budget].forEach(function (el) {
+  tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
+  [q, mois, region, type, genre, budget].forEach(function (el) {
     el.addEventListener('input', apply);
     el.addEventListener('change', apply);
   });
   if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; genre.value = ''; budget.value = ''; apply();
+    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; budget.value = ''; apply();
   });
   apply();
 })();
