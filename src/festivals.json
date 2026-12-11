@@ -12771,15 +12771,18 @@
   "mois": [
    "juin"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Édition 2027 annoncée par le site officiel (vente du « XMAS PASS 2027 », relevé du 11/12/2026), mais les dates 2027 n'y sont pas publiées. L'édition 2026 (46e) s'est tenue du 25 au 28 juin 2026 ; le festival a lieu chaque année fin juin.",
+  "dates": "24 – 27 juin 2027",
+  "iso": [
+   "2027-06-24",
+   "2027-06-27"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 (du 24 au 27 juin 2027, parc du château de Fontainebleau) annoncées sur la bannière du pass de Noël du site officiel (relevé du 11/12/2026). L'édition 2026 (46e) s'est tenue du 25 au 28 juin 2026.",
   "price_from": null,
-  "price_label": "XMAS PASS 2027 à 120 € (tarif 2027)",
+  "price_label": "Pass de Noël 4 jours à 120 € (tarif 2027)",
   "prices": [
    [
-    "XMAS PASS 2027 (pass de Noël, contenu non détaillé sur la page)",
+    "Pass de Noël 4 jours (XMAS PASS 2027, en vente depuis le 26 novembre, avant l'annonce complète de la programmation)",
     "120 €"
    ]
   ],
@@ -12814,6 +12817,10 @@
   ],
   "official": "https://www.festivaldjangoreinhardt.com",
   "sources": [
+   [
+    "Site officiel, bannière du pass de Noël (dates 2027 et tarif)",
+    "https://www.festivaldjangoreinhardt.com/wp-content/uploads/2026/11/XMAS-PASS-FDR-27banner-site-1400x560.jpg"
+   ],
    [
     "Site officiel, billetterie (XMAS PASS 2027)",
     "https://www.festivaldjangoreinhardt.com/billetterie/"
@@ -12872,20 +12879,24 @@
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non publiées au 11/12/2026 (le site officiel jazzajunas.fr présente encore l'édition 2026 et la saison d'hiver). La 33e édition s'est tenue du 22 au 25 juillet 2026 (Objectif Gard, bilan du 02/08/2026 ; fiche de l'office de tourisme du Pays de Sommières).",
-  "price_from": 37.5,
-  "price_label": "dès 37,50 € (prix 2026 relevé par JDS, non vérifié sur la billetterie)",
+  "status_note": "Dates 2027 non publiées au 11/12/2026 (le site officiel jazzajunas.fr présente encore l'édition 2026 et la saison d'hiver). La 32e édition (numéro de l'affiche officielle) s'est tenue du 22 au 25 juillet 2026 (Objectif Gard, bilan du 02/08/2026 ; fiche de l'office de tourisme du Pays de Sommières).",
+  "price_from": 35,
+  "price_label": "dès 35 € la soirée (tarif 2026)",
   "prices": [
    [
-    "Billet soirée (prix relevé par JDS, non affiché sur une source officielle consultée)",
-    "dès 37,50 €"
+    "Soirée (hors frais de location)",
+    "35 €"
+   ],
+   [
+    "Pass 4 jours (hors frais de location)",
+    "100 €"
    ],
    [
     "Moins de 16 ans",
     "Gratuit"
    ]
   ],
-  "prices_note": "Édition 2026. Le prix de départ vient de JDS (média) ; la gratuité pour les moins de 16 ans vient de la fiche de l'office de tourisme du Pays de Sommières (Gard Tourisme). Tarifs 2027 non publiés.",
+  "prices_note": "Édition 2026 : tarifs de l'affiche officielle ; la gratuité pour les moins de 16 ans vient de la fiche de l'office de tourisme du Pays de Sommières (Gard Tourisme). Tarifs 2027 non publiés.",
   "last_label": "Édition 2026",
   "last_dates": "22 – 25 juillet 2026",
   "lineup": [
@@ -12919,20 +12930,20 @@
     "https://www.jazzajunas.fr/"
    ],
    [
-    "Objectif Gard, bilan de la 33e édition (22–25 juillet 2026)",
+    "Affiche officielle 2026 (32e édition, tarifs)",
+    "https://www.jazzajunas.fr/wp-content/uploads/2026/02/affiche-junas-724x1024.jpg"
+   ],
+   [
+    "Objectif Gard, bilan de l'édition 2026 (22–25 juillet 2026)",
     "https://www.objectifsud.fr/culture/culture-bilan-positif-pour-le-festival-jazz-a-junas-2026-167642.php"
    ],
    [
     "Gard Tourisme / office de tourisme du Pays de Sommières, édition 2026",
     "https://www.tourismegard.com/fr/fiche/fete-et-manifestation/festival-jazz-a-junas-junas_TFO7830174/"
-   ],
-   [
-    "JDS, prix de départ 2026 (média)",
-    "https://www.jds.fr/artistes/festival-jazz-a-junas-13140_N"
    ]
   ],
   "visiteurs": 4000,
-  "visiteurs_note": "Édition 2026 (33e) : environ 4 000 spectateurs sur les quatre soirs, dont près de 1 300 pour la dernière, d'après Objectif Gard (02/08/2026).",
+  "visiteurs_note": "Édition 2026 (32e) : environ 4 000 spectateurs sur les quatre soirs, dont près de 1 300 pour la dernière, d'après Objectif Gard (02/08/2026).",
   "slug": "jazz-a-junas",
   "name": "Jazz à Junas",
   "city": "Junas",

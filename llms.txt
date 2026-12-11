@@ -126,6 +126,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Werchter Parklife](https://lefestiguide.fr/werchter-parklife.html): Werchter, 19 juin 2027
 - [Fête de la Musique](https://lefestiguide.fr/fete-de-la-musique.html): Partout en France, 21 juin 2027
 - [Aluna Festival](https://lefestiguide.fr/aluna-festival.html): Ruoms, 24 – 26 juin 2027
+- [Festival Django Reinhardt](https://lefestiguide.fr/festival-django-reinhardt.html): Fontainebleau, 24 – 27 juin 2027
 - [Garorock](https://lefestiguide.fr/garorock.html): Marmande (Lot-et-Garonne), 25 – 27 juin 2027
 - [Jazz à Vienne](https://lefestiguide.fr/jazz-a-vienne.html): Vienne (Isère), 25 juin – 10 juillet 2027
 - [Europavox](https://lefestiguide.fr/europavox.html): Clermont-Ferrand, 25 – 27 juin 2027
@@ -141,7 +142,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Siestes Électroniques](https://lefestiguide.fr/les-siestes-electroniques.html): Toulouse (Haute-Garonne), Fin juin 2027 (dates à confirmer)
 - [Festival de Saint-Denis](https://lefestiguide.fr/festival-de-saint-denis.html): Saint-Denis, À confirmer
 - [Musiques Métisses](https://lefestiguide.fr/musiques-metisses.html): Angoulême, À confirmer
-- [Festival Django Reinhardt](https://lefestiguide.fr/festival-django-reinhardt.html): Fontainebleau, À confirmer
 - [Les Ardentes](https://lefestiguide.fr/les-ardentes.html): Liège (Rocourt), 1er – 4 juillet 2027
 - [Festival d'Aix-en-Provence](https://lefestiguide.fr/festival-d-aix-en-provence.html): Aix-en-Provence (Bouches-du-Rhône), 1er – 20 juillet 2027
 - [Rock Werchter](https://lefestiguide.fr/rock-werchter.html): Werchter, 1er – 4 juillet 2027

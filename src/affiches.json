@@ -47,6 +47,18 @@
   "h": 640,
   "source": "https://boutique.cabaretvert.com/wp-content/uploads/2026/05/1.png"
  },
+ "cabourg-mon-amour": {
+  "w": 640,
+  "h": 640,
+  "source": "https://cabourgmonamour.fr/media/site/5353d8fe92-1796115030/banniere-shotgun-evenement-banniere-facebook-1.jpeg",
+  "edition": "2027"
+ },
+ "chauffer-dans-la-noirceur": {
+  "w": 640,
+  "h": 237,
+  "source": "https://association.chaufferdanslanoirceur.org/wp-content/uploads/2026/03/1702x630.jpg",
+  "edition": "2026"
+ },
  "choregies-d-orange": {
   "w": 640,
   "h": 640,
@@ -69,6 +81,12 @@
   "h": 645,
   "source": "https://www.decibulles.com/wp-content/themes/studiometa/static/img/prog/illus-mobile.png"
  },
+ "disorder-festival": {
+  "w": 640,
+  "h": 335,
+  "source": "https://assets.shotgun.live/image/upload/production/artworks/1920x1005_Event_FB_Full_Lineup_dmvirq.jpg",
+  "edition": "2027"
+ },
  "dour-festival": {
   "w": 640,
   "h": 800,
@@ -78,6 +96,12 @@
   "w": 640,
   "h": 360,
   "source": "https://dreamnation.fr/wp-content/uploads/2026/04/DN26-GAL-SITE.jpg"
+ },
+ "durbuy-rock-festival": {
+  "w": 640,
+  "h": 242,
+  "source": "https://www.durbuyrock.be/wp-content/uploads/2026/11/Header-billetweb-et-site-2.png",
+  "edition": "2027"
  },
  "ecaussysteme": {
   "w": 640,
@@ -150,6 +174,12 @@
   "w": 264,
   "h": 396,
   "source": "https://www.festivaldesfiletsbleus.bzh/images/affiches/affiche_2026.jpg"
+ },
+ "festival-django-reinhardt": {
+  "w": 640,
+  "h": 800,
+  "source": "https://www.festivaldjangoreinhardt.com/wp-content/uploads/2026/01/Festival-Django-Reinhartdt-2026-Affiche-premiers-noms-insta-4-5.jpg",
+  "edition": "2026"
  },
  "festival-dranouter": {
   "w": 640,
@@ -254,6 +284,12 @@
   "h": 900,
   "source": "https://en.concerts-metal.com/images/flyers/202606/1781939045--Hellfest-2026.webp"
  },
+ "jazz-a-junas": {
+  "w": 640,
+  "h": 905,
+  "source": "https://www.jazzajunas.fr/wp-content/uploads/2026/02/affiche-junas-724x1024.jpg",
+  "edition": "2026"
+ },
  "jazz-a-vienne": {
   "w": 640,
   "h": 360,
@@ -280,6 +316,12 @@
   "source": "https://jazzdor.com/sites/default/files/jazzdor/styles/a4_360/public/ged/affiche_berlin26_rvb_sansprog.png?itok=9yhhbkI_",
   "edition": "2026 (Berlin)"
  },
+ "kolorz-festival": {
+  "w": 640,
+  "h": 360,
+  "source": "https://assets.shotgun.live/image/upload/production/artworks/1920___1080_qwjsdn.png",
+  "edition": "2026"
+ },
  "la-folle-journee-de-nantes": {
   "w": 603,
   "h": 853,
@@ -301,6 +343,12 @@
   "h": 800,
   "source": "https://drive.google.com/file/d/1KC3wElsj8PaO7njY9jdHLFyP85xpFVJb/view"
  },
+ "le-chien-a-plumes": {
+  "w": 640,
+  "h": 955,
+  "source": "https://files.appli-intramuros.com/img/news/6567/2574d104ca6ec76ee28b42caf1d014ae_festival-l.jpg",
+  "edition": "2026"
+ },
  "le-jardin-du-michel": {
   "w": 600,
   "h": 837,
@@ -317,6 +365,12 @@
   "h": 354,
   "source": "https://www.tribudenuit.com/img/les-deferlantes-2027-le-sud-se-prepare-a-une-nouvelle-vague-musicale-1360w-63a2f40507.webp",
   "edition": "2027"
+ },
+ "les-gens-d-ere": {
+  "w": 640,
+  "h": 640,
+  "source": "https://static.wixstatic.com/media/e063d4_fbb2d0a39f1d4a609a2bc87342d33d38~mv2.png",
+  "logo": true
  },
  "les-nuits-botanique": {
   "w": 640,
@@ -599,6 +653,12 @@
   "w": 640,
   "h": 360,
   "source": "https://www.werchterboutique.be/media/cache/resolve/ogimage/upload/media/default/8b75/a5/cd27f341307a35806398326e0b25444a758b8729.jpg",
+  "edition": "2027"
+ },
+ "werchter-parklife": {
+  "w": 640,
+  "h": 360,
+  "source": "https://www.werchterparklife.be/media/cache/resolve/ogimage/upload/media/default/3267/d9/90cc14374d49b5ad962a0d85a66f5ba58fbe49d0.png",
   "edition": "2027"
  },
  "yardland-festival": {
