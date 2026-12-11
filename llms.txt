@@ -152,6 +152,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Main Square Festival](https://lefestiguide.fr/main-square-festival.html): Arras (Pas-de-Calais), 2 – 4 juillet 2027
 - [Au Foin de la Rue](https://lefestiguide.fr/au-foin-de-la-rue.html): Saint-Denis-de-Gastines, 2 – 4 juillet 2027
 - [Festival international de Colmar](https://lefestiguide.fr/festival-international-de-colmar.html): Colmar, 2 – 11 juillet 2027
+- [Brosella](https://lefestiguide.fr/brosella.html): Bruxelles, 2 – 4 juillet 2027
 - [Paradise City](https://lefestiguide.fr/paradise-city.html): Perk, 2 – 4 juillet 2027
 - [Festival Radio France Occitanie Montpellier](https://lefestiguide.fr/festival-radio-france-montpellier.html): Montpellier, 4 – 17 juillet 2027
 - [Dour Festival](https://lefestiguide.fr/dour-festival.html): Dour (Hainaut), 7 – 11 juillet 2027
@@ -163,6 +164,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Déferlantes Sud de France](https://lefestiguide.fr/les-deferlantes.html): Le Barcarès (Pyrénées-Orientales), 9 – 11 juillet 2027
 - [Terres du Son](https://lefestiguide.fr/terres-du-son.html): Monts (Indre-et-Loire), 9 – 11 juillet 2027
 - [Cactus Festival](https://lefestiguide.fr/cactus-festival.html): Bruges, 9 – 11 juillet 2027
+- [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, 9 – 11 juillet 2027
 - [Les Francofolies de La Rochelle](https://lefestiguide.fr/francofolies-de-la-rochelle.html): La Rochelle (Charente-Maritime), 10 – 14 juillet 2027
 - [Les Suds, à Arles](https://lefestiguide.fr/les-suds-a-arles.html): Arles, 12 – 18 juillet 2027
 - [Les Vieilles Charrues](https://lefestiguide.fr/vieilles-charrues.html): Carhaix-Plouguer (Finistère), 15 – 18 juillet 2027
@@ -192,12 +194,10 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Nice Jazz Festival](https://lefestiguide.fr/nice-jazz-festival.html): Nice, À confirmer
 - [Chorégies d'Orange](https://lefestiguide.fr/choregies-d-orange.html): Orange, À confirmer
 - [Festival de La Roque-d'Anthéron](https://lefestiguide.fr/la-roque-d-antheron.html): La Roque-d'Anthéron, À confirmer
-- [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, À confirmer
 - [Nuits de la Guitare de Patrimonio](https://lefestiguide.fr/nuits-de-la-guitare-de-patrimonio.html): Patrimonio, À confirmer
 - [Nuits de la Citadelle](https://lefestiguide.fr/nuits-de-la-citadelle.html): Sisteron, À confirmer
 - [Nuits du Sud](https://lefestiguide.fr/nuits-du-sud.html): Vence, À confirmer
 - [Festival de Saint-Céré](https://lefestiguide.fr/festival-de-saint-cere.html): Saint-Céré, À confirmer
-- [Brosella](https://lefestiguide.fr/brosella.html): Bruxelles, À confirmer
 - [Ostend Beach Festival](https://lefestiguide.fr/ostend-beach-festival.html): Ostende, À confirmer
 - [Décibulles](https://lefestiguide.fr/decibulles.html): Neuve-Église (Bas-Rhin), À confirmer
 - [Reggae Geel](https://lefestiguide.fr/reggae-geel.html): Geel, À confirmer
@@ -213,6 +213,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Ronquières Festival](https://lefestiguide.fr/ronquieres-festival.html): Ronquières, 6 – 8 août 2027
 - [No Logo Festival](https://lefestiguide.fr/no-logo-festival.html): Pont-sur-l'Ognon (Haute-Saône), 6 – 8 août 2027
 - [Antilliaanse Feesten](https://lefestiguide.fr/antilliaanse-feesten.html): Hoogstraten, 12 – 14 août 2027
+- [Positiv Festival](https://lefestiguide.fr/positiv-festival.html): Orange, 13 – 15 août 2027
 - [Festival de La Chaise-Dieu](https://lefestiguide.fr/festival-de-la-chaise-dieu.html): La Chaise-Dieu, 17 – 29 août 2027
 - [Le Cabaret Vert](https://lefestiguide.fr/cabaret-vert.html): Charleville-Mézières (Ardennes), 19 – 22 août 2027
 - [Pukkelpop](https://lefestiguide.fr/pukkelpop.html): Hasselt, 19 – 22 août 2027
@@ -226,7 +227,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Family Piknik](https://lefestiguide.fr/family-piknik.html): Montpellier, À confirmer
 - [Les Plages Électroniques](https://lefestiguide.fr/les-plages-electroniques.html): Cannes, À confirmer
 - [Festival Berlioz](https://lefestiguide.fr/festival-berlioz.html): La Côte-Saint-André, À confirmer
-- [Positiv Festival](https://lefestiguide.fr/positiv-festival.html): Orange, À confirmer
 - [Festival des Filets Bleus](https://lefestiguide.fr/festival-des-filets-bleus.html): Concarneau, À confirmer
 - [Marktrock](https://lefestiguide.fr/marktrock.html): Louvain, À confirmer
 - [Gaume Jazz Festival](https://lefestiguide.fr/gaume-jazz-festival.html): Rossignol, À confirmer
