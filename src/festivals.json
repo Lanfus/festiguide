@@ -2877,10 +2877,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "Juillet 2027 (dates à confirmer)",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Les dates 2027 ne sont pas encore annoncées. Le mois de juillet est déduit de l'édition 2026 (3 – 5 juillet) et n'est pas confirmé. Pour mémoire, la première édition prévue en 2023 avait été annulée par arrêté préfectoral avant l'installation à Vincennes en 2024.",
+  "dates": "2 – 4 juillet 2027",
+  "iso": [
+   "2027-07-02",
+   "2027-07-04"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Les 2, 3 et 4 juillet 2027 à l'Hippodrome Paris-Vincennes, d'après le visuel d'accueil du site officiel. Pour mémoire, la première édition prévue en 2023 avait été annulée par arrêté préfectoral avant l'installation à Vincennes en 2024. Relevé le 11/12/2026.",
   "price_from": 64.0,
   "price_label": "dès 64 € / jour (tarif 2026)",
   "prices": [
@@ -2932,6 +2935,10 @@
   ],
   "official": "https://yardland.paris",
   "sources": [
+   [
+    "Yardland : site officiel",
+    "https://yardland.paris/"
+   ],
    [
     "Festival en France : Yardland",
     "https://www.festivalenfrance.com/festival/yardland-festival"
@@ -8044,22 +8051,18 @@
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026",
+  "last_dates": "10 – 12 juillet 2026",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de rock et de pop de trois jours, à Zottegem.",
   "access": [],
   "tips": [],
-  "official": "https://events.europa.tips/rock-zottegem?lang=en",
+  "official": "https://www.rock-zottegem.be/",
   "sources": [
    [
     "Site officiel : RZ 2027 les 9, 10 et 11 juillet",
     "https://rock-zottegem.be/"
-   ],
-   [
-    "Guide (non officiel)",
-    "https://events.europa.tips/rock-zottegem?lang=en"
    ]
   ],
   "visiteurs": null,
@@ -8593,8 +8596,8 @@
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs 2027 non relevés (la page officielle n'affiche pas de prix, billetterie via Weezevent) : se reporter à la billetterie officielle.",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026",
+  "last_dates": "14 – 16 août 2026",
   "lineup": [
    "Amelie Lens",
    "KI/KI",
@@ -8770,17 +8773,22 @@
    "Musique classique"
   ],
   "type": "classique",
-  "mois": [],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 s'est étalée du 12 mars au 11 septembre.",
+  "mois": [
+   "mars"
+  ],
+  "dates": "25 mars – 23 septembre 2027",
+  "iso": [
+   "2027-03-25",
+   "2027-09-23"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "46e édition : saison étalée du 25 mars au 23 septembre 2027, d'après le site officiel. Le calendrier des concerts n'est pas encore publié : il n'y a pas de concert tous les jours. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026",
+  "last_dates": "12 mars – 11 septembre 2026",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique classique à Auvers-sur-Oise, près de Paris. 45e édition en 2026.",
@@ -8788,6 +8796,10 @@
   "tips": [],
   "official": "https://festival-auvers.com/en/",
   "sources": [
+   [
+    "Site officiel",
+    "https://festival-auvers.com/"
+   ],
    [
     "Site officiel",
     "https://festival-auvers.com/en/"
@@ -8958,26 +8970,29 @@
   "mois": [
    "mai"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 s'est tenue du 21 au 25 mai ; 2027 n'est pas annoncée.",
+  "dates": "13 – 17 mai 2027",
+  "iso": [
+   "2027-05-13",
+   "2027-05-17"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Du 13 au 17 mai 2027 dans le centre-ville de Laval, d'après le site officiel. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026",
+  "last_dates": "21 – 25 mai 2026",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musiques actuelles dans le centre-ville de Laval, en Mayenne.",
   "access": [],
   "tips": [],
-  "official": "https://www.festivalenfrance.com/en/festival/les-3-elephants",
+  "official": "https://www.les3elephants.com/",
   "sources": [
    [
-    "Fiche festivalenfrance (non officiel)",
-    "https://www.festivalenfrance.com/en/festival/les-3-elephants"
+    "Les 3 Éléphants : site officiel",
+    "https://www.les3elephants.com/"
    ]
   ],
   "visiteurs": null,
@@ -9262,16 +9277,19 @@
   "mois": [
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 s'est tenue du 12 au 16 août ; 2027 est annoncée sans dates.",
+  "dates": "11 – 15 août 2027",
+  "iso": [
+   "2027-08-11",
+   "2027-08-15"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "105e édition du 11 au 15 août 2027 à Concarneau, d'après le site officiel, avec des concerts gratuits quai Carnot. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "La plupart des animations sont en accès libre ; la Grande Parade du dimanche est payante, avec des billets vendus uniquement sur place (offices de tourisme du secteur, Espace Culturel E.Leclerc de Concarneau, Chalet des Filets Bleus), jamais en ligne. Tarifs 2027 non publiés.",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026",
+  "last_dates": "12 – 16 août 2026",
   "lineup": [],
   "lineup_note": "",
   "about": "Fête de la culture bretonne à Concarneau, avec parade et concerts.",
@@ -9717,8 +9735,8 @@
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs 2027 non relevés : billetterie Ticketmatic officielle, prix libre (Pay What You Can) avec prix suggéré, gratuit jusqu'à 12 ans, tarifs Paspartoe annoncés plus tard (site officiel, 11/12/2026).",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026",
+  "last_dates": "3 – 5 juillet 2026",
   "lineup": [
    "Fat Freddy's Drop"
   ],
@@ -9887,8 +9905,12 @@
   "about": "Festival de musique électronique à la montagne, aux Deux Alpes.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/snowattack-2027/",
+  "official": "https://snowattack.com/",
   "sources": [
+   [
+    "Snowattack : site officiel",
+    "https://snowattack.com/"
+   ],
    [
     "Office de tourisme des 2 Alpes",
     "https://www.les2alpes.com/winter/offers/snowattack-les-deux-alpes-en-winter-3418811"
@@ -10021,7 +10043,7 @@
   "about": "Festival de concerts en station, à Châtel.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/rock-the-pistes-2027/",
+  "official": "https://www.rockthepistes.com/",
   "sources": [
    [
     "Rock the Pistes : site officiel",
@@ -10311,10 +10333,13 @@
   "mois": [
    "mars"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates relevées sur un agrégateur non officiel (Music Festival Wizard) : 5 et 6 mars 2027. À vérifier sur le site de l'organisateur.",
+  "dates": "5 – 6 mars 2027",
+  "iso": [
+   "2027-03-05",
+   "2027-03-06"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Vendredi 5 et samedi 6 mars 2027 à l'AFAS Dome (Sportpaleis) d'Anvers, de 21 h à 6 h, d'après la FAQ officielle. L'agenda de l'organisateur affiche « 5 – 7 mars » parce que la seconde nuit finit le dimanche matin. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -10326,11 +10351,11 @@
   "about": "Festival de drum and bass en salle, à Anvers.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/rampage-2027/",
+  "official": "https://www.rampage-weekend.eu/",
   "sources": [
    [
-    "Fiche Music Festival Wizard (non officiel)",
-    "https://www.musicfestivalwizard.com/festivals/rampage-2027/"
+    "Rampage Weekend : FAQ officielle",
+    "https://www.rampage-weekend.eu/faq"
    ]
   ],
   "visiteurs": null,
@@ -10375,7 +10400,7 @@
   "about": "Festival de techno et de musique électronique à Bruxelles.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/horst-music-festival-2027/",
+  "official": "https://www.horstartsandmusic.com/",
   "sources": [
    [
     "Horst Arts & Music : site officiel",
@@ -10424,7 +10449,7 @@
   "about": "Journée de concerts sur le site de Rock Werchter.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/werchter-boutique-2027/",
+  "official": "https://www.werchterboutique.be/nl/",
   "sources": [
    [
     "Werchter Boutique : site officiel",
@@ -10477,7 +10502,7 @@
   "about": "Festival de musique électronique dans un cadre de château.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/paradise-city-2027/",
+  "official": "https://www.paradisecity.be/en/",
   "sources": [
    [
     "Paradise City : site officiel",
@@ -10526,7 +10551,7 @@
   "about": "Version estivale du festival de drum and bass.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/rampage-open-air-2027/",
+  "official": "https://www.rampageopenair.eu/",
   "sources": [
    [
     "Site officiel Rampage Open Air",
@@ -10560,10 +10585,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates relevées sur un agrégateur non officiel (Music Festival Wizard) : 9 au 11 juillet 2027. À vérifier sur le site de l'organisateur.",
+  "dates": "9 – 11 juillet 2027",
+  "iso": [
+   "2027-07-09",
+   "2027-07-11"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Du 9 au 11 juillet 2027 au Klein Strand d'Ostende, d'après le site officiel. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -10575,11 +10603,11 @@
   "about": "Festival de musique électronique sur la plage d'Ostende.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/ostend-beach-festival-2027/",
+  "official": "https://www.ostendbeach.be/en/",
   "sources": [
    [
-    "Fiche Music Festival Wizard (non officiel)",
-    "https://www.musicfestivalwizard.com/festivals/ostend-beach-festival-2027/"
+    "Ostend Beach : site officiel",
+    "https://www.ostendbeach.be/en/"
    ]
   ],
   "visiteurs": null,
@@ -10651,10 +10679,13 @@
   "mois": [
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates relevées sur un agrégateur non officiel (Music Festival Wizard) : 14 et 15 août 2027. À vérifier sur le site de l'organisateur.",
+  "dates": "14 – 15 août 2027",
+  "iso": [
+   "2027-08-14",
+   "2027-08-15"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Les 14 et 15 août 2027, d'après la FAQ du site officiel. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -10666,11 +10697,11 @@
   "about": "Festival de musique électronique sur la plage de Zeebrugge.",
   "access": [],
   "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/wecandance-2027/",
+  "official": "https://www.wecandance.be/",
   "sources": [
    [
-    "Fiche Music Festival Wizard (non officiel)",
-    "https://www.musicfestivalwizard.com/festivals/wecandance-2027/"
+    "WECANDANCE : FAQ officielle",
+    "https://www.wecandance.be/info-faq"
    ]
   ],
   "visiteurs": null,
@@ -10704,7 +10735,7 @@
    "2027-08-28"
   ],
   "status": "Dates annoncées",
-  "status_note": "6e édition, du jeudi 26 au samedi 28 août 2027 au MEETT d'Aussonne. Dates affichées sur le site et la billetterie officiels, annoncées par le festival sur ses réseaux le 5 octobre 2026. Aucun artiste n'est encore annoncé.",
+  "status_note": "6e édition au MEETT d'Aussonne. Dates à revérifier avant de réserver train ou hébergement : La Dépêche du Midi, coproductrice du festival, a annoncé du jeudi 26 au samedi 28 août 2027, mais la page d'accueil du site officiel affiche « Édition 2027 : 27 · 28 · 29 août » (relevé le 11/12/2026). Aucun artiste n'est encore annoncé.",
   "price_from": 169.0,
   "price_label": "169 € le pass 3 jours Early (2027)",
   "prices": [
@@ -11398,10 +11429,13 @@
   "mois": [
    "septembre"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore publiées sur le site officiel. L'édition 2026 a eu lieu les 4 et 5 septembre, le premier week-end de septembre.",
+  "dates": "3 – 4 septembre 2027",
+  "iso": [
+   "2027-09-03",
+   "2027-09-04"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Les 3 et 4 septembre 2027 à Stekene, d'après le bandeau du site officiel. Relevé le 11/12/2026.",
   "price_from": null,
   "price_label": "Tarifs non publiés",
   "prices": [],
@@ -11429,6 +11463,10 @@
   ],
   "official": "https://www.crammerock.be/",
   "sources": [
+   [
+    "Crammerock : site officiel",
+    "https://www.crammerock.be/"
+   ],
    [
     "Crammerock : line-up 2026",
     "https://www.crammerock.be/line-up"

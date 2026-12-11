@@ -1007,7 +1007,7 @@ def build(fests):
         cdt = f'<span class="cd big" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else "<b>À confirmer</b>"
         tiles = f'''<ul class="tiles">
 <li><small>Départ</small>{cdt}</li>
-<li><small>Durée</small><b>{(str(dj) + (" jours" if dj > 1 else " jour")) if dj else "À confirmer"}</b></li>
+<li><small>Durée</small><b>{("Saison de " + str(round(dj / 30.4)) + " mois" if dj > 60 else str(dj) + (" jours" if dj > 1 else " jour")) if dj else "À confirmer"}</b></li>
 <li><small>Budget</small><b>{esc(f.get("price_label") or "Non publié")}</b></li>
 <li><small>Où</small><b>{esc(f.get("city") or "")}</b></li>
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}

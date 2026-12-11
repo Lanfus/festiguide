@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:crammerock-20270903@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270905
+SUMMARY:Crammerock
+LOCATION:Stekene\, Flandre-Orientale
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/crammerock.html
+URL:https://www.crammerock.be/
+END:VEVENT
+END:VCALENDAR
