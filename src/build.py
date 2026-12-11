@@ -84,6 +84,15 @@ _aff = Path(__file__).parent / "affiches.json"
 AFFICHES = json.loads(_aff.read_text(encoding="utf-8")) if _aff.exists() else {}
 
 
+def tuile_duree(f, dj):
+    """Tuile « Durée » ; pour un concert, le nombre de dates (deux soirs espacés ne font pas « 4 jours »)."""
+    if f.get("type") == "concert" and f.get("iso"):
+        n = len(re.findall(r"\b\d{1,2}\b", re.sub(r"\b\d{4}\b", "", f.get("dates") or ""))) or 1
+        return f'<li><small>Dates</small><b>{n} {"dates" if n > 1 else "date"}</b></li>'
+    v = ("Saison de " + str(round(dj / 30.4)) + " mois" if dj > 60 else str(dj) + (" jours" if dj > 1 else " jour")) if dj else "À confirmer"
+    return f'<li><small>Durée</small><b>{v}</b></li>'
+
+
 def affiche_html(f):
     a = AFFICHES.get(f["slug"])
     if a and (AFFICHES_DIR / f'{f["slug"]}.webp').exists():
@@ -1007,8 +1016,8 @@ def build(fests):
         plan_html = ('<p class="plan-links">' + "".join(
             f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}{esc(t)}{EXT}</a>'
             for t, u in plans) + '</p><p class="small">Plan publié par le festival, sur son site officiel : il peut changer d\'une édition à l\'autre.</p>') if plans \
-            else '<p class="small">Le festival n\'a pas encore publié de plan du site : il paraît en général quelques semaines avant l\'édition, sur le site officiel.</p>'
-        utiles = ('<h3 class="utiles">Pages utiles du festival</h3><ul class="src">' + "".join(
+            else ('' if f.get("type") == "concert" else '<p class="small">Le festival n\'a pas encore publié de plan du site : il paraît en général quelques semaines avant l\'édition, sur le site officiel.</p>')
+        utiles = ('<h3 class="utiles">Pages utiles' + ('' if f.get("type") == "concert" else ' du festival') + '</h3><ul class="src">' + "".join(
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in autres) + '</ul>') if autres else ""
         gen = "".join(f'<span class="tag">{esc(g)}</span>' for g in (f.get("genres") or []))
         q = html.escape((f.get("maps_q") or f.get("city") or "").replace(" ", "+"), quote=True)
@@ -1017,7 +1026,7 @@ def build(fests):
         cdt = f'<span class="cd big" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else "<b>À confirmer</b>"
         tiles = f'''<ul class="tiles">
 <li><small>Départ</small>{cdt}</li>
-<li><small>Durée</small><b>{("Saison de " + str(round(dj / 30.4)) + " mois" if dj > 60 else str(dj) + (" jours" if dj > 1 else " jour")) if dj else "À confirmer"}</b></li>
+{tuile_duree(f, dj)}
 <li><small>Budget</small><b>{esc(f.get("price_label") or "Non publié")}</b></li>
 <li><small>Où</small><b>{esc(f.get("city") or "")}</b></li>
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}
