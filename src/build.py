@@ -90,7 +90,7 @@ def affiche_html(f):
         v = hashlib.md5((AFFICHES_DIR / f'{f["slug"]}.webp').read_bytes()).hexdigest()[:6]
         ed = f" {a['edition']}" if a.get("edition") else ""  # facultatif dans affiches.json
         return (f'<figure class="affiche"><img src="affiches/{f["slug"]}.webp?v={v}" width="{a["w"]}" height="{a["h"]}" '
-                f'alt="Affiche officielle de {esc(f["name"])}" loading="eager" decoding="async">'
+                f'alt="{"Logo :" if a.get("logo") else "Affiche officielle de"} {esc(f["name"])}" loading="eager" decoding="async">'
                 f'<figcaption>Visuel officiel{ed} © {esc(f["name"])}</figcaption></figure>')
     return (f'<figure class="affiche vide" aria-label="Affiche non disponible"><div class="aff-ph">{ic("image")}'
             f'<b>Affiche non disponible</b><span>{esc(f["name"])}</span></div>'
