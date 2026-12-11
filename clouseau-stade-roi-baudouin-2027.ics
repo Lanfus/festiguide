@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:clouseau-stade-roi-baudouin-2027-20270804@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270808
+SUMMARY:Clouseau au stade Roi Baudouin
+LOCATION:Stade Roi Baudouin (Koning Boudewijnstadion)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/clouseau-stade-roi-baudouin-2027.html
+URL:https://www.clouseau.be/
+END:VEVENT
+END:VCALENDAR

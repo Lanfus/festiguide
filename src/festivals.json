@@ -2106,9 +2106,16 @@
    "Vélo : 90 places de stationnement supplémentaires au Jardin de Cybèle."
   ],
   "tips": [
-   "Placement libre au Théâtre antique, sans numérotation : arriver tôt pour bien se placer",
-   "Les concerts ont lieu même sous la pluie, et le pique-nique ainsi que les gourdes sont autorisés",
-   "La scène du Jardin de Cybèle est gratuite, avec des concerts dès midi"
+   "Placement libre au Théâtre antique, assis ou debout, sans numérotation : les portes ouvrent deux heures avant le concert (18 h 30 pour un concert à 20 h 30), arrive tôt si tu veux une place assise.",
+   "Les concerts ont lieu quelle que soit la météo : prévois de quoi te couvrir en cas de pluie.",
+   "Pique-nique et gourde autorisés, mais pas de bouteille en verre, de canette, d'alcool ni de glacière rigide ; les gourdes contenant de l'alcool peuvent être vidées au contrôle.",
+   "Pas d'argent liquide aux bars et à la restauration : paiement par carte ou sans contact. Si tu n'as que des espèces, échange-les contre une carte cashless aux points info de Cybèle ou du Théâtre antique.",
+   "Pas de consigne au Théâtre antique : viens léger (sacs fouillés, valises, ordinateurs, appareils photo à objectif, poussettes et instruments interdits). Une bagagerie payante existe à la boutique de Cybèle.",
+   "Toute sortie du Théâtre antique est définitive.",
+   "Des bouchons d'oreilles sont offerts ; pour un enfant de moins de 8 ans, apporte un casque anti-bruit.",
+   "Les billets sont nominatifs : si tu ne peux pas venir, change le nom du porteur depuis ta commande sur le site officiel plutôt que de revendre sur Viagogo, eBay ou Leboncoin.",
+   "Si la soirée n'est pas complète, des billets sont vendus le soir même au guichet de la rue des Célestes et en ligne jusqu'à 22 h 30.",
+   "Personne en situation de handicap : remplis le formulaire handi-accueil avant d'acheter ton billet, et au plus tard 72 heures avant le concert."
   ],
   "official": "https://www.jazzavienne.com/",
   "sources": [
@@ -2143,6 +2150,26 @@
    [
     "mesinfos : fréquentation 2026 (21/07/2026)",
     "https://mesinfos.fr/38200-vienne/jazz-a-vienne-2026-frequentation-en-baisse-pour-cause-de-canicule-335700.html"
+   ],
+   [
+    "Jazz à Vienne : FAQ",
+    "https://www.jazzavienne.com/fr/faq"
+   ],
+   [
+    "Jazz à Vienne : sécurité",
+    "https://www.jazzavienne.com/fr/securite"
+   ],
+   [
+    "Jazz à Vienne : cashless",
+    "https://jazzavienne.com/en/cashless"
+   ],
+   [
+    "Jazz à Vienne : Jardin de Cybèle (2027)",
+    "https://www.jazzavienne.com/en/jardin-de-cybele"
+   ],
+   [
+    "Jazz à Vienne : handi-accueil",
+    "https://www.jazzavienne.com/fr/handi-accueil"
    ]
   ],
   "visiteurs": 210000,
@@ -2165,6 +2192,26 @@
    [
     "Billetterie et tarifs 2027",
     "https://jazzavienne.com/en/tickets-pricing"
+   ],
+   [
+    "FAQ",
+    "https://www.jazzavienne.com/fr/faq"
+   ],
+   [
+    "Sécurité et objets interdits",
+    "https://www.jazzavienne.com/fr/securite"
+   ],
+   [
+    "Paiement cashless",
+    "https://jazzavienne.com/en/cashless"
+   ],
+   [
+    "Jardin de Cybèle (scène gratuite)",
+    "https://www.jazzavienne.com/en/jardin-de-cybele"
+   ],
+   [
+    "Accessibilité (handi-accueil)",
+    "https://www.jazzavienne.com/fr/handi-accueil"
    ]
   ]
  },
@@ -4414,14 +4461,56 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Les dates 10–13 mars 2027 sont celles de la Collection Hiver (Saint-Malo et Rennes), affichées par le site officiel. La Collection Été 2027 est annoncée par le festival sur ses réseaux du 11 au 14 août 2027 à Saint-Malo.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 20.0,
+  "price_label": "dès 20 € la soirée en prévente, plein tarif (tarif 2027)",
+  "prices": [
+   [
+    "Jeudi 11 mars, Antipode (Rennes), prévente — complet",
+    "de 5,50 € à 20 € (23 € sur place)"
+   ],
+   [
+    "Vendredi 12 mars, La Nouvelle Vague (Saint-Malo), prévente",
+    "de 24 € à 30 € (26 € à 32 € sur place)"
+   ],
+   [
+    "Samedi 13 mars, La Nouvelle Vague (Saint-Malo), prévente — complet",
+    "de 24 € à 30 € (26 € à 32 € sur place)"
+   ],
+   [
+    "Pass 2 jours vendredi + samedi, La Nouvelle Vague, prévente",
+    "de 44 € à 50 € (46 € à 52 € sur place)"
+   ],
+   [
+    "Pass 2 jours Early Bird — épuisé",
+    "35 €"
+   ],
+   [
+    "Projection du film « Pavements », Arvor (Rennes), 10 mars",
+    "de 3,50 € à 10,50 €"
+   ],
+   [
+    "Conférence de Christophe Brault, La Grande Passerelle (Saint-Malo), 13 mars",
+    "entrée libre"
+   ]
+  ],
+  "prices_note": "Tarifs de la Collection Hiver 2027 (21e édition, 10–13 mars 2027) relevés le 11/12/2026 sur la page billetterie du site officiel, hors frais de location. La fourchette va du tarif réduit (moins de 18 ans, étudiants, demandeurs d'emploi, abonnés…) au plein tarif. Au 11/12/2026, les soirées du jeudi (Antipode) et du samedi (La Nouvelle Vague) sont annoncées complètes. Tarifs de la Collection Été 2027 pas encore publiés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "The Notwist (samedi 13 mars, La Nouvelle Vague)",
+   "Girls In Hawaii (vendredi 12 mars, La Nouvelle Vague)",
+   "Mattiel (samedi 13 mars)",
+   "GANS (jeudi 11 mars, Antipode)",
+   "Man/Woman/Chainsaw (jeudi 11 mars)",
+   "Jonathan Personne (vendredi 12 mars)",
+   "Makeshift Art Bar (vendredi 12 mars)",
+   "Wishy (vendredi 12 mars)",
+   "Enemies etc. (samedi 13 mars)",
+   "A Ghost Column (samedi 13 mars)",
+   "Dentdelion (jeudi 11 mars)",
+   "Teethpark, DJ set (jeudi 11 mars)"
+  ],
+  "lineup_note": "Programmation de la Collection Hiver 2027 (10–13 mars 2027) publiée sur le site officiel, relevé du 11/12/2026. S'y ajoutent la projection du film « Pavements » d'Alex Ross Perry (Arvor, 10 mars) et une conférence gratuite de Christophe Brault (13 mars). La Collection Été 2027 n'a pas encore de programmation.",
   "about": "Rock indépendant : Collection Hiver en mars, Collection Été en août. Festival né à Saint-Malo, l'hiver en salle à Saint-Malo et Rennes, l'été au Fort de Saint-Père.",
   "access": [
    "Saint-Malo en train : 55 min depuis Rennes, 2 h 30 depuis Paris",
@@ -4429,8 +4518,13 @@
    "Parking gratuit fléché près du Fort, et parking gratuit dédié aux camping-cars, vans et camions à côté du camping ; le covoiturage est encouragé"
   ],
   "tips": [
+   "Collection Hiver : le jeudi à l'Antipode et le samedi à La Nouvelle Vague sont complets, rien n'est vendu sur place ces soirs-là. Une liste d'attente existe pour La Nouvelle Vague",
+   "Revente uniquement par les canaux officiels : l'appli Shotgun pour La Nouvelle Vague, Reelax Tickets pour l'Antipode",
+   "Les billets sur place coûtent 2 à 3 € de plus qu'en prévente",
+   "Tarif réduit pour les moins de 18 ans, étudiants et demandeurs d'emploi (justificatif de moins d'un an) ; le Pass Culture est accepté pour les 15–18 ans",
+   "Bouchons d'oreilles gratuits aux bars pendant les concerts, casques de protection pour les jeunes enfants",
+   "À La Nouvelle Vague, pas de vestiaire et toute sortie est définitive",
    "Collection Été : camping gratuit à l'entrée du Fort de Saint-Père, ouvert dès le mercredi après-midi pour les détenteurs d'un pass 3 jours ou d'un billet du jeudi",
-   "La Collection Hiver se passe en salle (La Nouvelle Vague à Saint-Malo, et Rennes) : pas de camping, prévoir un hébergement",
    "Tarifs Early Bird proposés à l'ouverture de la billetterie : surveiller les réseaux du festival"
   ],
   "official": "https://www.laroutedurock.com/",
@@ -4446,6 +4540,18 @@
    [
     "La Route du Rock sur Threads (Collection Hiver 2027)",
     "https://www.threads.com/@laroutedurock"
+   ],
+   [
+    "La Route du Rock : programmation Collection Hiver 2027",
+    "https://www.laroutedurock.com/collection-hiver/"
+   ],
+   [
+    "La Route du Rock : billetterie Collection Hiver 2027",
+    "https://www.laroutedurock.com/collection-hiver/billetterie/"
+   ],
+   [
+    "La Route du Rock : infos pratiques",
+    "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -4457,6 +4563,25 @@
   "geo": [
    48.6465,
    -2.0066
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Billetterie Collection Hiver 2027",
+    "https://www.laroutedurock.com/collection-hiver/billetterie/"
+   ],
+   [
+    "Infos pratiques Collection Hiver",
+    "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
+   ],
+   [
+    "Infos pratiques Collection Été",
+    "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
+   ],
+   [
+    "Lieux de la Collection Été (accès)",
+    "https://www.laroutedurock.com/collection-ete/lieux/"
+   ]
   ]
  },
  {
@@ -4585,7 +4710,15 @@
   "lineup_note": "",
   "about": "Ventes 2027 : prévente mondiale le 6 février, préinscription obligatoire. L'un des plus gros festivals de musique électronique au monde, au domaine De Schorre à Boom, entre Anvers et Bruxelles.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Préinscris-toi sur la page Tomorrowland Belgium 2027 de ton compte Tomorrowland : sans préinscription, pas d'accès aux ventes.",
+   "Crée ton compte Tomorrowland au moins deux heures avant l'ouverture de la vente et vérifie tes coordonnées : elles sont reprises automatiquement au paiement.",
+   "Vérifie que le plafond de ta carte bancaire est assez haut et que les paiements internationaux (vers la Belgique) sont autorisés : un paiement refusé n'est pas retenté.",
+   "Choisis bien ton billet et ton week-end avant de payer : aucun changement, surclassement ni annulation n'est possible après l'achat.",
+   "Quatre billets maximum par compte, toutes ventes confondues ; chaque billet doit ensuite être nominatif avant la date limite indiquée dans l'e-mail de confirmation Paylogic.",
+   "Si tu ne peux plus venir, revends ton billet uniquement via l'Exchange Desk officiel (ouvert du 13 février au 29 avril 2027, 10 € de frais par billet revendu).",
+   "Le camping DreamVille ne se réserve pas seul : il faut prendre un package DreamVille ou Global Journey, qui inclut le pass du week-end."
+  ],
   "official": "https://www.tomorrowland.com/",
   "sources": [
    [
@@ -4595,6 +4728,14 @@
    [
     "Page officielle Tomorrowland Belgium 2027",
     "https://faq.tomorrowland.com/hc/en-us/articles/4402621418132-Where-and-when-will-Tomorrowland-Belgium-2027-take-place"
+   ],
+   [
+    "Tomorrowland Belgium : comment commander (ventes 2027)",
+    "https://belgium.tomorrowland.com/en/sales-info/how-to-order"
+   ],
+   [
+    "Tomorrowland Belgium : billets 2027",
+    "https://belgium.tomorrowland.com/en/tickets"
    ]
   ],
   "visiteurs": null,
@@ -4607,6 +4748,20 @@
   "geo": [
    51.0874,
    4.3667
+  ],
+  "liens": [
+   [
+    "Comment acheter ses billets (édition 2027)",
+    "https://belgium.tomorrowland.com/en/sales-info/how-to-order"
+   ],
+   [
+    "Types de billets",
+    "https://belgium.tomorrowland.com/en/tickets"
+   ],
+   [
+    "Préinscription 2027",
+    "https://my.tomorrowland.com/event/tomorrowland-belgium-2027"
+   ]
   ]
  },
  {
@@ -4735,7 +4890,7 @@
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : une édition 2027 est annoncée mais aucune date officielle n'a été relevée. Le festival se tient habituellement mi-juillet.",
+  "status_note": "Aucune édition officielle trouvée depuis 2024 : l'édition 2024 a été annulée une semaine avant son ouverture et la société organisatrice a été placée en liquidation judiciaire le 4 septembre 2024 (20 Minutes, 05/09/2024). Le site officiel ne répondait pas le 11/12/2026. Fiche à surveiller.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -4752,6 +4907,10 @@
    [
     "Wikipédia",
     "https://en.wikipedia.org/wiki/Electrobeach_Music_Festival"
+   ],
+   [
+    "20 Minutes : liquidation de l'organisateur (05/09/2024)",
+    "https://www.20minutes.fr/arts-stars/culture/4108600-20240905-pyrenees-orientales-depot-bilan-societe-organisatrice-electrobeach"
    ]
   ],
   "visiteurs": null,
@@ -6081,28 +6240,75 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Du 30 juin au 23 juillet 2027, portes à 18 h d'après la communauté de communes.",
-  "price_from": 35.0,
-  "price_label": "de 35 à 75 € la soirée (2026)",
+  "price_from": 46.0,
+  "price_label": "dès 46 € la soirée (tarif 2027), les 6 premières soirées annoncées sont complètes",
   "prices": [
    [
-    "Soirées 2026, selon l'artiste",
-    "de 35 € à 75 €"
+    "Mercredi 30 juin : UB40 + Bernard Lavilliers + Ladaniva (Théâtre de Verdure) — complet",
+    "57 €"
    ],
    [
-    "Concert hors site 2026 (clairière du Bois Chabot, 22 juillet)",
-    "54 €, sur réservation"
+    "Samedi 3 juillet : Vianney + Tété + Alice on the Roof (Théâtre de Verdure) — complet",
+    "54 €"
+   ],
+   [
+    "Mercredi 14 juillet : Orelsan + BEN plg + Juste Shani (Théâtre de Verdure) — complet",
+    "59 €"
+   ],
+   [
+    "Samedi 17 juillet : Placebo + premières parties (Théâtre de Verdure) — complet",
+    "64 €"
+   ],
+   [
+    "Mercredi 21 juillet : PLK, Tiakola, Triangle des Bermudes… (Clairière du Bois Chabot) — complet",
+    "56 €"
+   ],
+   [
+    "Vendredi 23 juillet : Poupet Déraille (Clairière du Bois Chabot) — complet",
+    "46 €"
+   ],
+   [
+    "Pass saison 2027",
+    "épuisé"
    ]
   ],
-  "prices_note": "Chaque soirée a son propre prix : fourchette de l'édition 2026 relevée par Vendée Tourisme. Programme et tarifs 2027 (40e édition) pas encore publiés.",
+  "prices_note": "Tarifs de l'édition 2027 (40e édition) relevés le 11/12/2026 sur les pages concerts du site officiel, frais de location inclus. Chaque soirée a son propre prix, sans pass à la journée. Au 11/12/2026, les six soirées annoncées et le pass saison sont affichés complets ; onze autres dates restent à annoncer. Vente sur place le soir même seulement s'il reste des places.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de concerts et de spectacles en Vendée. 40 ans d'existence en 2027.",
-  "access": [],
+  "lineup": [
+   "Placebo (samedi 17 juillet)",
+   "Orelsan (mercredi 14 juillet)",
+   "Vianney (samedi 3 juillet)",
+   "UB40 (mercredi 30 juin)",
+   "Bernard Lavilliers (mercredi 30 juin)",
+   "PLK (mercredi 21 juillet)",
+   "Tiakola (mercredi 21 juillet)",
+   "BEN plg (mercredi 14 juillet)",
+   "Tété (samedi 3 juillet)",
+   "Alice on the Roof (samedi 3 juillet)",
+   "Ladaniva (mercredi 30 juin)",
+   "Juste Shani (mercredi 14 juillet)",
+   "Triangle des Bermudes (mercredi 21 juillet)",
+   "Meryl (mercredi 21 juillet)",
+   "Nono La Grinta (mercredi 21 juillet)",
+   "DJ Bens (mercredi 21 juillet)"
+  ],
+  "lineup_note": "Premiers artistes de l'édition 2027 (40 ans du festival) publiés sur le site officiel, relevé du 11/12/2026. Le programme de Poupet Déraille (23 juillet) sera dévoilé le 1er avril 2027 et onze autres dates sont encore à annoncer.",
+  "about": "Festival de concerts né en 1987 à Saint-Malô-du-Bois (Vendée), dans un théâtre de verdure de 5 500 places au bord de la Sèvre nantaise. Les plus grosses soirées se tiennent à quelques kilomètres, à la Clairière du Bois Chabot (Saint-Laurent-sur-Sèvre). 40e édition en 2027.",
+  "access": [
+   "Deux lieux : le Théâtre de Verdure de Poupet à Saint-Malô-du-Bois (5 500 places, en pente) et la Clairière du Bois Chabot à Saint-Laurent-sur-Sèvre (grande prairie plate pour les soirées de 30 000 personnes) : vérifie le lieu sur ton billet",
+   "Le festival pousse au covoiturage, avec une plateforme dédiée (IKO) indiquée sur sa page pratique",
+   "Camping 3 étoiles, gîtes et auberge sur le site de la vallée de Poupet ; autres hébergements auprès de l'office de tourisme du Pays de Mortagne"
+  ],
   "tips": [
-   "Billets à la soirée, pas de pass : choisir ses dates selon la programmation",
-   "Certains concerts ont lieu hors du site de Poupet : vérifier le lieu indiqué sur le billet"
+   "Achète uniquement sur la billetterie officielle (site du festival, office de tourisme du Pays de Mortagne, Hyper U Les Herbiers, bar-tabac Le Maritou à Saint-Malô-du-Bois) : pas de vente Fnac ni Ticketnet",
+   "Revente uniquement par Reelax, la bourse aux billets officielle ; revendre plus cher que le prix du billet est interdit",
+   "Les soirées partent vite : les six premières de 2027 étaient déjà complètes au 11/12/2026",
+   "Toutes les places sont debout et en placement libre : arrive tôt pour être bien placé",
+   "Chaises, pliants, parapluies, boissons, appareils photo et animaux (sauf chien d'assistance) sont interdits",
+   "Concerts maintenus quelle que soit la météo, sans remboursement sauf décision de la préfecture : prévois imperméable et gourde",
+   "Bouchons d'oreilles conseillés pour tous ; concerts fortement déconseillés aux moins de 3 ans au théâtre, et aux moins de 16 ans non accompagnés à la Clairière",
+   "Billets à la soirée, pas de pass jour : choisis tes dates selon la programmation"
   ],
   "official": "https://www.festival-poupet.com/",
   "sources": [
@@ -6121,6 +6327,42 @@
    [
     "Vendée Bocage : Festival de Poupet",
     "https://www.vendeebocage.fr/temps-fort/festival-de-poupet/"
+   ],
+   [
+    "Festival de Poupet : programmation 2027",
+    "https://www.festival-poupet.com/concerts/"
+   ],
+   [
+    "Festival de Poupet : billetterie 2027",
+    "https://www.festival-poupet.com/billetterie/"
+   ],
+   [
+    "Festival de Poupet : infos pratiques",
+    "https://www.festival-poupet.com/poupet-pratique/"
+   ],
+   [
+    "Festival de Poupet : UB40 + Bernard Lavilliers + Ladaniva (30/06/2027)",
+    "https://www.festival-poupet.com/concerts/ub40-bernard-lavilliers-ladaniva/"
+   ],
+   [
+    "Festival de Poupet : Vianney + Tété + Alice on the Roof (03/07/2027)",
+    "https://www.festival-poupet.com/concerts/vianney-tete-alice-on-the-roof/"
+   ],
+   [
+    "Festival de Poupet : Orelsan + BEN plg + Juste Shani (14/07/2027)",
+    "https://www.festival-poupet.com/concerts/orelsan-ben-plg-juste-shani/"
+   ],
+   [
+    "Festival de Poupet : Placebo (17/07/2027)",
+    "https://www.festival-poupet.com/concerts/placebo/"
+   ],
+   [
+    "Festival de Poupet : PLK, Tiakola… (21/07/2027)",
+    "https://www.festival-poupet.com/concerts/plk-tiakola-triangle-des-bermudes-meryl/"
+   ],
+   [
+    "Festival de Poupet : Poupet Déraille (23/07/2027)",
+    "https://www.festival-poupet.com/concerts/poupet-deraille-2027/"
    ]
   ],
   "visiteurs": null,
@@ -6132,6 +6374,29 @@
   "geo": [
    46.9266,
    -0.9058
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques et règlement",
+    "https://www.festival-poupet.com/poupet-pratique/"
+   ],
+   [
+    "Billetterie officielle",
+    "https://www.festival-poupet.com/billetterie/"
+   ],
+   [
+    "Billetterie PMR (accessibilité)",
+    "https://www.festival-poupet.com/billetterie-pmr/"
+   ],
+   [
+    "Revente officielle (Reelax)",
+    "https://www.festival-poupet.com/revente-festivaliers/"
+   ],
+   [
+    "Programmation 2027",
+    "https://www.festival-poupet.com/concerts/"
+   ]
   ]
  },
  {
@@ -6153,22 +6418,84 @@
   "iso": null,
   "status": "Dates à confirmer",
   "status_note": "Dates 2027 pas encore confirmées par l'organisateur : l'édition 2026 s'est tenue du 28 août au 6 septembre ; les dates 2027 ne sont pas annoncées.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 15.0,
+  "price_label": "dès 15 € le concert « Under the Radar », 35 à 50 € à la Grande Halle (tarif 2026)",
+  "prices": [
+   [
+    "Grande Halle : concert de Snarky Puppy",
+    "50 € (45 € tarif réduit ou abonnement)"
+   ],
+   [
+    "Grande Halle : autres soirées",
+    "35 € à 40 € (30 € à 32 € réduit ou abonnement)"
+   ],
+   [
+    "Philharmonie, grande salle Pierre Boulez",
+    "30 € à 45 € selon la catégorie"
+   ],
+   [
+    "Salle des concerts, Cité de la musique",
+    "25 € à 35 €"
+   ],
+   [
+    "Concerts « Under the Radar » (Dynamo, Atelier du Plateau)",
+    "15 €"
+   ],
+   [
+    "« Under the Radar » au Studio de l'Ermitage",
+    "dès 22 €"
+   ],
+   [
+    "Jazz à la Villette for kids",
+    "16 € (12 € réduit)"
+   ],
+   [
+    "Abonnement festival",
+    "tarif réduit dès 3 concerts achetés ensemble"
+   ],
+   [
+    "Moins de 26 ans",
+    "tarif abonnement dès le premier concert, selon quotas"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 (28 août – 6 septembre 2026) relevés le 11/12/2026 sur la page Tarifs du site officiel ; la billetterie 2027 n'est pas ouverte (« See you in 2027 »). Tarif réduit : demandeurs d'emploi, bénéficiaires du RSA, personnes handicapées, groupes de 10, adhérents Fnac, abonnés Philharmonie et Villette.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de jazz et de musiques afro-américaines au parc de la Villette, en fin d'été.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Métro ligne 5, station Porte de Pantin, au pied de la Philharmonie et de la Grande Halle ; ligne 7 à Porte de la Villette pour le nord du parc.",
+   "Tramway T3b, stations Porte de Pantin ou Porte de la Villette ; bus 75 et 151 à Porte de Pantin.",
+   "RER E jusqu'à Pantin puis bus 151, ou station Rosa Parks pour le nord du parc.",
+   "La nuit : Noctilien N13, N41 et N45 à Porte de Pantin, N140 à Porte de la Villette.",
+   "En voiture : sortie Porte de Pantin du périphérique ; parkings Philharmonie (Q-Park) et Cité de la musique (Indigo), réservables en ligne, et parking de la Cité des sciences.",
+   "Certains concerts ont lieu hors du parc : la Dynamo de Banlieues Bleues à Pantin, l'Atelier du Plateau (19e) et le Studio de l'Ermitage (20e) : vérifie le lieu sur ton billet."
+  ],
+  "tips": [
+   "Le festival est réparti entre plusieurs salles (Grande Halle, Philharmonie, Cité de la musique) et des clubs hors du parc : regarde bien le lieu de chaque concert.",
+   "Si tu as moins de 26 ans, tu as droit au tarif abonnement dès le premier concert, dans la limite des places prévues.",
+   "Dès 3 concerts achetés en même temps, tu passes au tarif abonnement : groupe tes achats.",
+   "Abonne-toi à la lettre d'information du festival pour être prévenu de l'ouverture de la billetterie 2027.",
+   "Pour rentrer tard, les Noctilien partent de Porte de Pantin et de Porte de la Villette."
+  ],
   "official": "https://jazzalavillette.com/en/",
   "sources": [
    [
     "Site officiel",
     "https://jazzalavillette.com/en/"
+   ],
+   [
+    "Jazz à la Villette : tarifs 2026",
+    "https://jazzalavillette.com/en/booking"
+   ],
+   [
+    "Jazz à la Villette : infos pratiques",
+    "https://jazzalavillette.com/en/pratical-info"
+   ],
+   [
+    "Jazz à la Villette : accessibilité",
+    "https://jazzalavillette.com/en/accessibility"
    ]
   ],
   "visiteurs": null,
@@ -6180,6 +6507,20 @@
   "geo": [
    48.8589,
    2.347
+  ],
+  "liens": [
+   [
+    "Infos pratiques et accès (édition 2026)",
+    "https://jazzalavillette.com/en/pratical-info"
+   ],
+   [
+    "Tarifs (édition 2026)",
+    "https://jazzalavillette.com/en/booking"
+   ],
+   [
+    "Accessibilité",
+    "https://jazzalavillette.com/en/accessibility"
+   ]
   ]
  },
  {
@@ -6280,20 +6621,53 @@
   "status_note": "Le site officiel annonce un début le 3 juin 2027 ; la date de fin n'a pas été relevée.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices": [
+   [
+    "Tarif jeune (moins de 26 ans), toutes catégories",
+    "10 € la place (édition 2027)"
+   ],
+   [
+    "Carte Jeunes Européenne, catégorie 3 (sélection de concerts à la Basilique)",
+    "13 €"
+   ],
+   [
+    "Frais de location",
+    "2,50 €"
+   ]
+  ],
+  "prices_note": "Édition 2027 : programmation et ouverture des réservations le mardi 5 janvier 2027 à 11 h ; la grille tarifaire 2027 plein tarif n'était pas lisible en ligne au relevé du 11/12/2026 (billetterie officielle, festival-saint-denis.com/billetterie). Seuls les tarifs jeunes et les frais de location ci-dessus y sont affichés. Billets réglés non remboursés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique classique à la basilique de Saint-Denis et dans d'autres lieux de la ville.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Transports en commun : arrêt Basilique de Saint-Denis (sortie centre-ville), juste à côté de la Basilique.",
+   "Depuis la gare de Saint-Denis : 10 minutes à pied, ou correspondance en tramway jusqu'à l'arrêt Saint-Denis Basilique.",
+   "Le centre-ville est piéton : le festival conseille les transports en commun ou le vélo (50 places de vélo gratuites à l'entrée du jardin Pierre-de-Montreuil, stations Vélib' place du Caquet, rue Franciade et rue Gabriel-Péri).",
+   "En voiture : A1 sortie Saint-Denis / Stade de France, puis parking Indigo Carrefour-Basilique (entrée boulevard de la Commune-de-Paris, sortie 24 h/24).",
+   "Taxis G7 : borne près de la Basilique, avec une assistance sur place pour les départs après les concerts."
+  ],
+  "tips": [
+   "Les réservations 2027 ouvrent le mardi 5 janvier 2027 à 11 h : prépare ton espace personnel sur la billetterie en ligne avant cette date.",
+   "Tu as moins de 26 ans ? La place est à 10 € dans toutes les catégories (et réservable via le pass Culture entre 15 et 21 ans).",
+   "Le panier est limité (6 places en catégorie A, 4 en catégorie B) et les billets payés ne sont pas remboursés.",
+   "Les portes de la Basilique ouvrent 45 minutes avant le concert ; la billetterie du parvis ouvre 2 heures avant.",
+   "En fauteuil roulant : un emplacement est réservé pour les concerts Grande scène de la Basilique (tarif spécial pour toi et ton accompagnateur) ; préviens la billetterie à la réservation. Le Chœur haut n'est pas accessible."
+  ],
   "official": "https://festival-saint-denis.com/",
   "sources": [
    [
     "Site officiel",
     "https://festival-saint-denis.com/"
+   ],
+   [
+    "Site officiel : billetterie 2027 (relevé du 11/12/2026)",
+    "https://festival-saint-denis.com/billetterie/"
+   ],
+   [
+    "Site officiel : infos pratiques",
+    "https://festival-saint-denis.com/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -6305,6 +6679,16 @@
   "geo": [
    48.9378,
    2.3657
+  ],
+  "liens": [
+   [
+    "Infos pratiques (accès, lieux)",
+    "https://festival-saint-denis.com/infos-pratiques/"
+   ],
+   [
+    "Billetterie et tarifs",
+    "https://festival-saint-denis.com/billetterie/"
+   ]
   ]
  },
  {
@@ -6335,21 +6719,69 @@
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
-   "Thundercat",
-   "Gregory Porter",
-   "Robert Plant",
-   "Kamasi Washington",
-   "Tinariwen"
+   "Herbie Hancock (mercredi 7 juillet)",
+   "Robert Plant with Saving Grace and Suzi Dian (samedi 10 juillet)",
+   "Nile Rodgers & CHIC (vendredi 2 juillet)",
+   "Gregory Porter (mardi 6 juillet)",
+   "Feist (jeudi 15 juillet)",
+   "Melody Gardot (vendredi 9 juillet)",
+   "Joe Bonamassa (mercredi 14 juillet)",
+   "Kamasi Washington (jeudi 1er juillet)",
+   "Thundercat (jeudi 1er juillet)",
+   "Tinariwen (samedi 10 juillet)",
+   "Sons of Kemet (mercredi 7 juillet)",
+   "Charlotte Adigéry & Bolis Pupul (jeudi 15 juillet)",
+   "Emeli Sandé (vendredi 2 juillet)",
+   "Trombone Shorty and Orleans Avenue (mardi 6 juillet)",
+   "Thomas Dutronc « The Jazz Nights » (vendredi 9 juillet)",
+   "Wim Mertens (dimanche 4 juillet)",
+   "Jimmie Vaughan and the Tilt a Whirl Band (mercredi 14 juillet)",
+   "Gail Ann Dorsey (mardi 6 juillet)",
+   "Roland & The Space Cowboys (samedi 10 juillet)",
+   "corto.alto (jeudi 1er juillet)",
+   "Orchestre national de Belgique : musique d'Arvo Pärt (dimanche 4 juillet)",
+   "L'Antidote (dimanche 4 juillet)",
+   "Bach Jazz (dimanche 4 juillet)",
+   "Marshall Gilmour Webbs (samedi 10 juillet)"
   ],
-  "lineup_note": "Premiers noms annoncés par le festival pour 2027.",
-  "about": "Festival de jazz et de musiques apparentées à Gand.",
-  "access": [],
-  "tips": [],
+  "lineup_note": "Programmation 2027 partielle publiée sur la page line-up du site officiel (relevé du 11/12/2026). Les soirées des 3, 5, 8, 11, 12 et 13 juillet sont encore annoncées « à venir ».",
+  "about": "Festival de jazz à Gand, sur le site de la Bijloke : une grande scène couverte et une scène en plein air dans le jardin, avec jazz, soul, blues et pop pendant une quinzaine de soirées en juillet.",
+  "access": [
+   "En voiture : se garer au B-parking de la gare de Gent-Sint-Pieters, hors zone basse émission, puis environ 20 minutes à pied jusqu'à l'entrée (Godshuizenlaan 2). Le stationnement dans la rue est limité.",
+   "En taxi : zone de dépose sur l'Ijzerlaan, près de l'entrée ; la zone de reprise après les concerts est à la sortie, Godshuizenlaan 4.",
+   "À moto : stationnement prévu Henleykaai 83."
+  ],
+  "tips": [
+   "Un billet donne accès à tous les concerts du jour, sur la grande scène couverte et la scène du jardin en plein air.",
+   "Boissons, repas et liquides apportés de l'extérieur sont interdits ; les grands sacs à dos peuvent être refusés à l'entrée.",
+   "Moins de 16 ans : pas d'alcool au bar ; moins de 18 ans : bière et vin seulement. Une pièce d'identité peut être demandée.",
+   "Les places sur plateforme PMR et les billets réduits UiTPAS se réservent via la billetterie officielle dès l'ouverture des ventes 2027."
+  ],
   "official": "https://www.gentjazz.com/en",
   "sources": [
    [
     "Site officiel",
     "https://www.gentjazz.com/en"
+   ],
+   [
+    "Site officiel : line-up 2027",
+    "https://www.gentjazz.com/en/line-up"
+   ],
+   [
+    "Site officiel : billets et accessibilité",
+    "https://gentjazz.com/en/info/tickets"
+   ],
+   [
+    "Site officiel : mobilité",
+    "https://www.gentjazz.com/en/info/mobility"
+   ],
+   [
+    "Site officiel : infos générales",
+    "https://www.gentjazz.com/en/info/general"
+   ],
+   [
+    "Site officiel : règlement visiteurs",
+    "https://www.gentjazz.com/en/visitor-regulations"
    ]
   ],
   "visiteurs": null,
@@ -6361,6 +6793,29 @@
   "geo": [
    51.0538,
    3.725
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://www.gentjazz.com/en/info/general"
+   ],
+   [
+    "Billets et accessibilité",
+    "https://gentjazz.com/en/info/tickets"
+   ],
+   [
+    "Venir au festival",
+    "https://www.gentjazz.com/en/info/mobility"
+   ],
+   [
+    "Règlement visiteurs",
+    "https://www.gentjazz.com/en/visitor-regulations"
+   ],
+   [
+    "FAQ",
+    "https://www.gentjazz.com/en/faq"
+   ]
   ]
  },
  {
@@ -7389,21 +7844,34 @@
   "mois": [
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : un agrégateur non officiel annonce du 6 au 8 août 2027.",
+  "dates": "6 – 8 août 2027",
+  "iso": [
+   "2027-08-06",
+   "2027-08-08"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Édition 2027 du vendredi 6 au dimanche 8 août 2027 au Palais des Festivals de Cannes, d'après la billetterie et l'accueil du site officiel (relevé du 11/12/2026), dates reprises par Shotgun, revendeur officiel. Programmation 2027 pas encore annoncée.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Billetterie 2027 ouverte (Blind Pass puis Early Bird et paliers suivants, d'après la FAQ du site officiel), mais les montants s'affichent seulement dans le module Weezevent et n'ont pas pu être relevés le 11/12/2026. Types de billets annoncés : Day Pass, pass 3 jours, pass groupe, VIP et tables premium (réservation des tables début 2027).",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musique électronique sur les plages de Cannes, depuis plus de 20 ans.",
-  "access": [],
-  "tips": [],
+  "about": "Festival de musiques électroniques les pieds dans le sable, sur la plage du Palais des Festivals de Cannes, depuis 20 ans. Une dizaine de scènes entre plage, rooftop et palais, et plus de 90 artistes sur trois jours d'après l'organisateur.",
+  "access": [
+   "Le festival se tient sur la plage du Palais des Festivals, en plein centre de Cannes, au bout de la Croisette",
+   "Le festival vend des formules tout compris (billet, hôtel et bus) depuis plusieurs villes de France sur sa page « Packages »"
+  ],
+  "tips": [
+   "Achète uniquement sur la billetterie officielle (Weezevent, sur le site du festival) ou chez ses revendeurs officiels : Shotgun, Ticketmaster, Ticketac, Fnac et See Tickets",
+   "Le Blind Pass, vendu avant l'annonce du line-up, est le moins cher de la saison, en quantité limitée : ensuite les prix montent par paliers",
+   "Paiement possible en 3, 4 ou 5 fois (3 fois maximum pour le Day Pass), avec 20 € minimum par échéance",
+   "Billets ni remboursés ni échangés sauf annulation : revends le tien sur Reelax Tickets, la plateforme officielle, ou donne-le à un proche (le QR code reste valable tant qu'il n'est pas scanné)",
+   "Billets éligibles au Pass Culture",
+   "L'édition 2026 était complète les trois jours : ne tarde pas à réserver"
+  ],
   "official": "https://www.plages-electroniques.com/en/",
   "sources": [
    [
@@ -7413,6 +7881,18 @@
    [
     "Agrégateur (non officiel)",
     "https://www.musicfestivalwizard.com/festivals/les-plages-electroniques-2027/"
+   ],
+   [
+    "Les Plages Électroniques : billetterie, FAQ et plan 2027",
+    "https://www.plages-electroniques.com/billetterie/"
+   ],
+   [
+    "Les Plages Électroniques : à propos",
+    "https://www.plages-electroniques.com/a-propos/"
+   ],
+   [
+    "Shotgun (revendeur officiel) : Les Plages Électroniques 2027",
+    "https://shotgun.live/fr/festivals/les-plages-electroniques-2027"
    ]
   ],
   "visiteurs": null,
@@ -7424,6 +7904,20 @@
   "geo": [
    43.5454,
    7.0152
+  ],
+  "liens": [
+   [
+    "Plan du site (édition 2027)",
+    "https://www.plages-electroniques.com/wp-content/uploads/2026/11/plan-pe-2027-1600.jpg"
+   ],
+   [
+    "Billetterie et FAQ",
+    "https://www.plages-electroniques.com/billetterie/"
+   ],
+   [
+    "Formules hôtel + bus",
+    "https://www.plages-electroniques.com/packages/"
+   ]
   ]
  },
  {
@@ -7452,13 +7946,30 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique baroque dans l'abbaye d'Ambronay, dans l'Ain, étalé sur trois semaines.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Train : gare d'Ambérieu-en-Bugey, la plus proche de l'abbaye.",
+   "Vélo : une piste cyclable relie Ambérieu-en-Bugey à Ambronay.",
+   "Voiture : suivre le parking de l'Abbaye ou le parking de l'espace D. Bénassy (salle polyvalente) ; le site du festival propose un module de covoiturage.",
+   "Adresse : place de l'Abbaye, 01500 Ambronay."
+  ],
+  "tips": [
+   "Achète tes places sur la billetterie en ligne du Centre culturel de rencontre d'Ambronay, liée depuis le site officiel.",
+   "Si tu as un handicap, préviens l'accueil billetterie avant de venir : le site de l'abbaye peut être difficile d'accès et l'équipe prépare ton accueil.",
+   "Le covoiturage est encouragé par le festival : un module de mise en relation existe sur son site."
+  ],
   "official": "https://www.ambronay.org/",
   "sources": [
    [
     "Office de tourisme Plaine de l'Ain (non officiel)",
     "https://www.plainedelain-tourisme.com/en/evenements/festival-musical-dambronay/"
+   ],
+   [
+    "Ambronay : infos pratiques (site officiel)",
+    "https://www.ambronay.org/infos-pratiques"
+   ],
+   [
+    "Lyon Capitale : 47e édition, 11–27 septembre 2026 (08/09/2026)",
+    "https://www.lyoncapitale.fr/culture/festival-d-ambronay-le-baroque-retient-son-souffle"
    ]
   ],
   "visiteurs": null,
@@ -7470,6 +7981,12 @@
   "geo": [
    46.0099,
    5.3627
+  ],
+  "liens": [
+   [
+    "Infos pratiques et accès",
+    "https://www.ambronay.org/infos-pratiques"
+   ]
   ]
  },
  {
@@ -7490,24 +8007,84 @@
   "status_note": "Dates 2027 pas encore confirmées par l'organisateur : l'édition 2026 s'est tenue du 19 au 30 août ; 2027 est annoncée pour août.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices": [
+   [
+    "Concert symphonique au château Louis XI, plein tarif (série 1 / 2 / 3)",
+    "69 € / 55 € / 35 € (tarif 2026)"
+   ],
+   [
+    "Même concert, tarif réduit (série 1 / 2 / 3)",
+    "55 € / 40 € / 35 € (tarif 2026)"
+   ],
+   [
+    "Tarif jeunes (concerts symphoniques)",
+    "20 € (tarif 2026)"
+   ],
+   [
+    "Jusqu'à 15 ans",
+    "tu paies ton âge, de 0 à 15 € (tarif 2026)"
+   ],
+   [
+    "Pass 4 concerts au choix",
+    "25 % de remise (2026)"
+   ],
+   [
+    "Pass Journée (un concert de 17 h + un concert de 21 h)",
+    "15 % de remise (2026)"
+   ],
+   [
+    "Événements en entrée libre",
+    "24 sur 48 en 2026"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 relevés le 11/12/2026 sur la page du concert du 22 août 2026 (site officiel) et sur la billetterie officielle Mapado ; la grille complète du site est publiée en image. Les tarifs 2027 ne sont pas encore publiés (billetterie 2026 ouverte le 30 avril 2026).",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de musique classique à La Côte-Saint-André, la ville natale de Berlioz, avec environ 50 événements.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Cars Région Isère jusqu'à La Côte-Saint-André : lignes T51 ou X08 depuis Grenoble, T35 depuis Vienne et Saint-Jean-de-Bournay, T55 depuis Voiron.",
+   "Gare la plus proche : Le Grand-Lemps, à 15 minutes en voiture ; Grenoble à 40 minutes, Lyon Part-Dieu à 1 heure.",
+   "En voiture : A48, sortie 9 (aéroport Grenoble-Isère), puis D119 et D71.",
+   "Pas de stationnement au château Louis XI : gare-toi sur les parkings fléchés et prends la navette gratuite depuis la place Hector-Berlioz (toutes les 15 minutes de 19 h à 20 h 40, retour après les concerts).",
+   "Covoiturage : le festival est inscrit sur CoviEvent."
+  ],
+  "tips": [
+   "Prends la dernière navette au plus tard à 20 h 40 pour les concerts du soir au château.",
+   "Récupère tes billets réservés au moins 20 minutes avant le concert ; au château, les portes ouvrent à 19 h.",
+   "Entre 12 et 30 ans, la Carte Jeunes Européenne donne accès aux concerts à 20 € (tarif 2026).",
+   "La moitié des événements de 2026 étaient en entrée libre : regarde la programmation avant d'acheter un pass."
+  ],
   "official": "https://www.festivalberlioz.com/",
   "sources": [
    [
     "Site officiel",
     "https://www.festivalberlioz.com/"
+   ],
+   [
+    "Site officiel : bilan de l'édition 2026",
+    "https://www.festivalberlioz.com/edition-2026-rendez-vous-du-19-au-30-aout/"
+   ],
+   [
+    "Site officiel : billetterie 2026",
+    "https://www.festivalberlioz.com/billetterie/"
+   ],
+   [
+    "Site officiel : venir au festival",
+    "https://www.festivalberlioz.com/venir-au-festival/"
+   ],
+   [
+    "Site officiel : tarifs d'un concert symphonique 2026",
+    "https://www.festivalberlioz.com/programmation-concerts/le-lac-des-cygnes/"
+   ],
+   [
+    "Billetterie officielle (Mapado)",
+    "https://festivalberlioz.mapado.com/"
    ]
   ],
-  "visiteurs": null,
-  "visiteurs_note": "",
+  "visiteurs": 23183,
+  "visiteurs_note": "Édition 2026 (19–30 août) : 23 183 spectateurs d'après le bilan publié par le Festival Berlioz sur son site officiel.",
   "slug": "festival-berlioz",
   "name": "Festival Berlioz",
   "city": "La Côte-Saint-André",
@@ -7515,6 +8092,16 @@
   "geo": [
    45.3844,
    5.2586
+  ],
+  "liens": [
+   [
+    "Venir au festival (accès, navettes, parkings)",
+    "https://www.festivalberlioz.com/venir-au-festival/"
+   ],
+   [
+    "Billetterie et tarifs",
+    "https://www.festivalberlioz.com/billetterie/"
+   ]
   ]
  },
  {
@@ -7562,10 +8149,14 @@
    [
     "VISITWallonia",
     "https://visitwallonia.com/en-gb/content/esperanzah-festival-floreffe-abbey"
+   ],
+   [
+    "La Libre : bilan 2026 (26 000 festivaliers)",
+    "https://www.lalibre.be/culture/musique/2026/08/02/esperanzah-a-attire-plus-de-26000-festivaliers-a-floreffe-avant-un-probable-demenagement-5IDVIXMDZZEDJNUOD3E7UYY3AY/"
    ]
   ],
-  "visiteurs": null,
-  "visiteurs_note": "",
+  "visiteurs": 26000,
+  "visiteurs_note": "Édition 2026 (abbaye de Floreffe, 31 juillet – 2 août) : plus de 26 000 festivaliers sur trois jours selon les organisateurs, cités par La Libre (Belga) le 02/08/2026.",
   "slug": "esperanzah",
   "name": "Esperanzah!",
   "city": "Charleroi",
@@ -8433,22 +9024,53 @@
    "Jazz"
   ],
   "type": "saison",
-  "mois": [],
+  "mois": [
+   "juin",
+   "juillet",
+   "août",
+   "septembre"
+  ],
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
   "status_note": "Dates 2027 non confirmées par une source officielle : aucune date 2027 relevée.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 2.8,
+  "price_label": "concerts gratuits, dès 2,80 € l'entrée du Parc floral (tarif 2026)",
+  "prices": [
+   [
+    "Concerts du Paris Jazz Festival (en journée)",
+    "gratuits, compris dans l'entrée du parc"
+   ],
+   [
+    "Entrée du Parc floral, plein tarif (du 1er avril au 30 septembre)",
+    "2,80 €"
+   ],
+   [
+    "Entrée du Parc floral, demi-tarif (sur justificatif)",
+    "1,60 €"
+   ],
+   [
+    "Enfants de moins de 7 ans",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs relevés le 11/12/2026 sur la page « Infos pratiques » des Festivals du Parc Floral et sur la page horaires et tarifs du Parc floral de Paris (en vigueur en 2026). Les concerts sont gratuits ; seule l'entrée du parc est payante, d'avril à septembre. Tarifs 2027 non publiés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de jazz dans le cadre verdoyant du Parc floral de Paris.",
-  "access": [],
-  "tips": [],
+  "about": "Festival de jazz gratuit organisé chaque été au Parc floral de Paris, dans le bois de Vincennes, avec un concert l'après-midi les week-ends de fin juin à début septembre. Il fait partie des Festivals du Parc Floral, avec Classique au Vert et les Pestacles.",
+  "access": [
+   "RER A, station Vincennes ; métro ligne 1, station Château de Vincennes ; bus 46 et 112",
+   "Deux entrées : côté Château (esplanade Saint-Louis, face au Château de Vincennes) et côté Nymphéas (route de la Pyramide)",
+   "Parc à vélos et stations Vélib' à proximité"
+  ],
+  "tips": [
+   "Les concerts ont lieu l'après-midi les week-ends d'été (16 h pour la plupart en 2026) : seule l'entrée du parc est à payer",
+   "Placement libre : arrive un peu avant le concert pour trouver une bonne place",
+   "Prévois une gourde, des fontaines à eau sont installées sur place",
+   "La scène Delta n'a pas de toilettes : celles du parc sont à environ 300 m"
+  ],
   "official": "https://festivalsduparcfloral.paris/programmation/paris-jazz-festival/",
   "sources": [
    [
@@ -8458,6 +9080,18 @@
    [
     "Paris Je t'aime",
     "https://parisjetaime.com/eng/event/paris-jazz-festival-e032"
+   ],
+   [
+    "Festivals du Parc Floral : infos pratiques",
+    "https://festivalsduparcfloral.paris/infos-pratiques/"
+   ],
+   [
+    "Parc floral de Paris : horaires et tarifs",
+    "https://www.parcfloraldeparis.com/fr/horaires-et-tarifs"
+   ],
+   [
+    "Festivals du Parc Floral : accueil (saison 2026)",
+    "https://festivalsduparcfloral.paris/"
    ]
   ],
   "visiteurs": null,
@@ -8469,6 +9103,16 @@
   "geo": [
    48.8589,
    2.347
+  ],
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://festivalsduparcfloral.paris/infos-pratiques/"
+   ],
+   [
+    "Horaires et tarifs du Parc floral",
+    "https://www.parcfloraldeparis.com/fr/horaires-et-tarifs"
+   ]
   ]
  },
  {
@@ -8483,26 +9127,55 @@
   "mois": [
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 s'est tenue du 14 au 16 août.",
+  "dates": "13 – 15 août 2027",
+  "iso": [
+   "2027-08-13",
+   "2027-08-15"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "9e édition (POSITIV Electronic Festival) les 13, 14 et 15 août 2027 au Théâtre antique d'Orange, d'après la page billetterie du site officiel (relevé du 11/12/2026). Ventes suspendues sur la billetterie au 11/12/2026.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Amelie Lens (samedi 14 août)",
+   "Mau P (vendredi 13 août)",
+   "Mosimann (dimanche 15 août)",
+   "KI/KI (vendredi 13 août)",
+   "Volkoder (vendredi 13 août)",
+   "Anetha (samedi 14 août)",
+   "Funk Tribu (samedi 14 août)"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 (Théâtre antique) publiés sur la page PEF 2027 du site officiel, relevés le 11/12/2026. Line-up du before (parvis) et de l'after (Parc Expo) à venir.",
   "about": "Festival de musique électronique dans le Théâtre antique d'Orange.",
-  "access": [],
-  "tips": [],
+  "access": [
+   "Train : TER depuis Avignon ou Valence jusqu'à la gare d'Orange, à environ 15 minutes à pied du Théâtre antique.",
+   "Voiture : autoroute A7, sortie Orange Nord ou Orange Centre ; le festival conseille des parkings gratuits proches du théâtre (carte des parkings sur la page de l'édition 2027)."
+  ],
+  "tips": [
+   "Achète tes billets uniquement sur la billetterie du site officiel (positivfestival.fr) ; la vente 2027 n'était pas ouverte au 11/12/2026, inscris-toi à la newsletter pour être prévenu.",
+   "Sac à dos limité à 24 litres (24 × 45 cm) : sacs à main, tote-bags et bananes passent, valises et grands sacs non.",
+   "Pas de nourriture ni de boisson apportée, pas de verre, pas de parapluie ni d'enceinte portative ; les appareils photo jetables et Polaroid sont acceptés.",
+   "Casque anti-bruit et médicaments sur ordonnance sont autorisés : pense aux bouchons d'oreilles.",
+   "La soirée se prolonge : before sur le parvis l'après-midi, scène principale de 18 h à 1 h 30, puis after au Parc Expo jusqu'à 6 h (horaires 2027 annoncés).",
+   "Pour dormir sur place, le festival propose son propre camping, le POSITIV Camp, à réserver à part."
+  ],
   "official": "https://positivfestival.fr/",
   "sources": [
    [
     "Billetterie officielle",
     "https://positivfestival.fr/billetterie-pef/"
+   ],
+   [
+    "POSITIV Electronic Festival 2027 : page officielle (dates, programmation, infos pratiques)",
+    "https://positivfestival.fr/billetterie/pef-2027/"
+   ],
+   [
+    "Positiv Festival : site officiel",
+    "https://positivfestival.fr/"
    ]
   ],
   "visiteurs": null,
@@ -8514,6 +9187,21 @@
   "geo": [
    44.1264,
    4.8031
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques et billetterie (édition 2027)",
+    "https://positivfestival.fr/billetterie/pef-2027/"
+   ],
+   [
+    "Carte des parkings (édition 2027)",
+    "https://www.google.com/maps/d/u/0/viewer?mid=12UhoHW8rDWa6xE1uN30Y3bCd8e7crQE&femb=1&ll=44.13721069040373%2C4.8069500536943455&z=16"
+   ],
+   [
+    "POSITIV Camp",
+    "https://positivfestival.fr/positiv-camp/"
+   ]
   ]
  },
  {
@@ -8535,18 +9223,45 @@
    "2027-08-29"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates de la 61e édition relevées chez Haute-Loire Tourisme (17 au 29 août 2027). Le site du festival n'affichait pas encore ces dates dans l'extrait relevé.",
+  "status_note": "61e édition du 17 au 29 août 2027, dates confirmées sur le site officiel (page « 61e Festival de La Chaise-Dieu », relevé du 11/12/2026).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices": [
+   [
+    "Concerts du festival (fourchette affichée par le festival)",
+    "de 9 € à 95 € selon le concert et la catégorie"
+   ],
+   [
+    "Tarif réduit : moins de 28 ans, demandeurs d'emploi, bénéficiaires des minima sociaux",
+    "environ 50 % de réduction, sur justificatif"
+   ],
+   [
+    "Abonnement Tempo (3 à 5 concerts)",
+    "10 % de réduction"
+   ],
+   [
+    "Abonnement Maestro (6 concerts et plus)",
+    "25 % de réduction"
+   ],
+   [
+    "Dernière minute (1 h avant le concert, places restantes)",
+    "tarif réduit appliqué à tous"
+   ]
+  ],
+  "prices_note": "Fourchette et réductions relevées le 11/12/2026 sur la page « Comment réserver ? » du site officiel. La page ne précise pas l'édition : ce sont a priori les tarifs de l'édition 2026, puisque la programmation 2027 sera publiée en avril 2027. Abonnements Tempo et Maestro d'après la fiche de Haute-Loire Tourisme pour l'édition 2027. Billets ni remboursés ni échangés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musique classique et sacrée dans l'abbatiale de La Chaise-Dieu, en Haute-Loire. 61e édition en 2027.",
+  "about": "Festival de musique classique et sacrée fondé en 1966 par le pianiste Georges Cziffra, autour de l'abbatiale Saint-Robert de La Chaise-Dieu (Haute-Loire). Chaque fin août, une trentaine de concerts payants, des sérénades gratuites et des conférences ; 61e édition en 2027.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "La programmation 2027 sort en avril 2027 : adhérer à l'association ou au Cercle des Amis donne une priorité de réservation.",
+   "Tu as moins de 28 ans ? Le tarif réduit fait environ moitié prix, justificatif à montrer à l'entrée de chaque concert.",
+   "Une heure avant chaque concert, les places restantes passent au tarif réduit (sans choix de placement).",
+   "Les billets payés ne sont ni remboursés ni échangés. Retire-les au plus tard une heure avant le concert au bureau d'information touristique de La Chaise-Dieu.",
+   "En plus des concerts payants, le festival propose des sérénades gratuites et des conférences."
+  ],
   "official": "https://www.chaise-dieu.com/en/",
   "sources": [
    [
@@ -8556,6 +9271,14 @@
    [
     "Site du festival",
     "https://www.chaise-dieu.com/en/"
+   ],
+   [
+    "Site officiel : 61e festival, 17–29 août 2027",
+    "https://www.chaise-dieu.com/le-festival/61e-festival/"
+   ],
+   [
+    "Site officiel : comment réserver ?",
+    "https://www.chaise-dieu.com/le-festival/comment-reserver/"
    ]
   ],
   "visiteurs": null,
@@ -8567,6 +9290,16 @@
   "geo": [
    45.3213,
    3.691
+  ],
+  "liens": [
+   [
+    "Comment réserver (tarifs, réductions)",
+    "https://www.chaise-dieu.com/le-festival/comment-reserver/"
+   ],
+   [
+    "61e festival (édition 2027)",
+    "https://www.chaise-dieu.com/le-festival/61e-festival/"
+   ]
   ]
  },
  {
@@ -8652,27 +9385,72 @@
    "Musique classique"
   ],
   "type": "classique",
-  "mois": [],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 s'est étalée du 12 mars au 11 septembre.",
+  "mois": [
+   "mars",
+   "avril",
+   "mai",
+   "juin",
+   "juillet",
+   "août",
+   "septembre"
+  ],
+  "dates": "26 mars – 23 septembre 2027",
+  "iso": [
+   "2027-03-26",
+   "2027-09-23"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Saison 2027 (Opus 46) du 26 mars au 23 septembre 2027, d'après le site officiel (relevé du 11/12/2026). Programme 2027 pas encore publié.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices": [
+   [
+    "Concerts du Festival IN",
+    "5 à 55 € selon le concert"
+   ],
+   [
+    "Offre étudiante Opus 46 (saison 2027)",
+    "15 €"
+   ],
+   [
+    "Pass Campus / Pass Campus Cergy-Pontoise",
+    "5 €"
+   ],
+   [
+    "Festival OFF et Midis du Château",
+    "gratuit, sur réservation"
+   ]
+  ],
+  "prices_note": "Grille relevée le 11/12/2026 sur la page « Informations pratiques » du site officiel, qui annonce la saison 2027 (Opus 46) ; l'année des tarifs IN n'est pas précisée. Tarifs réduits sur justificatif (adhérents, scolaires, étudiants jusqu'à 28 ans, familles nombreuses, demandeurs d'emploi, groupes de plus de 20, pass Navigo Culture). Billets ni remboursés ni échangés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musique classique à Auvers-sur-Oise, près de Paris. 45e édition en 2026.",
-  "access": [],
-  "tips": [],
+  "about": "Festival de musique classique d'Auvers-sur-Oise (Val-d'Oise) : une saison de concerts de mars à septembre à l'église Notre-Dame, au château d'Auvers et à Méry-sur-Oise, avec des concerts gratuits en complément.",
+  "access": [
+   "Depuis Paris en voiture : environ 35 minutes par l'A15 puis l'A115, sortie Méry-sur-Oise Centre, puis la D928 vers Auvers.",
+   "En RER A jusqu'à Cergy-Préfecture, puis bus 95-07 (direction Parmain / Jouy-le-Comte) ou bus 1226.",
+   "En train : ligne H direction Persan-Beaumont / Valmondois.",
+   "Parkings fléchés près de chaque lieu ; parking gratuit de 200 places au château d'Auvers (chemin des Berthelées)."
+  ],
+  "tips": [
+   "Les concerts gratuits (OFF, Midis du Château) se réservent quand même à l'avance.",
+   "Les billetteries des lieux ouvrent une heure avant chaque concert ; on peut aussi réserver par téléphone ou par e-mail auprès du festival.",
+   "Vérifie le lieu de ton concert : le festival se joue à l'église Notre-Dame et au château d'Auvers, mais aussi au château et à l'église Saint-Denis de Méry-sur-Oise."
+  ],
   "official": "https://festival-auvers.com/en/",
   "sources": [
    [
     "Site officiel",
     "https://festival-auvers.com/en/"
+   ],
+   [
+    "Site officiel : informations pratiques",
+    "https://festival-auvers.com/en/practical-information/"
+   ],
+   [
+    "Site officiel : programme et réservation",
+    "https://festival-auvers.com/en/program-booking/"
    ]
   ],
   "visiteurs": null,
@@ -8684,6 +9462,16 @@
   "geo": [
    49.0847,
    2.1569
+  ],
+  "liens": [
+   [
+    "Programme et réservation",
+    "https://festival-auvers.com/en/program-booking/"
+   ],
+   [
+    "Informations pratiques",
+    "https://festival-auvers.com/en/practical-information/"
+   ]
   ]
  },
  {
@@ -9505,7 +10293,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival gratuit en plein centre de Louvain, vers le 15 août.",
+  "about": "Festival rock et pop du centre de Louvain, qui a attiré jusqu'à 350 000 visiteurs dans ses grandes années, arrêté en 2015 puis relancé le temps d'une édition les 22 et 23 août 2025 (grande scène payante sur l'Oude Markt, scène DJ gratuite sur le Vismarkt). Les organisatrices ont annoncé qu'il n'y aurait pas d'édition 2026 ; aucun retour n'est programmé.",
   "access": [],
   "tips": [],
   "official": "https://en.wikipedia.org/wiki/Marktrock",
@@ -9517,6 +10305,18 @@
    [
     "Brussels Times / Belga : pas d'édition 2026",
     "https://www.brusselstimes.com/1716160/marktrock-leuven-does-not-return-despite-2025-success"
+   ],
+   [
+    "Belga News Agency : retour de Marktrock en 2025 (22–23 août, scène payante et scène gratuite)",
+    "https://www.belganewsagency.eu/marktrock-festival-returns-to-leuven-after-decade-long-absence"
+   ],
+   [
+    "Brussels Times / Belga : bilan de l'édition 2025 (24/08/2025)",
+    "https://www.brusselstimes.com/1715676/marktrocks-return-to-leuven-a-resounding-success"
+   ],
+   [
+    "VRT NWS : pas de Marktrock l'an prochain (24/08/2025)",
+    "https://www.vrt.be/vrtnws/nl/2025/08/24/volgend-jaar-geen-marktrock-in-leuven-meer-zeggen-kat-en-lyn-k/"
    ]
   ],
   "visiteurs": null,
@@ -9542,26 +10342,59 @@
   "mois": [
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : VISITWallonia annonce août 2027, sans jours confirmés.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "dates": "13 – 15 août 2027",
+  "iso": [
+   "2027-08-13",
+   "2027-08-15"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "43e édition les 13, 14 et 15 août 2027 à Rossignol, d'après la page Billetterie du site officiel (relevé du 11/12/2026).",
+  "price_from": 90.0,
+  "price_label": "dès 90 € le pass 3 jours Early Bird jusqu'au 31 janvier 2027, puis 98 € (tarif 2027)",
+  "prices": [
+   [
+    "Pass Early Bird 3 jours (plus de 20 concerts)",
+    "90 € jusqu'au 31/01/2027, 98 € à partir du 01/02/2027"
+   ],
+   [
+    "13-18 ans (étudiants)",
+    "moitié prix"
+   ],
+   [
+    "Moins de 12 ans",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 (43e) relevés le 11/12/2026 sur la page Billetterie du site officiel (vente via Billetweb). Les billets à la journée 2027 ne sont pas encore publiés. Le pass donne aussi accès aux concerts « Gaume Jazz de Saisons » 2027.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de jazz dans le village de Rossignol, en Gaume.",
+  "about": "Festival de jazz à Rossignol, en Gaume (province de Luxembourg), sur trois jours à la mi-août, avec plus de 20 concerts et une large place au jazz belge.",
   "access": [],
-  "tips": [],
-  "official": "https://visitwallonia.com/en-gb/content/gaume-jazz-festival-rossignol",
+  "tips": [
+   "Le pass Early Bird est le moins cher : 90 € jusqu'au 31 janvier 2027, il passe ensuite à 98 €.",
+   "Les moins de 12 ans entrent gratuitement et les 13-18 ans paient moitié prix : pratique pour venir en famille.",
+   "Achète sur la billetterie liée depuis le site officiel gaume-jazz.com (Billetweb).",
+   "Pour les 4-14 ans, un stage musical « Les P'tits Gaumais du Jazz » a lieu à Rossignol la semaine du festival (9–13 août 2027, 140 €)."
+  ],
+  "official": "https://www.gaume-jazz.com/",
   "sources": [
    [
     "VISITWallonia",
     "https://visitwallonia.com/en-gb/content/gaume-jazz-festival-rossignol"
+   ],
+   [
+    "Gaume Jazz Festival : site officiel",
+    "https://www.gaume-jazz.com/"
+   ],
+   [
+    "Gaume Jazz Festival : billetterie 2027 (dates 13–15 août 2027, pass Early Bird)",
+    "https://www.gaume-jazz.com/billetterie/"
+   ],
+   [
+    "DH : 42e édition, 7–9 août 2026 (05/08/2026)",
+    "https://www.dhnet.be/regions/luxembourg/2026/08/05/hommage-a-trois-legendes-mondiales-et-20-concerts-varies-au-menu-la-42e-edition-du-gaume-jazz-va-faire-swinguer-rossignol-ce-week-end-SDBQHGN52NHSVPDI6YMBNNCT5M/"
    ]
   ],
   "visiteurs": null,
@@ -9573,6 +10406,12 @@
   "geo": [
    49.7439,
    5.4699
+  ],
+  "liens": [
+   [
+    "Billetterie (édition 2027)",
+    "https://www.gaume-jazz.com/billetterie/"
+   ]
   ]
  },
  {
@@ -9588,26 +10427,77 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 s'est tenue du 3 au 5 juillet.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "dates": "2 – 4 juillet 2027",
+  "iso": [
+   "2027-07-02",
+   "2027-07-04"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "50e édition du 2 au 4 juillet 2027 au Théâtre de Verdure (Groentheater) du parc d'Osseghem, d'après le site officiel (relevé du 11/12/2026).",
+  "price_from": 28.0,
+  "price_label": "dès 28 € la soirée d'ouverture du vendredi, à prix libre en prévente (tarif 2027)",
+  "prices": [
+   [
+    "Vendredi 2 juillet 2027 (concert d'ouverture, Fat Freddy's Drop), prix libre en prévente",
+    "28 €, 32 € ou 36 € au choix (tarif 2027)"
+   ],
+   [
+    "Combi vendredi + samedi + dimanche, prix libre en prévente",
+    "52 €, 62 €, 72 € ou 82 € au choix (tarif 2027)"
+   ],
+   [
+    "Enfants jusqu'à 12 ans",
+    "gratuit"
+   ],
+   [
+    "Tarifs sociaux Paspartoe",
+    "annoncés plus tard"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle Ticketmatic (lien depuis brosellafestival.be). Système « Pay What You Can » : chacun choisit son montant parmi plusieurs niveaux. Tarifs early, plus bas tant que tu achètes tôt. Billets des journées du samedi et du dimanche pas encore en vente.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de jazz et de musiques du monde dans le parc d'Osseghem.",
-  "access": [],
-  "tips": [],
+  "lineup": [
+   "Fat Freddy's Drop (vendredi 2 juillet 2027, concert d'ouverture)"
+  ],
+  "lineup_note": "Premier nom de l'édition 2027 (50e édition) publié sur le site officiel et sur sa billetterie (relevé du 11/12/2026).",
+  "about": "Festival de jazz et de musiques du monde créé en 1977, au Théâtre de Verdure du parc d'Osseghem, au pied de l'Atomium. Il fête sa 50e édition en 2027.",
+  "access": [
+   "Entrée juste sous l'Atomium, place Louis Steens, 1020 Laeken (Bruxelles).",
+   "Le festival conseille les transports en commun de la STIB (tram, métro, bus).",
+   "Parking vélo à l'entrée du festival.",
+   "En voiture, pas de parking du festival : il faut chercher une place dans le quartier."
+  ],
+  "tips": [
+   "Achète tôt : les prix baissent pour les premiers acheteurs, et tu choisis toi-même ton niveau de prix.",
+   "Les enfants jusqu'à 12 ans entrent gratuitement.",
+   "En fauteuil roulant ou à mobilité réduite : appelle le festival pour réserver une place sur le parking PMR."
+  ],
   "official": "https://www.brosellafestival.be/en/brosella/homepage",
   "sources": [
    [
     "Site officiel",
     "https://www.brosellafestival.be/en/brosella/homepage"
+   ],
+   [
+    "Site officiel : édition 2027 (2–4 juillet)",
+    "https://www.brosellafestival.be/en"
+   ],
+   [
+    "Site officiel : billetterie 2027",
+    "https://www.brosellafestival.be/en/brosella/tickets"
+   ],
+   [
+    "Site officiel : à propos et FAQ",
+    "https://www.brosellafestival.be/en/brosella/about"
+   ],
+   [
+    "Billetterie officielle Ticketmatic : combi 3 jours 2027",
+    "https://apps.ticketmatic.com/widgets/brosella/flow/web?event=543144190839&l=en"
+   ],
+   [
+    "Billetterie officielle Ticketmatic : vendredi 2 juillet 2027",
+    "https://apps.ticketmatic.com/widgets/brosella/flow/web?event=339345598540&l=en"
    ]
   ],
   "visiteurs": null,
@@ -9619,6 +10509,17 @@
   "geo": [
    50.8551,
    4.3511
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Billetterie et tarifs",
+    "https://www.brosellafestival.be/en/brosella/tickets"
+   ],
+   [
+    "Infos pratiques et FAQ",
+    "https://www.brosellafestival.be/en/brosella/about"
+   ]
   ]
  },
  {
@@ -9642,22 +10543,92 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le titre du site officiel : du 2 au 16 octobre.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 12.0,
+  "price_label": "dès 12 € la soirée au Magic (tarif 2026)",
+  "prices": [
+   [
+    "Concert au Chapiteau de la Pépinière",
+    "26 à 42 €"
+   ],
+   [
+    "Trio Chapiteau (3 soirées choisies)",
+    "93 €"
+   ],
+   [
+    "Pass Open Chapiteau (3 soirées)",
+    "100 € (épuisé en 2026)"
+   ],
+   [
+    "Soirée au Magic",
+    "12 €"
+   ],
+   [
+    "Couplé Chapiteau + Magic",
+    "billet Chapiteau + 10 €"
+   ],
+   [
+    "Salle Poirel",
+    "24 à 34 € (Duo 2 concerts : 54 €)"
+   ],
+   [
+    "Théâtre de la Manufacture",
+    "22 à 29 € (Trio 3 soirées : 72 €)"
+   ],
+   [
+    "Opéra national de Nancy-Lorraine",
+    "10 à 49 €"
+   ],
+   [
+    "L'Autre Canal",
+    "15 à 32 €"
+   ],
+   [
+    "Moins de 13 ans",
+    "10 € la soirée"
+   ],
+   [
+    "Magic Kids et Fabric Kids",
+    "8 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 (octobre 2026), frais de location inclus, relevés le 11/12/2026 sur la page « Infos billetterie » du site officiel (https://nancyjazzpulsations.com/infos-billetterie/). Tarif réduit pour les 13–30 ans, étudiants, demandeurs d'emploi et bénéficiaires des minima sociaux, sur justificatif. Billets ni remboursés ni échangés. Tarifs 2027 pas encore publiés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de jazz à Nancy et dans sa région, chaque octobre.",
+  "about": "Festival d'automne créé en 1973 à Nancy : jazz, rock, rap, électro et musiques du monde sous le Chapiteau du parc de la Pépinière, au Magic, à l'Opéra, à la salle Poirel, à L'Autre Canal ou au théâtre de la Manufacture, avec des concerts jusque dans le Grand Est.",
   "access": [],
-  "tips": [],
+  "tips": [
+   "Achète uniquement sur les points de vente officiels (Digitick, boutique NJP, billetteries des salles, Destination Nancy place Stanislas) ; une bourse de revente officielle ouvre en septembre.",
+   "Tu as entre 13 et 30 ans ? Le tarif réduit s'applique sur présentation d'un justificatif à l'entrée.",
+   "Des bouchons d'oreilles sont distribués gratuitement, au stand prévention devant le Chapiteau.",
+   "Garde ton bracelet cashless : son code au dos sert à demander le remboursement du solde après le festival, sans frais, dans un délai limité."
+  ],
   "official": "https://nancyjazzpulsations.com/",
   "sources": [
    [
     "Site officiel",
     "https://nancyjazzpulsations.com/"
+   ],
+   [
+    "Site officiel : infos billetterie (tarifs 2026)",
+    "https://nancyjazzpulsations.com/infos-billetterie/"
+   ],
+   [
+    "Site officiel : accessibilité",
+    "https://nancyjazzpulsations.com/accessibilite/"
+   ],
+   [
+    "Site officiel : cashless",
+    "https://nancyjazzpulsations.com/cashless/"
+   ],
+   [
+    "Site officiel : prévention",
+    "https://nancyjazzpulsations.com/prevention/"
+   ],
+   [
+    "Site officiel : à propos",
+    "https://nancyjazzpulsations.com/a-propos/"
    ]
   ],
   "visiteurs": null,
@@ -9669,6 +10640,28 @@
   "geo": [
    48.6881,
    6.1734
+  ],
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://nancyjazzpulsations.com/infos-pratiques/"
+   ],
+   [
+    "Infos billetterie",
+    "https://nancyjazzpulsations.com/infos-billetterie/"
+   ],
+   [
+    "Accessibilité",
+    "https://nancyjazzpulsations.com/accessibilite/"
+   ],
+   [
+    "Objets interdits",
+    "https://nancyjazzpulsations.com/securite-objets-interdits/"
+   ],
+   [
+    "Remboursement cashless",
+    "https://nancyjazzpulsations.com/cashless/"
+   ]
   ]
  },
  {
@@ -10073,7 +11066,7 @@
   "short": "",
   "region": "Grand Est",
   "venue": "Toul et Dommartin-lès-Toul",
-  "maps_q": "Nancy Nancy",
+  "maps_q": "Dommartin-lès-Toul",
   "genres": [
    "Électro",
    "Pop"
@@ -10089,31 +11082,67 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 (22e édition) publiées sur le site officiel du festival, à Toul et Dommartin-lès-Toul. Programmation quasi complète annoncée début décembre 2026.",
-  "price_from": 38,
-  "price_label": "À partir de 38 € (billet 1 jour)",
+  "price_from": 42.0,
+  "price_label": "dès 42 € le billet 1 jour (tarif 2027)",
   "prices": [
    [
-    "Pass 3 jours, tarif Last Chance (édition 2027)",
-    "105 €"
-   ],
-   [
-    "Pass 3 jours VIP (édition 2027)",
-    "185 €"
-   ],
-   [
-    "Billet 1 jour, tarif Early samedi ou dimanche (édition 2027)",
+    "Billet 1 jour Early (vendredi, samedi ou dimanche) — épuisé",
     "38 €"
    ],
    [
-    "Billet 1 jour, tarif Regular (édition 2027)",
+    "Billet 1 jour Regular — reste le dimanche (vendredi et samedi épuisés)",
     "42 €"
    ],
    [
-    "Camping, 1 à 3 nuits (tentes)",
+    "Billet 1 jour Last Chance (bientôt en vente)",
+    "46 €"
+   ],
+   [
+    "Pass 3 jours à l'aveugle — épuisé",
+    "89 €"
+   ],
+   [
+    "Pass 3 jours Regular — épuisé",
+    "99 €"
+   ],
+   [
+    "Pass 3 jours Last Chance",
+    "105 €"
+   ],
+   [
+    "Pass 3 jours VIP",
+    "185 €"
+   ],
+   [
+    "Billet 1 jour VIP Regular (VIP Early épuisé)",
+    "67 €"
+   ],
+   [
+    "Billet 1 jour VIP Last Chance (bientôt en vente)",
+    "72 €"
+   ],
+   [
+    "Tarif jeunes 11–14 ans (billet 1 jour)",
+    "29 €"
+   ],
+   [
+    "Pack Tribu, groupe de 6 à 15 billets achetés ensemble (par billet jour)",
+    "38 €"
+   ],
+   [
+    "Jeun'Est (15–29 ans résidant dans le Grand Est)",
+    "38 €"
+   ],
+   [
+    "Enfants jusqu'à 10 ans inclus et personnes en situation de handicap",
+    "gratuit, sur réservation"
+   ],
+   [
+    "Camping, 1 à 3 nuits (tentes uniquement)",
     "8 €"
    ]
   ],
-  "prices_note": "Tarifs de la billetterie officielle pour l'édition 2027 relevés le 23/11/2026, hors frais de location et en quantité limitée : le pass 3 jours Regular (99 €) et le billet Early du vendredi sont épuisés. Gratuit jusqu'à 10 ans inclus sur demande.",
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle, hors frais de location, en quantité limitée. Au 11/12/2026 : billets Early et pass 3 jours à l'aveugle et Regular épuisés ; le billet jour Regular n'est plus disponible que pour le dimanche. Gratuité enfants et PMR à demander avant le 15 mai 2027 à midi.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -10140,9 +11169,24 @@
    "LMZG (dimanche 30 mai)"
   ],
   "lineup_note": "Programmation (presque) complète de l'édition 2027 : 21 artistes publiés sur le site officiel (relevé du 3 décembre 2026), sur la Scène du Michel et à La Cabane. Têtes d'affiche en premier, puis ordre du site. La programmation de la Michellaneous sera dévoilée début 2027.",
-  "about": "Festival de musiques actuelles à Nancy.",
-  "access": [],
-  "tips": [],
+  "about": "Festival de musiques actuelles à Toul (Meurthe-et-Moselle), sur un site de Dommartin-lès-Toul avec camping attenant. Trois jours fin mai, avec une grande scène et un espace Michellaneous qui accueille des afters.",
+  "access": [
+   "Adresse : rue du Stade, Dommartin-lès-Toul, à 10–15 min à pied du centre de Toul",
+   "Gare SNCF de Toul à 30 min à pied ou 20 min en bus ; TER depuis Nancy en 20 min environ (dès 9,20 €)",
+   "Bus Fluo Grand Est ligne 410 (4 €) depuis Nancy et les gares de Nancy et Toul, arrêt devant le festival ; bus Colibri lignes 10 et 20 gratuits le vendredi et le samedi (pas le dimanche)",
+   "Navettes My Sam entre Nancy (quai Sainte-Catherine) et le festival : 10 € le trajet en réservant à l'avance, 15 € sur place",
+   "En voiture, 30 min depuis Nancy, 1 h depuis Metz ou Épinal ; parking principal face au camping, puis parkings de la ville de Toul quand il est plein",
+   "Parking à vélos aux entrées du festival (prévois ton cadenas)"
+  ],
+  "tips": [
+   "Achète sur la billetterie officielle ou les réseaux France Billet et Ticketmaster ; pour la revente, utilise uniquement Reelax Tickets, la bourse officielle",
+   "Les tarifs montent par paliers : les billets Early et plusieurs pass sont déjà épuisés, n'attends pas",
+   "Paiement par cashless ou carte bancaire ; le solde cashless n'est pas remboursé, recharge au plus juste",
+   "Gourde de plus d'1 L, parasols, alcool et objets roulants (sauf fauteuils) sont interdits",
+   "Pas de consigne sur le site : utilise les casiers en libre-service avec ton propre cadenas",
+   "Festival déconseillé aux moins de 6 ans ; les moins de 16 ans doivent venir avec un adulte. Bouchons d'oreilles au stand prévention",
+   "Les derniers TER vers Nancy partent vers 22 h : pour rester jusqu'à la fin, réserve une navette My Sam"
+  ],
   "official": "https://jardin-du-michel.fr/",
   "sources": [
    [
@@ -10152,25 +11196,55 @@
    [
     "Le Jardin du Michel : billetterie 2027",
     "https://jardin-du-michel.fr/billetterie-2027/"
+   ],
+   [
+    "Le Jardin du Michel : venir au festival",
+    "https://jardin-du-michel.fr/venir-chez-michel/"
+   ],
+   [
+    "Le Jardin du Michel : camping",
+    "https://jardin-du-michel.fr/dormir-chez-michel/"
+   ],
+   [
+    "Le Jardin du Michel : FAQ",
+    "https://jardin-du-michel.fr/foire-aux-questions/"
    ]
   ],
   "visiteurs": null,
   "visiteurs_note": "",
   "slug": "le-jardin-du-michel",
   "name": "Le Jardin du Michel",
-  "city": "Nancy",
+  "city": "Toul",
   "country": "France",
   "geo": [
-   48.6881,
-   6.1734
+   48.6794,
+   5.898
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Venir au festival",
+    "https://jardin-du-michel.fr/venir-chez-michel/"
+   ],
+   [
+    "Camping et hébergement",
+    "https://jardin-du-michel.fr/dormir-chez-michel/"
+   ],
+   [
+    "FAQ et accessibilité",
+    "https://jardin-du-michel.fr/foire-aux-questions/"
+   ],
+   [
+    "Règlement intérieur 2027 (PDF)",
+    "https://fichiers.jardin-du-michel.fr/Reglement_interieur_JDM2027.pdf"
+   ]
+  ]
  },
  {
   "short": "",
   "region": "Flandre",
-  "venue": "Anvers",
-  "maps_q": "Anvers Anvers",
+  "venue": "AFAS Dome (ex-Sportpaleis), Anvers",
+  "maps_q": "AFAS Dome Anvers",
   "genres": [
    "Drum & bass",
    "Bass"
@@ -10179,26 +11253,85 @@
   "mois": [
    "mars"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates relevées sur un agrégateur non officiel (Music Festival Wizard) : 5 et 6 mars 2027. À vérifier sur le site de l'organisateur.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "dates": "5 – 6 mars 2027",
+  "iso": [
+   "2027-03-05",
+   "2027-03-06"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Rampage Weekend les vendredi 5 et samedi 6 mars 2027 à l'AFAS Dome (ex-Sportpaleis) d'Anvers, d'après la page de la salle liée depuis le site officiel (relevé du 11/12/2026).",
+  "price_from": 44.9,
+  "price_label": "dès 44,90 € la soirée du vendredi, hors frais (tarif 2027, 2e vague)",
+  "prices": [
+   [
+    "Vendredi 5 mars 2027 (regular)",
+    "44,90 € + frais"
+   ],
+   [
+    "Samedi 6 mars 2027 (regular)",
+    "49,90 € + frais"
+   ],
+   [
+    "Week-end (regular)",
+    "84,90 € + frais"
+   ],
+   [
+    "Friends 4+1 (5 personnes, entrée ensemble obligatoire)",
+    "179,60 € le vendredi, 199,60 € le samedi, 339,60 € le week-end, + frais"
+   ],
+   [
+    "VIP (entrée, casier, bar et toilettes séparés, balcon ; boissons non comprises)",
+    "73,63 € le vendredi, 76,35 € le samedi, 141,81 € le week-end, + frais"
+   ],
+   [
+    "Early Bird",
+    "épuisé"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 (« first wave », l'Early Bird étant épuisé) relevés le 11/12/2026 sur la page Tickets du site officiel rampage-weekend.eu ; frais de réservation en plus. Au guichet de l'AFAS Dome, 2 € de frais de service s'ajoutent.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de drum and bass en salle, à Anvers.",
-  "access": [],
-  "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/rampage-2027/",
+  "lineup": [
+   "Dimension",
+   "Kai Wachi",
+   "Don Diablo",
+   "K Motionz",
+   "Macky Gee",
+   "MADVKTM",
+   "Murdock & MC Mota",
+   "Riot Ten"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 (5–6 mars 2027) annoncés début octobre 2026, relevés le 11/12/2026 sur la page officielle de l'AFAS Dome ; jour de passage non précisé. D'après EDM Identity, Don Diablo joue sous son alias CTRL ALT DELETE.",
+  "about": "Grande soirée drum and bass et dubstep sur deux nuits, en salle à l'AFAS Dome (ancien Sportpaleis) d'Anvers, début mars.",
+  "access": [
+   "La soirée a lieu à l'AFAS Dome (ancien Sportpaleis), à Anvers ; les portes sont annoncées à 21 h les deux soirs.",
+   "Le billet inclut les transports en commun De Lijn gratuits vers et depuis la salle.",
+   "Attention : jusqu'au 10 juillet 2027, aucun tram ne circule entre la rive gauche (Linkeroever) et la rive droite d'Anvers à cause de travaux dans le tunnel du métro."
+  ],
+  "tips": [
+   "Âge minimum : 16 ans, et tolérance zéro pour la drogue.",
+   "Achète sur la billetterie officielle (Paylogic depuis rampage-weekend.eu, ou Ticketmaster depuis la page AFAS Dome).",
+   "Avec un billet Friends 4+1, les cinq personnes doivent entrer ensemble, chaque soir : pas d'exception.",
+   "Ton billet inclut le bus et le tram De Lijn jusqu'à la salle et au retour : laisse la voiture.",
+   "Stroboscopes, flashs et pics de son sont signalés par la salle : bouchons d'oreilles conseillés."
+  ],
+  "official": "https://www.rampage-weekend.eu/",
   "sources": [
    [
     "Fiche Music Festival Wizard (non officiel)",
     "https://www.musicfestivalwizard.com/festivals/rampage-2027/"
+   ],
+   [
+    "Rampage Weekend : site officiel, billetterie 2027",
+    "https://www.rampage-weekend.eu/tickets"
+   ],
+   [
+    "AFAS Dome : Rampage Weekend 2027 (5 et 6 mars 2027)",
+    "https://www.afas-dome.be/en/event/rampage-weekend-2027-6e7a4b22"
+   ],
+   [
+    "EDM Identity : premiers noms 2027 (03/10/2026)",
+    "https://edmidentity.com/2026/10/03/rampage-weekend-2027-phase-1-lineup/"
    ]
   ],
   "visiteurs": null,
@@ -10210,13 +11343,24 @@
   "geo": [
    51.2211,
    4.3997
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Billetterie et infos (édition 2027)",
+    "https://www.rampage-weekend.eu/tickets"
+   ],
+   [
+    "Page de l'évènement à l'AFAS Dome (édition 2027)",
+    "https://www.afas-dome.be/en/event/rampage-weekend-2027-6e7a4b22"
+   ]
   ]
  },
  {
   "short": "",
-  "region": "Bruxelles-Capitale",
-  "venue": "Bruxelles",
-  "maps_q": "Bruxelles Bruxelles",
+  "region": "Flandre",
+  "venue": "Asiat Park, Vilvoorde",
+  "maps_q": "Asiat Park Vilvoorde",
   "genres": [
    "Techno",
    "Électro"
@@ -10232,33 +11376,96 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Site officiel de Horst (Asiat Park, Vilvoorde) : 6–8 mai 2027, billets annoncés complets.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 86.0,
+  "price_label": "dès 86 € le billet 1 jour (tarif 2027)",
+  "prices": [
+   [
+    "Billet 1 jour (jeudi, vendredi ou samedi), first release",
+    "82 € (tarif 2027, épuisé)"
+   ],
+   [
+    "Billet 1 jour, regular release",
+    "86 € (tarif 2027)"
+   ],
+   [
+    "Week-end 3 jours, first release",
+    "195 € (tarif 2027, épuisé)"
+   ],
+   [
+    "Week-end 3 jours, regular release",
+    "205 € (tarif 2027)"
+   ],
+   [
+    "Week-end Youth (23 ans ou moins en 2027, pièce d'identité contrôlée)",
+    "135 € (tarif 2027)"
+   ],
+   [
+    "Camping week-end",
+    "85 € (tarif 2027, d'après la FAQ)"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle Paylogic (tickets.horstartsandmusic.com). La FAQ du site annonce des montants un peu plus élevés, « frais de service inclus » : 89 € le jour en regular, 95 € en final release, 209 € le week-end, 139 € le Youth. Billets non remboursables ; revente officielle prévue fin février 2027.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de techno et de musique électronique à Bruxelles.",
-  "access": [],
-  "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/horst-music-festival-2027/",
+  "access": [
+   "Le festival se tient à l'Asiat Park, à Vilvoorde, juste au nord de Bruxelles. Adresse donnée pour le festival : Willem Elsschotstraat 19, 1800 Vilvoorde.",
+   "Train jusqu'à la gare de Vilvoorde, puis bus 1 ou 82 depuis la gare des bus jusqu'à l'arrêt « Vilvoorde Kerkhof ».",
+   "À vélo, par la piste le long de la Senne (point-nœud 14 du Brabant flamand), avec un parking vélo à l'entrée.",
+   "Le parc est aussi desservi par le Waterbus (bateau).",
+   "En voiture : stationnement gratuit dans les rues autour du parc (Cyriel Buyssestraat, Willem Elsschotstraat, Mechelsesteenweg)."
+  ],
+  "tips": [
+   "Achète uniquement sur la billetterie officielle : l'entrée n'est pas garantie avec un billet acheté sur une autre plateforme de revente.",
+   "Ton billet n'apparaît dans l'espace MyOrder de Paylogic que 24 heures avant le festival.",
+   "Le camping (Park Rolleveld, entrée Nieuwe Rolleweg 131) ouvre le jeudi 6 mai 2027 à 11 h et ferme le dimanche 9 mai à 12 h 30. Les camping-cars et vans n'y sont pas admis.",
+   "Fins de mois difficiles ? Un nombre limité de billets journée à moitié prix est proposé sur demande, sans justificatif.",
+   "Une équipe « Collective Care » et un espace calme sont là si tu te sens mal ou si tu es témoin de harcèlement."
+  ],
+  "official": "https://www.horstartsandmusic.com/",
   "sources": [
    [
     "Horst Arts & Music : site officiel",
     "https://www.horstartsandmusic.com/festival"
+   ],
+   [
+    "Billetterie officielle Paylogic : Horst Festival 2027",
+    "https://tickets.horstartsandmusic.com/4a7249a81ed1439ba51c6f954642154f"
+   ],
+   [
+    "Site officiel : FAQ du festival 2027",
+    "https://www.horstartsandmusic.com/faq/festival"
+   ],
+   [
+    "Site officiel : accès à l'Asiat Park",
+    "https://www.horstartsandmusic.com/park"
+   ],
+   [
+    "Site officiel : accueil (Horst Festival 2027, 6–8 mai)",
+    "https://www.horstartsandmusic.com/"
    ]
   ],
   "visiteurs": null,
   "visiteurs_note": "",
   "slug": "horst-music-festival",
   "name": "Horst Music Festival",
-  "city": "Bruxelles",
+  "city": "Vilvoorde",
   "country": "Belgique",
   "geo": [
-   50.8551,
-   4.3511
+   50.9287,
+   4.4231
+  ],
+  "liens": [
+   [
+    "FAQ du festival",
+    "https://www.horstartsandmusic.com/faq/festival"
+   ],
+   [
+    "Accès à l'Asiat Park",
+    "https://www.horstartsandmusic.com/park"
+   ]
   ]
  },
  {
@@ -10281,18 +11488,47 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Site officiel et billetterie Ticketmaster : samedi 26 juin 2027 (un seul jour, Festivalpark Werchter).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 136.0,
+  "price_label": "dès 136 € le billet 1 jour (tarif 2027)",
+  "prices": [
+   [
+    "Billet 1 jour (General Admission)",
+    "136 €"
+   ],
+   [
+    "Billet Pit (devant la scène pendant RAYE)",
+    "189 €"
+   ],
+   [
+    "Billet plateforme PMR",
+    "136 €"
+   ],
+   [
+    "Parking",
+    "25 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur le site officiel, frais de service, contribution mobilité et éco-contribution compris. Vente sur Ticketmaster uniquement. Pas de tarif enfant : chaque enfant a besoin d'un billet.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Journée de concerts sur le site de Rock Werchter.",
-  "access": [],
-  "tips": [],
-  "official": "https://www.musicfestivalwizard.com/festivals/werchter-boutique-2027/",
+  "lineup": [
+   "RAYE",
+   "David Guetta (invité spécial)"
+  ],
+  "lineup_note": "Têtes d'affiche de l'édition 2027 annoncées sur le site officiel (relevé du 11/12/2026). Horaires publiés après l'annonce complète.",
+  "about": "Journée unique de concerts pop sur le Festivalpark de Werchter, le site de Rock Werchter, organisée par Live Nation fin juin.",
+  "access": [
+   "Infos transports en commun publiées plus tard et envoyées par e-mail aux détenteurs de billets (relevé du 11/12/2026).",
+   "Parking payant : 25 € le ticket, à acheter avec le billet."
+  ],
+  "tips": [
+   "Achète uniquement sur Ticketmaster, la billetterie officielle. Le billet n'arrive sur ton compte que quelques semaines avant le festival : ouvre-le dans l'appli pour qu'il soit lisible sans réseau.",
+   "Pas de camping ni de camping sauvage : réserve un logement à Louvain ou aux alentours.",
+   "Pas de tarif enfant et pas d'équipement pour les petits : l'organisateur déconseille de venir avec de jeunes enfants.",
+   "Tu peux apporter à manger (sans verre) mais pas de boisson ; prends une gourde vide en plastique pour les points d'eau gratuits.",
+   "Chaises pliantes de 50 cm maximum autorisées, mais interdites dans le Golden Circle. Appareils photo à objectif amovible, GoPro et perches à selfie interdits."
+  ],
+  "official": "https://www.werchterboutique.be/en/",
   "sources": [
    [
     "Werchter Boutique : site officiel",
@@ -10301,6 +11537,18 @@
    [
     "Ticketmaster Belgique",
     "https://www.ticketmaster.be/event/129853619"
+   ],
+   [
+    "Site officiel : line-up 2027",
+    "https://www.werchterboutique.be/en/line-up/overview"
+   ],
+   [
+    "Site officiel : FAQ",
+    "https://www.werchterboutique.be/en/info/frequently-asked-questions"
+   ],
+   [
+    "Site officiel : accessibilité",
+    "https://www.werchterboutique.be/en/info/werchter-boutique-for-festivalgoers-with-a-disability"
    ]
   ],
   "visiteurs": null,
@@ -10312,6 +11560,25 @@
   "geo": [
    50.9706,
    4.6938
+  ],
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://www.werchterboutique.be/en/info"
+   ],
+   [
+    "FAQ",
+    "https://www.werchterboutique.be/en/info/frequently-asked-questions"
+   ],
+   [
+    "Accessibilité",
+    "https://www.werchterboutique.be/en/info/werchter-boutique-for-festivalgoers-with-a-disability"
+   ],
+   [
+    "Line-up",
+    "https://www.werchterboutique.be/en/line-up/overview"
+   ]
   ]
  },
  {
@@ -11202,19 +12469,102 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates de la 25e édition publiées sur le site officiel le 7 octobre 2026. L'édition 2026 avait été interdite par arrêté préfectoral à cause de la canicule.",
-  "price_from": null,
-  "price_label": "Tarifs 2027 non publiés",
-  "prices": [],
-  "prices_note": "Billetterie 2027 pas encore ouverte : ouverture annoncée par le site officiel le 2 décembre 2026 à 20 h. Aucun tarif publié.",
+  "price_from": 52.0,
+  "price_label": "dès 52 € le billet 1 jour (tarif 2027)",
+  "prices": [
+   [
+    "Billet 1 jour, tarif Prévoyant — épuisé",
+    "48 €"
+   ],
+   [
+    "Billet 1 jour, tarif Organisé",
+    "52 €"
+   ],
+   [
+    "Billet 1 jour, tarif Sur le fil (à venir)",
+    "56 €"
+   ],
+   [
+    "Pass 2 jours, tarif Prévoyant — épuisé",
+    "86 €"
+   ],
+   [
+    "Pass 2 jours, tarif Organisé",
+    "93 €"
+   ],
+   [
+    "Pass 2 jours, tarif Sur le fil (à venir)",
+    "100 €"
+   ],
+   [
+    "Pass 3 jours, tarif Prévoyant — épuisé",
+    "116 €"
+   ],
+   [
+    "Pass 3 jours, tarif Organisé",
+    "126 €"
+   ],
+   [
+    "Pass 3 jours, tarif Sur le fil (à venir)",
+    "136 €"
+   ],
+   [
+    "Offre VIP L'Ampli, par jour (module de billetterie)",
+    "99 €"
+   ],
+   [
+    "Sur place, dans la limite des places : 1 jour / 2 jours / 3 jours",
+    "60 € / 107 € / 146 €"
+   ],
+   [
+    "Enfants de moins de 10 ans",
+    "gratuit, billet exonéré obligatoire"
+   ],
+   [
+    "Camping",
+    "gratuit avec un billet 2027"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle (ouverte le 2 décembre 2026), hors commission du prestataire : dans le module Weezevent, le billet 1 jour Organisé s'affiche à 53,33 €, le pass 2 jours à 95,38 € et le pass 3 jours à 129,23 €. Tarifs Prévoyant épuisés au 11/12/2026. Paiement en 3 fois sans frais dès 90 € d'achat.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Jean-Louis Aubert (samedi 31 juillet)"
+   "ZZ Top (vendredi 30 juillet)",
+   "Jean-Louis Aubert (samedi 31 juillet)",
+   "Soprano (dimanche 1er août)",
+   "Kool & The Gang (dimanche 1er août)",
+   "UB40 (samedi 31 juillet)",
+   "MC Solaar & Youssoupha (vendredi 30 juillet)",
+   "Steel Pulse (dimanche 1er août)",
+   "Biga*Ranx (samedi 31 juillet)",
+   "Vladimir Cauchemar (vendredi 30 juillet)",
+   "Sniper (dimanche 1er août)",
+   "TeddyBear (samedi 31 juillet)",
+   "BEN plg (vendredi 30 juillet)",
+   "Fatoumata Diawara (vendredi 30 juillet)",
+   "Tribute to Naâman (dimanche 1er août)",
+   "Java McAnuff (samedi 31 juillet)",
+   "Roland Cristal (samedi 31 juillet)",
+   "O.B.F (vendredi 30 juillet)",
+   "KKC Orchestra (dimanche 1er août)",
+   "Marcia (dimanche 1er août)",
+   "Mona Guba (vendredi 30 juillet)",
+   "Malaka (samedi 31 juillet)"
   ],
-  "lineup_note": "Premier nom de l'édition 2027, annoncé sur le site officiel le 25 novembre 2026. Programmation complète et billetterie annoncées pour le 2 décembre 2026 à 20 h.",
+  "lineup_note": "Programmation complète de la 25e édition (21 artistes sur 2 scènes) dévoilée sur le site officiel le 2 décembre 2026, relevé du 11/12/2026. Têtes d'affiche en premier, dans l'ordre du site. Les groupes de la scène Off The Système seront choisis en février 2027.",
   "about": "Festival du nord du Lot qui mêle ruralité, musique et développement durable, à Gignac près de Brive et Souillac. La 25e édition, en 2027, fêtera son anniversaire après l'annulation de 2026, interdite par la préfecture pendant un épisode de canicule.",
-  "access": [],
+  "access": [
+   "Le festival se tient au cœur du village de Gignac, dans le nord du Lot, sur une prairie en pente douce",
+   "Points de vente physiques : bureaux de l'association à Gignac (1, chemin du Moulin) et Loisirs & Services à Brive"
+  ],
   "tips": [
+   "Achète sur la billetterie officielle, aux points de vente du festival ou dans le réseau Ticketmaster ; pour revendre ou racheter un billet, passe uniquement par la bourse officielle Reelax Tickets",
+   "Les tarifs augmentent par paliers (Prévoyant, Organisé, Sur le fil) et le billet sur place coûte 60 € : réserve tôt",
+   "Une fois ton billet scanné à l'entrée du site des concerts, toute sortie est définitive",
+   "Les pass 2 et 3 jours sont échangés contre un bracelet nominatif : un bracelet abîmé ou perdu est refusé",
+   "Camping gratuit pour les détenteurs de billets, du vendredi 30 juillet 14 h au lundi 2 août 12 h",
+   "Entrée gratuite pour les moins de 10 ans avec un billet exonéré ; casques anti-bruit prêtés au stand prévention contre une pièce d'identité. Festival déconseillé aux moins de 3 ans",
+   "Toutes les toilettes sont sèches : prévois ce qu'il faut",
    "Les questions sur l'édition 2026 annulée (remboursements) se règlent par e-mail auprès du festival, voir la page « Remboursement » du site officiel"
   ],
   "official": "https://www.ecaussysteme.com/",
@@ -11234,12 +12584,36 @@
    [
     "Ecaussysteme : Jean-Louis Aubert en 2027 (25/11/2026)",
     "https://www.ecaussysteme.com/jean-louis-aubert/"
+   ],
+   [
+    "Ecaussysteme : programmation 2027",
+    "https://www.ecaussysteme.com/programmation/"
+   ],
+   [
+    "Ecaussysteme : accessibilité",
+    "https://www.ecaussysteme.com/accessibilite/"
+   ],
+   [
+    "Ecaussysteme : annonce des 21 artistes 2027",
+    "https://www.ecaussysteme.com/brouillon-auto/"
    ]
   ],
   "liens": [
    [
     "Accessibilité",
     "https://www.ecaussysteme.com/accessibilite/"
+   ],
+   [
+    "Guide d'accueil PMR et PSH (PDF)",
+    "https://www.ecaussysteme.com/wp-content/uploads/2026/05/GUIDE-PMR-PSH.pdf"
+   ],
+   [
+    "Billetterie 2027",
+    "https://www.ecaussysteme.com/billetterie/"
+   ],
+   [
+    "Programmation 2027",
+    "https://www.ecaussysteme.com/programmation/"
    ]
   ],
   "geo": [
@@ -13288,6 +14662,847 @@
   "geo": [
    50.9706,
    4.6938
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Bruxelles-Capitale",
+  "venue": "Stade Roi Baudouin (Koning Boudewijnstadion)",
+  "maps_q": "Stade Roi Baudouin Bruxelles",
+  "genres": [
+   "Pop"
+  ],
+  "type": "concert",
+  "mois": [
+   "août"
+  ],
+  "dates": "4, 6 et 7 août 2027",
+  "iso": [
+   "2027-08-04",
+   "2027-08-07"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Trois soirs, mercredi 4, vendredi 6 et samedi 7 août 2027 : site officiel clouseau.be et agenda du producteur Greenhouse Talent (relevé le 11/12/2026). Première fois qu'un artiste belge est tête d'affiche du stade.",
+  "price_from": null,
+  "price_label": "4 et 6 août complets ; 7 août en vente, tarifs non publiés",
+  "prices": [
+   [
+    "Place plateforme PMR (frais compris, sur justificatif)",
+    "75 €"
+   ]
+  ],
+  "prices_note": "Édition 2027 : 4 et 6 août « Sold out », 7 août en vente sur Ticketmaster selon Greenhouse Talent au 11/12/2026 ; prix des places classiques non affichés sur les pages consultées. Le tarif PMR vient de la FAQ officielle du producteur.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Clouseau"
+  ],
+  "lineup_note": "Tête d'affiche seule : aucune première partie annoncée au 11/12/2026.",
+  "about": "Le duo flamand des frères Koen et Kris Wauters, record de concerts au Sportpaleis d'Anvers, joue pour la première fois dans le plus grand stade de Belgique. Plus de 55 000 spectateurs attendus chaque soir.",
+  "access": [
+   "Navette Keolis Event Shuttle en partenariat avec l'organisateur, à réserver sur event-shuttle.be (départ à moins de 15 km de chez toi)",
+   "Autres informations de mobilité annoncées plus tard par l'organisateur"
+  ],
+  "tips": [
+   "Achète uniquement sur Ticketmaster.be : 8 billets maximum par compte, places assises numérotées",
+   "Besoin de la plateforme PMR ou d'une entrée adaptée : fais la demande avant le 10 juillet 2027 via la FAQ officielle",
+   "Réserve ta navette Event Shuttle à l'avance pour éviter bouchons et parkings"
+  ],
+  "official": "https://www.clouseau.be/",
+  "sources": [
+   [
+    "Clouseau : site officiel (dates 2027)",
+    "https://www.clouseau.be/"
+   ],
+   [
+    "Greenhouse Talent : agenda Clouseau et statut des ventes (relevé le 11/12/2026)",
+    "https://www.greenhousetalent.com/benl/agenda/clouseau"
+   ],
+   [
+    "Greenhouse Talent : FAQ Clouseau Koning Boudewijnstadion",
+    "https://www.greenhousetalent.com/benl/clouseauinbrussel"
+   ],
+   [
+    "VRT NWS : troisième date annoncée (01/10/2026)",
+    "https://www.vrt.be/vrtnws/nl/2026/09/30/clouseau-kondigt-derde-show-in-koning-boudewijnstadion-aan/"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "clouseau-stade-roi-baudouin-2027",
+  "name": "Clouseau au stade Roi Baudouin",
+  "city": "Bruxelles",
+  "country": "Belgique",
+  "liens": [
+   [
+    "FAQ officielle : billets, mobilité, accessibilité",
+    "https://www.greenhousetalent.com/benl/clouseauinbrussel"
+   ],
+   [
+    "Navette Event Shuttle",
+    "https://www.event-shuttle.be/nl/27Clouseau-d9586faf"
+   ]
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Centre-Val de Loire",
+  "venue": "Château de Chambord (Chambord Live)",
+  "maps_q": "Château de Chambord",
+  "genres": [
+   "Électro",
+   "House"
+  ],
+  "type": "concert",
+  "mois": [
+   "juin"
+  ],
+  "dates": "25 juin 2027",
+  "iso": [
+   "2027-06-25",
+   "2027-06-25"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Vendredi 25 juin 2027, DJ Snake sur scène à 22h, soirée à partir de 16h avec des premières parties : site officiel de Chambord Live et Fnac Spectacles (relevé le 11/12/2026). Report du concert de juin 2026 annulé par la préfecture pour canicule. Seule date de DJ Snake en France en 2027.",
+  "price_from": null,
+  "price_label": "Complet sur la billetterie officielle au 11/12/2026",
+  "prices": [],
+  "prices_note": "Édition 2027 : affiché « SOLD OUT » sur chambordlive.com au 11/12/2026 ; tarifs non publiés sur les pages consultées.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "DJ Snake"
+  ],
+  "lineup_note": "Premières parties annoncées mais pas encore nommées au 11/12/2026 (Fnac Spectacles). Angèle joue le lendemain, 26 juin 2027, sur la même scène.",
+  "about": "Chambord Live installe chaque été une grande scène devant le château de Chambord pour une ou deux têtes d'affiche, organisée par AZ Prod (Tours). Pour sa 7e édition, DJ Snake ouvre le week-end devant 30 000 personnes.",
+  "access": [],
+  "tips": [
+   "C'est complet : ne passe que par une revente officielle si elle est annoncée par Chambord Live, jamais par un vendeur sur les réseaux sociaux",
+   "La soirée commence à 16h en plein air fin juin : prévois eau, casquette et crème solaire, le concert de 2026 avait été annulé pour canicule",
+   "L'application Chambord Live donne les infos pratiques de l'édition"
+  ],
+  "official": "https://www.chambordlive.com/programmation/dj-snake2027",
+  "sources": [
+   [
+    "Chambord Live : DJ Snake le 25 juin 2027 (site officiel, relevé le 11/12/2026)",
+    "https://www.chambordlive.com/programmation/dj-snake2027"
+   ],
+   [
+    "Fnac Spectacles magazine : DJ Snake revient à Chambord Live (17/11/2026)",
+    "https://www.fnacspectacles.com/magazine/concerts/dj-snake-chambord-live-2027"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "dj-snake-chambord-live-2027",
+  "name": "DJ Snake à Chambord Live",
+  "city": "Chambord",
+  "country": "France",
+  "liens": [
+   [
+    "Chambord Live : programmation 2027",
+    "https://www.chambordlive.com/programmation"
+   ]
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "Plenitude Arena (ex-Paris La Défense Arena)",
+  "maps_q": "Plenitude Arena Nanterre",
+  "genres": [
+   "Rap",
+   "Hip-hop"
+  ],
+  "type": "concert",
+  "mois": [
+   "avril"
+  ],
+  "dates": "16 et 17 avril 2027",
+  "iso": [
+   "2027-04-16",
+   "2027-04-17"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Deux soirs, vendredi 16 et samedi 17 avril 2027 (20h le 16) : relevé le 11/12/2026 sur la page officielle de la Plenitude Arena ; dates annoncées le 16 novembre 2026 (Fnac Spectacles).",
+  "price_from": 49.0,
+  "price_label": "dès 49 € (tarif 2027, billetterie officielle)",
+  "prices": [
+   [
+    "Billet le 16 avril 2027",
+    "à partir de 49 €"
+   ]
+  ],
+  "prices_note": "Tarif 2027 affiché sur la billetterie de la Plenitude Arena le 11/12/2026 pour le 16 avril ; tarif du 17 avril non affiché sur la page consultée.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Djadja & Dinaz"
+  ],
+  "lineup_note": "Tête d'affiche seule : aucune première partie annoncée au 11/12/2026.",
+  "about": "Le duo de rap de Meaux, actif depuis 2014, s'offre deux soirs dans la plus grande salle couverte d'Europe après une tournée 2026 de 26 dates. Ces concerts suivent le projet Matière Noire, sorti en septembre 2026.",
+  "access": [
+   "RER A (La Défense ou Nanterre Préfecture), RER E (La Défense ou Nanterre-La-Folie), métro 1 et tramway T2 (La Défense), Transilien L et U",
+   "En voiture : environ 15 000 places autour de la salle, réservation conseillée auprès du partenaire Indigo (parkings Valmy et CNIT)",
+   "Taxis G7 derrière l'hôtel CitizenM, VTC rue des Trois Fontanots ; Vélib' place Nelson-Mandela"
+  ],
+  "tips": [
+   "Achète uniquement sur la billetterie officielle de la Plenitude Arena ou ses revendeurs agréés (Fnac Spectacles)",
+   "Pour revendre ou racheter une place, passe par la revente officielle de la salle",
+   "Privilégie le RER A ou le métro 1 : les parkings du quartier se remplissent vite les soirs de concert"
+  ],
+  "official": "https://www.plenitudearena.com/evenement/djadja-dinaz/",
+  "sources": [
+   [
+    "Plenitude Arena : Djadja & Dinaz, dates et billetterie (relevé le 11/12/2026)",
+    "https://www.plenitudearena.com/evenement/djadja-dinaz/"
+   ],
+   [
+    "Fnac Spectacles magazine : deux soirs annoncés (16/11/2026)",
+    "https://www.fnacspectacles.com/magazine/concerts/djadja-et-dinaz-concert-paris-2027"
+   ],
+   [
+    "Plenitude Arena : comment venir",
+    "https://www.plenitudearena.com/comment-venir-a-la-plenitude-arena/"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "djadja-dinaz-plenitude-arena-2027",
+  "name": "Djadja & Dinaz à la Plenitude Arena",
+  "city": "Nanterre",
+  "country": "France",
+  "liens": [
+   [
+    "Comment venir à la Plenitude Arena",
+    "https://www.plenitudearena.com/comment-venir-a-la-plenitude-arena/"
+   ],
+   [
+    "Mon billet : transfert et revente officielle",
+    "https://www.plenitudearena.com/mes-billets/"
+   ],
+   [
+    "Sécurité et objets interdits",
+    "https://www.plenitudearena.com/securite-et-objets-interdits/"
+   ],
+   [
+    "Plan de la salle",
+    "https://www.plenitudearena.com/plan-de-la-salle/"
+   ]
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "venue": "CEPAC Vélodrome (ex-Orange Vélodrome)",
+  "maps_q": "Stade Vélodrome Marseille",
+  "genres": [
+   "Pop",
+   "Rap"
+  ],
+  "type": "concert",
+  "mois": [
+   "juin"
+  ],
+  "dates": "19 juin 2027",
+  "iso": [
+   "2027-06-19",
+   "2027-06-19"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Date unique le samedi 19 juin 2027 à 20h, dans le Carpe Diem Tour : relevé le 11/12/2026 sur le site du producteur Adam Concerts.",
+  "price_from": 65.0,
+  "price_label": "de 65 à 125 € (tarif 2027, producteur officiel)",
+  "prices": [
+   [
+    "Billet",
+    "65 € à 125 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 affichés par Adam Concerts (producteur) le 11/12/2026 ; disponibilité non précisée.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Gims"
+  ],
+  "lineup_note": "Tête d'affiche seule : aucune première partie annoncée au 11/12/2026.",
+  "about": "Gims poursuit son Carpe Diem Tour avec un concert dans le stade de l'OM, présenté comme une rétrospective de ses plus grands succès. C'est sa date marseillaise de 2027.",
+  "access": [
+   "Métro 2 : station Rond-Point du Prado (tribunes Jean-Bouin et Virage Nord) ou Sainte-Marguerite Dromel (tribunes Ganay et Virage Sud), fréquence renforcée avant et après l'événement",
+   "Tram T3 (arrêt Sainte-Marguerite Dromel) ; bus 83, 19 et B1, parcours souvent modifiés deux heures avant",
+   "Voiture déconseillée : parkings relais RTM (La Rose, La Fourragère, Louis Armand…) puis métro ; parkings Chanot, Prado Shopping, Prado Périer et Castellane près du stade"
+  ],
+  "tips": [
+   "Réserve sur la billetterie d'Adam Concerts ; réservation PMR par téléphone au 04 91 60 99 44",
+   "Consulte les alertes trafic de la RTM le jour J : des lignes de bus sont déviées autour du stade",
+   "Un ticket RTM vaut 1 heure sur tout le réseau : achète ton retour à l'avance pour éviter la file"
+  ],
+  "official": "https://adamconcerts.com/?p=61806",
+  "sources": [
+   [
+    "Adam Concerts : Gims au CEPAC Vélodrome, date et tarifs (relevé le 11/12/2026)",
+    "https://adamconcerts.com/?p=61806"
+   ],
+   [
+    "Office de tourisme de Marseille : accès au stade pour les grands événements",
+    "https://www.marseille-tourisme.com/organisez-votre-sejour/acces-et-infos-pratiques/acces-au-velodrome-stadium/"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "gims-cepac-velodrome-2027",
+  "name": "Gims au CEPAC Vélodrome",
+  "city": "Marseille",
+  "country": "France",
+  "liens": [
+   [
+    "Accès au stade les soirs d'événement (office de tourisme)",
+    "https://www.marseille-tourisme.com/organisez-votre-sejour/acces-et-infos-pratiques/acces-au-velodrome-stadium/"
+   ],
+   [
+    "Billetterie Adam Concerts",
+    "https://adamconcerts.trium.fr/fr/t/-/event/65388"
+   ]
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Flandre",
+  "venue": "AFAS Dome (ex-Sportpaleis)",
+  "maps_q": "AFAS Dome Schijnpoortweg 119 Anvers",
+  "genres": [
+   "Pop",
+   "Indie"
+  ],
+  "type": "concert",
+  "mois": [
+   "avril"
+  ],
+  "dates": "15 et 16 avril 2027",
+  "iso": [
+   "2027-04-15",
+   "2027-04-16"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Deux soirs, jeudi 15 et vendredi 16 avril 2027, portes à 18h30, dans « The Look at My Life Tour » : relevé le 11/12/2026 sur Live Nation Belgique (organisateur et billetterie officielle).",
+  "price_from": null,
+  "price_label": "Tarifs non publiés",
+  "prices": [],
+  "prices_note": "Édition 2027 : vente générale ouverte sur Ticketmaster.be selon Live Nation au 11/12/2026 ; prix non affichés sur la page consultée.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Gracie Abrams",
+   "Samia"
+  ],
+  "lineup_note": "Samia en invitée spéciale (Live Nation Belgique, relevé le 11/12/2026).",
+  "about": "La chanteuse américaine, nommée aux Grammy Awards, revient en Belgique après un Forest National complet et la Main Stage de Rock Werchter. Elle joue deux soirs dans la plus grande salle du pays, l'ancien Sportpaleis d'Anvers.",
+  "access": [
+   "Tram jusqu'à l'arrêt de métro « Sport », à une minute à pied de la salle ; le jour du concert, ton billet sert de titre de transport De Lijn",
+   "P+R gratuit avec tram jusqu'à la salle, ou parking payant à distance de marche ; parking vélo surveillé gratuit au parking Vaart",
+   "Attention : du 4 mai 2026 au 10 juillet 2027, pas de tram entre Linkeroever et Rechteroever (travaux du tunnel de métro)"
+  ],
+  "tips": [
+   "Achète sur Ticketmaster.be via Live Nation, la billetterie officielle",
+   "Prépare ton trajet avec le planificateur d'itinéraire de l'AFAS Dome, qui tient compte des travaux",
+   "Portes à 18h30 : regarde la visite 360° du site pour repérer ton entrée"
+  ],
+  "official": "https://www.livenation.be/event/gracie-abrams-the-look-at-my-life-tour-antwerpen-tickets-edp1677456",
+  "sources": [
+   [
+    "Live Nation Belgique : Gracie Abrams à l'AFAS Dome (relevé le 11/12/2026)",
+    "https://www.livenation.be/event/gracie-abrams-the-look-at-my-life-tour-antwerpen-tickets-edp1677456"
+   ],
+   [
+    "AFAS Dome : accès et mobilité",
+    "https://www.afas-dome.be/en/mobility"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "gracie-abrams-afas-dome-2027",
+  "name": "Gracie Abrams à l'AFAS Dome",
+  "city": "Anvers",
+  "country": "Belgique",
+  "liens": [
+   [
+    "Venir à l'AFAS Dome",
+    "https://www.afas-dome.be/en/mobility"
+   ],
+   [
+    "Planificateur d'itinéraire AFAS Dome",
+    "https://mobility.beatvenues.be/afas-dome/?lang=en-GB"
+   ]
+  ],
+  "geo": [
+   51.230591,
+   4.441587
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "Plenitude Arena (ex-Paris La Défense Arena)",
+  "maps_q": "Plenitude Arena Nanterre",
+  "genres": [
+   "Pop"
+  ],
+  "type": "concert",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "16, 17, 23 et 24 juillet 2027",
+  "iso": [
+   "2027-07-16",
+   "2027-07-24"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Quatre soirs : vendredi 16, samedi 17, vendredi 23 et samedi 24 juillet 2027, portes à 17h45, début à 20h, dans la tournée « Together, Together » : relevé le 11/12/2026 sur la page officielle de la Plenitude Arena.",
+  "price_from": 68.7,
+  "price_label": "de 68,70 à 250,20 € (tarifs 2027, billetterie officielle)",
+  "prices": [
+   [
+    "Catégorie 4 (assis)",
+    "68,70 €"
+   ],
+   [
+    "Catégorie 3 (assis)",
+    "81,90 €"
+   ],
+   [
+    "Catégorie 2 (assis)",
+    "96,20 €"
+   ],
+   [
+    "Fosse (debout)",
+    "112,70 €"
+   ],
+   [
+    "Catégorie 1 (assis)",
+    "145,70 €"
+   ],
+   [
+    "Catégorie Or (assis)",
+    "200,70 €"
+   ],
+   [
+    "Zones Circle, Kiss, Disco, Square dans la fosse (complètes sur les quatre dates)",
+    "250,20 €"
+   ],
+   [
+    "Hospitalité (16 et 17 juillet seulement)",
+    "350 à 790 €"
+   ]
+  ],
+  "prices_note": "Tarifs de 2027 affichés sur la page officielle de la Plenitude Arena (relevé le 11/12/2026), hors frais ; disponibilité par date non détaillée sur la page.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Harry Styles",
+   "Caroline Polachek"
+  ],
+  "lineup_note": "Caroline Polachek en première partie des quatre soirs (Plenitude Arena, relevé le 11/12/2026).",
+  "about": "Le chanteur britannique installe sa tournée « Together, Together » quatre soirs à Nanterre, avec son quatrième album, Kiss All the Time. Disco, Occasionally. C'est sa première venue dans cette salle, la plus grande salle couverte d'Europe.",
+  "access": [
+   "RER A (La Défense ou Nanterre Préfecture), RER E (La Défense ou Nanterre-La-Folie), métro 1 et tramway T2 (La Défense), Transilien L et U",
+   "En voiture : environ 15 000 places autour de la salle, réservation conseillée auprès du partenaire Indigo (parkings Valmy et CNIT)",
+   "Taxis G7 derrière l'hôtel CitizenM, VTC rue des Trois Fontanots ; Vélib' place Nelson-Mandela"
+  ],
+  "tips": [
+   "Achète sur la billetterie officielle de la Plenitude Arena (opérée par Ticketmaster) : 8 billets maximum par commande, e-billet gratuit",
+   "Pour revendre ou racheter une place, passe par la revente certifiée de la billetterie officielle : un billet d'un site non autorisé peut être refusé",
+   "Portes à 17h45 : vérifie la liste des objets interdits avant de partir"
+  ],
+  "official": "https://www.plenitudearena.com/evenement/harry-styles/",
+  "sources": [
+   [
+    "Plenitude Arena : Harry Styles, dates, prix et première partie (relevé le 11/12/2026)",
+    "https://www.plenitudearena.com/evenement/harry-styles/"
+   ],
+   [
+    "Plenitude Arena : comment venir",
+    "https://www.plenitudearena.com/comment-venir-a-la-plenitude-arena/"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "harry-styles-plenitude-arena-2027",
+  "name": "Harry Styles à la Plenitude Arena",
+  "city": "Nanterre",
+  "country": "France",
+  "liens": [
+   [
+    "Comment venir à la Plenitude Arena",
+    "https://www.plenitudearena.com/comment-venir-a-la-plenitude-arena/"
+   ],
+   [
+    "Mon billet : transfert et revente officielle",
+    "https://www.plenitudearena.com/mes-billets/"
+   ],
+   [
+    "Sécurité et objets interdits",
+    "https://www.plenitudearena.com/securite-et-objets-interdits/"
+   ],
+   [
+    "Plan de la salle",
+    "https://www.plenitudearena.com/plan-de-la-salle/"
+   ]
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "Stade de France",
+  "maps_q": "Stade de France Saint-Denis",
+  "genres": [
+   "Rock",
+   "Indie"
+  ],
+  "type": "concert",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "20 et 23 juillet 2027",
+  "iso": [
+   "2027-07-20",
+   "2027-07-23"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Deux soirs au Stade de France, les mardi 20 et vendredi 23 juillet 2027, dans la tournée « Oasis Live '27 » : dates relevées le 11/12/2026 sur la page Live du site officiel oasisinet.com.",
+  "price_from": 84.0,
+  "price_label": "de 84 à 249 € (prix relevés par la presse, non affichés sur une billetterie officielle consultée)",
+  "prices": [
+   [
+    "Billet (fourchette annoncée, relevée par Time Out Paris et Sortiraparis d'après Le Parisien et Alias Production, non vérifiée sur la billetterie)",
+    "84 à 249 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 annoncés en septembre 2026, relevés par Time Out Paris (14/09/2026) et Sortiraparis ; pas de vente grand public : billets attribués par tirage au sort parmi les inscrits (inscriptions closes le 17 septembre 2026).",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Oasis"
+  ],
+  "lineup_note": "Tête d'affiche seule : aucune première partie confirmée sur le site officiel au 11/12/2026.",
+  "about": "Après sa reformation et sa tournée de 2025, le groupe des frères Gallagher a annoncé en septembre 2026 une nouvelle série de concerts en 2027. Le Stade de France est sa seule étape française.",
+  "access": [
+   "RER B jusqu'à La Plaine – Stade de France (4 min de la gare du Nord) ou RER D jusqu'à Stade de France – Saint-Denis (5 min de la gare du Nord)",
+   "Métro 13 (Saint-Denis – Porte de Paris), 12 (Front Populaire) ou 14 (Stade de France – Pleyel) ; tramways T1 et T8",
+   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus"
+  ],
+  "tips": [
+   "Pas de vente grand public : les places ne passent que par le tirage au sort officiel, puis par la revente officielle si elle est ouverte ; méfie-toi des sites de revente non autorisés",
+   "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
+   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert"
+  ],
+  "official": "https://oasisinet.com/live/",
+  "sources": [
+   [
+    "Oasis : dates Live '27 (site officiel, relevé le 11/12/2026)",
+    "https://oasisinet.com/live/"
+   ],
+   [
+    "Time Out Paris : Oasis au Stade de France en 2027 (14/09/2026)",
+    "https://www.timeout.fr/paris/actualites/oasis-concerts-paris-stade-de-france-2027-091426"
+   ],
+   [
+    "Sortiraparis : inscription et prix des billets",
+    "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/352138-oasis-at-the-stade-de-france-in-2027-how-to-register-ticket-prices-and-what-you-need-to-know-about-ticketing"
+   ],
+   [
+    "Stade de France : accès et transports",
+    "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "oasis-stade-de-france-2027",
+  "name": "Oasis au Stade de France",
+  "city": "Saint-Denis",
+  "country": "France",
+  "liens": [
+   [
+    "Venir au Stade de France (site officiel)",
+    "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ],
+   [
+    "Bourse d'échange officielle du Stade de France",
+    "https://www.stadefrance.com/en/practical-information/official-ticket-exchange"
+   ],
+   [
+    "Objets interdits",
+    "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ]
+  ],
+  "geo": [
+   48.918,
+   2.351
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "Stade de France",
+  "maps_q": "Stade de France Saint-Denis",
+  "genres": [
+   "Rap",
+   "Hip-hop"
+  ],
+  "type": "concert",
+  "mois": [
+   "mai"
+  ],
+  "dates": "29 et 30 mai 2027",
+  "iso": [
+   "2027-05-29",
+   "2027-05-30"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Deux soirs au Stade de France, samedi 29 et dimanche 30 mai 2027 à 20h : dates relevées le 11/12/2026 sur Fnac Spectacles, billetterie officielle avec celle du Stade de France. Le 30 mai a été ajouté le 1er octobre 2026 après la vente express du 29.",
+  "price_from": null,
+  "price_label": "Tarifs non publiés",
+  "prices": [],
+  "prices_note": "Édition 2027 : les deux dates sont affichées « Disponible » sur Fnac Spectacles au 11/12/2026, sans prix lisible pour le Stade de France sur la page consultée (le « dès 49 € » de la page artiste concerne la tournée des Zéniths).",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "SDM"
+  ],
+  "lineup_note": "Tête d'affiche seule : aucune première partie annoncée par la billetterie officielle au 11/12/2026.",
+  "about": "Le rappeur de Clamart passe pour la première fois en tête d'affiche du Stade de France, après une tournée des Zéniths et deux Accor Arena complets. Son quatrième album, In Infinitum, est sorti le 13 novembre 2026.",
+  "access": [
+   "RER B jusqu'à La Plaine – Stade de France (4 min de la gare du Nord) ou RER D jusqu'à Stade de France – Saint-Denis (5 min de la gare du Nord)",
+   "Métro 13 (Saint-Denis – Porte de Paris), 12 (Front Populaire) ou 14 (Stade de France – Pleyel) ; tramways T1 et T8",
+   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus"
+  ],
+  "tips": [
+   "Les billets ne sont vendus que par Fnac Spectacles et la billetterie du Stade de France : tout autre site est hors circuit officiel",
+   "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
+   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert"
+  ],
+  "official": "https://www.fnacspectacles.com/artist/sdm/",
+  "sources": [
+   [
+    "Fnac Spectacles : SDM au Stade de France, dates et disponibilité (relevé le 11/12/2026)",
+    "https://www.fnacspectacles.com/artist/sdm/"
+   ],
+   [
+    "Fnac Spectacles magazine : seconde date ajoutée (01/10/2026)",
+    "https://www.fnacspectacles.com/magazine/concerts/sdm-concert-2027-stade-de-france"
+   ],
+   [
+    "Stade de France : accès et transports",
+    "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "sdm-stade-de-france-2027",
+  "name": "SDM au Stade de France",
+  "city": "Saint-Denis",
+  "country": "France",
+  "liens": [
+   [
+    "Venir au Stade de France (site officiel)",
+    "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ],
+   [
+    "Bourse d'échange officielle du Stade de France",
+    "https://www.stadefrance.com/en/practical-information/official-ticket-exchange"
+   ],
+   [
+    "Objets interdits",
+    "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ]
+  ],
+  "geo": [
+   48.918,
+   2.351
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Auvergne-Rhône-Alpes",
+  "venue": "Groupama Stadium",
+  "maps_q": "Groupama Stadium Décines-Charpieu",
+  "genres": [
+   "Rap",
+   "Pop"
+  ],
+  "type": "concert",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "10 juillet 2027",
+  "iso": [
+   "2027-07-10",
+   "2027-07-10"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Samedi 10 juillet 2027 à 20h, dans le Karaoké Stadium Tour : relevé le 11/12/2026 sur Fnac Spectacles (billetterie officielle). La tournée passe aussi par le stade Pierre-Mauroy le 5 juin 2027.",
+  "price_from": 49.0,
+  "price_label": "dès 49 € en pelouse (tarif 2027, billetterie officielle)",
+  "prices": [
+   [
+    "Pelouse",
+    "49 €"
+   ],
+   [
+    "Catégorie 3",
+    "56 €"
+   ],
+   [
+    "Catégorie 2",
+    "69 €"
+   ],
+   [
+    "Pelouse Or",
+    "80 €"
+   ],
+   [
+    "Catégorie 1",
+    "89 €"
+   ],
+   [
+    "Catégorie Or",
+    "110 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 affichés sur Fnac Spectacles le 11/12/2026, hors frais, avec la mention « forte demande » ; 6 places maximum par commande.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Soprano"
+  ],
+  "lineup_note": "Tête d'affiche seule : aucune première partie annoncée au 11/12/2026.",
+  "about": "Le rappeur marseillais transforme les stades en karaoké géant pour sa tournée 2027, produite par PAV Prod et Only Pro. Le Groupama Stadium, stade de l'OL, est l'étape lyonnaise.",
+  "access": [
+   "Tram T7 jusqu'à l'arrêt « Décines OL Vallée », ou tram T3 jusqu'à « Décines Grand Large » puis 15 minutes à pied (TCL)",
+   "Les soirs d'événement, navettes tram directes depuis Part-Dieu Villette Sud et Vaulx-en-Velin La Soie (Agence des mobilités du Grand Lyon)"
+  ],
+  "tips": [
+   "Achète sur Fnac Spectacles ou les autres billetteries officielles : 6 places maximum par commande",
+   "Si tu n'as pas d'abonnement TCL, prends ton ticket de tram à l'avance pour éviter la file au retour",
+   "Vérifie les éventuels travaux sur les trams T3 et T7 avant de partir : des itinéraires de remplacement sont parfois mis en place"
+  ],
+  "official": "https://www.fnacspectacles.com/event/soprano-karaoke-stadium-tour-groupama-stadium-decines-charpieu-22083734/",
+  "sources": [
+   [
+    "Fnac Spectacles : Soprano au Groupama Stadium, date et tarifs (relevé le 11/12/2026)",
+    "https://www.fnacspectacles.com/event/soprano-karaoke-stadium-tour-groupama-stadium-decines-charpieu-22083734/"
+   ],
+   [
+    "TCL : aller au Groupama Stadium",
+    "https://www.tcl.fr/decouvrir/acceder-aux-evenements-lyonnais-en-transports-en-commun/aller-au-groupama-stadium"
+   ],
+   [
+    "Grand Lyon mobilités : accès au Groupama Stadium",
+    "https://mobilites.grandlyon.com/groupama-stadium-les-acces"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "soprano-groupama-stadium-2027",
+  "name": "Soprano au Groupama Stadium",
+  "city": "Décines-Charpieu",
+  "country": "France",
+  "liens": [
+   [
+    "Aller au Groupama Stadium en transports (TCL)",
+    "https://www.tcl.fr/decouvrir/acceder-aux-evenements-lyonnais-en-transports-en-commun/aller-au-groupama-stadium"
+   ],
+   [
+    "Accès au Groupama Stadium (Grand Lyon mobilités)",
+    "https://mobilites.grandlyon.com/groupama-stadium-les-acces"
+   ]
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "Stade de France",
+  "maps_q": "Stade de France Saint-Denis",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "type": "concert",
+  "mois": [
+   "mai"
+  ],
+  "dates": "5, 8 et 9 mai 2027",
+  "iso": [
+   "2027-05-05",
+   "2027-05-09"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Trois soirs au Stade de France, les mercredi 5, samedi 8 et dimanche 9 mai 2027, dans la tournée mondiale « The Greatest Show On Earth » : dates relevées le 11/12/2026 sur la page tournée du site officiel u2.com.",
+  "price_from": null,
+  "price_label": "Complet sur le site officiel au 11/12/2026",
+  "prices": [],
+  "prices_note": "Les trois dates parisiennes sont affichées « Sold out » sur u2.com au 11/12/2026 (seules des formules packages restent listées) ; les tarifs ne sont pas repris sur la page officielle consultée.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "U2",
+   "Wolf Alice"
+  ],
+  "lineup_note": "Wolf Alice assure la première partie des dates européennes, dont les trois soirs parisiens (u2.com, relevé le 11/12/2026).",
+  "about": "Le groupe irlandais revient en stade avec sa tournée « The Greatest Show On Earth », lancée en Amérique latine en février 2027 avant une étape européenne. Paris est la deuxième ville européenne de la tournée, après Stockholm.",
+  "access": [
+   "RER B jusqu'à La Plaine – Stade de France (4 min de la gare du Nord) ou RER D jusqu'à Stade de France – Saint-Denis (5 min de la gare du Nord)",
+   "Métro 13 (Saint-Denis – Porte de Paris), 12 (Front Populaire) ou 14 (Stade de France – Pleyel) ; tramways T1 et T8",
+   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus"
+  ],
+  "tips": [
+   "Les trois soirs sont complets : n'achète que via la bourse d'échange officielle du Stade de France ou la revente de Ticketmaster, jamais sur un site non autorisé",
+   "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
+   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert"
+  ],
+  "official": "https://www.u2.com/pages/tours",
+  "sources": [
+   [
+    "U2.com : dates de la tournée The Greatest Show On Earth (relevé le 11/12/2026)",
+    "https://www.u2.com/pages/tours"
+   ],
+   [
+    "Stade de France : accès et transports",
+    "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "u2-stade-de-france-2027",
+  "name": "U2 au Stade de France",
+  "city": "Saint-Denis",
+  "country": "France",
+  "liens": [
+   [
+    "Venir au Stade de France (site officiel)",
+    "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ],
+   [
+    "Bourse d'échange officielle du Stade de France",
+    "https://www.stadefrance.com/en/practical-information/official-ticket-exchange"
+   ],
+   [
+    "Objets interdits",
+    "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ]
+  ],
+  "geo": [
+   48.918,
+   2.351
   ],
   "lineup_edition": "2027"
  }

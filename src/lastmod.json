@@ -36,8 +36,8 @@
   "h": "b1c3466116304b71"
  },
  "brosella": {
-  "d": "2026-11-20",
-  "h": "37932e709f6a40b1"
+  "d": "2026-12-11",
+  "h": "e3c9a0b594417226"
  },
  "cabaret-vert": {
   "d": "2026-11-28",
@@ -67,6 +67,10 @@
   "d": "2026-11-20",
   "h": "65fc4c2b93f1ba0f"
  },
+ "clouseau-stade-roi-baudouin-2027": {
+  "d": "2026-12-11",
+  "h": "f9838a6837a2b4a0"
+ },
  "cognac-blues-passions": {
   "d": "2026-11-20",
   "h": "f8b779c1363a4429"
@@ -87,6 +91,14 @@
   "d": "2026-12-11",
   "h": "942f405cfc97ec61"
  },
+ "dj-snake-chambord-live-2027": {
+  "d": "2026-12-11",
+  "h": "c1a8e803f3c77709"
+ },
+ "djadja-dinaz-plenitude-arena-2027": {
+  "d": "2026-12-11",
+  "h": "d54c0a1fae29b40e"
+ },
  "dour-festival": {
   "d": "2026-12-05",
   "h": "73b88d8c5d00f0ac"
@@ -100,16 +112,16 @@
   "h": "1f582de10f152ee3"
  },
  "ecaussysteme": {
-  "d": "2026-11-28",
-  "h": "fde2ddbe40bc4274"
+  "d": "2026-12-11",
+  "h": "05e6144c086a0edd"
  },
  "electrobeach": {
-  "d": "2026-11-20",
-  "h": "39b4b9fab13403d8"
+  "d": "2026-12-11",
+  "h": "20fdabf416c488b2"
  },
  "esperanzah": {
-  "d": "2026-11-27",
-  "h": "efed384117b2b045"
+  "d": "2026-12-11",
+  "h": "efe8893941e03f5f"
  },
  "eurockeennes-de-belfort": {
   "d": "2026-11-28",
@@ -132,20 +144,20 @@
   "h": "6c7250aaf74bc693"
  },
  "festival-berlioz": {
-  "d": "2026-11-20",
-  "h": "aed4dbffd9b1d28d"
+  "d": "2026-12-11",
+  "h": "023ffe834f71e69d"
  },
  "festival-d-aix-en-provence": {
   "d": "2026-11-20",
   "h": "11a20c2b806243fe"
  },
  "festival-d-ambronay": {
-  "d": "2026-11-20",
-  "h": "75deab48b610a851"
+  "d": "2026-12-11",
+  "h": "456f3d28b0280f3e"
  },
  "festival-d-auvers-sur-oise": {
-  "d": "2026-11-20",
-  "h": "a5d97938b06cc1f8"
+  "d": "2026-12-11",
+  "h": "695726b54825a295"
  },
  "festival-de-carcassonne": {
   "d": "2026-12-04",
@@ -156,24 +168,24 @@
   "h": "3f75cc07dcc6de5f"
  },
  "festival-de-la-chaise-dieu": {
-  "d": "2026-11-20",
-  "h": "ec7a608e146378ef"
+  "d": "2026-12-11",
+  "h": "5a06f609793ecbb8"
  },
  "festival-de-nimes": {
   "d": "2026-12-01",
   "h": "48e827bcba39e5f2"
  },
  "festival-de-poupet": {
-  "d": "2026-11-20",
-  "h": "71c26870909865a7"
+  "d": "2026-12-11",
+  "h": "d8e4e0cba6094640"
  },
  "festival-de-saint-cere": {
   "d": "2026-11-20",
   "h": "e1f787b0ce3c9d06"
  },
  "festival-de-saint-denis": {
-  "d": "2026-11-20",
-  "h": "db3955c395860d55"
+  "d": "2026-12-11",
+  "h": "963ab98091146f37"
  },
  "festival-des-filets-bleus": {
   "d": "2026-11-20",
@@ -260,28 +272,40 @@
   "h": "8dd986ec47b1cdc1"
  },
  "gaume-jazz-festival": {
-  "d": "2026-11-20",
-  "h": "830035ab59f1dcdd"
+  "d": "2026-12-11",
+  "h": "7418dba0e27becfb"
  },
  "gent-jazz": {
-  "d": "2026-11-20",
-  "h": "5ae761c9e34834fd"
+  "d": "2026-12-11",
+  "h": "38669d523c19ad3b"
+ },
+ "gims-cepac-velodrome-2027": {
+  "d": "2026-12-11",
+  "h": "0206143db9b2451a"
  },
  "golden-coast": {
   "d": "2026-12-05",
   "h": "330df9af4ecdcaa3"
  },
+ "gracie-abrams-afas-dome-2027": {
+  "d": "2026-12-11",
+  "h": "bcbc4eafc16d8212"
+ },
  "graspop": {
   "d": "2026-11-20",
   "h": "0ea81351f2e8241e"
+ },
+ "harry-styles-plenitude-arena-2027": {
+  "d": "2026-12-11",
+  "h": "cdd9106d1f2b3f50"
  },
  "hellfest": {
   "d": "2026-11-28",
   "h": "325c114c480e4f17"
  },
  "horst-music-festival": {
-  "d": "2026-11-25",
-  "h": "297313518a1ac63d"
+  "d": "2026-12-11",
+  "h": "cbe0fe9553e6363f"
  },
  "jazz-a-juan": {
   "d": "2026-11-20",
@@ -292,8 +316,8 @@
   "h": "f30cd81e5a2e1149"
  },
  "jazz-a-la-villette": {
-  "d": "2026-11-20",
-  "h": "4e8ccd27ab996ce0"
+  "d": "2026-12-11",
+  "h": "b0ad0b2ab624c3b0"
  },
  "jazz-a-saint-germain-des-pres": {
   "d": "2026-12-08",
@@ -301,7 +325,7 @@
  },
  "jazz-a-vienne": {
   "d": "2026-12-11",
-  "h": "f3b84f4236f96911"
+  "h": "c0329dc0dbb51f9b"
  },
  "jazz-in-marciac": {
   "d": "2026-11-20",
@@ -340,8 +364,8 @@
   "h": "4f46dbbe6d02e8b0"
  },
  "la-route-du-rock": {
-  "d": "2026-12-08",
-  "h": "46f35458613c1bce"
+  "d": "2026-12-11",
+  "h": "84744a066a0ae84b"
  },
  "lasemo": {
   "d": "2026-12-08",
@@ -352,8 +376,8 @@
   "h": "c68125245e8ac963"
  },
  "le-jardin-du-michel": {
-  "d": "2026-12-03",
-  "h": "c2f9aa7c1c885cad"
+  "d": "2026-12-11",
+  "h": "5d39eb2f7f3633c9"
  },
  "les-3-elephants": {
   "d": "2026-11-20",
@@ -384,8 +408,8 @@
   "h": "c52aeee0b38d2b04"
  },
  "les-plages-electroniques": {
-  "d": "2026-11-20",
-  "h": "fbe431a358b023ce"
+  "d": "2026-12-11",
+  "h": "3aa494051f215dc8"
  },
  "les-siestes-electroniques": {
   "d": "2026-11-20",
@@ -424,8 +448,8 @@
   "h": "5b1faee8890ad60d"
  },
  "marktrock": {
-  "d": "2026-12-01",
-  "h": "d52dede39a18bcb7"
+  "d": "2026-12-11",
+  "h": "03cca31bb8b7d583"
  },
  "marsatac": {
   "d": "2026-11-28",
@@ -456,8 +480,8 @@
   "h": "a568c3bdde654458"
  },
  "nancy-jazz-pulsations": {
-  "d": "2026-11-20",
-  "h": "4c6448f51f801f63"
+  "d": "2026-12-11",
+  "h": "1dbe2239649dd427"
  },
  "nice-jazz-festival": {
   "d": "2026-11-20",
@@ -487,6 +511,10 @@
   "d": "2026-11-20",
   "h": "f0fe5c1a3ab805ec"
  },
+ "oasis-stade-de-france-2027": {
+  "d": "2026-12-11",
+  "h": "ceaa1ce80300c373"
+ },
  "ostend-beach-festival": {
   "d": "2026-11-20",
   "h": "bf569d975edeaf28"
@@ -504,8 +532,8 @@
   "h": "59fa02d6b370cb2b"
  },
  "paris-jazz-festival": {
-  "d": "2026-11-20",
-  "h": "e608a0ffb7c8981b"
+  "d": "2026-12-11",
+  "h": "bf03d06bad56f3ea"
  },
  "pause-guitare": {
   "d": "2026-11-20",
@@ -520,8 +548,8 @@
   "h": "b87b8c6eecd980dd"
  },
  "positiv-festival": {
-  "d": "2026-11-20",
-  "h": "bc7803ba57965005"
+  "d": "2026-12-11",
+  "h": "871e3309b81fbe8b"
  },
  "positive-education-festival": {
   "d": "2026-11-20",
@@ -536,8 +564,8 @@
   "h": "afc1082d3b2a8fc1"
  },
  "rampage": {
-  "d": "2026-11-20",
-  "h": "b1284d25229f2890"
+  "d": "2026-12-11",
+  "h": "c50bb4bfb270afae"
  },
  "rampage-open-air": {
   "d": "2026-12-01",
@@ -587,6 +615,10 @@
   "d": "2026-11-20",
   "h": "a01cfd895ff60e58"
  },
+ "sdm-stade-de-france-2027": {
+  "d": "2026-12-11",
+  "h": "34317494b52f7525"
+ },
  "snowattack": {
   "d": "2026-11-20",
   "h": "a9f0f49cb3d45aa5"
@@ -603,6 +635,10 @@
   "d": "2026-11-20",
   "h": "6111fd3f5a66110b"
  },
+ "soprano-groupama-stadium-2027": {
+  "d": "2026-12-11",
+  "h": "75c245057e118e5b"
+ },
  "suikerrock": {
   "d": "2026-11-20",
   "h": "3a0962a67ec84555"
@@ -612,12 +648,16 @@
   "h": "fa4d52c160c2fc6e"
  },
  "tomorrowland-belgium": {
-  "d": "2026-12-10",
-  "h": "7af82f612814ed65"
+  "d": "2026-12-11",
+  "h": "59a61b87ec998dba"
  },
  "tomorrowland-winter": {
   "d": "2026-11-20",
   "h": "f2cc2163acc13aff"
+ },
+ "u2-stade-de-france-2027": {
+  "d": "2026-12-11",
+  "h": "77cffe867badc382"
  },
  "v-and-b-fest": {
   "d": "2026-12-08",
@@ -636,8 +676,8 @@
   "h": "9cd6bde06d3621ee"
  },
  "werchter-boutique": {
-  "d": "2026-11-25",
-  "h": "233bce2bf2fbff05"
+  "d": "2026-12-11",
+  "h": "ce7fb13ae7acad92"
  },
  "werchter-parklife": {
   "d": "2026-12-11",

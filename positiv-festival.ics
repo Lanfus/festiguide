@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:positiv-festival-20270813@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY:Positiv Festival
+LOCATION:Théâtre antique d'Orange
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/positiv-festival.html
+URL:https://positivfestival.fr/
+END:VEVENT
+END:VCALENDAR

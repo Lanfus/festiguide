@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soprano-groupama-stadium-2027-20270710@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Soprano au Groupama Stadium
+LOCATION:Groupama Stadium
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/soprano-groupama-stadium-2027.html
+URL:https://www.fnacspectacles.com/event/soprano-karaoke-stadium-tour-groupama-stadium-decines-charpieu-22083734/
+END:VEVENT
+END:VCALENDAR

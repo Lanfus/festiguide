@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sdm-stade-de-france-2027-20270529@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:SDM au Stade de France
+LOCATION:Stade de France
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/sdm-stade-de-france-2027.html
+URL:https://www.fnacspectacles.com/artist/sdm/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:harry-styles-plenitude-arena-2027-20270716@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270725
+SUMMARY:Harry Styles à la Plenitude Arena
+LOCATION:Plenitude Arena (ex-Paris La Défense Arena)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/harry-styles-plenitude-arena-2027.html
+URL:https://www.plenitudearena.com/evenement/harry-styles/
+END:VEVENT
+END:VCALENDAR

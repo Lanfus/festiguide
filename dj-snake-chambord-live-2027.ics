@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-snake-chambord-live-2027-20270625@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:DJ Snake à Chambord Live
+LOCATION:Château de Chambord (Chambord Live)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/dj-snake-chambord-live-2027.html
+URL:https://www.chambordlive.com/programmation/dj-snake2027
+END:VEVENT
+END:VCALENDAR

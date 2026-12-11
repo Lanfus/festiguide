@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:rampage-20270305@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:Rampage
+LOCATION:AFAS Dome (ex-Sportpaleis)\, Anvers
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/rampage.html
+URL:https://www.rampage-weekend.eu/
+END:VEVENT
+END:VCALENDAR

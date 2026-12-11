@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-d-auvers-sur-oise-20270326@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270924
+SUMMARY:Festival d'Auvers-sur-Oise
+LOCATION:Auvers-sur-Oise\, Val-d'Oise
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/festival-d-auvers-sur-oise.html
+URL:https://festival-auvers.com/en/
+END:VEVENT
+END:VCALENDAR

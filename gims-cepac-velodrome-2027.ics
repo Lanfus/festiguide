@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:gims-cepac-velodrome-2027-20270619@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Gims au CEPAC Vélodrome
+LOCATION:CEPAC Vélodrome (ex-Orange Vélodrome)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/gims-cepac-velodrome-2027.html
+URL:https://adamconcerts.com/?p=61806
+END:VEVENT
+END:VCALENDAR

@@ -104,6 +104,8 @@ TYPES = {
     "saison": ("Saison de concerts", "Un lieu, un ou deux concerts par soir pendant plusieurs semaines."),
     "classique": ("Classique et opéra", "Musique classique, baroque, sacrée ou lyrique."),
     "montagne": ("Au ski et en montagne", "Concerts en station, souvent avec forfait et hébergement."),
+    # Ajouté le 11/12/2026 à la demande de Florent : grands concerts (stades, arènes), hors pages de listes « festivals ».
+    "concert": ("Concert", "Un artiste, une ou plusieurs dates dans un stade, une arène ou une grande salle."),
 }
 
 
@@ -290,7 +292,14 @@ def make_title(f):
     an = annee_prochaine(f)
     lu = mot_lineup(f)
     noms = [f"{n} {an}", n] if an and an not in n else [n]
-    if f.get("iso"):
+    if f.get("iso") and f.get("type") == "concert":
+        # Concerts : pas de « programmation », les requêtes visent les billets et les dates
+        gabarits = (" : dates, billets et accès", " : dates et billets", " : billets")
+        if (f.get("price_from") and float(f["price_from"]) > 0 and tarif_annee(f) == edition_annee(f)
+                and disponibilite(f) != "SoldOut"):
+            p = fmt_prix(f["price_from"])
+            gabarits = (f" : billets dès {p}, dates",) + gabarits
+    elif f.get("iso"):
         gabarits = (f" : dates, prix des billets, {lu}", f" : dates, prix, {lu}", " : dates, prix, programme",
                     " : dates, prix, line-up", " : dates et prix")
         # « programme » avant « line-up » quand « programmation » ne tient pas (Search Console, 02–08/12/2026 :
@@ -560,6 +569,7 @@ def slugify(s):
 def group_defs(fests):
     """Pages de listes (par mois, style, région, pays), uniquement quand elles ont assez de festivals pour ne pas être creuses."""
     defs = []
+    fests = [f for f in fests if f.get("type") != "concert"]  # les concerts n'entrent pas dans les listes de festivals
     for m in MOIS_ORDRE:
         lst = [f for f in fests if m in (f.get("mois") or [])]
         if len(lst) >= MIN_MOIS:
@@ -946,7 +956,7 @@ def build(fests):
         ld = '<script type="application/ld+json">' + json.dumps(crumb_ld, ensure_ascii=False) + "</script>\n"
         desc = make_desc(f)
         if f.get("iso"):
-            data = {"@context": "https://schema.org", "@type": "Festival", "name": f["name"], "description": desc,
+            data = {"@context": "https://schema.org", "@type": "MusicEvent" if f.get("type") == "concert" else "Festival", "name": f["name"], "description": desc,
                     "startDate": f["iso"][0], "endDate": f["iso"][1],
                     "eventStatus": "https://schema.org/EventScheduled",
                     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
