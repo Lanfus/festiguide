@@ -524,10 +524,13 @@
   "mois": [
    "septembre"
   ],
-  "dates": "Septembre 2027 (dates à confirmer)",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "La fête a lieu en général le deuxième week-end de septembre. Aucune date 2027 officielle retrouvée pour l'instant.",
+  "dates": "10 – 12 septembre 2027",
+  "iso": [
+   "2027-09-10",
+   "2027-09-12"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 92e édition annoncées dans la bio du compte Instagram officiel de la Fête de l'Humanité (relevé du 11/12/2026), après la 91e édition du 11 au 13 septembre 2026. Le site officiel n'était pas consultable depuis la session ; lieu 2027 non précisé par cette source. Pas de line-up ni de billetterie 2027 pour l'instant.",
   "price_from": 55.0,
   "price_label": "dès 55 € le pass 3 jours (tarif 2026)",
   "prices": [
@@ -571,6 +574,10 @@
   ],
   "official": "https://fete.humanite.fr",
   "sources": [
+   [
+    "Compte Instagram officiel : 92e édition les 10, 11 et 12 septembre 2027",
+    "https://www.instagram.com/fetedelhumanite/"
+   ],
    [
     "Festival en France : édition 2026",
     "https://www.festivalenfrance.com/festival/fete-de-lhumanite"

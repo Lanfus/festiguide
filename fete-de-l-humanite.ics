@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fete-de-l-humanite-20270910@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Fête de l'Humanité
+LOCATION:Base aérienne 217\, rue des Fusillés-de-la-Résistance\, 91220 Le Plessis-Pâté
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/fete-de-l-humanite.html
+URL:https://fete.humanite.fr
+END:VEVENT
+END:VCALENDAR
