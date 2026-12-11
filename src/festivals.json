@@ -12292,5 +12292,1003 @@
    47.821,
    -0.701
   ]
+ },
+ {
+  "short": "",
+  "region": "Normandie",
+  "venue": "Plage de Cap Cabourg",
+  "maps_q": "Plage de Cap Cabourg Cabourg",
+  "genres": [
+   "Pop",
+   "Indie",
+   "Électro",
+   "Chanson"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juin"
+  ],
+  "dates": "17 – 19 juin 2027",
+  "iso": [
+   "2027-06-17",
+   "2027-06-19"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 (17, 18 et 19 juin 2027) annoncées sur le site officiel cabourgmonamour.fr (relevé du 11/12/2026). L'édition 2026 a eu lieu du 18 au 20 juin 2026 (Normandie Tourisme, TER Normandie).",
+  "price_from": null,
+  "price_label": "Tarifs non publiés",
+  "prices": [],
+  "prices_note": "Aucun tarif 2027 affiché sur le site officiel le 11/12/2026 ; la billetterie passe habituellement par Shotgun.",
+  "last_label": "Édition 2026",
+  "last_dates": "18 – 20 juin 2026",
+  "lineup": [
+   "ESTL",
+   "Lizy",
+   "Romsii",
+   "Rougir",
+   "Stanislas"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel (relevé du 11/12/2026).",
+  "about": "Festival de trois jours installé sur la plage de Cabourg, tourné vers la scène française émergente, avec concerts face à la mer et DJ sets sur le sable jusque tard dans la nuit. Le site est aménagé comme un petit village, avec stand de vinyles, pétanque et terrain de foot.",
+  "access": [
+   "En train : gare de Dives-Cabourg, à environ 20 minutes à pied de la plage (page événement TER Normandie, édition 2026), une navette est aussi mentionnée."
+  ],
+  "tips": [
+   "Le festival se tient sur le sable : prévois des chaussures adaptées et de quoi te couvrir, les soirées en bord de mer peuvent être fraîches même en juin.",
+   "Les premiers billets partent à prix réduit à l'ouverture de la billetterie (Tendance Ouest) : guette l'annonce sur le site officiel."
+  ],
+  "official": "https://cabourgmonamour.fr",
+  "sources": [
+   [
+    "Site officiel (dates et premiers noms 2027)",
+    "https://cabourgmonamour.fr"
+   ],
+   [
+    "Normandie Tourisme (édition 2026, lieu)",
+    "https://en.normandie-tourisme.fr/temps-fort/cabourg-mon-amour/"
+   ],
+   [
+    "TER Normandie (accès en train, édition 2026)",
+    "https://www.ter.sncf.com/normandie/decouvrir/evenements-normandie/cabourg-mon-amour"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "cabourg-mon-amour",
+  "name": "Cabourg, Mon Amour",
+  "city": "Cabourg",
+  "country": "France",
+  "liens": [],
+  "geo": [
+   49.2837,
+   -0.1201
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Normandie",
+  "venue": "Plage de Montmartin-sur-Mer",
+  "maps_q": "Plage de Montmartin-sur-Mer",
+  "genres": [
+   "Rock",
+   "Électro",
+   "Reggae",
+   "Musiques actuelles"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "À confirmer",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "Dates 2027 (35e édition) non publiées sur le site officiel au 11/12/2026 ; l'association poursuit sa saison (Réveillons-nous #21 le 26/12/2026 à Coutances). La 34e édition s'est tenue du 10 au 12 juillet 2026 (site officiel et galerie photo du festival ; dates détaillées par Onivapp, non officiel). Le festival a lieu chaque année le 2e week-end de juillet.",
+  "price_from": 33.0,
+  "price_label": "dès 33 € le pass 1 jour (tarif 2026)",
+  "prices": [
+   [
+    "Pass 1 jour (vendredi, samedi ou dimanche), tarif normal",
+    "33 €"
+   ],
+   [
+    "Pass 3 jours, tarif normal",
+    "78 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 (34e) relevés sur la page Infos pratiques du site officiel le 11/12/2026, hors frais de distribution. En 2026, les pass vendredi et samedi étaient complets et le pass 3 jours épuisé avant le festival. Tarifs 2027 non publiés.",
+  "last_label": "Édition 2026",
+  "last_dates": "10 – 12 juillet 2026",
+  "lineup": [
+   "Sleaford Mods",
+   "Fat Dog",
+   "Lila Iké",
+   "Zélie",
+   "Marlon Magnée",
+   "Zentone",
+   "Celkilt",
+   "Ukandanz",
+   "Mathilde Fernandez",
+   "La Jungle"
+  ],
+  "lineup_note": "Extrait de la programmation de la 34e édition (2026), page « 34ème Festival » du site officiel (relevé du 11/12/2026).",
+  "about": "Festival associatif né en 1993 d'un échange entre musiciens québécois et bas-normands, installé sur la plage de Montmartin-sur-Mer, près de Coutances. Trois soirées de concerts rock, électro, reggae et chanson, plus des animations gratuites en journée le week-end.",
+  "access": [
+   "Navettes gratuites sur réservation (dans la limite des places) dans un rayon de 15 km autour du festival et depuis la gare de Granville (site officiel, édition 2026).",
+   "En train : offre TER pour les festivaliers depuis les gares normandes, et réduction sur les trajets Paris – Coutances ou Granville pour les groupes de 4 à 9 personnes (édition 2026).",
+   "Parking vélo sécurisé à l'entrée ; itinéraires vélo proposés depuis les gares de Coutances, Granville et Carentan-les-Marais."
+  ],
+  "tips": [
+   "Le camping est gratuit, sans réservation, collé au site, avec douches et toilettes sèches : tu peux t'installer dès le jeudi soir.",
+   "Les pass partent vite : en 2026, vendredi, samedi et le pass 3 jours étaient complets avant le festival. Achète tôt, ou passe par la revente officielle.",
+   "Paiement par carte privilégié ; le liquide se charge sur une carte cashless.",
+   "Les chiens sont acceptés au camping mais pas sur le site du festival."
+  ],
+  "official": "https://association.chaufferdanslanoirceur.org",
+  "sources": [
+   [
+    "Site officiel, 34e festival (programmation 2026)",
+    "https://association.chaufferdanslanoirceur.org/34eme-festival/"
+   ],
+   [
+    "Site officiel, infos pratiques (tarifs 2026, camping)",
+    "https://association.chaufferdanslanoirceur.org/infos-pratiques/"
+   ],
+   [
+    "Site officiel, venir au festival",
+    "https://association.chaufferdanslanoirceur.org/venir-au-festival/"
+   ],
+   [
+    "Site officiel, accueil (historique)",
+    "https://association.chaufferdanslanoirceur.org/accueil/"
+   ],
+   [
+    "Onivapp, dates 2026 (non officiel)",
+    "https://onivapp.com/blog/chauffer-dans-la-noirceur-2026"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "chauffer-dans-la-noirceur",
+  "name": "Chauffer dans la noirceur",
+  "city": "Montmartin-sur-Mer",
+  "country": "France",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://association.chaufferdanslanoirceur.org/infos-pratiques/"
+   ],
+   [
+    "Venir au festival",
+    "https://association.chaufferdanslanoirceur.org/venir-au-festival/"
+   ]
+  ],
+  "geo": [
+   48.9932,
+   -1.5305
+  ]
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "La Marbrerie, Bal Chavaux, Le Chinois et La Bicyclette (quartier Croix de Chavaux)",
+  "maps_q": "La Marbrerie 21 rue Alexis Lepère Montreuil",
+  "genres": [
+   "Rock",
+   "Électro",
+   "Musiques actuelles"
+  ],
+  "type": "ville",
+  "mois": [
+   "février"
+  ],
+  "dates": "6 – 7 février 2027",
+  "iso": [
+   "2027-02-06",
+   "2027-02-07"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Samedi 6 et dimanche 7 février 2027, de 17 h à 23 h, d'après la billetterie officielle Shotgun de l'organisateur Take Me Out et l'agenda de la Ville de Paris (paris.fr), relevés du 11/12/2026. Numéro d'édition non indiqué.",
+  "price_from": 48.0,
+  "price_label": "dès 48 € le pass 1 jour (tarif 2027, relevé sur paris.fr)",
+  "prices": [
+   [
+    "Pass samedi (relevé sur paris.fr)",
+    "48 €"
+   ],
+   [
+    "Pass dimanche (relevé sur paris.fr)",
+    "48 €"
+   ],
+   [
+    "Pass 2 jours early bird, quantité limitée (relevé sur paris.fr)",
+    "72 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 (6–7 février 2027) relevés le 11/12/2026 sur l'agenda de la Ville de Paris ; la page Shotgun ne les affichait pas en texte lors du relevé.",
+  "last_label": "Édition 2027",
+  "last_dates": "6 – 7 février 2027",
+  "lineup": [
+   "Martin Dupont (samedi)",
+   "Corpus Delicti (samedi)",
+   "David Shaw and the Beat (samedi)",
+   "Yan Wagner (samedi)",
+   "Winter Severity Index (samedi)",
+   "Frustration (dimanche)",
+   "And Also The Trees (dimanche)",
+   "Paradox Obscur (dimanche)",
+   "Servo (dimanche)",
+   "Laura Krieg (dimanche)",
+   "Years of Shame (dimanche)"
+  ],
+  "lineup_note": "Extrait des 24 groupes de l'édition 2027 annoncés sur la billetterie officielle Shotgun (relevé du 11/12/2026), avec le jour de passage.",
+  "about": "Festival de deux jours consacré aux musiques sombres (goth, post-punk, cold wave, darkwave, EBM, synth), organisé par Take Me Out. Il se déroule en parcours entre quatre salles du quartier Croix de Chavaux à Montreuil, avec 24 groupes français et internationaux.",
+  "access": [
+   "Les quatre salles (La Marbrerie, Bal Chavaux, Le Chinois, La Bicyclette) sont dans le quartier de la Croix de Chavaux à Montreuil ; La Marbrerie est au 21 rue Alexis-Lepère (agenda de la Ville de Paris)."
+  ],
+  "tips": [
+   "Le festival circule entre quatre salles proches : regarde les horaires de passage pour enchaîner les concerts sans en rater.",
+   "Les pass 2 jours early bird sont en quantité limitée : ils sont moins chers que deux pass à la journée."
+  ],
+  "official": "https://shotgun.live/fr/festivals/disorder-festival-a-dark-celebration",
+  "sources": [
+   [
+    "Billetterie officielle Shotgun (Take Me Out), dates et affiche 2027",
+    "https://shotgun.live/fr/festivals/disorder-festival-a-dark-celebration"
+   ],
+   [
+    "Ville de Paris, agenda (dates, lieux, tarifs 2027)",
+    "https://www.paris.fr/evenements/disorder-festival-a-dark-celebration-6-7-fev-2027-montreuil-124437"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "disorder-festival",
+  "name": "Disorder Festival : A Dark Celebration",
+  "city": "Montreuil",
+  "country": "France",
+  "liens": [],
+  "geo": [
+   48.8637,
+   2.4491
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Wallonie",
+  "venue": "Plaine du Sassin, rue du Sassin 1, 6941 Bomal-sur-Ourthe",
+  "maps_q": "Plaine du Sassin Bomal-sur-Ourthe",
+  "genres": [
+   "Metal",
+   "Rock"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "mai"
+  ],
+  "dates": "28 – 29 mai 2027",
+  "iso": [
+   "2027-05-28",
+   "2027-05-29"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "30e édition les vendredi 28 et samedi 29 mai 2027, annoncée sur le site officiel (durbuyrock.be) et sur la billetterie officielle Billetweb (ouverture le 28/05 à 16h30, fin le 30/05 à 1h), relevé du 11/12/2026. La 29e édition s'était tenue les 17 et 18 avril 2026 (DH, RTBF).",
+  "price_from": 45.0,
+  "price_label": "dès 45 € le billet du vendredi (tarif 2027)",
+  "prices": [
+   [
+    "Combi 2 jours (ven. + sam.)",
+    "99 €"
+   ],
+   [
+    "Combi early bird",
+    "82 € (épuisé)"
+   ],
+   [
+    "1 jour vendredi 28 mai",
+    "45 €"
+   ],
+   [
+    "1 jour samedi 29 mai",
+    "75 €"
+   ],
+   [
+    "Combi VIP 2 jours",
+    "149 €"
+   ],
+   [
+    "1 jour VIP vendredi / samedi",
+    "85 € / 115 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle Billetweb (lien depuis durbuyrock.be/tickets). Le VIP donne accès au bar VIP/artistes (sans boisson offerte), à une tente devant la grande scène et à un parking près du site.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Stratovarius",
+   "Amaranthe",
+   "Orden Ogan",
+   "Delain",
+   "Sidilarsen",
+   "Truckfighters",
+   "Mondo Generator",
+   "Conjurer",
+   "Wyatt E"
+  ],
+  "lineup_note": "Noms annoncés pour 2027 dans les actualités du site officiel du 17/11/2026 (relevé du 11/12/2026). Stratovarius et Amaranthe sont présentés comme têtes d'affiche ; Stratovarius y fête les 30 ans de l'album Visions. 22 groupes sont prévus au total.",
+  "about": "Festival metal, stoner et hardcore organisé par une asbl dans la commune de Durbuy, sur la plaine du Sassin à Bomal, en bord d'Ourthe. Il fêtera sa 30e édition en 2027 avec 22 groupes belges et internationaux répartis sur deux scènes en plein air.",
+  "access": [],
+  "tips": [
+   "Le combi 2 jours (99 €) revient moins cher que vendredi + samedi achetés séparément (120 €).",
+   "Les places early bird sont déjà épuisées : les tarifs peuvent encore évoluer, achète tôt si ton choix est fait.",
+   "Le festival est en plein air, debout et en placement libre : prévois de quoi te couvrir, la météo des Ardennes fin mai est changeante."
+  ],
+  "official": "https://www.durbuyrock.be",
+  "sources": [
+   [
+    "Site officiel, 30e édition 28–29 mai 2027",
+    "https://www.durbuyrock.be/"
+   ],
+   [
+    "Billetterie officielle Billetweb, tarifs 2027",
+    "https://www.billetweb.fr/shop.php?event=30e-durbuy-rock-festival-a-bomal-sur-ourthe&multi=42668&ref=42668&from_multi=1"
+   ],
+   [
+    "Actualités du site officiel (line-up 2027)",
+    "https://www.durbuyrock.be/news"
+   ],
+   [
+    "DH, édition 2026 les 17 et 18 avril à Bomal",
+    "https://www.dhnet.be/regions/luxembourg/2026/04/11/le-durbuy-rock-festival-enflammera-bomal-ces-17-et-18-avril-prochains-W6R73SWCXNBR3PKHX4BQ44UMJA/"
+   ],
+   [
+    "RTBF Classic 21, 29e édition 2026",
+    "https://www.rtbf.be/article/le-durbuy-rock-festival-2026-exclusivites-et-nouvelles-tendances-record-d-affluence-11710284"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "durbuy-rock-festival",
+  "name": "Durbuy Rock Festival",
+  "city": "Bomal-sur-Ourthe (Durbuy)",
+  "country": "Belgique",
+  "liens": [
+   [
+    "Billetterie",
+    "https://www.durbuyrock.be/tickets"
+   ]
+  ],
+  "geo": [
+   50.3762,
+   5.523
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Île-de-France",
+  "venue": "Prairie du Bois d'Hyver, parc du château de Fontainebleau",
+  "maps_q": "Prairie du Bois d'Hyver avenue des Cascades Fontainebleau",
+  "genres": [
+   "Jazz",
+   "Musiques du monde",
+   "Soul"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juin"
+  ],
+  "dates": "À confirmer",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "Édition 2027 annoncée par le site officiel (vente du « XMAS PASS 2027 », relevé du 11/12/2026), mais les dates 2027 n'y sont pas publiées. L'édition 2026 (46e) s'est tenue du 25 au 28 juin 2026 ; le festival a lieu chaque année fin juin.",
+  "price_from": null,
+  "price_label": "XMAS PASS 2027 à 120 € (tarif 2027)",
+  "prices": [
+   [
+    "XMAS PASS 2027 (pass de Noël, contenu non détaillé sur la page)",
+    "120 €"
+   ]
+  ],
+  "prices_note": "Tarif de l'édition 2027 relevé sur la billetterie officielle le 11/12/2026 (vente Weezevent, billets non nominatifs, ni remboursement ni échange ; revente via TicketSwap). Les autres tarifs 2027 ne sont pas encore publiés.",
+  "last_label": "Édition 2026",
+  "last_dates": "25 – 28 juin 2026",
+  "lineup": [
+   "Youn Sun Nah (25 juin)",
+   "Thee Sacred Souls (25 juin)",
+   "Asaf Avidan (26 juin)",
+   "José James (26 juin)",
+   "Olli Soikkeli Quartet avec Stochelo Rosenberg (26 juin)",
+   "Cory Wong (27 juin)",
+   "Roberto Fonseca & Vincent Segal (27 juin)",
+   "Mozes Rosenberg Trio (27 juin)",
+   "MEUTE (28 juin)",
+   "Thibault Cauvin (28 juin)",
+   "Las Migas (28 juin)",
+   "Adrien Moignard Quartet (28 juin)"
+  ],
+  "lineup_note": "Extrait de la programmation de l'édition 2026 (46e), relevée par Sortiraparis (programme par jour). La programmation 2027 n'est pas annoncée au 11/12/2026.",
+  "about": "Festival créé en 1983 en hommage à Django Reinhardt, figure du jazz manouche, longtemps installé sur l'île du Berceau à Samois-sur-Seine. Il se tient désormais dans le parc du château de Fontainebleau et mêle jazz manouche, jazz, soul et musiques du monde.",
+  "access": [
+   "En train : ligne R depuis Paris-Gare de Lyon jusqu'à Fontainebleau-Avon (un train toutes les 30 minutes), puis navettes gratuites entre la gare et le festival (site officiel, édition 2026).",
+   "Bus retour vers Paris (Porte d'Orléans et Châtelet) chaque soir après les derniers concerts, sur réservation sur le site du festival.",
+   "Parking vélo gratuit et surveillé à gauche de l'entrée ; parkings de la ville gratuits à partir de 19 h."
+  ],
+  "tips": [
+   "Avec un passe Navigo, le train depuis Paris est couvert ; sinon l'aller-retour revient à 5 € avec le ticket unique francilien.",
+   "Les portes ouvrent à 18 h en semaine et à 15 h le week-end : pour les après-midi, prévois de quoi te protéger du soleil dans le parc.",
+   "Les billets ne sont ni remboursés ni échangés : pour revendre, passe par la plateforme de revente indiquée par le festival."
+  ],
+  "official": "https://www.festivaldjangoreinhardt.com",
+  "sources": [
+   [
+    "Site officiel, billetterie (XMAS PASS 2027)",
+    "https://www.festivaldjangoreinhardt.com/billetterie/"
+   ],
+   [
+    "Site officiel, informations pratiques",
+    "https://www.festivaldjangoreinhardt.com/informations-pratiques/festival-django-reinhardt/"
+   ],
+   [
+    "Sortiraparis, programme 2026 (25–28 juin 2026, 46e édition)",
+    "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/52959-django-reinhardt-festival-2026-full-lineup-and-concert-schedule"
+   ],
+   [
+    "Seine-et-Marne Tourisme (création en 1983)",
+    "https://www.tourisme-seine-et-marne.fr/en/agenda/6028327-django-reinhardt-festival"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "festival-django-reinhardt",
+  "name": "Festival Django Reinhardt",
+  "city": "Fontainebleau",
+  "country": "France",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://www.festivaldjangoreinhardt.com/informations-pratiques/festival-django-reinhardt/"
+   ],
+   [
+    "Où dormir",
+    "https://www.festivaldjangoreinhardt.com/informations-pratiques/ou-dormir/"
+   ],
+   [
+    "Où manger",
+    "https://www.festivaldjangoreinhardt.com/informations-pratiques/restauration/"
+   ]
+  ],
+  "geo": [
+   48.4236,
+   2.6817
+  ]
+ },
+ {
+  "short": "",
+  "region": "Occitanie",
+  "venue": "Carrières de Junas (Carrières du Bon Temps, chemin du Bon Temps)",
+  "maps_q": "Carrières de Junas Junas",
+  "genres": [
+   "Jazz",
+   "Musiques du monde"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "À confirmer",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "Dates 2027 non publiées au 11/12/2026 (le site officiel jazzajunas.fr présente encore l'édition 2026 et la saison d'hiver). La 33e édition s'est tenue du 22 au 25 juillet 2026 (Objectif Gard, bilan du 02/08/2026 ; fiche de l'office de tourisme du Pays de Sommières).",
+  "price_from": 37.5,
+  "price_label": "dès 37,50 € (prix 2026 relevé par JDS, non vérifié sur la billetterie)",
+  "prices": [
+   [
+    "Billet soirée (prix relevé par JDS, non affiché sur une source officielle consultée)",
+    "dès 37,50 €"
+   ],
+   [
+    "Moins de 16 ans",
+    "Gratuit"
+   ]
+  ],
+  "prices_note": "Édition 2026. Le prix de départ vient de JDS (média) ; la gratuité pour les moins de 16 ans vient de la fiche de l'office de tourisme du Pays de Sommières (Gard Tourisme). Tarifs 2027 non publiés.",
+  "last_label": "Édition 2026",
+  "last_dates": "22 – 25 juillet 2026",
+  "lineup": [
+   "Avishai Cohen Trio",
+   "Marcin Wasilewski Trio",
+   "Anne Paceo (Atlantis)",
+   "Marion Rampal",
+   "Daniel Humair et Vincent Lê Quang",
+   "Adam Bałdych Quartet",
+   "Motion Trio",
+   "Pink Freud",
+   "Léon Phal Quintet",
+   "Prima Kanta",
+   "Virage Ravage",
+   "Wonder Brass Quartet"
+  ],
+  "lineup_note": "Édition 2026 (thème « Rencontre avec la Pologne »), d'après la fiche de l'office de tourisme du Pays de Sommières et le bilan d'Objectif Gard du 02/08/2026.",
+  "about": "Festival de jazz créé en 1993 dans le village de Junas, dans le Gard, entre Nîmes et Montpellier, dont les concerts du soir se jouent dans le cadre minéral des anciennes carrières. Chaque édition invite un pays (la Pologne en 2026) et ajoute des concerts gratuits dans le village, des stages et une saison de concerts l'hiver.",
+  "access": [
+   "Parking à proximité et dépose possible devant le site ; site accessible en fauteuil roulant, avec ou sans aide, d'après la fiche de l'office de tourisme."
+  ],
+  "tips": [
+   "Les concerts gratuits du village (place de l'Avenir, temple) permettent de goûter au festival sans billet.",
+   "Les moins de 16 ans entrent gratuitement : pratique pour venir en famille.",
+   "Les carrières sont en plein air : prévois une petite laine pour la fin de soirée."
+  ],
+  "official": "https://www.jazzajunas.fr",
+  "sources": [
+   [
+    "Site officiel",
+    "https://www.jazzajunas.fr/"
+   ],
+   [
+    "Objectif Gard, bilan de la 33e édition (22–25 juillet 2026)",
+    "https://www.objectifsud.fr/culture/culture-bilan-positif-pour-le-festival-jazz-a-junas-2026-167642.php"
+   ],
+   [
+    "Gard Tourisme / office de tourisme du Pays de Sommières, édition 2026",
+    "https://www.tourismegard.com/fr/fiche/fete-et-manifestation/festival-jazz-a-junas-junas_TFO7830174/"
+   ],
+   [
+    "JDS, prix de départ 2026 (média)",
+    "https://www.jds.fr/artistes/festival-jazz-a-junas-13140_N"
+   ]
+  ],
+  "visiteurs": 4000,
+  "visiteurs_note": "Édition 2026 (33e) : environ 4 000 spectateurs sur les quatre soirs, dont près de 1 300 pour la dernière, d'après Objectif Gard (02/08/2026).",
+  "slug": "jazz-a-junas",
+  "name": "Jazz à Junas",
+  "city": "Junas",
+  "country": "France",
+  "liens": [],
+  "geo": [
+   43.7589,
+   4.1204
+  ]
+ },
+ {
+  "short": "",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "venue": "Hôtel-Dieu de Carpentras, 180 place Aristide-Briand",
+  "maps_q": "Hôtel-Dieu de Carpentras 180 place Aristide Briand Carpentras",
+  "genres": [
+   "Électro",
+   "House"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "À confirmer",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "Dates 2027 non annoncées au 11/12/2026 (aucune édition 2027 en vente sur la page Shotgun de l'organisateur). L'édition d'été 2026 s'est tenue les 25 et 26 juillet 2026 à l'Hôtel-Dieu (billetterie officielle Shotgun et Vaucluse Provence Attractivité, office de tourisme du département).",
+  "price_from": 19.8,
+  "price_label": "dès 19,80 € (tarif 2026)",
+  "prices": [
+   [
+    "Plein tarif, à partir de",
+    "19,80 €"
+   ]
+  ],
+  "prices_note": "Tarif plancher de l'édition d'été 2026 relevé sur Provence Guide (Vaucluse Provence Attractivité, office de tourisme départemental) le 11/12/2026 ; détail des billets non affiché sur la page Shotgun de l'événement terminé. Tarifs 2027 non publiés.",
+  "last_label": "Édition 2026",
+  "last_dates": "25 – 26 juillet 2026",
+  "lineup": [
+   "Bon Entendeur (25 juillet)",
+   "Paloma Le Friant (25 juillet)",
+   "Monsieur & Madame Benoit (25 juillet)",
+   "Acid Arab (26 juillet)",
+   "Agoria (26 juillet)",
+   "Voltaire x La Yag (26 juillet)",
+   "Miss Airie (26 juillet)",
+   "Benedetto & Farina (26 juillet)",
+   "French Cocotte (26 juillet)"
+  ],
+  "lineup_note": "Programme de l'édition d'été 2026, billetterie officielle Shotgun (organisateur Kolorz, relevé du 11/12/2026).",
+  "about": "Festival de musiques électroniques centré sur la house, organisé l'été dans la cour et les jardins de l'Hôtel-Dieu de Carpentras, en accord avec la ville. Il a déjà accueilli Folamour, Cerrone, Cassius ou Laurent Garnier ; le samedi est couplé au Grand Rendez-vous des vins AOC Ventoux.",
+  "access": [],
+  "tips": [
+   "Le samedi soir se combine avec une dégustation des vins AOC Ventoux : pense à prévoir ton retour sans conduire.",
+   "En 2026, le dimanche commençait dès midi avec un concours de pétanque dans les jardins avant les DJ sets du soir.",
+   "La carte bancaire est acceptée sur place (édition 2026)."
+  ],
+  "official": "https://shotgun.live/fr/venues/kolorz-festival",
+  "sources": [
+   [
+    "Billetterie officielle Shotgun, édition d'été 2026",
+    "https://shotgun.live/fr/festivals/kolorz-festival-summer-edition-2026"
+   ],
+   [
+    "Provence Guide, Vaucluse Provence Attractivité (dates et tarif 2026)",
+    "https://www.provenceguide.co.uk/festivals-and-events/mont-ventoux/kolorz-festival-summer-edition/provence-6059275-1.html"
+   ],
+   [
+    "L'Écho du mardi, 17/07/2023 (édition d'été, deux scènes)",
+    "https://www.echodumardi.com/culture-loisirs/carpentras-le-festival-kolorz-se-reinvente/?print=pdf"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "kolorz-festival",
+  "name": "Kolorz Festival",
+  "city": "Carpentras",
+  "country": "France",
+  "liens": [],
+  "geo": [
+   44.0629,
+   5.0584
+  ]
+ },
+ {
+  "short": "",
+  "region": "Grand Est",
+  "venue": "Bord du lac de Villegusien (réservoir de la Vingeanne)",
+  "maps_q": "Lac de Villegusien Villegusien-le-Lac",
+  "genres": [
+   "Chanson",
+   "Reggae",
+   "Rock",
+   "Musiques du monde"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet",
+   "août"
+  ],
+  "dates": "À confirmer",
+  "iso": null,
+  "status": "Dates à confirmer",
+  "status_note": "Édition 2027 non annoncée au 11/12/2026 (site officiel chienaplumes.fr consulté : il présente encore l'édition 2026, du vendredi 31 juillet au dimanche 2 août 2026). Le festival se tient d'habitude le dernier week-end de juillet / premier week-end d'août.",
+  "price_from": 46.0,
+  "price_label": "dès 46 € le billet 1 jour (tarif 2026)",
+  "prices": [
+   [
+    "Pass 3 jours (tarif regular, jusqu'au 30 juin)",
+    "95 €"
+   ],
+   [
+    "Pass 3 jours (dernière chance, dès le 1er juillet)",
+    "99 €"
+   ],
+   [
+    "Billet 1 jour (regular)",
+    "46 €"
+   ],
+   [
+    "Billet 1 jour (dernière chance)",
+    "49 €"
+   ],
+   [
+    "Tarif jeunes (11–14 ans)",
+    "25 €"
+   ],
+   [
+    "Enfants jusqu'à 10 ans inclus / personnes en situation de handicap",
+    "Gratuit"
+   ],
+   [
+    "Navette Dijon – festival (aller-retour)",
+    "18 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026, hors frais de location, relevés le 11/12/2026 sur la page billetterie officielle (chienaplumes.fr/billetterie). Tarifs 2027 non publiés.",
+  "last_label": "Édition 2026",
+  "last_dates": "31 juillet – 2 août 2026",
+  "lineup": [
+   "Deluxe, carte blanche (ven. 31/07)",
+   "Suzane (ven. 31/07)",
+   "Dub Inc (sam. 01/08)",
+   "Yamê (sam. 01/08)",
+   "Louis Bertignac (dim. 02/08)",
+   "Fatoumata Diawara (dim. 02/08)"
+  ],
+  "lineup_note": "Têtes d'affiche de l'édition 2026 d'après la page d'accueil du site officiel (relevé du 11/12/2026).",
+  "about": "Festival pluridisciplinaire installé au bord du lac de Villegusien, en Haute-Marne, sur trois jours d'été, avec une grande scène et une scène pour les artistes émergents. L'association qui le porte organise aussi des concerts à l'année dans sa salle, La Niche.",
+  "access": [
+   "Le site du lac de Villegusien est accessible en voiture, avec des parkings à proximité ; tout se fait ensuite à pied (scènes, camping).",
+   "Navettes du festival depuis Dijon (18 € aller-retour en 2026, réservation sur la billetterie) et depuis Langres (réservation par formulaire), d'après la page « Navettes » du site officiel.",
+   "Le festival encourage le covoiturage."
+  ],
+  "tips": [
+   "Prends ton billet avant le 30 juin : en 2026, le pass passait de 95 à 99 € et le billet jour de 46 à 49 € au 1er juillet.",
+   "Paiement uniquement en cashless sur le site, pas d'espèces : recharge ton bracelet à l'avance en ligne.",
+   "Toute sortie est définitive, même avec un pass 3 jours : pas d'aller-retour entre le camping et le site.",
+   "Revends ton billet seulement via Reelax Tickets, la plateforme officielle de revente.",
+   "Les moins de 16 ans doivent être accompagnés d'un adulte."
+  ],
+  "official": "https://www.chienaplumes.fr",
+  "sources": [
+   [
+    "Site officiel, édition et têtes d'affiche 2026",
+    "https://www.chienaplumes.fr"
+   ],
+   [
+    "Billetterie officielle, tarifs 2026",
+    "https://www.chienaplumes.fr/billetterie/"
+   ],
+   [
+    "Navettes 2026 (site officiel)",
+    "https://www.chienaplumes.fr/navettes/"
+   ],
+   [
+    "Venir au festival (site officiel)",
+    "https://www.chienaplumes.fr/%f0%9f%93%b0-news-venir-au-festival/"
+   ],
+   [
+    "Collecte de l'association après l'édition 2025 (HelloAsso)",
+    "https://www.helloasso.com/associations/le-chien-a-plumes/collectes/le-chien-a-plumes-a-besoin-de-vous"
+   ]
+  ],
+  "visiteurs": 10000,
+  "visiteurs_note": "Édition 2025 : environ 10 000 spectateurs (16 000 attendus), chiffre donné par l'association dans sa collecte HelloAsso (consultée le 11/12/2026).",
+  "slug": "le-chien-a-plumes",
+  "name": "Le Chien à Plumes",
+  "city": "Villegusien-le-Lac",
+  "country": "France",
+  "liens": [
+   [
+    "Plan du site (édition 2026)",
+    "https://www.chienaplumes.fr/plan-du-festival/"
+   ],
+   [
+    "Infos pratiques",
+    "https://www.chienaplumes.fr/infos-pratiques/"
+   ],
+   [
+    "Navettes",
+    "https://www.chienaplumes.fr/navettes/"
+   ],
+   [
+    "Cashless",
+    "https://www.chienaplumes.fr/cashless/"
+   ]
+  ],
+  "geo": [
+   47.7435,
+   5.3196
+  ]
+ },
+ {
+  "short": "",
+  "region": "Wallonie",
+  "venue": "Plaine du festival, rue de Longuesault 1, Ere (Tournai)",
+  "maps_q": "Rue de Longuesault 1 Ere Tournai",
+  "genres": [
+   "Pop",
+   "Rock",
+   "Chanson"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "22 – 25 juillet 2027",
+  "iso": [
+   "2027-07-22",
+   "2027-07-25"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "14e édition du jeudi 22 au dimanche 25 juillet 2027, annoncée sur le site officiel (lesgensdere.be, relevé du 11/12/2026) et sur la billetterie officielle Paylogic ; La Libre (26/07/2026) annonçait déjà ces dates. Les tickets en vente couvrent vendredi, samedi et dimanche (23–25 juillet).",
+  "price_from": 35.0,
+  "price_label": "dès 35 € le ticket du vendredi (tarif promo 2027)",
+  "prices": [
+   [
+    "Pass 3 jours (promo)",
+    "113 €"
+   ],
+   [
+    "Pass 3 jours early bird",
+    "108 € (épuisé)"
+   ],
+   [
+    "Ticket 1 jour vendredi 23/07 (promo)",
+    "35 €"
+   ],
+   [
+    "Ticket 1 jour samedi 24/07 (promo)",
+    "56 €"
+   ],
+   [
+    "Ticket 1 jour dimanche 25/07 (promo)",
+    "56 €"
+   ],
+   [
+    "Pass ado 3 jours, -16 ou +16 ans (promo)",
+    "53 €"
+   ],
+   [
+    "Ticket kids (nés 2016–2023), valable les 3 jours",
+    "25 €"
+   ],
+   [
+    "Moins de 3 ans",
+    "Gratuit"
+   ],
+   [
+    "Camping, par personne",
+    "20 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle Paylogic (lien depuis lesgensdere.be/billetterie), ouverte le 5 décembre 2026.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Christophe Maé",
+   "Hooverphonic",
+   "Suzane",
+   "Marine"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 affichés sur la page d'accueil du site officiel (relevé du 11/12/2026), sans jours de passage.",
+  "about": "Festival pop-rock familial organisé chaque été au milieu des champs à Ere, village aux portes de Tournai, en Wallonie picarde. Porté par des centaines de bénévoles, il a tenu sa 13e édition en 2026 sous un grand chapiteau et en plein air.",
+  "access": [
+   "Adresse : rue de Longuesault 1/2, 7500 Ere (Tournai). En voiture : depuis Bruxelles, E429 puis E42 vers Lille, sortie 34 ; depuis Mons, E42 sortie 32 Tournai-Vaulx ; depuis Lille, A27 sortie Tournai. Parkings du festival gratuits.",
+   "Navettes gratuites depuis le parking de l'Esplanade de l'Europe à Tournai (horaires 2027 pas encore publiés).",
+   "À vélo ou à pied : le RAVeL, plat, relie Tournai (rue du Général Piron) à Ere (rue de l'Église Saint-Amand) ; parking vélo gratuit sur le site.",
+   "Parking PMR face à l'entrée, allées en dalles et plateformes PMR près du grand chapiteau."
+  ],
+  "tips": [
+   "Les tickets enfants et ados sont valables les trois jours : un seul suffit.",
+   "Pas de pique-nique ni de boissons venues de l'extérieur : bars et foodtrucks se paient avec le bracelet cashless, à relier à l'appli officielle pour récupérer ton solde en cas de perte.",
+   "Pas de consigne ni de casier : viens léger.",
+   "Bouchons d'oreilles au point info, et casques antibruit pour enfants prêtés contre une pièce d'identité.",
+   "Remboursement du solde cashless du 1er au 15 août 2027 seulement."
+  ],
+  "official": "https://www.lesgensdere.be",
+  "sources": [
+   [
+    "Site officiel, dates et premiers noms 2027",
+    "https://www.lesgensdere.be"
+   ],
+   [
+    "Billetterie officielle Paylogic, tarifs 2027",
+    "https://shop.paylogic.com/f414aa05ed0241d3b786ad0c1b4c6644"
+   ],
+   [
+    "Infos pratiques et FAQ (site officiel)",
+    "https://www.lesgensdere.be/infospratiques"
+   ],
+   [
+    "La Libre, bilan 2026 (32 000 festivaliers, 14e édition annoncée)",
+    "https://www.lalibre.be/dernieres-depeches/2026/07/26/succes-et-frequentation-en-hausse-au-festival-les-gens-dere-2WPP2BXRORF4RMEO6HLK57PQQI/"
+   ]
+  ],
+  "visiteurs": 32000,
+  "visiteurs_note": "Édition 2026 (13e, 23–26 juillet 2026) : environ 32 000 festivaliers, +10 % sur 2025, d'après La Libre (Belga) du 26/07/2026.",
+  "slug": "les-gens-d-ere",
+  "name": "Les Gens d'Ere",
+  "city": "Tournai",
+  "country": "Belgique",
+  "liens": [
+   [
+    "Infos pratiques et FAQ",
+    "https://www.lesgensdere.be/infospratiques"
+   ],
+   [
+    "Appli officielle (iOS)",
+    "https://apps.apple.com/be/app/les-gens-dere-festival/id6739054322?l=fr-FR"
+   ],
+   [
+    "Appli officielle (Android)",
+    "https://play.google.com/store/apps/details?id=com.emisys.audienceevent.lesgensdere"
+   ]
+  ],
+  "geo": [
+   50.5719,
+   3.3762
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Flandre",
+  "venue": "Festivalpark, Werchter",
+  "maps_q": "Festivalpark Werchter",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juin"
+  ],
+  "dates": "19 juin 2027",
+  "iso": [
+   "2027-06-19",
+   "2027-06-19"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Samedi 19 juin 2027, date affichée sur le site officiel werchterparklife.be (relevé du 11/12/2026) et confirmée par Brussels Times et la DH (16/11/2026). Festival d'une seule journée, 2e édition (lancé en 2026, le 28 juin 2026 avec Linkin Park en tête d'affiche).",
+  "price_from": 136.0,
+  "price_label": "dès 136 € le billet 1 jour (tarif 2027)",
+  "prices": [
+   [
+    "Billet General Admission",
+    "136 €"
+   ],
+   [
+    "Billet Pit (devant la scène pendant Foo Fighters, nombre limité)",
+    "189 €"
+   ],
+   [
+    "Formule Hideout",
+    "305 €"
+   ],
+   [
+    "Formule Pit Hideout",
+    "359 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés sur le site officiel le 11/12/2026, frais de service, contribution mobilité et écocontribution compris. Billets vendus uniquement sur Ticketmaster (billets mobiles), mise en vente le 20/11/2026.",
+  "last_label": "Édition 2026",
+  "last_dates": "28 juin 2026",
+  "lineup": [
+   "Foo Fighters",
+   "Iggy Pop",
+   "The Hives",
+   "Violet Grohl",
+   "Florence Road",
+   "Alice Mae"
+  ],
+  "lineup_note": "Affiche de l'édition 2027 publiée sur le site officiel (relevé du 11/12/2026), annoncée le 16/11/2026 (Brussels Times, DH).",
+  "about": "Journée de concerts rock organisée depuis 2026 sur le Festivalpark de Werchter, le site de Rock Werchter, deux semaines avant ce dernier. La première édition avait Linkin Park en tête d'affiche, la deuxième accueille Foo Fighters.",
+  "access": [
+   "Le site officiel indique que les informations de transport (transports en commun) seront envoyées par e-mail aux détenteurs de billets avant le festival (relevé du 11/12/2026)."
+  ],
+  "tips": [
+   "Pas de camping : c'est un festival d'une journée et le camping sauvage est interdit. Pour dormir sur place, regarde les hébergements autour de Louvain.",
+   "Tu peux apporter ta nourriture (sans verre) et une gourde vide non en verre : les boissons de l'extérieur sont interdites, l'eau potable est gratuite aux sanitaires.",
+   "Billets uniquement sur Ticketmaster, en version mobile : ils apparaissent dans ton compte quelques semaines avant le festival.",
+   "Aucun âge minimum, mais pas de tarif enfant ni d'équipement pour les petits."
+  ],
+  "official": "https://www.werchterparklife.be",
+  "sources": [
+   [
+    "Site officiel (dates, affiche et tarifs 2027)",
+    "https://www.werchterparklife.be"
+   ],
+   [
+    "Site officiel, FAQ",
+    "https://www.werchterparklife.be/en/info/frequently-asked-questions"
+   ],
+   [
+    "Brussels Times, 16/11/2026 (Foo Fighters, 19 juin 2027)",
+    "https://www.brusselstimes.com/2408644/foo-fighters-to-headline-werchter-parklife-2027"
+   ],
+   [
+    "DH, 16/11/2026",
+    "https://www.dhnet.be/dernieres-depeches/2026/11/16/les-foo-fighters-en-tete-daffiche-du-werchter-parklife-2027-PLQR7URWN5B3HHM7XUT23KUITM/"
+   ],
+   [
+    "Live Nation (édition 2026, 28 juin 2026)",
+    "https://www.livenation.be/event/werchter-parklife-2026-werchter-ticket-edp1605915"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "werchter-parklife",
+  "name": "Werchter Parklife",
+  "city": "Werchter",
+  "country": "Belgique",
+  "liens": [
+   [
+    "FAQ",
+    "https://www.werchterparklife.be/en/info/frequently-asked-questions"
+   ],
+   [
+    "Accessibilité (festivaliers en situation de handicap)",
+    "https://www.werchterparklife.be/en/info/werchter-parklife-for-festivalgoers-with-a-disability"
+   ]
+  ],
+  "geo": [
+   50.9706,
+   4.6938
+  ],
+  "lineup_edition": "2027"
  }
 ]

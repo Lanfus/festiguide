@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:disorder-festival-20270206@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Disorder Festival : A Dark Celebration
+LOCATION:La Marbrerie\, Bal Chavaux\, Le Chinois et La Bicyclette (quartier Croix de Chavaux)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/disorder-festival.html
+URL:https://shotgun.live/fr/festivals/disorder-festival-a-dark-celebration
+END:VEVENT
+END:VCALENDAR

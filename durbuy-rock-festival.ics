@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:durbuy-rock-festival-20270528@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270530
+SUMMARY:Durbuy Rock Festival
+LOCATION:Plaine du Sassin\, rue du Sassin 1\, 6941 Bomal-sur-Ourthe
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/durbuy-rock-festival.html
+URL:https://www.durbuyrock.be
+END:VEVENT
+END:VCALENDAR

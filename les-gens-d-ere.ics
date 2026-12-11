@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:les-gens-d-ere-20270722@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:Les Gens d'Ere
+LOCATION:Plaine du festival\, rue de Longuesault 1\, Ere (Tournai)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/les-gens-d-ere.html
+URL:https://www.lesgensdere.be
+END:VEVENT
+END:VCALENDAR
