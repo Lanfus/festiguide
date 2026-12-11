@@ -2014,42 +2014,77 @@
    "2027-07-10"
   ],
   "status": "Dates annoncées",
-  "status_note": "46e édition, dates affichées sur le site officiel. L'affiche 2027 est confiée à Sébastien Laudenbach, et un focus sur la Pologne est annoncé. Le festival propose aussi une saison hors-les-murs jusqu'en avril 2027.",
-  "price_from": 6.0,
-  "price_label": "dès 6 € (tarif 2026, selon la soirée)",
+  "status_note": "46e édition, du 25 juin au 10 juillet 2027 (site officiel). L'affiche 2027 est confiée à Sébastien Laudenbach et un focus sur la Pologne est annoncé. Billetterie 2027 ouverte depuis l'annonce des 17 premiers noms (25/11/2026). Le festival propose aussi une saison hors-les-murs jusqu'en avril 2027.",
+  "price_from": 40.0,
+  "price_label": "dès 40 € la soirée au Théâtre antique (tarif 2027) ; 30 € pour les 15-25 ans, 6 € pour les 4-14 ans",
   "prices": [
    [
-    "Soirées (2026), selon la programmation",
-    "6 € à 40 €, jusqu'à 65 € pour les plus chères"
+    "Soirée au Théâtre antique, plein tarif",
+    "40 € à 65 € selon la soirée"
+   ],
+   [
+    "Tarif réduit (demandeurs d'emploi, comités d'entreprise)",
+    "37 € à 62 €"
+   ],
+   [
+    "15-25 ans",
+    "30 €"
+   ],
+   [
+    "4-14 ans",
+    "6 €"
+   ],
+   [
+    "Pack trio (3 soirées)",
+    "114 €"
+   ],
+   [
+    "Pass 7 soirées (quantité limitée)",
+    "205 € (195 € en tarif réduit)"
+   ],
+   [
+    "Pass intégral (quantité limitée)",
+    "355 €"
+   ],
+   [
+    "Formule train + concert (TER aller-retour depuis Lyon)",
+    "prix de la place + 5 €"
    ],
    [
     "Scène du Jardin de Cybèle",
     "Gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 ; les tarifs 2027 ne sont pas encore publiés.",
+  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la page Billetterie et tarifs du site officiel. Les enfants de moins de 4 ans n'ont pas de billet : le festival déconseille fortement de les emmener. Billetterie 2027 ouverte (annoncée avec les premiers noms le 25/11/2026) : n'achète que sur le site officiel, le festival met en garde contre Viagogo, Ticketbis, eBay ou Leboncoin.",
   "last_label": "Édition 2026 (45e)",
   "last_dates": "25 juin – 11 juillet 2026",
   "lineup": [
-   "Marcus Miller",
-   "Angélique Kidjo",
-   "De La Soul",
-   "Jon Batiste",
-   "Samara Joy",
-   "Jeff Mills",
-   "Sun Ra Arkestra",
-   "Kokoroko",
-   "Beirut",
-   "Imany",
-   "Fatoumata Diawara",
-   "Erik Truffaz"
+   "Ibrahim Maalouf (vendredi 25 juin)",
+   "Beth Hart (samedi 26 juin)",
+   "Youssou Ndour & Le Super Étoile de Dakar (lundi 28 juin)",
+   "Gregory Porter (mercredi 7 juillet)",
+   "Chilly Gonzales (vendredi 9 juillet)",
+   "Yazz Ahmed (vendredi 25 juin)",
+   "D.K. Harrell (samedi 26 juin)",
+   "Thanda Choir (lundi 28 juin)",
+   "Morcheeba (mardi 29 juin)",
+   "Anouar Brahem (vendredi 2 juillet)",
+   "André Manoukian avec l'Orchestre national de Lyon (vendredi 2 juillet)",
+   "Youssoupha Gospel Symphonique Experience (lundi 5 juillet)",
+   "Thomas Dutronc (mardi 6 juillet)",
+   "Rita Payés & Lucía Fumero (mardi 6 juillet)",
+   "The Womack Sisters (mercredi 7 juillet)",
+   "Seu Jorge (jeudi 8 juillet)",
+   "Mari Froes (jeudi 8 juillet)"
   ],
-  "lineup_note": "Artistes de l'édition 2026 : la programmation 2027 n'est pas encore annoncée.",
+  "lineup_note": "17 premiers noms de la 46e édition, annoncés le 25 novembre 2026 : liste de la page Artistes du site officiel, dates des soirées (toutes au Théâtre antique, à 20 h 30) d'après le JDS. Ibrahim Maalouf, Beth Hart, Youssou Ndour, Gregory Porter et Chilly Gonzales, mis en avant dans l'annonce, sont placés en premier ; les autres suivent l'ordre des soirées. Le reste de la programmation sera annoncé plus tard.",
   "about": "Festival de jazz et de musiques apparentées, organisé chaque été dans le Théâtre antique de Vienne, à environ 30 km de Lyon. Une quinzaine de soirées de concerts et plusieurs scènes.",
   "access": [
-   "Théâtre antique de Vienne (Isère), à environ 30 km de Lyon",
-   "Parking Saint-Marcel à proximité immédiate du théâtre ; parkings relais parfois mis en place en périphérie",
-   "Transports en commun conseillés pour éviter la recherche de stationnement"
+   "Train : TER depuis Lyon Perrache, Lyon Jean-Macé, Lyon Part-Dieu et Chasse-sur-Rhône, en moins de 30 minutes jusqu'à Vienne ; un TER spécial repart chaque soir après les concerts vers Chasse-sur-Rhône et Lyon Part-Dieu (horaires 2027 publiés au printemps).",
+   "Billet de train aller-retour à 9 € (réservation à partir du 1er mai) ou formule train + concert à prix de la place + 5 €, réservable jusqu'au 19 juin 2027.",
+   "Parkings relais gratuits au nord, au sud et à l'est de Vienne, avec navettes gratuites pendant le festival (sauf les 27 juin et 4 juillet) ; navette « All Night » la nuit du 11 juillet.",
+   "Parkings payants en centre-ville : gare SNCF, Saint-Marcel, Centre Ancien, Petite Vitesse, et Saint-Romain-en-Gal (environ 15 minutes à pied du théâtre).",
+   "Vélo : 90 places de stationnement supplémentaires au Jardin de Cybèle."
   ],
   "tips": [
    "Placement libre au Théâtre antique, sans numérotation : arriver tôt pour bien se placer",
@@ -2069,10 +2104,30 @@
    [
     "JDS : programme, tarifs et accès",
     "https://www.jds.fr/lyon/manifestations/festival/festival-jazz-vienne-170520_A"
+   ],
+   [
+    "Jazz à Vienne : billetterie et tarifs 2027",
+    "https://jazzavienne.com/en/tickets-pricing"
+   ],
+   [
+    "Jazz à Vienne : venir au festival (2027)",
+    "https://jazzavienne.com/en/getting-here"
+   ],
+   [
+    "Jazz à Vienne : artistes 2027",
+    "https://jazzavienne.com/en/artistes?type=1"
+   ],
+   [
+    "JDS : les 17 premiers artistes 2027 (25/11/2026)",
+    "https://www.jds.fr/lyon/actu/jazz-a-vienne-2027-les-premiers-artistes-annonces-pour-la-46e-edition-au-theatre-antique-1862443_A"
+   ],
+   [
+    "mesinfos : fréquentation 2026 (21/07/2026)",
+    "https://mesinfos.fr/38200-vienne/jazz-a-vienne-2026-frequentation-en-baisse-pour-cause-de-canicule-335700.html"
    ]
   ],
-  "visiteurs": null,
-  "visiteurs_note": "",
+  "visiteurs": 210000,
+  "visiteurs_note": "Édition 2026 (45e, 17 jours) : environ 210 000 personnes, dont 87 000 spectateurs payants au Théâtre antique et 102 000 sur le site gratuit de Cybèle, d'après mesinfos (21/07/2026), en baisse par rapport à 2025 (222 000) à cause de la canicule.",
   "slug": "jazz-a-vienne",
   "name": "Jazz à Vienne",
   "city": "Vienne (Isère)",
@@ -2081,7 +2136,18 @@
    45.5221,
    4.8803
   ],
-  "nom_seo": "Festival Jazz à Vienne"
+  "nom_seo": "Festival Jazz à Vienne",
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Venir au festival (édition 2027)",
+    "https://jazzavienne.com/en/getting-here"
+   ],
+   [
+    "Billetterie et tarifs 2027",
+    "https://jazzavienne.com/en/tickets-pricing"
+   ]
+  ]
  },
  {
   "short": "",
