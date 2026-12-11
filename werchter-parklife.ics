@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:werchter-parklife-20270619@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Werchter Parklife
+LOCATION:Festivalpark\, Werchter
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/werchter-parklife.html
+URL:https://www.werchterparklife.be
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cabourg-mon-amour-20270617@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:Cabourg\, Mon Amour
+LOCATION:Plage de Cap Cabourg
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/cabourg-mon-amour.html
+URL:https://cabourgmonamour.fr
+END:VEVENT
+END:VCALENDAR
