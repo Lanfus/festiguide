@@ -2980,12 +2980,15 @@
    "RER B, station Parc des Expositions",
    "Bus 350 depuis Porte de la Chapelle (2026), et forfaits bus depuis plusieurs villes",
    "Parking P3 à 20 € par 24 h en 2026, accès par l'A1 et l'A104",
-   "Horaires 2026 : 20h30 à 6h15 chaque nuit"
+   "Horaires 2026 : 20h30 à 6h15 chaque nuit",
+   "En voiture : depuis l'A1, sortie A4/A104 direction Parc des Expositions, ou sortie 2 de l'A104 ; entrée véhicules par l'entrée Visiteurs de Paris Nord Villepinte (édition 2026)"
   ],
   "tips": [
    "Réservé aux 18 ans et plus, pièce d'identité exigée à l'entrée",
    "Vérifier les horaires du RER B avant de partir : en 2026, des travaux avançaient le dernier train du vendredi",
-   "Les horaires de passage sortent souvent le jour même ; des casiers sont réservables à l'avance"
+   "Les horaires de passage sortent souvent le jour même ; des casiers sont réservables à l'avance",
+   "Fouille des sacs obligatoire : arrive tôt ; dernière entrée à 4 h (édition 2026)",
+   "Nourriture et boissons extérieures interdites, gourdes comprises (édition 2026)"
   ],
   "official": "https://dreamnation.fr",
   "sources": [
@@ -3004,6 +3007,10 @@
    [
     "Shotgun : édition 2026",
     "https://shotgun.live/fr/festivals/dream-nation-festival-2026"
+   ],
+   [
+    "Dream Nation : FAQ (édition 2026)",
+    "https://dreamnation.fr/faq-2/"
    ]
   ],
   "visiteurs": null,
@@ -3015,6 +3022,16 @@
   "geo": [
    48.956,
    2.5323
+  ],
+  "liens": [
+   [
+    "FAQ",
+    "https://dreamnation.fr/faq-2/"
+   ],
+   [
+    "Billetterie",
+    "https://dreamnation.fr/billetterie/"
+   ]
   ]
  },
  {
@@ -3427,12 +3444,15 @@
    "Gare TGV d'Aix à quelques kilomètres du centre, reliée par la navette ligne 40",
    "Aéroport Marseille Provence desservi par cars vers le centre d'Aix",
    "Parkings-relais gardés avec navettes gratuites ; covoiturage via l'application Karos",
-   "Billetterie au Palais de l'ancien Archevêché"
+   "Billetterie au Palais de l'ancien Archevêché",
+   "Navettes électriques Diablines dans le centre piéton, du lundi au samedi",
+   "Environ 9 500 places dans les parkings du centre, et parkings-relais avec navettes gratuites"
   ],
   "tips": [
    "Suivre l'annonce du programme du 4 décembre : en 2026, les abonnements ouvraient fin janvier et les places à l'unité début février",
    "Loger dans la vieille ville évite les retours tardifs ; une navette de nuit vers Marseille existait en 2026",
-   "Penser aux parkings-relais, le centre étant très fréquenté en juillet"
+   "Penser aux parkings-relais, le centre étant très fréquenté en juillet",
+   "Calendrier 2027 annoncé : programme détaillé le 19 janvier, abonnements dès le 28 janvier, places à l'unité dès le 2 février"
   ],
   "official": "https://www.festival-aix.com",
   "sources": [
@@ -3447,6 +3467,14 @@
    [
     "Festival d'Aix : votre séjour à Aix",
     "https://festival-aix.com/en/information/your-stay-aix"
+   ],
+   [
+    "Festival d'Aix : programme 2027",
+    "https://www.festival-aix.com/en/2027-programme/about"
+   ],
+   [
+    "Festival d'Aix : votre séjour",
+    "https://www.festival-aix.com/en/information/your-stay-aix"
    ]
   ],
   "visiteurs": null,
@@ -3458,6 +3486,16 @@
   "geo": [
    43.536,
    5.3879
+  ],
+  "liens": [
+   [
+    "Votre séjour à Aix (accès, parkings)",
+    "https://www.festival-aix.com/en/information/your-stay-aix"
+   ],
+   [
+    "Programme 2027",
+    "https://www.festival-aix.com/en/2027-programme/about"
+   ]
   ]
  },
  {
@@ -4181,24 +4219,29 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "James Blunt (lundi 12 juillet)",
-   "Tom Jones (mercredi 21 juillet)",
-   "Europe (vendredi 16 juillet)",
-   "Vianney (samedi 24 juillet)",
-   "Jean-Louis Aubert",
-   "Zazie (mardi 27 juillet)",
-   "Axel Bauer (mardi 27 juillet)",
-   "SatchVai : Joe Satriani et Steve Vai (jeudi 15 juillet)"
+   "James Blunt (12 juillet)",
+   "SatchVai : Joe Satriani et Steve Vai (15 juillet)",
+   "Europe (16 juillet)",
+   "Tom Jones (21 juillet)",
+   "Vianney (24 juillet)",
+   "Axel Bauer et Zazie (27 juillet)",
+   "Jean-Louis Aubert (28 juillet)"
   ],
-  "lineup_note": "Premiers concerts du IN 2027 au Théâtre Jean-Deschamps, annoncés par le festival le 3 décembre 2026 (site officiel : article et agenda des spectacles). La date de Jean-Louis Aubert n'est pas encore affichée sur le site officiel (MaWebTV indique le mercredi 28 juillet). Deux soirées de danse (Ballet de Barcelone le 8 juillet, « Étoiles d'aujourd'hui, étoiles de demain » le 10 juillet) complètent cette première annonce. Têtes d'affiche de 2026 pour mémoire : Chris Isaak, Christophe Maé, Tom Odell, Franz Ferdinand, Booba.",
+  "lineup_note": "Premiers concerts du festival IN 2027 au Théâtre Jean-Deschamps, d'après l'agenda officiel (relevé du 12/12/2026) ; le programme comprend aussi deux soirées de danse (Ballet de Barcelone le 8 juillet, « Étoiles d'aujourd'hui, étoiles de demain » le 10 juillet). La suite n'est pas publiée.",
   "about": "Festival d'été dans la Cité médiévale de Carcassonne : concerts de têtes d'affiche dans le théâtre en plein air Jean-Deschamps, soirées documentaires au Château comtal et festival « OFF » dans la ville basse.",
   "access": [
    "Concerts IN au Théâtre Jean-Deschamps, dans la Cité",
-   "Soirées documentaires au Château comtal, 1 rue Viollet-le-Duc"
+   "Soirées documentaires au Château comtal, 1 rue Viollet-le-Duc",
+   "En train : environ 30 min à pied de la gare de Carcassonne jusqu'à la Cité ; la ligne 3 du réseau RTCA dessert la porte Narbonnaise (vérifier l'heure du dernier bus)",
+   "En voiture : A61 sortie 24 « Carcassonne Est », puis suivre « Cité » ; parkings municipaux près des entrées de la Cité",
+   "Depuis l'aéroport : navette RTCA avec arrêts à la Cité, au square Gambetta et à la gare"
   ],
   "tips": [
    "Les soirées documentaires d'ouverture étaient gratuites en 2026, mais sur réservation",
-   "Le festival OFF propose des animations gratuites en ville tout l'été : pratique pour compléter une soirée"
+   "Le festival OFF propose des animations gratuites en ville tout l'été : pratique pour compléter une soirée",
+   "Portes ouvertes en moyenne 1 h avant le spectacle ; sortie définitive",
+   "Interdits d'après la FAQ officielle : sacs de plus de 15 L, sacs à dos, verre, canettes, glacières, chaises pliantes ; petites bouteilles d'eau de 50 cl acceptées sans bouchon",
+   "Billets ni échangés ni remboursés ; spectacles en plein air sauf la scène couverte du Théâtre Jean-Deschamps"
   ],
   "official": "https://www.festivaldecarcassonne.fr",
   "sources": [
@@ -4229,6 +4272,14 @@
    [
     "Grand Carcassonne Tourisme : Festival de Carcassonne",
     "https://www.grand-carcassonne-tourisme.fr/temps-fort/festival-de-carcassonne/"
+   ],
+   [
+    "Festival de Carcassonne : comment venir",
+    "https://www.festivaldecarcassonne.fr/article-page/comment-venir-se-loger"
+   ],
+   [
+    "Festival de Carcassonne : FAQ",
+    "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
    ]
   ],
   "visiteurs": null,
@@ -4241,7 +4292,25 @@
    43.2078,
    2.3491
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
+   ],
+   [
+    "Comment venir et se loger",
+    "https://www.festivaldecarcassonne.fr/article-page/comment-venir-se-loger"
+   ],
+   [
+    "Accueil des personnes à mobilité réduite",
+    "https://www.festivaldecarcassonne.fr/article-page/accueil-des-personnes-mobilite-reduite"
+   ],
+   [
+    "Comment réserver ses places",
+    "https://www.festivaldecarcassonne.fr/article-page/comment-reserver-ses-places"
+   ]
+  ]
  },
  {
   "short": "",
@@ -4811,13 +4880,18 @@
    "Cars BreizhGo depuis Brest, Carhaix ou Quimper : 2 € le trajet, sans réservation, mais pas de car la nuit après les concerts",
    "Bateau Brest – Le Fret en 30 min (9 €), puis navette gratuite jusqu'au festival",
    "Navettes à 2 € entre les communes de la presqu'île (Camaret, Lanvéoc, Telgruc, Le Fret) et le site, pendant les concerts",
-   "Parkings à côté du site dès le vendredi 7 h ; camping-cars et vans acceptés sur des parkings réservés"
+   "Parkings à côté du site dès le vendredi 7 h ; camping-cars et vans acceptés sur des parkings réservés",
+   "Une seule route mène à la presqu'île de Crozon : partir tôt le vendredi ; site rue de la Rade à Lanvéoc",
+   "Parkings gratuits à côté du site, ouverts le vendredi dès 7 h, avec places PMR et motos (édition 2027)"
   ],
   "tips": [
    "Le camping est gratuit et sans réservation, avec une zone plus calme pour les nuits",
    "Paiement en « Gwenneg » sur bracelet ou carte, rechargeable en ligne : il n'y a pas de distributeur sur le site",
    "Gourde acceptée vide à l'entrée ; verre et alcool extérieur interdits",
-   "Une crêpe offerte à chaque festivalier venu à vélo"
+   "Une crêpe offerte à chaque festivalier venu à vélo",
+   "Camping gratuit avec le billet, du vendredi 8 h au lundi midi, seulement pour les jours du billet ; espace familles séparé",
+   "Consignes gratuites à l'entrée du camping et de l'espace concerts",
+   "Paiement Gwenneg : crée ton compte en ligne avec ton numéro de billet pour te faire rembourser le solde ; le support de l'an dernier ne marche plus"
   ],
   "official": "https://www.festivalduboutdumonde.com/",
   "sources": [
@@ -4848,6 +4922,18 @@
    [
     "Le Télégramme : premiers artistes 2027 et concert hors les murs (10/12/2026)",
     "https://www.letelegramme.fr/culture-loisirs/festivals/bout-du-monde/decouvrez-les-premiers-artistes-de-la-programmation-du-festival-du-bout-du-monde-7176917.php"
+   ],
+   [
+    "Bout du Monde : manger",
+    "https://www.festivalduboutdumonde.com/preparer-ma-venue/manger"
+   ],
+   [
+    "Bout du Monde : dormir",
+    "https://www.festivalduboutdumonde.com/preparer-ma-venue/dormir"
+   ],
+   [
+    "Bout du Monde : entrer",
+    "https://www.festivalduboutdumonde.com/preparer-ma-venue/entrer"
    ]
   ],
   "visiteurs": null,
@@ -4860,7 +4946,21 @@
    48.2396,
    -4.4679
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Préparer ma venue",
+    "https://www.festivalduboutdumonde.com/preparer-ma-venue"
+   ],
+   [
+    "Sur place : plan et secours",
+    "https://www.festivalduboutdumonde.com/sur-place"
+   ],
+   [
+    "Accessibilité",
+    "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
+   ]
+  ]
  },
  {
   "short": "",
@@ -5413,14 +5513,33 @@
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
-   "Sting"
+   "Sting",
+   "Suzane",
+   "Adèle Castillon",
+   "Teddybear",
+   "Eva",
+   "A6EL",
+   "Supremnova",
+   "Mosimann",
+   "Kassav'",
+   "Ino Casablanca",
+   "Jean-Louis Aubert",
+   "Sam Sauvage",
+   "Noël Minitel"
   ],
   "lineup_note": "Seul nom annoncé relevé : Sting, le 13 juillet 2027 au stade Marcel-Michelin.",
   "about": "Festival de musiques actuelles à Clermont-Ferrand. En 2027, un concert exceptionnel de Sting est prévu au stade Marcel-Michelin. Les concerts du festival ont lieu place du 1er Mai.",
-  "access": [],
+  "access": [
+   "En train : gare de Clermont-Ferrand à environ 10 minutes à pied de la place du 1er-Mai",
+   "Tram ligne A, arrêt « 1er Mai », renforcé pendant le festival ; bus E1, E2 et P37",
+   "Pas de parking du festival : parkings-relais Les Pistes et CHU Henri-Dunant, gratuits avec un titre de transport",
+   "En voiture : sortie 15 « Clermont-Ferrand Centre » puis direction « Premier Mai » ; à vélo, stations C.vélo Cataroux et République"
+  ],
   "tips": [
    "Billets disponibles avec le Pass Culture et le Pass Région Auvergne-Rhône-Alpes",
-   "Le concert de Sting du 13 juillet 2027 se tient au stade Marcel-Michelin, hors pass du festival : FAQ dédiée sur le site officiel"
+   "Le concert de Sting du 13 juillet 2027 se tient au stade Marcel-Michelin, hors pass du festival : FAQ dédiée sur le site officiel",
+   "Bracelet nominatif : ne l'enlève pas avant la fin de ton pass",
+   "Pas d'espèces sur le site : carte prépayée à l'entrée (1 € d'activation) ; verre, canettes et poches à eau interdits"
   ],
   "official": "https://www.europavoxfestivals.com/",
   "sources": [
@@ -5439,6 +5558,14 @@
    [
     "Europavox : billetterie officielle",
     "https://europavox.soticket.net/"
+   ],
+   [
+    "Europavox : FAQ venir au festival",
+    "https://www.europavoxfestivals.com/faq/faq-venir-au-festival/"
+   ],
+   [
+    "Europavox : FAQ sur place",
+    "https://www.europavoxfestivals.com/faq/faq-sur-place/"
    ]
   ],
   "visiteurs": null,
@@ -5450,6 +5577,20 @@
   "geo": [
    45.787,
    3.1127
+  ],
+  "liens": [
+   [
+    "FAQ : venir au festival",
+    "https://www.europavoxfestivals.com/faq/faq-venir-au-festival/"
+   ],
+   [
+    "FAQ : sur place",
+    "https://www.europavoxfestivals.com/faq/faq-sur-place/"
+   ],
+   [
+    "FAQ : accessibilité",
+    "https://www.europavoxfestivals.com/faq/faq-accessibilite/"
+   ]
   ]
  },
  {
@@ -5506,9 +5647,13 @@
    "Paul Lay & Lemanic Modern Ensemble (8 mai)"
   ],
   "lineup_note": "Premiers noms de la 46e édition, publiés sur le site officiel le 27 novembre 2026 ; la suite de la programmation viendra plus tard.",
-  "about": "Festival de jazz à Coutances, dans la Manche. 46e édition en 2027.",
+  "about": "Festival de jazz à Coutances, dans la Manche, dont la 46e édition a lieu en 2027. Il occupe plusieurs salles et des « villages » au centre-ville, avec restauration, bars et animations, et une large part de concerts gratuits (déambulations, fanfares, Jazz in bars).",
   "access": [
-   "Billetterie à l'accueil des Unelles, en ligne ou par téléphone au 02 33 76 78 68"
+   "Billetterie à l'accueil des Unelles, en ligne ou par téléphone au 02 33 76 78 68",
+   "En train : TER vers Coutances depuis Rennes, Cherbourg et Caen ; depuis Paris, changement à Caen ou Lison",
+   "Édition 2026 : parking gratuit « spécial JSLP » près de la gare (rue des Courtilles), avec un bus toutes les 15 minutes vers le centre",
+   "À vélo : grand parc à vélos square de l'Évêché, recharge de batterie gratuite à l'office de tourisme",
+   "Covoiturage avec l'appli Mobicoop et autostop organisé Rezo Pouce (édition 2026)"
   ],
   "tips": [
    "Prendre l'abonnement (21 €) si tu vas à plusieurs concerts : 6 € de moins par billet et achat prioritaire en mars",
@@ -5528,6 +5673,14 @@
    [
     "Jazz sous les pommiers : premiers noms 2027 (27/11/2026)",
     "https://www.jazzsouslespommiers.com/actualites_2027/festival-2027-les-premiers-noms/"
+   ],
+   [
+    "Jazz sous les Pommiers : transports et accès",
+    "https://www.jazzsouslespommiers.com/transports-et-acces/"
+   ],
+   [
+    "Jazz sous les Pommiers : accessibilité",
+    "https://www.jazzsouslespommiers.com/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -5540,7 +5693,21 @@
    49.0552,
    -1.4451
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Transports et accès (édition 2026)",
+    "https://www.jazzsouslespommiers.com/transports-et-acces/"
+   ],
+   [
+    "Infos pratiques (édition 2026)",
+    "https://www.jazzsouslespommiers.com/infos-pratiques/"
+   ],
+   [
+    "Accessibilité (édition 2026)",
+    "https://www.jazzsouslespommiers.com/accessibilite/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -5855,18 +6022,23 @@
    "Obongjayar"
   ],
   "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
-  "about": "Festival de jazz de Nice, organisé en juillet. Il se joue sur deux scènes : la place Masséna et le Théâtre de Verdure.",
+  "about": "Né en 1948 et présenté par la Ville de Nice comme le premier festival de jazz au monde. Après des années aux Arènes de Cimiez, il s'est installé en 2011 au jardin Albert-Ier, entre mer et place Masséna, avec la scène Masséna et le Théâtre de Verdure. L'édition 2026 comptait 2 scènes et 18 concerts.",
   "access": [
    "Tram : ligne 1 station Masséna, lignes 2 et 3 station Jean Médecin",
    "Train : descendre à la gare SNCF Nice Ville",
    "Voiture : A8 sortie 50 (Nice - Promenade des Anglais) ; 5 parkings-relais Parcazur gardés",
-   "Dernier tram depuis Masséna vers Hôpital Pasteur à 1h06"
+   "Dernier tram depuis Masséna vers Hôpital Pasteur à 1h06",
+   "En train : gare de Nice-Ville, puis tram ou à pied",
+   "Parking Nicétoile : 5 h pour 5 € sur présentation du billet du jour (édition 2026)",
+   "Vélos en libre-service Lime et Pony, avec stationnement temporaire sur la Promenade des Anglais face à l'entrée (édition 2026)"
   ],
   "tips": [
    "Toute sortie est définitive",
    "Pique-niques, sièges pliables, appareils photo et caméras sont refusés à l'entrée",
    "Paiement en espèces ou par carte sur les stands, mais pas de distributeur dans l'enceinte",
-   "Pas d'âge minimum, mais le festival déconseille de venir avec des enfants de moins de 3 ans ; poussettes acceptées"
+   "Pas d'âge minimum, mais le festival déconseille de venir avec des enfants de moins de 3 ans ; poussettes acceptées",
+   "Pas de distributeur de billets sur le site : les stands acceptent espèces et carte (édition 2026)",
+   "Accessibilité : remplir à l'avance le formulaire Handi-accueil ; interprète LSF et gilets vibrants sur demande (édition 2026)"
   ],
   "official": "https://www.nicejazzfest.fr/en/",
   "sources": [
@@ -5889,6 +6061,14 @@
    [
     "Nice Jazz Festival : accès (site officiel)",
     "https://www.nicejazzfest.fr/en/venir"
+   ],
+   [
+    "Nice Jazz Festival : histoire",
+    "https://www.nicejazzfest.fr/en/historique"
+   ],
+   [
+    "Nice Jazz Festival : accessibilité",
+    "https://www.nicejazzfest.fr/en/accessibilite"
    ]
   ],
   "visiteurs": null,
@@ -5901,7 +6081,21 @@
    43.7032,
    7.2528
   ],
-  "lineup_edition": "2026"
+  "lineup_edition": "2026",
+  "liens": [
+   [
+    "Accessibilité",
+    "https://www.nicejazzfest.fr/en/accessibilite"
+   ],
+   [
+    "FAQ",
+    "https://www.nicejazzfest.fr/en/faq"
+   ],
+   [
+    "Venir au festival",
+    "https://www.nicejazzfest.fr/en/venir"
+   ]
+  ]
  },
  {
   "short": "",
@@ -6763,17 +6957,21 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival international de piano créé en 1981, en Provence. Les concerts du soir se jouent dans le parc du château de Florans, d'autres au cloître de l'abbaye de Silvacane. France Musique enregistre une partie des concerts.",
+  "about": "Festival international de piano créé en 1981 à La Roque-d'Anthéron par le maire Paul Onoratini et René Martin. Il se tient surtout dans le parc du château de Florans, sous une conque acoustique installée dans une clairière, un parc fermé au public le reste de l'année. La première édition comptait 12 concerts.",
   "access": [
    "Navette Aix-en-Provence / La Roque-d'Anthéron pour les concerts du soir au Parc de Florans : 6 €, sur réservation",
    "Gare d'Aix-en-Provence TGV à 40 km (45 min) ; gare d'Avignon TGV à 57,5 km (1h)",
    "Parking réservé et gardé à l'extérieur nord du parc pendant les concerts",
-   "Parking PMR/PSH dans le parc avec navette électrique jusqu'à la scène"
+   "Parking PMR/PSH dans le parc avec navette électrique jusqu'à la scène",
+   "Navette depuis Aix-en-Provence (édition 2026) : départ de l'hôtel Renaissance, 256 avenue de Pérouse, 1 h 15 avant le concert",
+   "Parking réservé du parc par la RD23, autres parkings dans le village",
+   "Covoiturage gratuit via covoiturage-simple.com/festivalpianolaroque ; transports en commun : réseau Zou! de la Région Sud"
   ],
   "tips": [
    "Moins de 30 ans : moitié prix sur tout, soit un concert du soir au parc dès 10 €",
    "Un enfant de moins de 18 ans entre gratuitement avec chaque place plein tarif (sur justificatif)",
-   "Plateau-repas réservable avec le billet (27 € en 2026)"
+   "Plateau-repas réservable avec le billet (27 € en 2026)",
+   "Sacs contrôlés à l'entrée du parc : évite les gros sacs à dos (édition 2026)"
   ],
   "official": "https://www.festival-piano.com/",
   "sources": [
@@ -6788,6 +6986,14 @@
    [
     "Festival de La Roque-d'Anthéron : accès (site officiel)",
     "https://www.festival-piano.com/fpr_editorial/venir-au-festival/"
+   ],
+   [
+    "La Roque-d'Anthéron : histoire",
+    "https://www.festival-piano.com/fpr_editorial/histoire/"
+   ],
+   [
+    "La Roque-d'Anthéron : accessibilité",
+    "https://www.festival-piano.com/fpr_editorial/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -6799,6 +7005,20 @@
   "geo": [
    43.7166,
    5.3165
+  ],
+  "liens": [
+   [
+    "Venir au festival (édition 2026)",
+    "https://www.festival-piano.com/fpr_editorial/venir-au-festival/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.festival-piano.com/fpr_editorial/accessibilite/"
+   ],
+   [
+    "Histoire du festival",
+    "https://www.festival-piano.com/fpr_editorial/histoire/"
+   ]
   ]
  },
  {
@@ -8397,17 +8617,34 @@
    "Superbus",
    "Suzane",
    "Pierre de Maere",
-   "Flo Delavega"
+   "Flo Delavega",
+   "Eva",
+   "Sam Sauvage",
+   "Yann Muller",
+   "Typhee",
+   "Ensemble!!!",
+   "Yaniss Odua & FNX",
+   "Manon Lisa",
+   "St Graal",
+   "Nava",
+   "Antes & Madzes",
+   "Mystically"
   ],
   "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival en Ardèche, à Ruoms. Il fête ses 20 ans en 2027, sur deux scènes : la Scène Étoile et la Scène Météore.",
   "access": [
    "Réseau de 19 lignes de navettes : 1 ligne en rotation continue entre le centre de Ruoms et le site, 18 lignes depuis des villes et villages d'Ardèche",
-   "Navettes ouvertes à tous les festivaliers"
+   "Navettes ouvertes à tous les festivaliers",
+   "Pas de gare à Ruoms : train jusqu'à Montélimar (environ 50 km) ou Valence (environ 90 km), puis cars régionaux (lignes X76 et E15) ; vérifier les retours de nuit",
+   "En voiture : A7 sortie Montélimar Nord (depuis le nord) ou Bollène (depuis le sud), puis parkings gratuits fléchés à Ruoms ; stationnement interdit route de Lagorce",
+   "Navettes 2027 sur réservation : 3 € (ligne A), 6 € (lignes B à M), 10 € (lignes N et R, nouvelle ligne depuis Barjac), 2 € de plus à partir du 14 juin 2027",
+   "À pied : environ 20 minutes depuis le Super U de Ruoms par un chemin balisé"
   ],
   "tips": [
    "Consigne payante à l'entrée du festival",
-   "Tarif réduit à 26 € sur le billet journée pour les moins de 12 ans, avec pièce d'identité"
+   "Tarif réduit à 26 € sur le billet journée pour les moins de 12 ans, avec pièce d'identité",
+   "Paiement uniquement en cashless sur tout le festival (bracelet ou carte rechargeable en ligne) (édition 2027)",
+   "Accessibilité : plateforme PMR/PSH de 50 places sur réservation, parking réservé et navette adaptée sur inscription"
   ],
   "official": "https://aluna-festival.fr/",
   "sources": [
@@ -8422,6 +8659,14 @@
    [
     "Aluna Festival : accès (site officiel)",
     "https://aluna-festival.fr/navettes-aluna/"
+   ],
+   [
+    "Aluna Festival : venir au festival",
+    "https://aluna-festival.fr/venir-au-festival/"
+   ],
+   [
+    "Aluna Festival : infos pratiques",
+    "https://aluna-festival.fr/infos-pratiques-festival-ardeche/"
    ]
   ],
   "visiteurs": null,
@@ -8434,7 +8679,21 @@
    44.4506,
    4.347
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Venir au festival (accès, navettes)",
+    "https://aluna-festival.fr/venir-au-festival/"
+   ],
+   [
+    "Infos pratiques",
+    "https://aluna-festival.fr/infos-pratiques-festival-ardeche/"
+   ],
+   [
+    "Accessibilité PMR/PSH",
+    "https://aluna-festival.fr/pmr-psh/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -10099,7 +10358,8 @@
    "Le pass Music donne accès aux concerts et clubs à partir de 19 h, mais pas aux showcases professionnels.",
    "Échange ton billet contre un bracelet à la billetterie centrale avant ton premier concert.",
    "Des bouchons d'oreille en mousse sont distribués gratuitement à l'entrée des concerts.",
-   "C'est un festival de découvertes : repère quelques noms dans le programme et circule d'une salle à l'autre, elles sont à quelques minutes à pied."
+   "C'est un festival de découvertes : repère quelques noms dans le programme et circule d'une salle à l'autre, elles sont à quelques minutes à pied.",
+   "Un accompagnateur de personne handicapée entre gratuitement (édition 2026)"
   ],
   "official": "https://mama-musicandconvention.com/en/",
   "sources": [
@@ -10485,7 +10745,8 @@
    "Pas de camping du festival (centre-ville) : hébergements sur le site de l'office de tourisme de Vence",
    "Fontaine d'eau potable au milieu de la place ; vestiaire pour les objets interdits",
    "Revente des billets achetés sur le site officiel via Reelax",
-   "Plateforme PMR, toilettes adaptées et dépose-minute sur demande au 04 93 58 40 17"
+   "Plateforme PMR, toilettes adaptées et dépose-minute sur demande au 04 93 58 40 17",
+   "Vestiaire à 1 € pour les casques de moto à l'entrée, avenue de la Résistance (édition 2026)"
   ],
   "official": "https://www.nuitsdusud.com/",
   "sources": [
@@ -10872,7 +11133,7 @@
     "tarif réduit appliqué à tous"
    ]
   ],
-  "prices_note": "Fourchette et réductions relevées le 11/12/2026 sur la page « Comment réserver ? » du site officiel. La page ne précise pas l'édition : ce sont a priori les tarifs de l'édition 2026, puisque la programmation 2027 sera publiée en avril 2027. Abonnements Tempo et Maestro d'après la fiche de Haute-Loire Tourisme pour l'édition 2027. Billets ni remboursés ni échangés.",
+  "prices_note": "Fourchette de 9 à 95 € relevée le 12/12/2026 sur la page « Comment réserver ? », qui cite l'ouverture de la billetterie le 5 mai 2026 : ce sont les tarifs de l'édition 2026. Tarifs 2027 non publiés. Billets ni remboursés ni échangés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -10884,7 +11145,9 @@
    "Tu as moins de 28 ans ? Le tarif réduit fait environ moitié prix, justificatif à montrer à l'entrée de chaque concert.",
    "Une heure avant chaque concert, les places restantes passent au tarif réduit (sans choix de placement).",
    "Les billets payés ne sont ni remboursés ni échangés. Retire-les au plus tard une heure avant le concert au bureau d'information touristique de La Chaise-Dieu.",
-   "En plus des concerts payants, le festival propose des sérénades gratuites et des conférences."
+   "En plus des concerts payants, le festival propose des sérénades gratuites et des conférences.",
+   "Les concerts commencent à l'heure précise : en retard, la place n'est plus garantie (édition 2026)",
+   "Concerts déconseillés aux moins de 7 ans ; places pour fauteuils limitées selon les lieux, à signaler à la réservation"
   ],
   "official": "https://www.chaise-dieu.com/en/",
   "sources": [
@@ -10923,6 +11186,10 @@
    [
     "61e festival (édition 2027)",
     "https://www.chaise-dieu.com/le-festival/61e-festival/"
+   ],
+   [
+    "Programmation",
+    "https://www.chaise-dieu.com/programmation/"
    ]
   ]
  },
@@ -11681,27 +11948,61 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site et la page Facebook officiels.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non publiés. Le festival vend des billets 1 jour et des forfaits 3 jours, qui donnent accès à tous les concerts et animations des jours choisis.",
+  "price_from": 35,
+  "price_label": "dès 35 € le billet 1 jour (2027)",
+  "prices": [
+   [
+    "Billet 1 jour 2027, adulte (16 ans et +)",
+    "35 €"
+   ],
+   [
+    "Billet 1 jour 2027, 6-15 ans",
+    "3 €"
+   ],
+   [
+    "Forfait 3 jours 2027, adulte",
+    "70 €"
+   ],
+   [
+    "Forfait 3 jours 2027, 6-15 ans",
+    "6 €"
+   ],
+   [
+    "Forfait de Noël 2027, 3 jours adulte (1 500 forfaits)",
+    "60 €"
+   ],
+   [
+    "Moins de 6 ans",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 hors frais de location, relevés le 12/12/2026 sur la billetterie officielle. Forfait de Noël limité à 1 500 forfaits adultes. Accompagnateur gratuit pour une personne handicapée titulaire d'une carte « besoin d'accompagnement ».",
   "last_label": "",
   "last_dates": "",
   "lineup": [
    "Deluxe",
+   "HK",
    "Shantel",
    "Dubioza Kolektiv",
    "Antti Paalanen",
    "Gipsy Kings by Diego Baliardo",
    "Fleuves",
+   "North Cape",
+   "Green Lads",
+   "Les Yeux Noirs",
    "Balkan Paradise Orchestra",
+   "Factoria Circular",
    "Dafné Kritharas",
    "Lavinia Mancusi",
-   "Pêr-Vari Kervarec",
    "Klara Ninn",
-   "Haïdouti Orkestar"
+   "Startijenn",
+   "Luiza",
+   "Haïdouti Orkestar",
+   "Pêr-Vari Kervarec",
+   "Ladislava",
+   "Plouz&Foen"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "21 premiers noms de l'édition 2027 relevés sur le site officiel le 12/12/2026 ; suite annoncée au printemps.",
   "about": "Festival de chants de marins à Paimpol. 17e édition en 2027, sur le thème « de la mer Noire à la Baltique ». Environ 200 bateaux traditionnels font escale dans le port, et près de 2 000 bénévoles participent à chaque édition.",
   "access": [
    "Train : TGV jusqu'à Guingamp (depuis Paris ou Brest), puis TER Guingamp – Paimpol en 30 minutes",
@@ -11713,7 +12014,9 @@
    "Pas de camping du festival : camping municipal de Paimpol à réserver tôt, sinon s'éloigner de la ville",
    "Chiens interdits sur le site (sauf chiens guides)",
    "Revente des billets sur TicketSwap",
-   "Enfants de moins de 12 ans gratuits dans les TER BreizhGo avec un adulte payant"
+   "Enfants de moins de 12 ans gratuits dans les TER BreizhGo avec un adulte payant",
+   "Eau gratuite et bouchons d'oreilles au Bar à eau de l'espace Prévention, quai Morand",
+   "Guichet adapté aux personnes handicapées place de la République"
   ],
   "official": "https://www.paimpol-festival.bzh/",
   "sources": [
@@ -11736,6 +12039,14 @@
    [
     "Festival du Chant de Marin : programmation (site officiel)",
     "https://www.paimpol-festival.bzh/"
+   ],
+   [
+    "Festival du Chant de Marin : billetterie 2027",
+    "https://www.paimpol-festival.bzh/billetterie/"
+   ],
+   [
+    "Festival du Chant de Marin : prévention et accessibilité",
+    "https://www.paimpol-festival.bzh/infos-pratiques/prevention-accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -11748,7 +12059,21 @@
    48.7789,
    -3.0472
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Billetterie",
+    "https://www.paimpol-festival.bzh/billetterie/"
+   ],
+   [
+    "Plan du festival",
+    "https://www.paimpol-festival.bzh/infos-pratiques/plan-du-festival/"
+   ],
+   [
+    "Prévention et accessibilité",
+    "https://www.paimpol-festival.bzh/infos-pratiques/prevention-accessibilite/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -11797,7 +12122,9 @@
   "tips": [
    "Billets de la Grande Parade : pas de vente en ligne, à acheter dès leur mise en vente fin juillet",
    "Centre-ville fermé aux voitures en soirée pendant le festival : laisser la voiture au parking relais",
-   "Le Chalet des Filets Bleus, quai d'Aiguillon, vend billets, badges de soutien et affiche, et prend les inscriptions pour défiler à la Grande Parade"
+   "Le Chalet des Filets Bleus, quai d'Aiguillon, vend billets, badges de soutien et affiche, et prend les inscriptions pour défiler à la Grande Parade",
+   "Circulation et stationnement restreints au centre et près de la gare, surtout le jour de la Grande Parade : covoiturage conseillé (édition 2026)",
+   "Camping-cars : aires de service au parking du Porzou et au parking de la gare (édition 2026)"
   ],
   "official": "https://www.festivaldesfiletsbleus.bzh/",
   "sources": [
@@ -11819,6 +12146,16 @@
   "geo": [
    47.8977,
    -3.8993
+  ],
+  "liens": [
+   [
+    "Infos pratiques (édition 2026)",
+    "https://www.festivaldesfiletsbleus.bzh/infos.html"
+   ],
+   [
+    "Historique du festival",
+    "https://www.festivaldesfiletsbleus.bzh/historique.html"
+   ]
   ]
  },
  {
@@ -11894,6 +12231,10 @@
    [
     "Alcatraz : camping",
     "https://www.alcatraz.be/en/camping"
+   ],
+   [
+    "Alcatraz : historique des line-ups",
+    "https://www.alcatraz.be/en/history"
    ]
   ],
   "visiteurs": null,
@@ -12304,12 +12645,17 @@
   "lineup": [],
   "lineup_note": "",
   "about": "Festival de jazz à Rossignol, en Gaume (province de Luxembourg), sur trois jours à la mi-août, avec plus de 20 concerts et une large place au jazz belge. Il est porté par l'ASBL Gaume Jazz, dirigée par Jean-Pierre Bissot, qui organise aussi des concerts en hiver et au printemps et des stages de jazz.",
-  "access": [],
+  "access": [
+   "En train : ligne SNCB 162 (Bruxelles – Marbehan), descendre à la gare de Marbehan",
+   "En voiture : E411 sortie 26 (depuis le nord, direction Neufchâteau) ou sortie 30 (depuis le sud, direction Étalle), puis Tintigny ; depuis Liège, E25 vers Bastogne, sortie Neufchâteau",
+   "Covoiturage : le festival renvoie vers Carpool.be et Karzoo"
+  ],
   "tips": [
    "Le pass Early Bird est le moins cher : 90 € jusqu'au 31 janvier 2027, il passe ensuite à 98 €.",
    "Les moins de 12 ans entrent gratuitement et les 13-18 ans paient moitié prix : pratique pour venir en famille.",
    "Achète sur la billetterie liée depuis le site officiel gaume-jazz.com (Billetweb).",
-   "Pour les 4-14 ans, un stage musical « Les P'tits Gaumais du Jazz » a lieu à Rossignol la semaine du festival (9–13 août 2027, 140 €)."
+   "Pour les 4-14 ans, un stage musical « Les P'tits Gaumais du Jazz » a lieu à Rossignol la semaine du festival (9–13 août 2027, 140 €).",
+   "Pas de camping sur le site de Rossignol : le festival liste des campings à Tintigny, Marbehan, Chiny, Florenville et Neufchâteau"
   ],
   "official": "https://www.gaume-jazz.com/",
   "sources": [
@@ -12328,6 +12674,14 @@
    [
     "DH : 42e édition, 7–9 août 2026 (05/08/2026)",
     "https://www.dhnet.be/regions/luxembourg/2026/08/05/hommage-a-trois-legendes-mondiales-et-20-concerts-varies-au-menu-la-42e-edition-du-gaume-jazz-va-faire-swinguer-rossignol-ce-week-end-SDBQHGN52NHSVPDI6YMBNNCT5M/"
+   ],
+   [
+    "Gaume Jazz : localisation",
+    "https://www.gaume-jazz.com/localisation/"
+   ],
+   [
+    "Gaume Jazz : se loger",
+    "https://www.gaume-jazz.com/se-loger/"
    ]
   ],
   "visiteurs": null,
@@ -12344,6 +12698,14 @@
    [
     "Billetterie (édition 2027)",
     "https://www.gaume-jazz.com/billetterie/"
+   ],
+   [
+    "Localisation et accès",
+    "https://www.gaume-jazz.com/localisation/"
+   ],
+   [
+    "Se loger",
+    "https://www.gaume-jazz.com/se-loger/"
    ]
   ]
  },
