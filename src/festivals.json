@@ -2807,6 +2807,10 @@
    [
     "Site officiel",
     "https://peacocksociety.fr/?lang=en"
+   ],
+   [
+    "Peacock Society : FAQ",
+    "https://peacocksociety.fr/faq/"
    ]
   ],
   "visiteurs": null,
@@ -2818,6 +2822,12 @@
   "geo": [
    48.8589,
    2.347
+  ],
+  "liens": [
+   [
+    "FAQ",
+    "https://peacocksociety.fr/faq/"
+   ]
   ]
  },
  {
@@ -3872,7 +3882,10 @@
   "lineup_note": "Premiers noms de la 44e édition annoncés par le festival le 8 décembre 2026, repris par OÜI FM et Sortiraparis (le site officiel ne les affichait pas encore au 9 décembre). OÜI FM cite aussi Juste Shani, Magi Merlin et Stinky Toys, non repris ici faute d'une deuxième source. La suite de la programmation est annoncée pour début 2027.",
   "about": "Festival de centre-ville à Saint-Brieuc, autour du week-end de Pentecôte : grande scène en plein air, salle de La Passerelle pour des concerts plus intimistes, arts de la rue et village gourmand.",
   "access": [
-   "Festival au cœur de la ville : privilégier les parkings publics et suivre le plan de circulation officiel"
+   "Festival au cœur de la ville : privilégier les parkings publics et suivre le plan de circulation officiel",
+   "Gare de Saint-Brieuc à 5 minutes à pied ; TER Bretagne à 19 € l'aller-retour (édition 2026)",
+   "Navettes de nuit gratuites vers les communes de l'agglomération depuis l'arrêt Centre – Les Champs (édition 2026)",
+   "Parcs-relais desservis par les bus TUB (édition 2026)"
   ],
   "tips": [
    "Le week-end de Pentecôte, réserver l'hébergement tôt : la ville est très fréquentée",
@@ -3912,6 +3925,10 @@
    [
     "Sortiraparis : les 10 premiers noms d'Art Rock 2027 (9 décembre 2026)",
     "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/50646-art-rock-festival-2027-grand-corps-malade-teddybear-and-feu-chatterton-among-the-first-10-acts-announced"
+   ],
+   [
+    "Art Rock : venir au festival (2026)",
+    "https://artrock.org/venir/"
    ]
   ],
   "visiteurs": 81000,
@@ -3924,7 +3941,25 @@
    48.5108,
    -2.7657
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Venir au festival",
+    "https://artrock.org/venir/"
+   ],
+   [
+    "Sur place",
+    "https://artrock.org/sur-place/"
+   ],
+   [
+    "FAQ",
+    "https://artrock.org/faq/"
+   ],
+   [
+    "Accessibilité",
+    "https://artrock.org/accessibilites/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -3994,13 +4029,19 @@
   "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel au 1er décembre 2026 (Orelsan, Creeds, Hoshi et Christophe Maé annoncés en premier, relayés par JDS le 19/11/2026). La programmation sera complétée. Pour mémoire, 2026 réunissait notamment Julien Doré, Feu! Chatterton, Rilès et Ofenbach.",
   "about": "Festival de trois jours dans le parc du Domaine de Candé, près de Tours, avec une programmation grand public qui croise chanson, pop, rap et électro.",
   "access": [
-   "Domaine de Candé, à Monts, au sud de Tours : consulter les navettes et parkings sur le site officiel"
+   "Domaine de Candé, à Monts, au sud de Tours : consulter les navettes et parkings sur le site officiel",
+   "Navettes gratuites depuis la gare de Tours uniquement, avec arrêts au camping et à l'entrée ; TER Tours – Monts gratuit avec un billet à 0 € et le billet du festival",
+   "Deux parkings gratuits ; stationnement interdit en dehors",
+   "50 % de réduction sur les trajets Rémi vers Tours sur justificatif d'inscription au festival"
   ],
   "tips": [
    "Les ventes de l'édition 2026 ont ouvert fin novembre 2025 : surveiller la même période pour 2027",
    "Trois jours en extérieur en juillet : prévoir chapeau, eau et protections auditives",
    "Le camping est compris dans tous les pass",
-   "Billet revendu sur Reelax Ticket : le cashless préchargé est remboursé automatiquement après le festival"
+   "Billet revendu sur Reelax Ticket : le cashless préchargé est remboursé automatiquement après le festival",
+   "Billets achetés en ligne non remboursables ; revente via Reelax Tickets",
+   "Tous les plats proposés sont végétariens",
+   "Paiement à La Prairie uniquement avec le bracelet ou la carte K7 ; pas de distributeur sur le site"
   ],
   "official": "https://www.terresduson.com",
   "sources": [
@@ -4023,6 +4064,18 @@
    [
     "JDS : Terres du Son 2027, premiers noms (19/11/2026)",
     "https://www.jds.fr/actu/terres-du-son-2027-orelsan-hoshi-christophe-mae-et-creeds-les-premiers-noms-de-la-programmation-devoiles-1853760_A"
+   ],
+   [
+    "Terres du Son : comment venir",
+    "https://www.terresduson.com/infos-pratiques/comment-venir/"
+   ],
+   [
+    "Terres du Son : se restaurer",
+    "https://www.terresduson.com/infos-pratiques/se-restaurer/"
+   ],
+   [
+    "Terres du Son : carte K7",
+    "https://www.terresduson.com/infos-pratiques/carte-k7/"
    ]
   ],
   "visiteurs": null,
@@ -4035,7 +4088,25 @@
    47.2723,
    0.6429
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Comment venir",
+    "https://www.terresduson.com/infos-pratiques/comment-venir/"
+   ],
+   [
+    "Plan",
+    "https://www.terresduson.com/infos-pratiques/plan/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.terresduson.com/infos-pratiques/acces-pour-tous/"
+   ],
+   [
+    "Carte K7",
+    "https://www.terresduson.com/infos-pratiques/carte-k7/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -4906,7 +4977,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Grand festival belge de musiques actuelles, à Hasselt. Le terrain se trouve à Kiewit, avec une grande roue sur le site.",
+  "about": "Festival belge de quatre jours créé en 1985 par la Jeunesse humaniste de Leopoldsburg, installé à Kiewit, près de Hasselt. Programmation très éclectique, avec Boulevard Bizar (théâtre de rue et performances) et l'espace Food Wood, qui propose des options végétariennes, véganes, sans gluten et sans lactose.",
   "access": [
    "Le billet inclut le train aller-retour SNCB depuis toute la Belgique, puis navettes gratuites entre la gare de Hasselt et le site de Kiewit",
    "Trains de nuit supplémentaires (payants) et bus De Lijn de soirée annoncés à l'approche du festival",
@@ -4915,7 +4986,9 @@
   "tips": [
    "Le camping exige un billet à part, plus une consigne recyclage obligatoire de 15 €",
    "Camping ouvert du jeudi 9 h au lundi midi ; camping-cars et caravanes interdits sur les campings du festival",
-   "Les jetons boissons et nourriture s'achètent à l'avance (3,60 € l'unité en 2026)"
+   "Les jetons boissons et nourriture s'achètent à l'avance (3,60 € l'unité en 2026)",
+   "Pas de bagagerie, seulement des casiers à réserver en ligne (édition 2026)",
+   "Parkings presque tous sans espèces : prends ta carte bancaire"
   ],
   "official": "https://www.pukkelpop.be/",
   "sources": [
@@ -4934,6 +5007,10 @@
    [
     "Pukkelpop : FAQ officielle",
     "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+   ],
+   [
+    "Pukkelpop : à propos",
+    "https://www.pukkelpop.be/en/info/about-pukkelpop"
    ]
   ],
   "visiteurs": null,
@@ -4950,6 +5027,10 @@
    [
     "Questions fréquentes",
     "https://www.pukkelpop.be/fr/info/questions-frequentes"
+   ],
+   [
+    "À propos",
+    "https://www.pukkelpop.be/en/info/about-pukkelpop"
    ]
   ],
   "geo": [
@@ -6309,7 +6390,8 @@
    "Le camping n'est accessible qu'avec un billet Combi + Camping (3 jours) : pas de billet camping seul ni de formule 1 jour avec camping.",
    "Gobelets réutilisables : garde ton jeton eco-token, un gobelet perdu coûte un demi-ticket boisson.",
    "Les enfants reçoivent un bracelet d'identification à l'entrée ; casques anti-bruit disponibles au stand info. Évite la poussette.",
-   "Prends une batterie externe : la borne de recharge du camping a souvent de la file."
+   "Prends une batterie externe : la borne de recharge du camping a souvent de la file.",
+   "Care Zone ouverte pendant tout le festival, nuits du camping comprises, et ligne d'écoute 24 h/24 (édition 2027)"
   ],
   "official": "https://www.couleurcafe.be/en/",
   "sources": [
@@ -6344,6 +6426,10 @@
    [
     "The Brussels Times, premiers noms et tarifs 2027 (25/11/2026)",
     "https://www.brusselstimes.com/2422228/couleur-cafe-announces-first-acts-for-2027"
+   ],
+   [
+    "Couleur Café : Care",
+    "https://www.couleurcafe.be/en/care"
    ]
   ],
   "visiteurs": null,
@@ -6373,6 +6459,10 @@
    [
     "Gobelets réutilisables",
     "https://www.couleurcafe.be/en/practical/reusable-cups"
+   ],
+   [
+    "Care",
+    "https://www.couleurcafe.be/en/care"
    ]
   ]
  },
@@ -6823,14 +6913,15 @@
    "The Kooks"
   ],
   "lineup_note": "Premiers noms annoncés par le festival pour 2027.",
-  "about": "Festival de pop et de rock à Tirlemont, en Brabant flamand. 40e édition en 2027. Il se tient sur le Bietenplein, à la raffinerie de sucre de Tirlemont. On y paie avec la carte Cubes et des gobelets réutilisables.",
+  "about": "Festival pop-rock de Tirlemont (Brabant flamand), né en 1987 sous la forme d'une journée unique avant de s'étaler sur plusieurs jours. Depuis la pandémie, il se tient sur le Bietenplein, au pied de la raffinerie de sucre en activité. 2027 marque sa 40e édition.",
   "access": [
    "Bietenplein de la raffinerie de sucre de Tirlemont (Tienen), au bout de la Bietenweg"
   ],
   "tips": [
    "Paiement uniquement avec les « Cubes », la monnaie du festival, sur une carte cashless rechargeable à la caisse (carte, appli de paiement ou espèces), par QR code ou dans l'appli",
    "Gobelets réutilisables avec consigne, remboursée via le système Cubes",
-   "L'appli Suikerrock donne le programme et les infos de dernière minute pendant le festival"
+   "L'appli Suikerrock donne le programme et les infos de dernière minute pendant le festival",
+   "Boissons, nourriture et grands sacs à dos refusés à l'entrée (règlement du festival)"
   ],
   "official": "https://www.suikerrock.be/",
   "sources": [
@@ -6841,6 +6932,14 @@
    [
     "Suikerrock : FAQ 2027",
     "https://www.suikerrock.be/nl/info/faq"
+   ],
+   [
+    "Suikerrock : à propos",
+    "https://www.suikerrock.be/nl/info/over-suikerrock"
+   ],
+   [
+    "Suikerrock : règlement",
+    "https://www.suikerrock.be/nl/huishoudelijk-reglement"
    ]
   ],
   "visiteurs": null,
@@ -6857,6 +6956,10 @@
    [
     "Infos pratiques (en néerlandais)",
     "https://www.suikerrock.be/nl/info"
+   ],
+   [
+    "Règlement (néerlandais)",
+    "https://www.suikerrock.be/nl/huishoudelijk-reglement"
    ]
   ],
   "geo": [
@@ -7934,7 +8037,9 @@
    "Entre 16 et 23 ans, prends un billet New Generation (60 € le jour) et garde ta carte d'identité : l'âge est contrôlé à l'entrée.",
    "Les moins de 16 ans entrent seulement avec un billet Rookie acheté dans la même commande qu'un adulte, au maximum 3 par accompagnant.",
    "Au camping, prévois des pièces pour les douches ; verre, tentes de fête, barbecues et animaux y sont interdits.",
-   "Besoin d'aide ou d'un tabouret ? Remplis le formulaire Inter avant le 21 juin 2027."
+   "Besoin d'aide ou d'un tabouret ? Remplis le formulaire Inter avant le 21 juin 2027.",
+   "Le billet sur téléphone ou imprimé est la seule preuve d'entrée : ne partage pas son QR code",
+   "Sacs jusqu'à 45 cm admis après contrôle ; bracelet à garder pendant tout le festival"
   ],
   "official": "https://www.cactusfestival.be/",
   "sources": [
@@ -7965,6 +8070,10 @@
    [
     "Site officiel : visiteurs en situation de handicap",
     "https://cactusfestival.be/info/visitors-with-disability-en/"
+   ],
+   [
+    "Cactusfestival : bus de nuit",
+    "https://cactusfestival.be/info/nightbus/"
    ]
   ],
   "visiteurs": null,
@@ -8158,13 +8267,17 @@
    "Offre TER BreizhGo Astropolis : 19 € l'aller-retour vers Brest depuis toute la Bretagne (édition d'été 2026), en ligne uniquement",
    "TGV : Paris – Brest en 3 h 45 environ ; cars BreizhGo à 2,50 € (2 € pour les moins de 26 ans)",
    "Navettes Bibus du centre de Brest (place Fautras) vers le Manoir de Keroual, toutes les 5 à 20 minutes en soirée",
-   "En voiture : parking du Parc des expositions de Penfeld, puis 30 minutes à pied ; vans et camping-cars autorisés"
+   "En voiture : parking du Parc des expositions de Penfeld, puis 30 minutes à pied ; vans et camping-cars autorisés",
+   "Retour de nuit avec les bus Bibus ; Brest desservie aussi par Flixbus et BlaBlaCar Bus (édition 2026)",
+   "Été : navette vers le manoir de Keroual depuis la place Fautras, 5 € en ligne, 6 € sur place (édition 2026)"
   ],
   "tips": [
    "Compter environ 1 h 15 entre le centre de Brest et le Manoir de Keroual en navette",
    "Billet « entrée avant 20 h 30 » au Manoir : après cette heure, il faut payer un supplément de 15 €",
    "Cashless : le solde non utilisé se rembourse en ligne pendant quelques semaines après le festival",
-   "Les événements du centre-ville se rejoignent à pied ou en tram"
+   "Les événements du centre-ville se rejoignent à pied ou en tram",
+   "Pass 2 jours : le e-billet est scanné chaque soir ; billets non nominatifs et non remboursés",
+   "Revente : le festival recommande Shotgun"
   ],
   "official": "https://astropolis.org/",
   "sources": [
@@ -8191,6 +8304,10 @@
    [
     "Astropolis : programmation (site officiel)",
     "https://astropolis.org/artistes/"
+   ],
+   [
+    "Astropolis : infos pratiques hiver",
+    "https://astropolis.org/infos-pratiques-hiver/"
    ]
   ],
   "visiteurs": null,
@@ -8203,7 +8320,21 @@
    48.4085,
    -4.4996
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques hiver",
+    "https://astropolis.org/infos-pratiques-hiver/"
+   ],
+   [
+    "Infos pratiques été",
+    "https://astropolis.org/infos-pratiques-ete/"
+   ],
+   [
+    "Billetterie et FAQ",
+    "https://astropolis.org/billetterie/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -8376,7 +8507,9 @@
   "access": [
    "Le site est à Trélivan, au Bourillet, à environ 2 km de l'ancien terrain de Bobital et 5 minutes de Dinan (office de tourisme, depuis 2024)",
    "Navettes gratuites « Dinamo Festival » depuis Dinan, Caulnes, Broons, Plancoët et Matignon, de jour comme de nuit (office de tourisme, édition 2026)",
-   "Parking gratuit (office de tourisme)"
+   "Parking gratuit (office de tourisme)",
+   "Parking camions à places limitées, seul endroit où les caravanes sont admises (FAQ 2027)",
+   "Parking réservé aux personnes handicapées près du site ; plateformes PSH avec le bracelet remis à l'accueil PSH (2027)"
   ],
   "tips": [
    "Camping gratuit, accessible avec un billet du festival (office de tourisme)",
@@ -8406,6 +8539,14 @@
    [
     "Instagram officiel",
     "https://www.instagram.com/bobitalfestival/"
+   ],
+   [
+    "Bobital : FAQ (2027)",
+    "https://bobital-festival.fr/foire-aux-questions/"
+   ],
+   [
+    "Bobital : accessibilité (2027)",
+    "https://bobital-festival.fr/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -8418,7 +8559,17 @@
    48.4133,
    -2.098
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://bobital-festival.fr/foire-aux-questions/"
+   ],
+   [
+    "Accessibilité",
+    "https://bobital-festival.fr/accessibilite/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -12679,7 +12830,8 @@
   "about": "Festival de musique électronique à Avoriaz. Il est réservé aux plus de 18 ans. Les têtes d'affiche jouent les dimanche, mardi et jeudi soir sur la grande scène.",
   "access": [
    "Navettes depuis l'aéroport de Genève (départ du terminal 1), à réserver avec le forfait",
-   "Avoriaz est une station piétonne : pas de voitures, mais des « snow taxis » et des calèches (dès 15 €) pour rejoindre l'hébergement"
+   "Avoriaz est une station piétonne : pas de voitures, mais des « snow taxis » et des calèches (dès 15 €) pour rejoindre l'hébergement",
+   "Transferts depuis l'aéroport de Genève : car standard (environ 3 h) les samedis d'arrivée, minibus « speedy » (environ 2 h) tous les jours (édition 2027)"
   ],
   "tips": [
    "Prévoir un passeport valide (pièce d'identité demandée pour retirer bracelet et forfait de ski) et une assurance couvrant les sports d'hiver",
@@ -12700,6 +12852,10 @@
    [
     "Snowboxx : infos essentielles (édition 2026)",
     "https://www.snowboxx.com/essential-info"
+   ],
+   [
+    "Snowboxx : FAQ (2027)",
+    "https://www.snowboxx.com/faq"
    ]
   ],
   "visiteurs": null,
@@ -13786,7 +13942,9 @@
    "Festival 100 % cashless : on recharge son bracelet par carte ou appli de paiement",
    "Nourriture et boissons extérieures interdites ; fontaines d'eau potable gratuites, bouteille plastique réutilisable vide acceptée",
    "Consignes près de l'entrée : 7 € petit casier, 9 € grand",
-   "Écocups et écoassiettes rapportés aux zones de recup pour être remboursés"
+   "Écocups et écoassiettes rapportés aux zones de recup pour être remboursés",
+   "Petit-déjeuner buffet inclus avec le billet camping (édition 2026)",
+   "Pas de distributeur sur le site : tout se paie avec le bracelet cashless"
   ],
   "official": "https://www.paradisecity.be/en/",
   "sources": [
@@ -14228,7 +14386,9 @@
   ],
   "tips": [
    "Samedi 14 h – 1 h, dimanche 14 h – 0 h ; dernière entrée à 23 h (billets jour et week-end), sortie définitive avec un billet jour",
-   "Seul à partir de 18 ans (ou si tu as 18 ans en 2027) ; mineurs accompagnés d'un adulte, qui peut en accompagner deux au maximum"
+   "Seul à partir de 18 ans (ou si tu as 18 ans en 2027) ; mineurs accompagnés d'un adulte, qui peut en accompagner deux au maximum",
+   "Nourriture, boissons et poches d'hydratation apportées de l'extérieur interdites ; covoiturage recommandé (FAQ 2027)",
+   "Bouchons d'oreille gratuits aux bars du festival"
   ],
   "official": "https://www.wecandance.be/",
   "sources": [
@@ -14251,7 +14411,17 @@
    51.3312,
    3.2076
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://www.wecandance.be/info-faq"
+   ],
+   [
+    "Billetterie",
+    "https://www.wecandance.be/tickets"
+   ]
+  ]
  },
  {
   "short": "",
@@ -14635,10 +14805,17 @@
   ],
   "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026, d'après le site officiel.",
   "about": "Né en 1992 dans la vallée de Villé, entre Strasbourg et Colmar, Décibulles réunit à l'origine concerts et fête de la bière. Il se tient depuis 2003 sur le site du Chena à Neuve-Église, face aux Vosges, et se présente comme le plus grand festival de musiques actuelles en plein air d'Alsace, avec une seule grande scène et des spectacles d'arts de rue.",
-  "access": [],
+  "access": [
+   "Navettes gratuites depuis la gare de Sélestat et depuis la vallée de Villé et Châtenois (édition 2026)",
+   "Lignes payantes « Décibulles Express » depuis Strasbourg et depuis Mulhouse – Colmar, retour après les concerts (édition 2026)",
+   "En voiture : parking gratuit, sortie 13 conseillée depuis Strasbourg, sortie 17 depuis Colmar ; suivre le fléchage plutôt que le GPS"
+  ],
   "tips": [
    "Revente et rachat de billets uniquement via la bourse officielle (Reelax Ticket) : le seul moyen d'avoir un billet nominatif valide",
-   "Le festival affiche complet ces dernières années : réserver tôt"
+   "Le festival affiche complet ces dernières années : réserver tôt",
+   "Toute sortie de l'enceinte est définitive ; verre interdit, gourdes autorisées",
+   "Casques anti-bruit pour enfants prêtés gratuitement à la boutique du festival",
+   "Les cartes cashless des années précédentes ne sont pas acceptées"
   ],
   "official": "https://www.decibulles.com/",
   "sources": [
@@ -14653,12 +14830,40 @@
    [
     "Décibulles : site officiel",
     "https://www.decibulles.com/"
+   ],
+   [
+    "Décibulles : transports",
+    "https://www.decibulles.com/transport/"
+   ],
+   [
+    "Décibulles : camping",
+    "https://www.decibulles.com/camping/"
+   ],
+   [
+    "Décibulles : boissons et restauration",
+    "https://www.decibulles.com/boisson-et-restauration/"
+   ],
+   [
+    "Décibulles : infos festival",
+    "https://www.decibulles.com/infos-festival/"
    ]
   ],
   "liens": [
    [
     "Infos pratiques (festival, camping, transports, accessibilité)",
     "https://www.decibulles.com/infos-pratiques"
+   ],
+   [
+    "Transports",
+    "https://www.decibulles.com/transport/"
+   ],
+   [
+    "Camping",
+    "https://www.decibulles.com/camping/"
+   ],
+   [
+    "Boissons et restauration",
+    "https://www.decibulles.com/boisson-et-restauration/"
    ]
   ],
   "visiteurs": 36000,
@@ -14917,6 +15122,12 @@
   "geo": [
    46.2543,
    6.4719
+  ],
+  "liens": [
+   [
+    "Billetterie",
+    "https://www.rocknpoche.com/jachete-en-ligne/"
+   ]
   ]
  },
  {
@@ -15126,10 +15337,23 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Les 3 et 4 septembre 2027 à Stekene, d'après le bandeau du site officiel. Relevé le 11/12/2026.",
-  "price_from": null,
-  "price_label": "Tarifs non publiés",
-  "prices": [],
-  "prices_note": "Aucun tarif 2027 publié ; les tarifs 2026 n'ont pas été relevés sur le site officiel.",
+  "price_from": 49,
+  "price_label": "dès 49 € le billet 1 jour (2026)",
+  "prices": [
+   [
+    "Billet 1 jour 2026",
+    "49 €"
+   ],
+   [
+    "Billet week-end 2026",
+    "79 €"
+   ],
+   [
+    "Camping 2026, en plus du billet",
+    "17 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2026 relevés le 12/12/2026 sur la page Info du site officiel ; tarifs 2027 pas encore publiés.",
   "last_label": "Édition 2026",
   "last_dates": "4 – 5 septembre 2026",
   "lineup": [
@@ -15147,11 +15371,14 @@
   "lineup_note": "Aucun artiste 2027 annoncé. Têtes d'affiche de l'édition 2026, d'après le line-up officiel.",
   "about": "Festival flamand de fin d'été à Stekene, entre Gand et Anvers, sur deux jours début septembre. L'affiche mélange têtes d'affiche internationales et noms de la scène belge, rock, pop et électro.",
   "access": [
-   "Chaque billet donne droit à un ticket gratuit de bus festival De Lijn, aller-retour vers Stekene (info édition 2026)"
+   "Chaque billet donne droit à un ticket gratuit de bus festival De Lijn, aller-retour vers Stekene (info édition 2026)",
+   "Gare de Sint-Niklaas, avec bus De Lijn renforcés vers le festival ; pas de bus de nuit (édition 2026)",
+   "Parking vélo gratuit entre l'entrée du festival et celle du camping"
   ],
   "tips": [
    "Revente et rachat de billets via la page officielle « Tickets verkopen of overkopen »",
-   "Formules de camping « Easy Camping » et glamping proposées par le festival"
+   "Formules de camping « Easy Camping » et glamping proposées par le festival",
+   "Repas et boissons payés avec des bons de l'année en cours, non remboursés"
   ],
   "official": "https://www.crammerock.be/",
   "sources": [
@@ -15170,6 +15397,10 @@
    [
     "Crammerock : accès (site officiel)",
     "https://www.crammerock.be/info"
+   ],
+   [
+    "Crammerock : accessibilité",
+    "https://www.crammerock.be/toegankelijkheid"
    ]
   ],
   "liens": [
@@ -16296,7 +16527,9 @@
   "access": [
    "Navettes gratuites sur réservation (dans la limite des places) dans un rayon de 15 km autour du festival et depuis la gare de Granville (site officiel, édition 2026).",
    "En train : offre TER pour les festivaliers depuis les gares normandes, et réduction sur les trajets Paris – Coutances ou Granville pour les groupes de 4 à 9 personnes (édition 2026).",
-   "Parking vélo sécurisé à l'entrée ; itinéraires vélo proposés depuis les gares de Coutances, Granville et Carentan-les-Marais."
+   "Parking vélo sécurisé à l'entrée ; itinéraires vélo proposés depuis les gares de Coutances, Granville et Carentan-les-Marais.",
+   "Offre train depuis une gare normande : 20 € le week-end pour 2 personnes aller-retour (34e édition)",
+   "Covoiturage via le groupe Facebook du festival ou Mobicoop ; Rézo Pouce accessible sans inscription pendant le festival"
   ],
   "tips": [
    "Le camping est gratuit, sans réservation, collé au site, avec douches et toilettes sèches : tu peux t'installer dès le jeudi soir.",
@@ -17233,7 +17466,8 @@
   "about": "Le duo flamand des frères Koen et Kris Wauters, record de concerts au Sportpaleis d'Anvers, joue pour la première fois dans le plus grand stade de Belgique. Plus de 55 000 spectateurs attendus chaque soir.",
   "access": [
    "Navette Keolis Event Shuttle en partenariat avec l'organisateur, à réserver sur event-shuttle.be (départ à moins de 15 km de chez toi)",
-   "Autres informations de mobilité annoncées plus tard par l'organisateur"
+   "Autres informations de mobilité annoncées plus tard par l'organisateur",
+   "Pas de parking réservé près des tribunes 2, 3 et 4"
   ],
   "tips": [
    "Achète uniquement sur Ticketmaster.be : 8 billets maximum par compte, places assises numérotées",
@@ -17832,12 +18066,15 @@
   "access": [
    "RER B jusqu'à La Plaine – Stade de France (4 min de la gare du Nord) ou RER D jusqu'à Stade de France – Saint-Denis (5 min de la gare du Nord)",
    "Métro 13 (Saint-Denis – Porte de Paris), 12 (Front Populaire) ou 14 (Stade de France – Pleyel) ; tramways T1 et T8",
-   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus"
+   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus",
+   "RER D : prendre un titre valable jusqu'à la gare Stade de France – Saint-Denis",
+   "En voiture : A1 sortie « Stade de France » ou A86 ; hauteur limitée à 2,10 m aux parkings P1 et P3, 2 m au P2"
   ],
   "tips": [
    "Les billets ne sont vendus que par Fnac Spectacles et la billetterie du Stade de France : tout autre site est hors circuit officiel",
    "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
-   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert"
+   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert",
+   "Règles générales du stade, à revérifier avant le concert : petit sac à dos seulement, valises refusées, bouteille plastique de 50 cl maximum sans bouchon"
   ],
   "official": "https://www.fnacspectacles.com/artist/sdm/",
   "sources": [
@@ -17852,6 +18089,14 @@
    [
     "Stade de France : accès et transports",
     "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ],
+   [
+    "Stade de France : objets interdits",
+    "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ],
+   [
+    "Stade de France : accessibilité",
+    "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
    ]
   ],
   "visiteurs": null,
@@ -17872,6 +18117,10 @@
    [
     "Objets interdits",
     "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ],
+   [
+    "Accessibilité : réserver ses places PMR",
+    "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
    ]
   ],
   "geo": [
@@ -18017,12 +18266,15 @@
   "access": [
    "RER B jusqu'à La Plaine – Stade de France (4 min de la gare du Nord) ou RER D jusqu'à Stade de France – Saint-Denis (5 min de la gare du Nord)",
    "Métro 13 (Saint-Denis – Porte de Paris), 12 (Front Populaire) ou 14 (Stade de France – Pleyel) ; tramways T1 et T8",
-   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus"
+   "Parkings P1, P2 et P3 uniquement sur réservation à l'avance : aucun ticket de parking vendu le jour J ; 1 000 places vélo gratuites rue de Brennus",
+   "RER D : prendre un titre valable jusqu'à la gare Stade de France – Saint-Denis",
+   "En voiture : A1 sortie « Stade de France » ou A86 ; hauteur limitée à 2,10 m aux parkings P1 et P3, 2 m au P2"
   ],
   "tips": [
    "Les trois soirs sont complets : n'achète que via la bourse d'échange officielle du Stade de France ou la revente de Ticketmaster, jamais sur un site non autorisé",
    "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
-   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert"
+   "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert",
+   "Règles générales du stade, à revérifier avant le concert : petit sac à dos seulement, valises refusées, bouteille plastique de 50 cl maximum sans bouchon"
   ],
   "official": "https://www.u2.com/pages/tours",
   "sources": [
@@ -18033,6 +18285,14 @@
    [
     "Stade de France : accès et transports",
     "https://www.stadefrance.com/en/practical-information/how-to-get-there"
+   ],
+   [
+    "Stade de France : objets interdits",
+    "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ],
+   [
+    "Stade de France : accessibilité",
+    "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
    ]
   ],
   "visiteurs": null,
@@ -18053,6 +18313,10 @@
    [
     "Objets interdits",
     "https://www.stadefrance.com/en/practical-information/prohibited-items"
+   ],
+   [
+    "Accessibilité : réserver ses places PMR",
+    "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
    ]
   ],
   "geo": [
