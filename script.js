@@ -140,6 +140,54 @@
   });
 })();
 
+// Ma liste : cœurs enregistrés dans ce navigateur seulement (localStorage), rien n'est envoyé.
+(function () {
+  var KEY = 'festiguide-liste';
+  function lire() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function ecrire(l) { try { localStorage.setItem(KEY, JSON.stringify(l)); } catch (e) {} }
+  function maj() {
+    var l = lire();
+    document.querySelectorAll('.fav').forEach(function (b) {
+      var on = l.indexOf(b.dataset.slug) > -1;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var t = b.querySelector('.fav-lbl');
+      if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
+      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
+    });
+    document.querySelectorAll('.fav-n').forEach(function (n) { n.textContent = l.length; n.hidden = !l.length; });
+    rendre(l);
+  }
+  function rendre(l) {
+    var ul = document.querySelector('.fav-list'), src = document.getElementById('fav-data');
+    if (!ul || !src) return;
+    var data = JSON.parse(src.textContent), par = {};
+    data.forEach(function (f) { par[f.s] = f; });
+    var items = l.map(function (s) { return par[s]; }).filter(Boolean)
+      .sort(function (a, b) { return (a.i || '9999') < (b.i || '9999') ? -1 : 1; });
+    ul.innerHTML = '';
+    items.forEach(function (f) {
+      var li = document.createElement('li'), a = document.createElement('a'), m = document.createElement('span'), x = document.createElement('button');
+      a.href = f.s + '.html'; a.textContent = f.n;
+      m.className = 'small'; m.textContent = f.d + (f.c ? ' · ' + f.c : '');
+      x.type = 'button'; x.className = 'fav-suppr'; x.textContent = 'Retirer'; x.setAttribute('aria-label', 'Retirer ' + f.n + ' de ma liste');
+      x.addEventListener('click', function () { ecrire(lire().filter(function (s) { return s !== f.s; })); maj(); });
+      li.appendChild(a); li.appendChild(m); li.appendChild(x); ul.appendChild(li);
+    });
+    document.querySelector('.fav-vide').hidden = items.length > 0;
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.fav');
+    if (!b) return;
+    e.preventDefault();
+    var l = lire(), i = l.indexOf(b.dataset.slug);
+    if (i > -1) l.splice(i, 1); else l.push(b.dataset.slug);
+    ecrire(l); maj();
+  });
+  addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
+  addEventListener('pageshow', maj);
+  maj();
+})();
+
 // Bouton Partager : partage natif si disponible, sinon copie du lien.
 (function () {
   var b = document.querySelector('.share-btn');

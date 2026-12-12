@@ -16,6 +16,7 @@ ICONS = {
     "alert": '<path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.01"/>',
     "share": '<path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"/>',
     "ext": '<path d="M9 6h9v9M18 6 6 18"/>',
+    "heart": '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>',
     "retour": '<path d="M19 12H5M11 6l-6 6 6 6"/>',
     "image": '<rect x="4" y="3" width="16" height="18" rx="1.5"/><circle cx="9.5" cy="8.5" r="1.8"/><path d="M4 17l5-5 4 4 2.5-2.5L20 18"/>',
 }
@@ -795,7 +796,7 @@ def head(title, desc, canonical, extra=""):
 {extra}</head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Festi<span>Guide</span></a><nav><a href="index.html">Festivals</a><a href="guide-securite-festival.html">Guide sécurité</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Festi<span>Guide</span></a><nav><a href="index.html">Festivals</a><a href="guide-securite-festival.html">Guide sécurité</a><a class="nav-liste" href="ma-liste.html">{ic("heart")}Ma liste<span class="fav-n" hidden></span></a></nav></div></header>
 '''
 
 
@@ -897,7 +898,7 @@ def build(fests):
   {date_block(f)}{thumb}
   <div class="what"><h3><a href="{f["slug"]}.html">{esc(f["name"])}</a></h3>
   <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}</div>
-  <div class="aside"><span class="price">{esc(prix)}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
+  <div class="aside"><button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button><span class="price">{esc(prix)}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
 </article>
 '''
     mcount = {m: sum(1 for f in fests if m in (f.get("mois") or [])) for m in mois_dispo}
@@ -913,6 +914,12 @@ def build(fests):
     types_opt = "".join(f'<option value="{t}">{esc(TYPES[t][0])}</option>' for t in TYPES if tcount[t])
     genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{esc(g)} <b>{gcount[g]}</b></button>' for g in top_g)
     nb_free = sum(1 for f in fests if is_free(f))
+    nb_conc = sum(1 for f in fests if f.get("type") == "concert")
+    nb_dates = sum(1 for f in fests if f.get("iso"))
+    chiffres = '<ul class="chiffres">' + "".join(
+        f'<li><b>{n}</b><span>{esc(t)}</span></li>' for n, t in [
+            (len(fests) - nb_conc, "festivals"), (nb_conc, "grands concerts"),
+            (nb_dates, "dates déjà annoncées"), (len(regions), "régions en France et en Belgique")] if n) + '</ul>'
     opt = lambda vals: "".join(f"<option>{esc(v)}</option>" for v in vals)
     nb_annonces = sum(1 for f in fests if f.get("status") == "Dates annoncées")
     idx = head(
@@ -923,6 +930,7 @@ def build(fests):
     idx += f'''<main id="contenu">
 <section class="hero"><div class="wrap">
 <h1>Trouve ton festival de musique en France et en Belgique</h1>
+{chiffres}
 {newsletter_form(None, top_g)}
 </div></section>
 <section class="wrap filters" aria-label="Filtres">
@@ -1028,20 +1036,33 @@ def build(fests):
         tiles = f'''<ul class="tiles">
 <li><small>Départ</small>{cdt}</li>
 {tuile_duree(f, dj)}
-<li><small>Budget</small><b>{esc(f.get("price_label") or "Non publié")}</b></li>
 <li><small>Où</small><b>{esc(f.get("city") or "")}</b></li>
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}
 </ul>
 {('<p class="small">Fréquentation : ' + esc(f.get("visiteurs_note") or "") + '</p>') if f.get("visiteurs") else ""}
-<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}">{ic("share")}Partager</button><span class="small share-msg" aria-live="polite"></span></p>'''
+<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}">{ic("share")}Partager</button><span class="small share-msg" aria-live="polite"></span></p>'''
         if f.get("iso"):
             (OUT / f'{f["slug"]}.ics').write_text(ics(f), encoding="utf-8", newline="")
+        if is_free(f):
+            px_big, px_note = "Entrée libre", ""
+        elif f.get("price_from") is not None:
+            px_big, px_note = "dès " + fmt_prix(f["price_from"]), segment_prix(f)
+        else:
+            px_big, px_note = "Pas encore publiés", "Le festival n'a pas encore annoncé ses tarifs."
+        passe_btn = (f'<a class="btn passe-btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="passe-{f["slug"]}">Billetterie officielle{EXT}</a>'
+                     if official else "")
+        dates_txt = f.get("dates") or "Dates à confirmer"
+        passe = f'''<div class="passe">
+<div class="passe-dates"><small>{"Prochaine date" if f.get("type") == "concert" else "Prochaine édition"}</small><b{' class="long"' if len(dates_txt) > 26 else ''}>{esc(dates_txt)}</b><span>{esc(f.get("city") or "")}</span></div>
+<div class="passe-billet"><small>Billets</small><b{' class="long"' if px_big.startswith("Pas") else ''}>{esc(px_big)}</b>{('<span>' + esc(px_note) + '</span>') if px_note and norm(px_note) != norm(px_big) else ""}{passe_btn}</div>
+</div>'''
         lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
         p += f'''<main id="contenu" class="wrap fiche">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
 <div class="fiche-top">
 <h1>{esc(f.get("nom_seo") or f["name"])}{(" " + f["iso"][0][:4]) if f.get("iso") and f["iso"][0][:4] not in (f.get("nom_seo") or f["name"]) else ""}</h1>
 {affiche_html(f)}
+{passe}
 <div class="fiche-intro">
 <p class="lead">{esc(f.get("about") or "")}</p>
 {tiles}
@@ -1106,6 +1127,7 @@ def build(fests):
     build_guide(fests)
     if NEWSLETTER_ACTION:
         build_inscription()
+        build_ma_liste(fests)
     build_404(fests)
     # Fichiers propres à GitHub Pages : pas de traitement Jekyll, et le domaine personnel s'il est choisi.
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
@@ -1276,6 +1298,28 @@ def build_guide(fests):
 {foot()}</body></html>
 '''
     (OUT / GUIDE_SLUG).write_text(p, encoding="utf-8")
+
+
+def build_ma_liste(fests):
+    """Page « Ma liste » : festivals gardés avec le cœur. La liste ne quitte jamais le navigateur (localStorage),
+    aucun compte, aucun envoi. Hors sitemap et en noindex : son contenu dépend de chaque visiteur."""
+    data = [{"s": f["slug"], "n": f["name"], "d": f.get("dates") or "Dates à confirmer", "c": f.get("city") or "",
+             "i": (f.get("iso") or [""])[0]} for f in fests]
+    p = head(f"Ma liste | {SITE}", "Les festivals que tu as gardés sur FestiGuide.", f"{BASE_URL}/ma-liste.html",
+             '<meta name="robots" content="noindex">\n')
+    p += f'''<main id="contenu" class="wrap legal ma-liste">
+<h1>Ma liste</h1>
+<p class="lead">Les festivals que tu as gardés avec le cœur, du plus proche au plus lointain.</p>
+<ul class="fav-list" aria-live="polite"></ul>
+<div class="fav-vide" hidden><p>Ta liste est vide. Sur l'accueil ou sur une fiche, touche le cœur d'un festival pour le garder ici.</p>
+<p><a class="btn" href="index.html">Voir les festivals</a></p></div>
+<p class="small">La liste est enregistrée seulement dans ce navigateur, sur cet appareil : rien n'est envoyé à {SITE}. Elle disparaît si tu effaces les données du site.</p>
+</main>
+<script type="application/json" id="fav-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
+{foot()}<script src="script.js?v={JS_V}"></script>
+</body></html>
+'''
+    (OUT / "ma-liste.html").write_text(p, encoding="utf-8")
 
 
 def build_inscription():
@@ -1509,6 +1553,7 @@ def build_legal(nb):
 </section>
 <section class="box"><h2>Bouton « Près de chez moi »</h2>
 <p>Sur la page d'accueil, le bouton « Près de chez moi » demande votre position à votre navigateur, qui vous demande d'abord votre accord. Si vous acceptez, la distance jusqu'à chaque festival est calculée <strong>dans la page, sur votre appareil</strong>. Votre position n'est envoyée à aucun serveur, ni à l'éditeur ni à un tiers, et n'est pas enregistrée : elle disparaît quand vous quittez la page. Vous pouvez refuser ou retirer cette autorisation à tout moment dans les réglages de votre navigateur ; le reste du site fonctionne sans.</p>
+<p>Le cœur « Ma liste » garde les festivals choisis dans le <strong>stockage local de votre navigateur</strong> (localStorage), sur votre appareil uniquement. Ce n'est pas un cookie : la liste n'est jamais envoyée à l'éditeur ni à un tiers, et vous pouvez l'effacer en retirant chaque festival de la page Ma liste ou en effaçant les données du site dans votre navigateur.</p>
 </section>
 {newsletter}
 
@@ -1657,6 +1702,12 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .hero{--scene:clamp(150px,15vw,260px);position:relative;overflow:hidden;color:#fff;padding:36px 0 calc(var(--scene) + 12px);background:#7b1e3a}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--scene);background:url(fond-hero.svg?v=@@FOND@@) center bottom/cover no-repeat;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
+.chiffres{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;max-width:820px;border-top:1px solid rgba(255,255,255,.28)}
+.chiffres li{flex:1 1 140px;display:flex;flex-direction:column;gap:4px;padding:14px 20px 4px 0}
+.chiffres li+li{padding-left:20px;border-left:1px solid rgba(255,255,255,.28)}
+.chiffres b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,2.8rem);line-height:.9;color:var(--pop);font-variant-numeric:tabular-nums}
+.chiffres span{font-size:.88rem;line-height:1.3;color:rgba(255,255,255,.88)}
+@media (max-width:640px){.chiffres li{flex:1 1 45%;padding:12px 12px 4px 0}.chiffres li+li{padding-left:0;border-left:0}.chiffres li:nth-child(2n){padding-left:12px;border-left:1px solid rgba(255,255,255,.28)}}
 .hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
 .hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:var(--pop)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
@@ -1769,7 +1820,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .crumb{margin:0 0 12px;font-size:.92rem;color:var(--muted)}
 .fiche h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.7rem,7.5vw,5rem);line-height:.9;letter-spacing:.005em;color:var(--ink);max-width:900px}
 .lead{color:#4a423c;font-size:1.1rem;max-width:720px;margin:0 0 8px}
-.fiche-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px);grid-template-areas:"titre affiche" "intro affiche";grid-template-rows:auto 1fr;column-gap:40px;align-items:start}
+.fiche-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px);grid-template-areas:"titre affiche" "passe affiche" "intro affiche";grid-template-rows:auto auto 1fr;column-gap:40px;align-items:start}
 .fiche-top h1{grid-area:titre}
 .fiche-intro{grid-area:intro;min-width:0}
 .affiche{grid-area:affiche;margin:0;align-self:start}
@@ -1779,6 +1830,34 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .aff-ph .i{width:34px;height:34px;opacity:.7}
 .aff-ph b{font-family:var(--display);font-size:1.35rem;font-weight:700;text-transform:uppercase;line-height:1;color:var(--ink)}
 .aff-ph span{font-size:.85rem}
+.passe{grid-area:passe;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin:24px 0 28px;background:var(--accent);color:#fbf8f4;border-radius:8px;overflow:hidden}
+.passe>div{display:flex;flex-direction:column;gap:6px;padding:20px 24px;min-width:0}
+.passe small{font-size:.82rem;color:rgba(251,248,244,.78)}
+.passe b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.2vw,2.9rem);line-height:.95;text-transform:uppercase;letter-spacing:.01em}
+.passe b.long{font-size:clamp(1.5rem,3vw,2rem)}
+.passe-dates span,.passe-billet span{font-size:.9rem;color:rgba(251,248,244,.85);line-height:1.35}
+.passe-billet{position:relative;background:var(--plum);border-left:2px dashed rgba(251,248,244,.35)}
+.passe-billet b{color:var(--pop)}
+.passe-btn{white-space:nowrap;margin-top:8px;align-self:flex-start;background:#fbf8f4;color:var(--plum)!important}
+@media (hover:hover) and (pointer:fine){.passe-btn:hover{background:#fff}}
+@media (max-width:640px){.passe{grid-template-columns:minmax(0,1fr)}.passe-billet{border-left:0;border-top:2px dashed rgba(251,248,244,.35)}.passe-btn{align-self:stretch}}
+.fav{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-10px -10px 0 auto;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:color .15s var(--ease),transform .12s var(--ease)}
+.fav .i{width:22px;height:22px;margin:0;transition:fill .15s var(--ease)}
+.fav[aria-pressed="true"]{color:var(--accent)}
+.fav[aria-pressed="true"] .i{fill:currentColor}
+.fav:active{transform:scale(.9)}
+.fav.fav-btn{width:auto;height:auto;margin:0;border-radius:6px;border:1px solid var(--accent);color:var(--accent)!important;padding:12px 20px}
+.fav.fav-btn .i{width:18px;height:18px;margin-right:8px}
+.fav.fav-btn[aria-pressed="true"]{background:#f6e9ee}
+@media (hover:hover) and (pointer:fine){.fav:hover{color:var(--accent)}}
+.nav-liste .i{width:16px;height:16px;margin:0 6px -3px 0}
+.fav-n{display:inline-block;min-width:20px;margin-left:6px;padding:1px 6px;border-radius:10px;background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;line-height:1.4;text-align:center}
+.fav-n[hidden]{display:none}
+.fav-list{list-style:none;padding:0;margin:24px 0}
+.fav-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.fav-list a{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.05;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.fav-list .small{grid-column:1}
+.fav-suppr{grid-column:2;grid-row:1/3;padding:10px 14px;border:1px solid var(--line-d);border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer}
 .tiles{position:relative;list-style:none;display:flex;flex-wrap:wrap;padding:0 8px;margin:32px 0 10px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:6px}
 .tiles::before,.tiles::after{content:"";position:absolute;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
 .tiles::before{left:-10px}
@@ -1873,7 +1952,7 @@ html:active-view-transition-type(retour)::view-transition-old(root){z-index:2}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
 @media (max-width:820px){
-.fiche-top{grid-template-columns:minmax(0,1fr);grid-template-areas:"titre" "affiche" "intro"}
+.fiche-top{grid-template-columns:minmax(0,1fr);grid-template-areas:"titre" "passe" "affiche" "intro"}
 .affiche{width:min(400px,100%);margin:0 auto 20px}
 .affiche.vide{width:min(220px,60%)}
 }
@@ -2042,6 +2121,54 @@ JS = r'''
     var a = d(el.dataset.start), b = d(el.dataset.end), n = Math.round((a - today) / day);
     el.textContent = today > b ? '' : today >= a ? 'En cours' : n === 1 ? 'Demain' : 'Dans ' + n + ' jours';
   });
+})();
+
+// Ma liste : cœurs enregistrés dans ce navigateur seulement (localStorage), rien n'est envoyé.
+(function () {
+  var KEY = 'festiguide-liste';
+  function lire() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function ecrire(l) { try { localStorage.setItem(KEY, JSON.stringify(l)); } catch (e) {} }
+  function maj() {
+    var l = lire();
+    document.querySelectorAll('.fav').forEach(function (b) {
+      var on = l.indexOf(b.dataset.slug) > -1;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var t = b.querySelector('.fav-lbl');
+      if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
+      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
+    });
+    document.querySelectorAll('.fav-n').forEach(function (n) { n.textContent = l.length; n.hidden = !l.length; });
+    rendre(l);
+  }
+  function rendre(l) {
+    var ul = document.querySelector('.fav-list'), src = document.getElementById('fav-data');
+    if (!ul || !src) return;
+    var data = JSON.parse(src.textContent), par = {};
+    data.forEach(function (f) { par[f.s] = f; });
+    var items = l.map(function (s) { return par[s]; }).filter(Boolean)
+      .sort(function (a, b) { return (a.i || '9999') < (b.i || '9999') ? -1 : 1; });
+    ul.innerHTML = '';
+    items.forEach(function (f) {
+      var li = document.createElement('li'), a = document.createElement('a'), m = document.createElement('span'), x = document.createElement('button');
+      a.href = f.s + '.html'; a.textContent = f.n;
+      m.className = 'small'; m.textContent = f.d + (f.c ? ' · ' + f.c : '');
+      x.type = 'button'; x.className = 'fav-suppr'; x.textContent = 'Retirer'; x.setAttribute('aria-label', 'Retirer ' + f.n + ' de ma liste');
+      x.addEventListener('click', function () { ecrire(lire().filter(function (s) { return s !== f.s; })); maj(); });
+      li.appendChild(a); li.appendChild(m); li.appendChild(x); ul.appendChild(li);
+    });
+    document.querySelector('.fav-vide').hidden = items.length > 0;
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.fav');
+    if (!b) return;
+    e.preventDefault();
+    var l = lire(), i = l.indexOf(b.dataset.slug);
+    if (i > -1) l.splice(i, 1); else l.push(b.dataset.slug);
+    ecrire(l); maj();
+  });
+  addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
+  addEventListener('pageshow', maj);
+  maj();
 })();
 
 // Bouton Partager : partage natif si disponible, sinon copie du lien.
