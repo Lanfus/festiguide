@@ -38,17 +38,6 @@ ICONS = {
 }
 
 
-DOODLE_GUITARE = ('<svg class="doodle d1" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-32 32 34)">'
-                  '<rect x="29" y="5" width="6" height="30" rx="2" fill="#fbf8f4"/><rect x="26.5" y="1" width="11" height="9" rx="2.5" fill="#f6b8cf"/>'
-                  '<path d="M32 29c-6 0-9.5 4-8.3 8.3C18.8 38.4 16 42.4 16 47c0 7.2 7.2 12 16 12s16-4.8 16-12c0-4.6-2.8-8.6-7.7-9.7C41.5 33 38 29 32 29z" fill="#3ee6a8"/>'
-                  '<circle cx="32" cy="45" r="4.2" fill="#4a1d42"/><rect x="25.5" y="52" width="13" height="3.2" rx="1.6" fill="#4a1d42"/></g></svg>')
-DOODLE_NOTES = ('<svg class="doodle d2" viewBox="0 0 64 64" aria-hidden="true">'
-                '<path d="M23 45V16l25-6v29" fill="none" stroke="#fbf8f4" stroke-width="5" stroke-linejoin="round"/>'
-                '<path d="M23 24l25-6" fill="none" stroke="#fbf8f4" stroke-width="5"/>'
-                '<ellipse cx="16.5" cy="46" rx="8" ry="6.2" fill="#f6b8cf"/><ellipse cx="41.5" cy="40" rx="8" ry="6.2" fill="#f6b8cf"/>'
-                '<path d="M9 8l1.8 4.4 4.4 1.8-4.4 1.8L9 20.4l-1.8-4.4-4.4-1.8 4.4-1.8z" fill="#3ee6a8"/></svg>')
-
-
 def ic(name):
     """Icône en trait fin (une seule taille et une seule épaisseur pour tout le site)."""
     return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{ICONS[name]}</svg>'
@@ -978,7 +967,7 @@ def build(fests):
         extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Annuaire gratuit de festivals de musique en France et en Belgique."}, ensure_ascii=False) + "</script>\n")
     idx += f'''<main id="contenu">
 <section class="hero"><div class="wrap">
-<h1>Trouve ton {DOODLE_GUITARE} festival de musique {DOODLE_NOTES} en France et en Belgique</h1>
+<h1>Trouve ton festival de musique en France et en Belgique</h1>
 {chiffres}
 {newsletter_form(None, top_g)}
 </div></section>
@@ -2015,12 +2004,6 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .gd-electro{background:#3d6fd9}.gd-rock{background:#d1432f}.gd-pop{background:#e27aac}.gd-rap{background:#d9a521}
 .gd-jazz{background:#9a6332}.gd-classique{background:#4f6b73}.gd-monde{background:#e0782f}
 .gc .gd{width:8px;height:8px}
-/* Dessins du titre d'accueil */
-.doodle{display:inline-block;width:1.2em;height:1.2em;vertical-align:-.24em;margin:-.1em .02em;transform-origin:50% 70%;animation:doodle .6s var(--ease) .25s both}
-.d2{animation-delay:.4s}
-@keyframes doodle{from{opacity:0;transform:scale(.6) rotate(-18deg)}to{opacity:1;transform:none}}
-@media (hover:hover) and (pointer:fine){.hero h1:hover .d1{animation:gratte .5s var(--ease)}}
-@keyframes gratte{0%,100%{transform:none}30%{transform:rotate(-10deg)}65%{transform:rotate(7deg)}}
 /* Fiche : bandeau type + genres, année en couleur, trait vert sous le titre */
 .kicker{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 10px;font-size:.92rem;color:var(--ink)}
 .k-type{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--accent)}
@@ -2031,7 +2014,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
 .fav-n.bump{animation:bump .4s var(--ease)}
 @keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
-@media (prefers-reduced-motion:reduce){.doodle,.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
+@media (prefers-reduced-motion:reduce){.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
 @media (max-width:820px){
