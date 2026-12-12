@@ -11165,53 +11165,6 @@
  },
  {
   "short": "",
-  "region": "Grand Est",
-  "venue": "Reims",
-  "maps_q": "Reims Reims",
-  "genres": [
-   "Électro",
-   "Pop",
-   "Rap"
-  ],
-  "type": "plein-air",
-  "mois": [
-   "janvier"
-  ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : un agenda culturel annonce une nouvelle édition en janvier 2027, sans jours précis.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
-  "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de musiques actuelles à Reims, qui se tient en janvier.",
-  "access": [],
-  "tips": [],
-  "official": "https://51.agendaculturel.fr/festival/la-magnifique-society.html",
-  "sources": [
-   [
-    "Agenda culturel 51",
-    "https://51.agendaculturel.fr/festival/la-magnifique-society.html"
-   ]
-  ],
-  "visiteurs": null,
-  "visiteurs_note": "",
-  "slug": "la-magnifique-society",
-  "name": "La Magnifique Society",
-  "city": "Reims",
-  "country": "France",
-  "geo": [
-   49.2535,
-   4.0551
-  ]
- },
- {
-  "short": "",
   "region": "Nouvelle-Aquitaine",
   "venue": "Luxey, Landes",
   "maps_q": "Luxey, Landes Luxey",
