@@ -18,8 +18,35 @@ ICONS = {
     "ext": '<path d="M9 6h9v9M18 6 6 18"/>',
     "heart": '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>',
     "retour": '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    "verre": '<path d="M7 4h10l-1.2 7.5a3.9 3.9 0 0 1-7.6 0z"/><path d="M12 15v5M8.5 20h7M7.6 8h8.8"/>',
+    "couverts": '<path d="M7 3v7a2 2 0 0 0 2 2v9M11 3v7a2 2 0 0 1-2 2M9 3v6"/><path d="M17 21V3c-2 1.5-3 4-3 7 0 2 1 3 3 3"/>',
+    "goutte": '<path d="M12 3.5s-6 6.6-6 10.8a6 6 0 0 0 12 0C18 10.1 12 3.5 12 3.5z"/><path d="M9.2 14.6a3 3 0 0 0 2.6 2.7"/>',
+    "etoile": '<path d="M12 3.8l2.5 5.2 5.6.7-4.1 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4.1-3.9 5.6-.7z"/>',
+    "tente": '<path d="M2.5 20h19M4.5 20 12 7.5 19.5 20M12 7.5 10 4.5M12 7.5l2-3M12 12.5 9.5 20M12 12.5l2.5 7.5"/>',
+    "parking": '<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M10 17V7.5h3.2a2.7 2.7 0 0 1 0 5.4H10"/>',
+    "pmr": '<circle cx="11" cy="4.5" r="1.6"/><path d="M11 7.5v6h5.5l2 5M11 10.5h4.5"/><path d="M8.5 10.3a5.3 5.3 0 1 0 6.6 7.3"/>',
+    "cadenas": '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"/>',
+    "carte": '<rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/>',
+    "train": '<rect x="6" y="3.5" width="12" height="13" rx="3"/><path d="M6 10.5h12M9.5 13.5v.01M14.5 13.5v.01M8.5 20l2-3.5M15.5 20l-2-3.5"/>',
+    "ville": '<path d="M3.5 20.5h17M5.5 20.5V9l5-3v14.5M10.5 20.5V4h8v16.5"/><path d="M13.5 8h2M13.5 11.5h2M13.5 15h2M7.5 12h1M7.5 15.5h1"/>',
+    "type": '<path d="M3.5 12.5V4h8.5l8.5 8.5-8 8z"/><circle cx="8" cy="8.5" r="1.4"/>',
+    "note": '<path d="M9 18V5.5l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="15.5" r="2.5"/><path d="M9 9.5l11-2"/>',
+    "micro": '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>',
+    "info": '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.01"/>',
+    "euro": '<path d="M17.5 6.3A7 7 0 1 0 17.5 17.7"/><path d="M4 10.3h9M4 13.7h9"/>',
     "image": '<rect x="4" y="3" width="16" height="18" rx="1.5"/><circle cx="9.5" cy="8.5" r="1.8"/><path d="M4 17l5-5 4 4 2.5-2.5L20 18"/>',
 }
+
+
+DOODLE_GUITARE = ('<svg class="doodle d1" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-32 32 34)">'
+                  '<rect x="29" y="5" width="6" height="30" rx="2" fill="#fbf8f4"/><rect x="26.5" y="1" width="11" height="9" rx="2.5" fill="#f6b8cf"/>'
+                  '<path d="M32 29c-6 0-9.5 4-8.3 8.3C18.8 38.4 16 42.4 16 47c0 7.2 7.2 12 16 12s16-4.8 16-12c0-4.6-2.8-8.6-7.7-9.7C41.5 33 38 29 32 29z" fill="#3ee6a8"/>'
+                  '<circle cx="32" cy="45" r="4.2" fill="#4a1d42"/><rect x="25.5" y="52" width="13" height="3.2" rx="1.6" fill="#4a1d42"/></g></svg>')
+DOODLE_NOTES = ('<svg class="doodle d2" viewBox="0 0 64 64" aria-hidden="true">'
+                '<path d="M23 45V16l25-6v29" fill="none" stroke="#fbf8f4" stroke-width="5" stroke-linejoin="round"/>'
+                '<path d="M23 24l25-6" fill="none" stroke="#fbf8f4" stroke-width="5"/>'
+                '<ellipse cx="16.5" cy="46" rx="8" ry="6.2" fill="#f6b8cf"/><ellipse cx="41.5" cy="40" rx="8" ry="6.2" fill="#f6b8cf"/>'
+                '<path d="M9 8l1.8 4.4 4.4 1.8-4.4 1.8L9 20.4l-1.8-4.4-4.4-1.8 4.4-1.8z" fill="#3ee6a8"/></svg>')
 
 
 def ic(name):
@@ -161,6 +188,8 @@ _sp = Path(__file__).parent / "sur_place.json"
 SUR_PLACE = json.loads(_sp.read_text(encoding="utf-8")) if _sp.exists() else {}
 SP_LABELS = [("bar", "Bar"), ("restauration", "Restauration"), ("eau", "Eau potable"), ("animations", "Animations et jeux"),
              ("camping", "Camping"), ("parking", "Parking"), ("pmr", "Accès PMR"), ("consigne", "Consigne"), ("cashless", "Paiement")]
+SP_ICONES = {"bar": "verre", "restauration": "couverts", "eau": "goutte", "animations": "etoile", "camping": "tente",
+             "parking": "parking", "pmr": "pmr", "consigne": "cadenas", "cashless": "carte"}
 
 
 def sur_place_html(f):
@@ -169,13 +198,13 @@ def sur_place_html(f):
     sp = SUR_PLACE.get(f["slug"])
     if not sp:
         return ""
-    rows = "".join(f'<div><dt>{lab}</dt><dd>{esc(sp[k][0])} <a href="{esc(sp[k][1])}" target="_blank" rel="noopener">source</a></dd></div>'
+    rows = "".join(f'<div><dt>{ic(SP_ICONES[k])}{lab}</dt><dd>{esc(sp[k][0])} <a href="{esc(sp[k][1])}" target="_blank" rel="noopener">source</a></dd></div>'
                    for k, lab in SP_LABELS if sp.get(k))
     if not rows:
         return ""
     ed = f", édition {esc(sp['edition'])}" if sp.get("edition") else ""
     pmr = (" Pour une demande d'accès PMR, passe par la page officielle indiquée." if sp.get("pmr") else "")
-    return (f'<section class="box"><h2>Sur place : équipements et services</h2><dl class="onsite">{rows}</dl>'
+    return (f'<section class="box"><h2>{ic("tente")}Sur place : équipements et services</h2><dl class="onsite">{rows}</dl>'
             f'<p class="small">Relevé le {date_fr(sp["releve"])} sur le site officiel{ed}. Une catégorie absente veut dire qu’on ne l’a pas trouvée, pas qu’elle n’existe pas.{pmr}</p></section>')
 
 
@@ -209,6 +238,26 @@ def actus_html(fests, LASTMOD):
 def norm(s):
     s = unicodedata.normalize("NFD", str(s))
     return "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+
+
+GENRE_FAMILLES = [
+    ("electro", "électro|techno|house|trance|drum & bass|bass|dubstep|ambient"),
+    ("rock", "rock|metal|hard rock|hard music|punk|indie|rock indé|pop-rock|musiques extrêmes|musiques alternatives"),
+    ("pop", "pop|chanson|chanson francophone|musiques actuelles|découvertes"),
+    ("rap", "rap|hip-hop|dancehall|cultures urbaines|musiques urbaines"),
+    ("jazz", "jazz|soul|blues|funk|guitare|piano"),
+    ("classique", "musique classique|opéra|musique baroque|musique sacrée|musique contemporaine"),
+    ("monde", "musiques du monde|reggae|folk|musiques celtiques|fest-noz|musiques bretonnes|traditions bretonnes|chants de marins|musiques caribéennes|musiques latines"),
+]
+_GFAM = {}
+for _fam, _lst in GENRE_FAMILLES:
+    for _g in _lst.split("|"):
+        _GFAM[norm(_g)] = _fam
+
+
+def genre_html(g):
+    """Nom du genre précédé de sa pastille de couleur (repère visuel ; le nom reste toujours écrit)."""
+    return f'<span class="g"><i class="gd gd-{_GFAM.get(norm(g), "autre")}" aria-hidden="true"></i>{esc(g)}</span>'
 
 
 def tri_key(f):
@@ -714,7 +763,7 @@ def group_page(d, defs, fests):
     p2 = " ".join(bits)
     rows = ""
     for f in lst:
-        tags = "".join(f'<span class="tag">{esc(g)}</span>' for g in (f.get("genres") or [])[:3])
+        tags = "".join(f'<span class="tag">{genre_html(g)}</span>' for g in (f.get("genres") or [])[:3])
         visit = f' · environ {fmt_n(f["visiteurs"])} visiteurs' if f.get("visiteurs") else ""
         rows += (f'<li class="gl"><a class="gl-name" href="{f["slug"]}.html">{esc(f["name"])}</a>'
                  f'<span class="gl-meta">{esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""} · {esc(f.get("dates") or "À confirmer")}{visit}</span>'
@@ -889,7 +938,7 @@ def build(fests):
         lieu = esc(f.get("city") or "") + dept_html(f)
         if f.get("region") and f.get("region") not in (f.get("city") or ""):
             lieu += f' <span class="reg">· {esc(f["region"])}</span>'
-        styles = " · ".join(esc(g) for g in (f.get("genres") or [])[:3])
+        styles = "".join(genre_html(g) for g in (f.get("genres") or [])[:3])
         af = affiche_src(f)
         thumb = (f'<span class="thumb"><img src="{af[0]}" width="{af[1]}" height="{af[2]}" alt="" loading="lazy" decoding="async"></span>'
                  if af else '<span class="thumb"></span>')
@@ -898,7 +947,7 @@ def build(fests):
   {date_block(f)}{thumb}
   <div class="what"><h3><a href="{f["slug"]}.html">{esc(f["name"])}</a></h3>
   <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}</div>
-  <div class="aside"><button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button><span class="price">{esc(prix)}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
+  <div class="aside"><button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button><span class="price{"" if f.get("price_label") else " na"}">{ic("ticket")}{esc(prix)}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
 </article>
 '''
     mcount = {m: sum(1 for f in fests if m in (f.get("mois") or [])) for m in mois_dispo}
@@ -912,7 +961,7 @@ def build(fests):
     types_html = "".join(f'<button type="button" class="tc" data-t="{t}" title="{esc(TYPES[t][1])}">{esc(TYPES[t][0])} <b>{tcount[t]}</b></button>'
                          for t in TYPES if tcount[t])
     types_opt = "".join(f'<option value="{t}">{esc(TYPES[t][0])}</option>' for t in TYPES if tcount[t])
-    genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{esc(g)} <b>{gcount[g]}</b></button>' for g in top_g)
+    genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{genre_html(g)} <b>{gcount[g]}</b></button>' for g in top_g)
     nb_free = sum(1 for f in fests if is_free(f))
     nb_conc = sum(1 for f in fests if f.get("type") == "concert")
     nb_dates = sum(1 for f in fests if f.get("iso"))
@@ -929,7 +978,7 @@ def build(fests):
         extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Annuaire gratuit de festivals de musique en France et en Belgique."}, ensure_ascii=False) + "</script>\n")
     idx += f'''<main id="contenu">
 <section class="hero"><div class="wrap">
-<h1>Trouve ton festival de musique en France et en Belgique</h1>
+<h1>Trouve ton {DOODLE_GUITARE} festival de musique {DOODLE_NOTES} en France et en Belgique</h1>
 {chiffres}
 {newsletter_form(None, top_g)}
 </div></section>
@@ -1028,7 +1077,7 @@ def build(fests):
             else ('' if f.get("type") == "concert" else '<p class="small">Le festival n\'a pas encore publié de plan du site : il paraît en général quelques semaines avant l\'édition, sur le site officiel.</p>')
         utiles = ('<h3 class="utiles">Pages utiles' + ('' if f.get("type") == "concert" else ' du festival') + '</h3><ul class="src">' + "".join(
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in autres) + '</ul>') if autres else ""
-        gen = "".join(f'<span class="tag">{esc(g)}</span>' for g in (f.get("genres") or []))
+        gen = "".join(f'<span class="tag">{genre_html(g)}</span>' for g in (f.get("genres") or []))
         q = html.escape((f.get("maps_q") or f.get("city") or "").replace(" ", "+"), quote=True)
         official = f.get("official") or ""
         dj = duree(f)
@@ -1053,14 +1102,15 @@ def build(fests):
                      if official else "")
         dates_txt = f.get("dates") or "Dates à confirmer"
         passe = f'''<div class="passe">
-<div class="passe-dates"><small>{"Prochaine date" if f.get("type") == "concert" else "Prochaine édition"}</small><b{' class="long"' if len(dates_txt) > 26 else ''}>{esc(dates_txt)}</b><span>{esc(f.get("city") or "")}</span></div>
-<div class="passe-billet"><small>Billets</small><b{' class="long"' if px_big.startswith("Pas") else ''}>{esc(px_big)}</b>{('<span>' + esc(px_note) + '</span>') if px_note and norm(px_note) != norm(px_big) else ""}{passe_btn}</div>
+<div class="passe-dates"><small>{ic("cal")}{"Prochaine date" if f.get("type") == "concert" else "Prochaine édition"}</small><b{' class="long"' if len(dates_txt) > 26 else ''}>{esc(dates_txt)}</b><span>{esc(f.get("city") or "")}</span></div>
+<div class="passe-billet"><small>{ic("ticket")}Billets</small><b{' class="long"' if px_big.startswith("Pas") else ''}>{esc(px_big)}</b>{('<span>' + esc(px_note) + '</span>') if px_note and norm(px_note) != norm(px_big) else ""}{passe_btn}</div>
 </div>'''
         lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
         p += f'''<main id="contenu" class="wrap fiche">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
+<p class="kicker"><span class="k-type">{esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</span>{"".join(genre_html(g) for g in (f.get("genres") or [])[:3])}</p>
 <div class="fiche-top">
-<h1>{esc(f.get("nom_seo") or f["name"])}{(" " + f["iso"][0][:4]) if f.get("iso") and f["iso"][0][:4] not in (f.get("nom_seo") or f["name"]) else ""}</h1>
+<h1>{esc(f.get("nom_seo") or f["name"])}{(' <span class="an">' + f["iso"][0][:4] + '</span>') if f.get("iso") and f["iso"][0][:4] not in (f.get("nom_seo") or f["name"]) else ""}</h1>
 {affiche_html(f)}
 {passe}
 <div class="fiche-intro">
@@ -1070,27 +1120,27 @@ def build(fests):
 </div>
 {newsletter_form(f)}
 <div class="two">
-<section class="box"><h2>{("Dates " + f["iso"][0][:4] + " et lieu") if f.get("iso") else "Prochaine édition : dates à confirmer"}</h2>
+<section class="box"><h2>{ic("cal")}{("Dates " + f["iso"][0][:4] + " et lieu") if f.get("iso") else "Prochaine édition : dates à confirmer"}</h2>
 <ul class="facts">
-<li><strong>Dates :</strong> {esc(f.get("dates") or "À confirmer")}</li>
-<li><strong>Lieu :</strong> {esc(f.get("venue") or f.get("city") or "")}</li>
-<li><strong>Ville :</strong> {esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""}, {esc(f.get("country") or "France")}</li>
-<li><strong>Type :</strong> {esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</li>
-<li><strong>Style :</strong> {gen}</li>
+<li>{ic("cal")}<strong>Dates :</strong> <span class="c-date">{esc(f.get("dates") or "À confirmer")}</span></li>
+<li>{ic("pin")}<strong>Lieu :</strong> {esc(f.get("venue") or f.get("city") or "")}</li>
+<li>{ic("ville")}<strong>Ville :</strong> {esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""}, {esc(f.get("country") or "France")}</li>
+<li>{ic("type")}<strong>Type :</strong> {esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</li>
+<li>{ic("note")}<strong>Style :</strong> {gen}</li>
 </ul>
 <p class="small">{esc(f.get("status_note") or "")}</p>
 {lien_off}
 </section>
-<section class="box"><h2>Prix des billets</h2>
+<section class="box"><h2>{ic("ticket")}Prix des billets</h2>
 <table class="prices">{rows}</table>
 <p class="small">{esc(f.get("prices_note") or "")}</p>
 </section>
 </div>
-<section class="box"><h2>{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
+<section class="box"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
 {chips}
 <p class="small">{esc(f.get("lineup_note") or "")}</p>
 </section>
-<section class="box"><h2>Où se passe {esc(f.get("short") or f["name"])} ? Adresse et plan</h2>
+<section class="box"><h2>{ic("pin")}Où se passe {esc(f.get("short") or f["name"])} ? Adresse et plan</h2>
 <div class="map-wrap" data-map-src="https://www.google.com/maps?q={q}&amp;output=embed" data-map-title="Carte : {esc(f["name"])}">
   <div class="map-ph">
     <p class="map-ph-title">{ic("map")}Carte non chargée</p>
@@ -1102,12 +1152,12 @@ def build(fests):
 {plan_html}
 </section>
 <div class="two">
-<section class="box"><h2>Y aller</h2><ul>{acc}</ul>{utiles}</section>
+<section class="box"><h2>{ic("train")}Y aller</h2><ul>{acc}</ul>{utiles}</section>
 {sur_place_html(f)}
-<section class="box"><h2>À savoir</h2><ul>{tips}</ul>
+<section class="box"><h2>{ic("info")}À savoir</h2><ul>{tips}</ul>
 <p class="small">Billets, chaleur, bruit, fouilles : lire le <a href="guide-securite-festival.html">guide sécurité festival</a>.</p></section>
 </div>
-<section class="box" id="budget"><h2>Calculer mon budget</h2>
+<section class="box" id="budget"><h2>{ic("euro")}Calculer mon budget</h2>
 <p class="small">Entre tes montants, le total se calcule ici dans ton navigateur. Rien n'est enregistré ni envoyé.</p>
 {budget_fields(f)}
 <p class="budget-total" aria-live="polite"></p></section>
@@ -1753,7 +1803,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 /* liste façon programme */
 .count{position:relative;margin:40px 0 0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase;letter-spacing:.01em}
 .grid{display:block}
-.card{position:relative;display:grid;grid-template-columns:112px 56px minmax(0,1fr) minmax(150px,220px);gap:20px;align-items:center;padding:20px 12px;border-bottom:1px solid var(--line);transition:background-color .15s var(--ease),box-shadow .15s var(--ease)}
+.card{position:relative;display:grid;grid-template-columns:112px 56px minmax(0,1fr) minmax(150px,220px);gap:20px;align-items:center;padding:20px 12px;border-bottom:1px solid var(--line);transition:background-color .15s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease)}
+.card:active{transform:scale(.99)}
 .card[hidden]{display:none}
 .when{position:relative;display:flex;flex-direction:column;line-height:1;align-self:stretch;justify-content:center;padding-right:20px;border-right:2px dashed var(--line-d)}
 .when::before,.when::after{content:"";position:absolute;right:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
@@ -1794,12 +1845,12 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .aside .price{font-weight:600;line-height:1.35}
 .vis{color:var(--muted);font-size:.84rem}
 .free{color:var(--ok);font-weight:600;font-size:.84rem}
-.cd:not(:empty){color:var(--pop-d);font-weight:600;font-size:.84rem}
+.cd:not(:empty){color:var(--accent);font-weight:600;font-size:.84rem}
 .meta{margin:0;color:var(--muted);font-size:.94rem}
 .price{margin:0}
 .tags{margin:4px 0}
 .tag{display:inline;font-size:.92rem;color:var(--ink)}
-.tag+.tag::before{content:" · ";color:var(--muted)}
+.tag+.tag{margin-left:12px}
 .btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:600;text-align:center;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .btn:active,.mt:active:not(:disabled),.gc:active{transform:scale(.97)}
 .btn.ghost{background:transparent;color:var(--accent)!important;border:1px solid var(--accent);cursor:pointer;font:inherit;font-weight:600}
@@ -1818,7 +1869,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 /* fiches */
 .fiche{padding-top:28px;padding-bottom:32px}
 .crumb{margin:0 0 12px;font-size:.92rem;color:var(--muted)}
-.fiche h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.7rem,7.5vw,5rem);line-height:.9;letter-spacing:.005em;color:var(--ink);max-width:900px}
+.fiche h1{text-wrap:balance;margin:0 0 22px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(3rem,9vw,6.2rem);line-height:.9;letter-spacing:.005em;color:var(--ink);max-width:900px}
 .lead{color:#4a423c;font-size:1.1rem;max-width:720px;margin:0 0 8px}
 .fiche-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px);grid-template-areas:"titre affiche" "passe affiche" "intro affiche";grid-template-rows:auto auto 1fr;column-gap:40px;align-items:start}
 .fiche-top h1{grid-area:titre}
@@ -1929,7 +1980,7 @@ footer p{max-width:760px}
 .rel a:hover{color:var(--accent)}
 .gl-name:hover{color:var(--accent)}
 .foot-nav a:hover{text-decoration:underline}
-.card:hover{box-shadow:inset 3px 0 0 var(--accent)}
+.card:hover{box-shadow:inset 3px 0 0 var(--accent),0 10px 22px -14px rgba(74,29,66,.45);transform:translateY(-2px)}
 .card:hover .when::before,.card:hover .when::after{background:#fff}
 .top nav a:hover{border-bottom-color:var(--pop)}
 a:hover{text-decoration-thickness:2px}
@@ -1949,6 +2000,38 @@ html.vt-retour::view-transition-new(root){animation-name:vt-entree-retour}
 @keyframes vt-entree-retour{from{transform:translateX(-30%);opacity:.4}}
 @keyframes vt-sortie-retour{to{transform:translateX(100%)}}
 html.vt-retour::view-transition-old(root){z-index:2}
+/* Code couleur : dates en bordeaux, prix et billets en vert, une pastille par famille de genre */
+.aside .price{color:var(--pop-d)}
+.aside .price.na{color:var(--muted);font-weight:400}
+.aside .price .i,.passe small .i{color:inherit;width:15px;height:15px;margin-right:5px;vertical-align:-2px}
+.prices td:last-child{color:var(--pop-d)}
+.c-date{color:var(--accent);font-weight:600}
+.facts li>.i{color:var(--accent-d)}
+.box h2 .i{width:26px;height:26px;stroke-width:1.6;margin-right:10px;vertical-align:-3px;color:var(--accent)}
+.onsite dt .i{width:18px;height:18px;margin-right:8px;vertical-align:-2px;color:var(--accent)}
+.g{white-space:nowrap}
+.styles .g+.g{margin-left:12px}
+.gd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px;background:#a0958b}
+.gd-electro{background:#3d6fd9}.gd-rock{background:#d1432f}.gd-pop{background:#e27aac}.gd-rap{background:#d9a521}
+.gd-jazz{background:#9a6332}.gd-classique{background:#4f6b73}.gd-monde{background:#e0782f}
+.gc .gd{width:8px;height:8px}
+/* Dessins du titre d'accueil */
+.doodle{display:inline-block;width:1.2em;height:1.2em;vertical-align:-.24em;margin:-.1em .02em;transform-origin:50% 70%;animation:doodle .6s var(--ease) .25s both}
+.d2{animation-delay:.4s}
+@keyframes doodle{from{opacity:0;transform:scale(.6) rotate(-18deg)}to{opacity:1;transform:none}}
+@media (hover:hover) and (pointer:fine){.hero h1:hover .d1{animation:gratte .5s var(--ease)}}
+@keyframes gratte{0%,100%{transform:none}30%{transform:rotate(-10deg)}65%{transform:rotate(7deg)}}
+/* Fiche : bandeau type + genres, année en couleur, trait vert sous le titre */
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 10px;font-size:.92rem;color:var(--ink)}
+.k-type{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--accent)}
+.fiche h1 .an{color:var(--accent)}
+.fiche h1::after{content:"";display:block;width:72px;height:6px;margin-top:16px;background:var(--pop)}
+/* Petits détails : le cœur rebondit, le compteur de Ma liste saute */
+.fav.pop .i{animation:coeur .45s var(--ease)}
+@keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
+.fav-n.bump{animation:bump .4s var(--ease)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.doodle,.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
 @media (max-width:820px){
@@ -2137,7 +2220,11 @@ JS = r'''
       if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
       else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
     });
-    document.querySelectorAll('.fav-n').forEach(function (n) { n.textContent = l.length; n.hidden = !l.length; });
+    document.querySelectorAll('.fav-n').forEach(function (n) {
+      var avant = n.textContent;
+      n.textContent = l.length; n.hidden = !l.length;
+      if (avant !== '' && avant !== String(l.length)) { n.classList.remove('bump'); void n.offsetWidth; n.classList.add('bump'); }
+    });
     rendre(l);
   }
   function rendre(l) {
@@ -2165,10 +2252,29 @@ JS = r'''
     var l = lire(), i = l.indexOf(b.dataset.slug);
     if (i > -1) l.splice(i, 1); else l.push(b.dataset.slug);
     ecrire(l); maj();
+    b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
   });
   addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
   addEventListener('pageshow', maj);
   maj();
+})();
+
+// Chiffres de l'accueil : ils défilent de 0 à leur valeur au chargement (le vrai chiffre est déjà dans la page).
+(function () {
+  var bs = document.querySelectorAll('.chiffres b');
+  if (!bs.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  bs.forEach(function (b) {
+    var n = parseInt(b.textContent, 10), t0 = null;
+    if (!n) return;
+    function pas(t) {
+      if (t0 === null) t0 = t;
+      var p = Math.min(1, (t - t0) / 900), e = 1 - Math.pow(1 - p, 3);
+      b.textContent = Math.round(n * e);
+      if (p < 1) requestAnimationFrame(pas);
+    }
+    b.textContent = '0';
+    requestAnimationFrame(pas);
+  });
 })();
 
 // Bouton Partager : partage natif si disponible, sinon copie du lien.
