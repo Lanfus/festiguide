@@ -8,8 +8,8 @@ DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
 SUMMARY:Marvellous Island Festival
-LOCATION:Paris
+LOCATION:Île de loisirs de Vaires-Torcy
 DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/marvellous-island.html
-URL:https://www.musicfestivalwizard.com/festivals/marvellous-island-festival-2027/
+URL:https://marvellous-island.fr/
 END:VEVENT
 END:VCALENDAR
