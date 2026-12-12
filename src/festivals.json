@@ -9123,7 +9123,11 @@
   "slug": "esperanzah",
   "name": "Esperanzah!",
   "city": "Charleroi",
-  "country": "Belgique"
+  "country": "Belgique",
+  "geo": [
+   50.4091,
+   4.3805
+  ]
  },
  {
   "short": "",
@@ -17037,7 +17041,11 @@
     "https://www.event-shuttle.be/nl/27Clouseau-d9586faf"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "geo": [
+   50.8957,
+   4.3341
+  ]
  },
  {
   "short": "",
@@ -17099,7 +17107,11 @@
     "https://www.chambordlive.com/programmation"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "geo": [
+   47.6161,
+   1.5172
+  ]
  },
  {
   "short": "",
@@ -17186,7 +17198,11 @@
     "https://www.plenitudearena.com/plan-de-la-salle/"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "geo": [
+   48.8956,
+   2.229
+  ]
  },
  {
   "short": "",
@@ -17261,7 +17277,11 @@
     "https://adamconcerts.trium.fr/fr/t/-/event/65388"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "geo": [
+   43.2698,
+   5.3959
+  ]
  },
  {
   "short": "",
@@ -17447,7 +17467,11 @@
     "https://www.plenitudearena.com/plan-de-la-salle/"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "geo": [
+   48.8956,
+   2.229
+  ]
  },
  {
   "short": "",
@@ -17718,7 +17742,11 @@
     "https://mobilites.grandlyon.com/groupama-stadium-les-acces"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "geo": [
+   45.7653,
+   4.9822
+  ]
  },
  {
   "short": "",
