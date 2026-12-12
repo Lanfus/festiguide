@@ -886,6 +886,7 @@ def head(title, desc, canonical, extra=""):
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>try{{if(sessionStorage.getItem("fg-vu"))document.documentElement.classList.add("vu");sessionStorage.setItem("fg-vu","1")}}catch(e){{}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fbf8f4">
 <meta name="google-site-verification" content="-dZV6mVuMr0xR11z0I5KrbklOmMtcFE7X_o8ikekrAo" />
@@ -1053,9 +1054,12 @@ def build(fests):
 <select id="mois" aria-label="Mois"><option value="">Tous les mois</option>{opt(mois_dispo)}</select>
 <select id="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
 <select id="type" aria-label="Type d'évènement"><option value="">Tous les types</option>{types_opt}</select>
+<button type="button" class="f-plus-btn" aria-expanded="false" aria-controls="f-plus">Plus de filtres<span class="f-plus-n" hidden></span></button>
+<div class="f-plus" id="f-plus" hidden>
 <select id="genre" aria-label="Genre"><option value="">Tous les genres</option>{opt(genres)}</select>
 <select id="budget" aria-label="Budget"><option value="">Tous les budgets</option><option value="free">Entrée libre</option><option value="30">Dès 30 € ou moins</option><option value="80">Dès 80 € ou moins</option></select>
 <select id="tri" aria-label="Trier"><option value="date">Tri : date de début</option><option value="gros">Tri : les plus gros d'abord</option><option value="prix">Tri : prix croissant</option><option value="az">Tri : A à Z</option><option value="proche">Tri : près de chez moi</option></select>
+</div>
 <button type="button" id="geo" class="geo-btn" aria-pressed="false" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</button>
 </section>
 <p id="geo-msg" class="wrap geo-msg" role="status" data-def="Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.">Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.</p>
@@ -1155,7 +1159,7 @@ def build(fests):
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}
 </ul>
 {('<p class="small">Fréquentation : ' + esc(f.get("visiteurs_note") or "") + '</p>') if f.get("visiteurs") else ""}
-<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}">{ic("share")}Partager</button><span class="small share-msg" aria-live="polite"></span></p>'''
+<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}"><span class="ico-swap">{ic("share")}{ic("check")}</span><span class="lbl">Partager</span></button><span class="small share-msg" aria-live="polite"></span></p>'''
         if f.get("iso"):
             (OUT / f'{f["slug"]}.ics').write_text(ics(f), encoding="utf-8", newline="")
         if is_free(f):
@@ -1776,7 +1780,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;c
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--accent);padding:8px 16px;border-radius:6px;font-weight:600}
 .skip:focus{left:8px;outline:3px solid var(--pop-d)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--pop-d);outline-offset:2px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1260px;margin:0 auto;padding:0 20px}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;transition:color .15s var(--ease),text-decoration-color .15s var(--ease)}
 .i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px;margin-right:8px;color:var(--muted)}
 .btn .i{color:inherit;margin-right:8px}
@@ -1798,7 +1802,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .nl .btn{border:0;cursor:pointer;font:inherit;font-weight:600;height:46px}
 .nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .fiche .nl{margin-top:28px}
-.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:2px solid var(--pop);border-radius:6px;background:rgba(43,14,38,.45);color:#fff}
+.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:1px solid rgba(255,255,255,.28);border-radius:6px;background:rgba(43,14,38,.45);color:#fff}
 .hero .nl h2{font-size:1.2rem;color:#fff}
 .hero .nl .small,.hero .nl-l,.hero .nl-ok{color:#fff}
 .hero .nl-ok a{color:#fff}
@@ -1841,35 +1845,38 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .carte-bulle span{display:block;color:#6b625b;font-size:.84rem;margin-top:2px}
 .carte-bulle a:focus-visible{outline:2px solid #7b1e3a;outline-offset:-2px}
 @media (hover:hover) and (pointer:fine){.c-deps path:hover{fill:rgba(255,255,255,.07)}.carte-bulle a:hover{background:#f1e7de}.c-pt:hover circle{stroke:#fff}}
-@keyframes carte{from{opacity:0}}
+@keyframes carte{from{clip-path:circle(0% at 45% 40%)}to{clip-path:circle(75% at 45% 40%)}}
 @keyframes bulle{from{opacity:0;transform:translateY(4px)}}
 @media (min-width:980px){
 .hero{display:block}
 .c-v:not(.v1){display:inline}
 .c-v.v1 text{font-size:19px}
 .c-v:first-child text{font-weight:700}
-.carte{--W:min(1120px,100%);--T:min(560px,calc((var(--W) - 40px)*.5));position:absolute;z-index:2;margin:0;max-width:none;top:50%;transform:translateY(-50%);left:calc((100% - var(--W))/2 + 52px + var(--T));width:min(760px,calc(100% - ((100% - var(--W))/2 + 52px + var(--T)) - 12px));max-height:calc(100% - 28px)}
-.hero .wrap>*{max-width:min(560px,calc((min(1120px,100vw) - 40px)*.5))}
+.carte{--C:min(1220px,calc(100% - 40px));--T:min(500px,calc((var(--C) - 48px)*.46));position:absolute;z-index:2;margin:0;max-width:none;top:50%;transform:translateY(-50%);left:calc((100% - var(--C))/2 + var(--T) + 48px);width:calc(var(--C) - var(--T) - 48px);max-height:calc(100% - 28px)}
+.hero .wrap>*{max-width:min(500px,calc((100% - 48px)*.46))}
 .hero .chiffres li{flex-basis:100px;padding-right:12px}.hero .chiffres li+li{padding-left:14px}
 }
 .hero .wrap{position:relative;z-index:1}
 .chiffres{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;max-width:820px;border-top:1px solid rgba(255,255,255,.28)}
 .chiffres li{flex:1 1 140px;display:flex;flex-direction:column;gap:4px;padding:14px 20px 4px 0}
 .chiffres li+li{padding-left:20px;border-left:1px solid rgba(255,255,255,.28)}
-.chiffres b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,2.8rem);line-height:.9;color:var(--pop);font-variant-numeric:tabular-nums}
+.chiffres b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,2.8rem);line-height:.9;color:#fff;font-variant-numeric:tabular-nums}
 .chiffres span{font-size:.88rem;line-height:1.3;color:rgba(255,255,255,.88)}
 @media (max-width:640px){.chiffres li{flex:1 1 45%;padding:12px 12px 4px 0}.chiffres li+li{padding-left:0;border-left:0}.chiffres li:nth-child(2n){padding-left:12px;border-left:1px solid rgba(255,255,255,.28)}}
 .hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
-.hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:var(--pop)}
+.hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:rgba(255,255,255,.45)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
 .hero .wrap>*{animation:rise .5s var(--ease) both}
+.hero h1,.fiche h1{animation:balayage .7s var(--ease) both}
+@keyframes balayage{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.vu .hero .wrap>*,.vu .hero h1,.vu .fiche h1,.vu .carte{animation:none}
 .hero .wrap>:nth-child(2){animation-delay:60ms}
 .hero .wrap>:nth-child(3){animation-delay:120ms}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
 /* filtres */
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:-26px;position:relative}
 .filters input,.filters select{height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:6px;font-size:1rem;background:#fff;color:var(--ink);max-width:100%;font-family:inherit}
-.filters input{flex:1;min-width:240px}
+.filters input{flex:1;min-width:180px}
 .geo-btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 16px;border:1px solid var(--line-d);border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer;touch-action:manipulation;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .geo-btn:active{transform:scale(.97)}
 .geo-btn[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
@@ -1926,7 +1933,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .onsite dt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.05rem;letter-spacing:.01em}
 .onsite dd{margin:2px 0 0;font-size:.92rem;line-height:1.45}
 .onsite dd a{font-size:.8rem;color:var(--muted)}
-.home{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;max-width:1260px;align-items:start}
+.home{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
 .news{position:sticky;top:20px;margin-top:40px}
 .news h2{margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase}
 .news ol{list-style:none;margin:0;padding:0}
@@ -2126,6 +2133,32 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
 .fav-n.bump{animation:bump .4s var(--ease)}
 @keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
+/* confirmations : pulsation, icônes enchaînées avec un flou, élément qui grandit */
+.pulse{animation:pulse .6s var(--ease)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--pulse,rgba(123,30,58,.45))}35%{transform:scale(1.045)}100%{box-shadow:0 0 0 14px rgba(123,30,58,0);transform:scale(1)}}
+.hero .nl .btn.pulse{--pulse:rgba(62,230,168,.6)}
+.ico-swap{display:inline-grid;vertical-align:-3px;margin-right:8px}
+.ico-swap>.i{grid-area:1/1;margin:0;transition:opacity .22s var(--ease),filter .22s var(--ease),transform .22s var(--ease)}
+.ico-swap>.i+.i,.ok .ico-swap>.i:first-child{opacity:0;filter:blur(4px);transform:scale(.6)}
+.ok .ico-swap>.i+.i{opacity:1;filter:none;transform:none}
+.lbl{display:inline-block;transition:filter .22s var(--ease),opacity .22s var(--ease)}
+.morph{overflow:hidden;white-space:nowrap}
+.share-msg{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.share-msg.vis{position:static;width:auto;height:auto;clip-path:none}
+/* fin de défilement : effet élastique */
+.elastique>*{translate:var(--el-x,0) var(--el-y,0)}
+.elastique.retour>*{transition:translate .55s cubic-bezier(.34,1.56,.64,1)}
+/* moins de choix affichés d'un coup */
+.f-plus{display:contents}
+.f-plus[hidden]{display:none}
+.f-plus-btn{display:inline-flex;align-items:center;gap:6px;height:48px;padding:0 16px;border:1px solid var(--line-d);border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer;touch-action:manipulation;transition:transform .12s var(--ease)}
+.f-plus-btn:active{transform:scale(.97)}
+.f-plus-btn[aria-expanded=true]{border-color:var(--plum)}
+.f-plus-n{min-width:20px;padding:1px 6px;border-radius:10px;background:var(--plum);color:#fff;font-size:.75rem;line-height:1.4;text-align:center}
+.f-plus-n[hidden]{display:none}
+/* cibles assez grandes au doigt (loi de Fitts) */
+@media (pointer:coarse){.tc,.gc,.top nav a,.fav-suppr,.carte-bulle a{min-height:44px}.tc,.gc{display:inline-flex;align-items:center}.top nav a{display:inline-flex;align-items:center}}
+@media (prefers-reduced-motion:reduce){.pulse,.hero h1,.fiche h1{animation:none}.ico-swap>.i,.lbl,.elastique.retour>*{transition:none}}
 @media (prefers-reduced-motion:reduce){.carte,.carte-bulle{animation:none}.c-pt circle{transition:none}}
 @media (prefers-reduced-motion:reduce){.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
@@ -2159,7 +2192,82 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @media (pointer:coarse){input,select,textarea{font-size:16px}}
 '''
 
-JS = r'''
+JS = r'''// Outils d'animation communs : l'élément grandit au lieu d'être remplacé, le texte s'enchaîne avec un léger flou, pulsation de confirmation.
+var FG = (function () {
+  var calme = matchMedia('(prefers-reduced-motion: reduce)');
+  function morph(el, change, lbl) {
+    if (calme.matches) { change(); return; }
+    var w0 = el.getBoundingClientRect().width;
+    if (lbl) { lbl.style.transition = 'none'; lbl.style.filter = 'blur(4px)'; lbl.style.opacity = '.25'; }
+    change();
+    var w1 = el.getBoundingClientRect().width;
+    if (Math.abs(w1 - w0) > 1) {
+      el.classList.add('morph'); el.style.width = w0 + 'px'; void el.offsetWidth;
+      el.style.transition = 'width .3s cubic-bezier(.34,1.3,.64,1), transform .12s'; el.style.width = w1 + 'px';
+      clearTimeout(el._m);
+      el._m = setTimeout(function () { el.style.width = ''; el.style.transition = ''; el.classList.remove('morph'); }, 320);
+    }
+    if (lbl) { void lbl.offsetWidth; lbl.style.transition = ''; lbl.style.filter = ''; lbl.style.opacity = ''; }
+  }
+  function pulse(el) {
+    if (calme.matches) return;
+    el.classList.remove('pulse'); void el.offsetWidth; el.classList.add('pulse');
+    el.addEventListener('animationend', function f(e) { if (e.animationName === 'pulse') { el.classList.remove('pulse'); el.removeEventListener('animationend', f); } });
+  }
+  // Fin de défilement : la liste dépasse un peu, freinée, puis revient comme un élastique.
+  function elastique(el, axe) {
+    if (!el || calme.matches) return;
+    var off = 0, t = null, v = axe === 'x' ? '--el-x' : '--el-y';
+    el.classList.add('elastique');
+    el.addEventListener('wheel', function (e) {
+      var d = axe === 'x' ? e.deltaX : e.deltaY;
+      if (!d) return;
+      var max = axe === 'x' ? el.scrollWidth - el.clientWidth : el.scrollHeight - el.clientHeight;
+      var pos = axe === 'x' ? el.scrollLeft : el.scrollTop;
+      if (max <= 0 || !((pos <= 0 && d < 0) || (pos >= max - 1 && d > 0))) return;
+      e.preventDefault();
+      el.classList.remove('retour');
+      off -= d * 0.35 * (1 - Math.min(Math.abs(off), 40) / 40);
+      off = Math.max(-40, Math.min(40, off));
+      el.style.setProperty(v, off + 'px');
+      clearTimeout(t);
+      t = setTimeout(function () { off = 0; el.classList.add('retour'); el.style.setProperty(v, '0px'); }, 90);
+    }, { passive: false });
+  }
+  return { morph: morph, pulse: pulse, elastique: elastique };
+})();
+FG.elastique(document.querySelector('.months'), 'x');
+FG.elastique(document.querySelector('.fav-list'), 'y');
+
+// Filtres secondaires repliés : moins de choix d'un coup, ouverts d'office si l'un d'eux sert déjà.
+(function () {
+  var b = document.querySelector('.f-plus-btn'), box = document.getElementById('f-plus');
+  if (!b || !box) return;
+  var sel = box.querySelectorAll('select'), n = b.querySelector('.f-plus-n');
+  function actifs() { var k = 0; sel.forEach(function (s) { if (s.value && !(s.id === 'tri' && s.value === 'date')) k++; }); return k; }
+  function maj() { var k = actifs(); n.textContent = k; n.hidden = !k || !box.hidden; }
+  b.addEventListener('click', function () {
+    box.hidden = !box.hidden; b.setAttribute('aria-expanded', box.hidden ? 'false' : 'true'); maj();
+    if (!box.hidden) sel[0].focus({ preventScroll: true });
+  });
+  sel.forEach(function (s) { s.addEventListener('change', maj); });
+  document.addEventListener('click', function (e) { if (e.target.closest('.gc')) setTimeout(maj, 0); });
+  if (actifs()) { box.hidden = false; b.setAttribute('aria-expanded', 'true'); }
+  maj();
+})();
+
+// Inscription à l'alerte : réponse immédiate (moins de 400 ms) pendant que la page de Brevo charge.
+document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
+  f.addEventListener('submit', function () {
+    var b = f.querySelector('button[type=submit], .btn');
+    if (!b || b.disabled) return;
+    var lbl = b.querySelector('.lbl');
+    if (!lbl) { lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = b.textContent; b.textContent = ''; b.appendChild(lbl); }
+    FG.morph(b, function () { lbl.textContent = 'Inscription en cours…'; }, lbl);
+    FG.pulse(b);
+  });
+});
+
 // Affiches de la liste : elles apparaissent en douceur quand on les fait défiler (sans script, elles restent visibles).
 (function () {
   var imgs = document.querySelectorAll('.thumb img');
@@ -2313,7 +2421,7 @@ JS = r'''
       var on = l.indexOf(b.dataset.slug) > -1;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       var t = b.querySelector('.fav-lbl');
-      if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
+      if (t && t.textContent !== (on ? 'Dans ma liste' : 'Ajouter à ma liste')) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
       else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
     });
     document.querySelectorAll('.fav-n').forEach(function (n) {
@@ -2347,8 +2455,10 @@ JS = r'''
     e.preventDefault();
     var l = lire(), i = l.indexOf(b.dataset.slug);
     if (i > -1) l.splice(i, 1); else l.push(b.dataset.slug);
-    ecrire(l); maj();
+    var lbl = b.querySelector('.fav-lbl');
+    if (lbl) FG.morph(b, function () { ecrire(l); maj(); }, lbl); else { ecrire(l); maj(); }
     b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+    if (i < 0) FG.pulse(b);
   });
   addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
   addEventListener('pageshow', maj);
@@ -2380,8 +2490,16 @@ JS = r'''
   b.addEventListener('click', function () {
     var msg = document.querySelector('.share-msg'), url = location.href.split('#')[0];
     if (navigator.share) { navigator.share({ title: b.dataset.title, url: url }).catch(function () {}); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { msg.textContent = 'Lien copié.'; }, function () { msg.textContent = url; });
-    else msg.textContent = url;
+    var lbl = b.querySelector('.lbl');
+    function fait() {
+      msg.textContent = 'Lien copié.'; msg.classList.remove('vis');
+      FG.morph(b, function () { b.classList.add('ok'); lbl.textContent = 'Lien copié'; }, lbl); FG.pulse(b);
+      clearTimeout(b._t);
+      b._t = setTimeout(function () { FG.morph(b, function () { b.classList.remove('ok'); lbl.textContent = 'Partager'; }, lbl); }, 2200);
+    }
+    function rate() { msg.textContent = url; msg.classList.add('vis'); }
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(fait, rate);
+    else rate();
   });
 })();
 
@@ -2409,7 +2527,7 @@ JS = r'''
   var data = JSON.parse(src.textContent), hero = svg.parentNode, pts = svg.querySelectorAll('.c-pt');
   var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
-  bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle);
+  bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
   function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
   function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
   function montre(g) {
