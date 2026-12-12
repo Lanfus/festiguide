@@ -8271,15 +8271,30 @@
   "last_label": "Édition 2024",
   "last_dates": "",
   "lineup": [
-   "Louise Attaque",
-   "Ninho",
-   "Jain",
-   "MC Solaar",
-   "Charlotte Cardin",
-   "Zola",
-   "Boys Noize"
+   "Tiakola",
+   "Vianney",
+   "Christophe Maé",
+   "L2B",
+   "Gaëtan Roussel",
+   "Skip The Use",
+   "Bamby",
+   "Danyl",
+   "Zélie",
+   "Lessss",
+   "The Locos",
+   "Supremnova",
+   "Komodor",
+   "Jasmine Not Jafar",
+   "William",
+   "Aymce",
+   "Yesteban",
+   "GT1BOIAVANTCSURR",
+   "Urumi",
+   "SHDW",
+   "Two Dots",
+   "Fest Noise"
   ],
-  "lineup_note": "Quelques noms de l'édition 2024, d'après l'office de tourisme Dinan Cap Fréhel. Le festival annonce sa programmation 2027 le 10 décembre 2026.",
+  "lineup_note": "Programmation de l'édition 2027 dévoilée le 10 décembre 2026, relevée sur la page d'accueil du site officiel (22 artistes, plus le lauréat du tremplin 2027), dans l'ordre du site. Le site ne donne pas les jours ni ne dit si l'affiche est complète.",
   "about": "Festival des Côtes-d'Armor organisé depuis 2009 par l'association Bowidel, qui a pris la suite du festival des Terres-Neuvas créé en 1998 à Bobital. 17e édition en 2027.",
   "access": [
    "Le site est à Trélivan, au Bourillet, à environ 2 km de l'ancien terrain de Bobital et 5 minutes de Dinan (office de tourisme, depuis 2024)",
@@ -8296,7 +8311,7 @@
   "official": "https://bobital-festival.fr/",
   "sources": [
    [
-    "Site officiel (dates 2027)",
+    "Site officiel (dates et programmation 2027)",
     "https://bobital-festival.fr/"
    ],
    [
@@ -8325,7 +8340,8 @@
   "geo": [
    48.4133,
    -2.098
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
