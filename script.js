@@ -154,7 +154,11 @@
       if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
       else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
     });
-    document.querySelectorAll('.fav-n').forEach(function (n) { n.textContent = l.length; n.hidden = !l.length; });
+    document.querySelectorAll('.fav-n').forEach(function (n) {
+      var avant = n.textContent;
+      n.textContent = l.length; n.hidden = !l.length;
+      if (avant !== '' && avant !== String(l.length)) { n.classList.remove('bump'); void n.offsetWidth; n.classList.add('bump'); }
+    });
     rendre(l);
   }
   function rendre(l) {
@@ -182,10 +186,29 @@
     var l = lire(), i = l.indexOf(b.dataset.slug);
     if (i > -1) l.splice(i, 1); else l.push(b.dataset.slug);
     ecrire(l); maj();
+    b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
   });
   addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
   addEventListener('pageshow', maj);
   maj();
+})();
+
+// Chiffres de l'accueil : ils défilent de 0 à leur valeur au chargement (le vrai chiffre est déjà dans la page).
+(function () {
+  var bs = document.querySelectorAll('.chiffres b');
+  if (!bs.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  bs.forEach(function (b) {
+    var n = parseInt(b.textContent, 10), t0 = null;
+    if (!n) return;
+    function pas(t) {
+      if (t0 === null) t0 = t;
+      var p = Math.min(1, (t - t0) / 900), e = 1 - Math.pow(1 - p, 3);
+      b.textContent = Math.round(n * e);
+      if (p < 1) requestAnimationFrame(pas);
+    }
+    b.textContent = '0';
+    requestAnimationFrame(pas);
+  });
 })();
 
 // Bouton Partager : partage natif si disponible, sinon copie du lien.
