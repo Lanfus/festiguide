@@ -357,11 +357,15 @@
   "about": "Festival belge de rap, hip-hop et musiques urbaines, né en 2006 à Liège. Quatre jours de concerts du jeudi au dimanche, avec des sets électro tard dans la nuit. Environ 50 000 festivaliers par jour.",
   "access": [
    "Site de Rocourt, au nord de Liège",
-   "Gare de Liège-Guillemins puis navettes spéciales pendant le festival"
+   "Gare de Liège-Guillemins puis navettes spéciales pendant le festival",
+   "Camping outdoor : navettes gratuites depuis le centre-ville à l'arrivée et au départ (2027)",
+   "Parking à 50 m du camping, à réserver sur la billetterie (2027)"
   ],
   "tips": [
    "Billets nominatifs",
-   "Pass 2 jours épuisés dès mai en 2026 : acheter tôt"
+   "Pass 2 jours épuisés dès mai en 2026 : acheter tôt",
+   "Camping ouvert dès 18 h le 30 juin 2027 ; accès camping-car vendu en supplément",
+   "Gourdes vides de 1 L maximum autorisées ; grands sacs à dos interdits"
   ],
   "official": "https://www.lesardentes.be",
   "sources": [
@@ -388,6 +392,14 @@
    [
     "Info-lux : édition 2026",
     "https://www.info-lux.com/festival-les-ardentes-liege-2026-programmation-billets-infos-pratiques/pays/belgique/wallonie/province-de-liege/liege/"
+   ],
+   [
+    "Les Ardentes : FAQ",
+    "https://lesardentes.be/f-a-q/"
+   ],
+   [
+    "Les Ardentes : camping 2027",
+    "https://lesardentes.be/camping/"
    ]
   ],
   "visiteurs": null,
@@ -400,7 +412,21 @@
    50.6754,
    5.5518
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://lesardentes.be/f-a-q/"
+   ],
+   [
+    "Camping",
+    "https://lesardentes.be/camping/"
+   ],
+   [
+    "Accessibilité PMR",
+    "https://lesardentes.be/pmr/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -1564,7 +1590,7 @@
    "Perceval"
   ],
   "lineup_note": "Premiers noms de l'édition 2027 (25e édition) publiés sur le site officiel, dont sept artistes annoncés le 1er décembre 2026 (Tiakola, Grand Corps Malade, TeddyBear, Zaho, Eva, R3HAB, Ino Casablanca). Relevé du 1er décembre 2026 ; la programmation se complète, voir le site officiel pour la répartition par jour.",
-  "about": "Festival normand qui se présente comme le plus petit village-festival de France, avec une affiche mêlant rap, pop, techno, dancehall et rock. Trois jours mi-mai.",
+  "about": "Festival associatif et indépendant né en 2001 à Saint-Laurent-de-Cuves (Manche), qui se présente comme le plus petit village-festival de France. Il mêle rap, pop, électro et rock sur trois jours à la mi-mai.",
   "access": [
    "A84, sortie 38 depuis Caen ou sortie 36 depuis Rennes, puis direction Brécey",
    "Navettes gratuites depuis Avranches, Villedieu-les-Poêles, Brécey, Mortain, Sourdeval, Saint-Hilaire-du-Harcouët et Isigny-le-Buat",
@@ -1574,7 +1600,9 @@
   "tips": [
    "Le camping tente et camping-car était gratuit pour les détenteurs de billet, sans réservation",
    "Objets interdits en 2026 : sacs de plus de 24 L, enceintes, drones, bouteilles en verre de plus de 50 cl",
-   "Une billetterie dédiée PSH et PMR existe, avec parking réservé"
+   "Une billetterie dédiée PSH et PMR existe, avec parking réservé",
+   "Entrée gratuite jusqu'à 11 ans, dans la limite des places (2027)",
+   "Mineurs de 11 à 18 ans non accompagnés : autorisation parentale à présenter"
   ],
   "official": "https://papillonsdenuit.com",
   "sources": [
@@ -1593,6 +1621,10 @@
    [
     "Tendance Ouest : 7 nouveaux noms 2027 (01/12/2026)",
     "https://www.tendanceouest.com/actualite-444662-sud-manche-tiakola-grand-corps-malade-zaho-7-nouveaux-noms-devoiles-pour-le-festival-papillons-de-nuit"
+   ],
+   [
+    "Papillons de Nuit : billetterie 2027",
+    "https://papillonsdenuit.com/billetterie/"
    ]
   ],
   "visiteurs": null,
@@ -1605,7 +1637,17 @@
    48.7455,
    -1.1094
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Billetterie PSH / PMR",
+    "https://papillonsdenuit.com/billetterie-psh-pmr/"
+   ],
+   [
+    "Billetterie enfant",
+    "https://papillonsdenuit.com/billetterie-enfant/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -1894,7 +1936,16 @@
    "David Guetta (samedi 3)",
    "Angèle (vendredi 2)",
    "Sombr (vendredi 2)",
-   "Nothing But Thieves (dimanche 4)"
+   "Nothing But Thieves (dimanche 4)",
+   "Lindsey Stirling",
+   "Cat Power",
+   "Myles Smith",
+   "Gradur",
+   "Trinix",
+   "Marine",
+   "Sam Sauvage",
+   "Triangle des Bermudes",
+   "Sullivan King"
   ],
   "lineup_note": "Premiers noms annoncés pour 2027. D'autres artistes sont annoncés prochainement.",
   "about": "Grand festival pop-rock et électro installé dans la citadelle Vauban d'Arras, sur trois scènes. L'édition 2027 se tient sur trois jours début juillet. Il est organisé par Live Nation France Festivals.",
@@ -1933,7 +1984,13 @@
    50.2893,
    2.7679
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Hébergement",
+    "https://mainsquarefestival.fr/hebergement/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -2479,12 +2536,16 @@
   "access": [
    "Concerts au W et dans une quinzaine de lieux de Bourges",
    "Retrait ou achat possible au siège du festival, 22 rue Henri Sellier",
-   "Informations transport à vérifier sur le site officiel"
+   "Informations transport à vérifier sur le site officiel",
+   "Trains Rémi à moitié prix depuis les gares de Centre-Val de Loire avec un billet de concert (2027)",
+   "Navette gratuite depuis la gare toutes les 12 minutes en journée",
+   "Le festival conseille de se garer en périphérie et de finir à pied ou en navette"
   ],
   "tips": [
    "Les pass deux soirées (103 € ou 99 €) sont plus avantageux que deux billets à l'unité",
    "Plusieurs points de vente existent : comparer pour éviter les frais élevés",
-   "Les billets à l'unité commencent à 50 ou 55 € : réserver tôt, les tarifs early bird sont limités"
+   "Les billets à l'unité commencent à 50 ou 55 € : réserver tôt, les tarifs early bird sont limités",
+   "Casques anti-bruit prêtés au point info contre caution"
   ],
   "official": "https://www.printemps-bourges.com/",
   "sources": [
@@ -2499,6 +2560,14 @@
    [
     "Sortiraparis : premiers noms de l'édition 2027",
     "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/67700-printemps-de-bourges-2027-plk-tayc-louane-and-ino-casablanca-among-the-first-names-announced"
+   ],
+   [
+    "Printemps de Bourges : infos pratiques",
+    "https://www.printemps-bourges.com/pratique/"
+   ],
+   [
+    "Printemps de Bourges : accessibilité",
+    "https://www.printemps-bourges.com/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -2511,7 +2580,17 @@
    47.078,
    2.3983
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://www.printemps-bourges.com/pratique/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.printemps-bourges.com/accessibilite/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -2765,6 +2844,10 @@
    [
     "Pass 3 jours plein tarif (2026)",
     "171,54 €"
+   ],
+   [
+    "Christmas Pack 2027 : pass 3 jours + sweat (quantité limitée)",
+    "199 € au lieu de 229 €"
    ]
   ],
   "prices_note": "Tarifs de l'édition 2026. La billetterie 2027 n'affiche pas de prix lisibles ; un pass 3 jours Early a ouvert en octobre 2026. Tarifs 2027 à confirmer.",
@@ -2784,12 +2867,15 @@
   "about": "Festival de rap, de pop et d'électro à deux pas de la Méditerranée, créé en 2007 dans les Pyrénées-Orientales. Il se déroule aujourd'hui aux Jardins du Lydia, au Barcarès.",
   "access": [
    "Jardins du Lydia, 66420 Le Barcarès",
-   "En voiture avec des parkings à proximité ; en train jusqu'à la gare la plus proche puis navette ; en bus depuis certaines villes voisines"
+   "En voiture avec des parkings à proximité ; en train jusqu'à la gare la plus proche puis navette ; en bus depuis certaines villes voisines",
+   "Def'Camp : accès voiture par la sortie 13 de la RD83, parking réservé aux campeurs (2027)"
   ],
   "tips": [
    "Les pass 3 jours sont moins chers en Blind ou Early : acheter avant l'annonce complète",
    "Vérifier le lieu : le festival n'est plus à Argelès-sur-Mer mais au Barcarès",
-   "Consulter la FAQ du festival pour les consignes et l'accès"
+   "Consulter la FAQ du festival pour les consignes et l'accès",
+   "Gourdes et thermos de 1 L maximum ; verre, canettes, chaises pliantes et grands sacs interdits",
+   "Recharge ton cashless avant le festival"
   ],
   "official": "https://www.festival-lesdeferlantes.com/",
   "sources": [
@@ -2804,6 +2890,14 @@
    [
     "Sortiraparis : dates de l'édition 2027",
     "https://www.sortiraparis.com/en/getaways-from-paris/southwest/articles/50320-les-deferlantes-sud-de-france-2027-edition-dates-unveiled"
+   ],
+   [
+    "Les Déferlantes : site officiel 2027",
+    "https://lesdeferlantes.fr/"
+   ],
+   [
+    "Les Déferlantes : FAQ 2027",
+    "https://lesdeferlantes.fr/f-a-q/"
    ]
   ],
   "visiteurs": null,
@@ -2816,7 +2910,13 @@
    42.8118,
    3.028
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://lesdeferlantes.fr/f-a-q/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -5688,14 +5788,17 @@
    "Train : gare d'Albi Madeleine à 15 minutes à pied de Pratgraussals ; gare d'Albi Ville à 15 minutes de la cathédrale pour les scènes gratuites",
    "Car : navettes liO à 4 € l'aller-retour depuis une cinquantaine de villes du Tarn, Toulouse, Montauban, Rodez et Millau, à réserver en ligne",
    "Voiture : parking de Pélissier (3 rue Gaston Bouteiller) avec navettes gratuites toutes les 10 minutes pendant les soirées (horaires de 2026 encore en ligne)",
-   "Deux-roues : parking gratuit rue de la Gravière, parkings vélos près des entrées et consigne à casques gratuite"
+   "Deux-roues : parking gratuit rue de la Gravière, parkings vélos près des entrées et consigne à casques gratuite",
+   "Covoiturage : aires de Saint-Sulpice / Gabor et Gaillac / Brens (édition 2026)",
+   "Pas de parking officiel en centre-ville ; les plus proches du site sont le Bondidou et le Lude (édition 2026)"
   ],
   "tips": [
    "Paiement par carte cashless rechargeable sur place ; le solde non utilisé se rembourse en ligne après le festival",
    "Interdits : verre, canettes, glacières, alcool, petites chaises de camping, perches à selfie et parapluies",
    "Gourde vide et crème solaire bienvenues ; revente officielle des billets sur Reelax Tickets",
    "Dès deux soirées, le forfait revient moins cher (112 € au lieu de 128 €), mais il ne peut pas être partagé entre plusieurs personnes",
-   "Pas de budget ? Les scènes du centre-ville (place Sainte-Cécile, place de la Trébaille, place du Vigan) sont gratuites"
+   "Pas de budget ? Les scènes du centre-ville (place Sainte-Cécile, place de la Trébaille, place du Vigan) sont gratuites",
+   "Fouille à chaque entrée ; toute sortie de Pratgraussals est définitive ; animaux interdits sauf chiens guides (édition 2026)"
   ],
   "official": "https://www.pauseguitare.net/",
   "sources": [
@@ -5730,6 +5833,10 @@
    [
     "Pause Guitare : les scènes",
     "https://www.pauseguitare.net/le-festival/les-scenes/"
+   ],
+   [
+    "Pause Guitare : FAQ",
+    "https://www.pauseguitare.net/infos-pratiques/faq/"
    ]
   ],
   "visiteurs": null,
@@ -5742,7 +5849,17 @@
    43.929,
    2.1323
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://www.pauseguitare.net/infos-pratiques/faq/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.pauseguitare.net/infos-pratiques/accessibilite-handicap/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -6031,7 +6148,9 @@
   "access": [
    "Tram et bus : arrêts 50 Otages (ligne 2, C2), Motte Rouge (ligne 2), Bretagne (ligne 3) et Foch Cathédrale (ligne 4, C1, C6)",
    "À vélo par la piste des berges de l'Erdre ; la circulation est fermée sur les quais pendant les concerts",
-   "Avant le week-end nantais, des concerts ont lieu le long de l'Erdre et dans le quartier Nantes-Erdre"
+   "Avant le week-end nantais, des concerts ont lieu le long de l'Erdre et dans le quartier Nantes-Erdre",
+   "Parkings payants Decré, Cathédrale, Bretagne et Talensac ; parkings relais gratuits avec un titre de transport validé (2026)",
+   "Parkings vélos aux entrées (Waldeck-Rousseau, Port-Communeau) ; vélos interdits dans le site"
   ],
   "tips": [
    "Le cœur du festival est le dernier week-end d'août : en 2026, de 18 h à 1 h le vendredi, de 16 h à 1 h le samedi et de 15 h à 23 h 30 le dimanche",
@@ -6067,7 +6186,17 @@
    47.2382,
    -1.5603
   ],
-  "lineup_edition": "2026"
+  "lineup_edition": "2026",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://www.rendezvouserdre.com/infos-pratiques/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.rendezvouserdre.com/accessibilite-du-festival/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -6419,7 +6548,7 @@
    "Gloryhammer"
   ],
   "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
-  "about": "Festival de metal en Bretagne, sur le site de Kerampuilh à Carhaix-Plouguer, dans le Finistère. Sa programmation va du heavy metal au hardcore, en passant par le metalcore, le black metal et le power metal.",
+  "about": "Festival de metal créé en 2007, installé sur le site de Kerampuilh à Carhaix-Plouguer (Finistère). L'édition 2027 est la 18e ; l'affiche couvre le heavy, le hardcore, le metalcore, le black et le power metal.",
   "access": [
    "Gare de Carhaix à environ 10 minutes à pied du site",
    "Navette gratuite entre le camping municipal et le festival",
@@ -6427,7 +6556,8 @@
   ],
   "tips": [
    "Le pass 4 jours se vend par paliers de prix : les premiers partent dès l'automne",
-   "Le pass 4 jours a été proche de la rupture en 2026 : ne pas attendre l'été"
+   "Le pass 4 jours a été proche de la rupture en 2026 : ne pas attendre l'été",
+   "Les moins de 18 ans doivent être accompagnés d'un adulte (2027)"
   ],
   "official": "https://www.motocultor-festival.com/",
   "sources": [
@@ -6446,6 +6576,10 @@
    [
     "Ontours : bus pour le Motocultor",
     "https://www.ontours.fr/motocultor-festival-p4676.html"
+   ],
+   [
+    "Motocultor : site officiel (infos 2027)",
+    "https://www.motocultor-festival.com/en/"
    ]
   ],
   "visiteurs": null,
@@ -8368,7 +8502,9 @@
    "Métro : stations Saint-Cyprien République, Esquirol, Palais de Justice ou Carmes. En 2026, dernier métro vers 3 h du jeudi au samedi, 1 h 30 le mercredi et minuit le dimanche.",
    "Tram et bus 13 et 66 : arrêt Fer à Cheval.",
    "Deux entrées : côté Pont-Neuf et côté pont Saint-Michel.",
-   "Vélo : stationnement près des entrées et stations VélôToulouse tout autour."
+   "Vélo : stationnement près des entrées et stations VélôToulouse tout autour.",
+   "Parkings proches : Saint-Cyprien, Saint-Michel, Carmes, Esquirol ; covoiturage via Covievent",
+   "Personnes à mobilité réduite : accès sud (Saint-Michel) conseillé"
   ],
   "tips": [
    "Achète ton billet en ligne avant le jour J : en 2026 il coûtait 12 € contre 15 € sur place.",
@@ -8377,7 +8513,8 @@
    "Viens avec une gourde ou une bouteille en plastique vide : des fontaines à eau sont sur le site.",
    "Verre et vaisselle sont consignés : rapporte-les pour récupérer ta caution.",
    "Pense à demander le remboursement de ton solde cashless en ligne après le festival (avant mi-juillet en 2026).",
-   "Verre, inox, alcool, casques, trottinettes et perches à selfie restent à l'entrée."
+   "Verre, inox, alcool, casques, trottinettes et perches à selfie restent à l'entrée.",
+   "Plan du site dans l'application Rio Loco"
   ],
   "official": "https://rio-loco.org/",
   "sources": [
@@ -10309,14 +10446,17 @@
   "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel, avec leur date (relevé du 9 décembre 2026, annonce relayée par Fréquence Sud). La suite de la programmation n'est pas encore publiée.",
   "about": "Festival de jazz à Marseille, à la Vieille Charité et dans plusieurs lieux de la ville. Le dispositif Solijazz propose des billets à 1 € aux structures sociales, médico-sociales et d'insertion.",
   "access": [
-   "Plusieurs lieux de concert dans Marseille : adresses, horaires et accès sur la page « Lieux » du festival"
+   "Plusieurs lieux de concert dans Marseille : adresses, horaires et accès sur la page « Lieux » du festival",
+   "Vieille Charité : métro 1 (Colbert) ou 2 (Joliette), tram T2/T3 ; pas de parking sur place",
+   "Parc Henri-Fabre : métro 2 Rond-point du Prado puis une vingtaine de minutes à pied, bus 19 ou 83 ; parc à vélos à l'entrée"
   ],
   "tips": [
    "Pas de billetterie sur place : achat en ligne ou en points de vente uniquement",
    "Billets ni repris ni échangés ; billet sur smartphone accepté",
    "Portes ouvertes 1 h avant le début des concerts ; toute sortie est définitive",
    "Consigne gratuite pour sièges, parapluies, casques moto et appareils photo pro ; pas de distributeur de billets sur les sites",
-   "Emplacements PMR avec places assises, à réserver sans surcoût au 04 95 09 32 57"
+   "Emplacements PMR avec places assises, à réserver sans surcoût au 04 95 09 32 57",
+   "Covoiturage pour chaque soirée via l'appli Karos"
   ],
   "official": "https://www.marseillejazz.com/",
   "sources": [
@@ -10339,6 +10479,14 @@
    [
     "Fréquence Sud : premiers noms 2027",
     "https://www.frequence-sud.fr/art-114356-marseille_jazz_des_cinq_continents_2027__chilly_gonzales__thomas_dutronc_et_jeanne_added_parmi_les_premiers_noms_marseille"
+   ],
+   [
+    "Marseille Jazz : lieux",
+    "https://www.marseillejazz.com/infos/lieux/"
+   ],
+   [
+    "Marseille Jazz : covoiturage",
+    "https://www.marseillejazz.com/infos/covoiturage/"
    ]
   ],
   "visiteurs": null,
@@ -10771,7 +10919,8 @@
   "access": [
    "Patrimonio, entre Bastia (16 km, 20 minutes) et Saint-Florent (6 km) ; parkings aménagés sur la route de Saint-Florent",
    "Avion : aéroport de Bastia-Poretta à 20 minutes environ, vols depuis Paris-Orly, Marseille, Nice et Lyon",
-   "Bateau : Corsica Ferries depuis Toulon et Nice (réduction partenaire en 2026)"
+   "Bateau : Corsica Ferries depuis Toulon et Nice (réduction partenaire en 2026)",
+   "En voiture : environ 1 h 20 depuis Calvi, 3 h depuis Ajaccio"
   ],
   "tips": [
    "Ouverture des portes à 20 h",
@@ -11435,7 +11584,8 @@
   "access": [
    "RER A, station Vincennes ; métro ligne 1, station Château de Vincennes ; bus 46 et 112",
    "Deux entrées : côté Château (esplanade Saint-Louis, face au Château de Vincennes) et côté Nymphéas (route de la Pyramide)",
-   "Parc à vélos et stations Vélib' à proximité"
+   "Parc à vélos et stations Vélib' à proximité",
+   "Métro 1 sortie 3 (Cours des Maréchaux – Parc Floral) ; bus 46 et 112, arrêt Parc Floral"
   ],
   "tips": [
    "Les concerts ont lieu l'après-midi les week-ends d'été (16 h pour la plupart en 2026) : seule l'entrée du parc est à payer",
@@ -11464,6 +11614,10 @@
    [
     "Festivals du Parc Floral : accueil (saison 2026)",
     "https://festivalsduparcfloral.paris/"
+   ],
+   [
+    "Parc floral de Paris : accès et transports",
+    "https://www.parcfloraldeparis.com/fr/acces-et-transports"
    ]
   ],
   "visiteurs": null,
@@ -11484,6 +11638,10 @@
    [
     "Horaires et tarifs du Parc floral",
     "https://www.parcfloraldeparis.com/fr/horaires-et-tarifs"
+   ],
+   [
+    "Accès au Parc floral",
+    "https://www.parcfloraldeparis.com/fr/acces-et-transports"
    ]
   ],
   "lineup_edition": "2026"
@@ -11534,7 +11692,8 @@
    "Pas de nourriture ni de boisson apportée, pas de verre, pas de parapluie ni d'enceinte portative ; les appareils photo jetables et Polaroid sont acceptés.",
    "Casque anti-bruit et médicaments sur ordonnance sont autorisés : pense aux bouchons d'oreilles.",
    "La soirée se prolonge : before sur le parvis l'après-midi, scène principale de 18 h à 1 h 30, puis after au Parc Expo jusqu'à 6 h (horaires 2027 annoncés).",
-   "Pour dormir sur place, le festival propose son propre camping, le POSITIV Camp, à réserver à part."
+   "Pour dormir sur place, le festival propose son propre camping, le POSITIV Camp, à réserver à part.",
+   "POSITIV Camp au Hall des Expositions d'Orange, à 15 minutes à pied des concerts : douches, toilettes, ombre, food truck, prises et parking gratuit (2027)"
   ],
   "official": "https://positivfestival.fr/",
   "sources": [
@@ -11553,6 +11712,10 @@
    [
     "Positiv Festival : infos pratiques (site officiel)",
     "https://positivfestival.fr/pmr/"
+   ],
+   [
+    "POSITIV Camp 2027",
+    "https://positivfestival.fr/positiv-camp/"
    ]
   ],
   "visiteurs": null,
@@ -12246,7 +12409,7 @@
   "last_dates": "21 – 25 mai 2026",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musiques actuelles dans le centre-ville de Laval, en Mayenne. Créé en 1998, il est porté par une association à but non lucratif. Les concerts se répartissent entre le square de Boston, le 6PAR4, le Théâtre de Laval et Vallis Guidonis.",
+  "about": "Festival associatif de musiques actuelles né en 1998 à Lassay-les-Châteaux, aujourd'hui installé dans le centre-ville de Laval (Mayenne). Il se répartit entre le square de Boston, le 6PAR4, le Théâtre et Vallis Guidonis, avec une affiche illustrée chaque année et un volet « Fait Main » pour les groupes locaux.",
   "access": [
    "Ticket Live à 5 € au départ de toutes les gares des Pays de la Loire pour venir ou repartir de Laval (13 au 18 mai)",
    "Stationnement conseillé au parking Jean Macé ou sur une place PMR de la ville ; places PMR aussi près du 6PAR4"
@@ -12255,7 +12418,8 @@
    "Interdits : casques de moto, objets tranchants, alcool, bouteilles en verre, canettes, parapluies, instruments de musique",
    "Tolérés : nourriture personnelle, petites bouteilles scellées sans alcool, gourdes vides",
    "Moins de 16 ans : adulte référent obligatoire, sinon accès refusé",
-   "Gobelets consignés 1 € ; finir ou vider sa boisson avant de quitter l'enceinte"
+   "Gobelets consignés 1 € ; finir ou vider sa boisson avant de quitter l'enceinte",
+   "Alcool interdit aux moins de 18 ans : pièce d'identité demandée au bar"
   ],
   "official": "https://www.les3elephants.com/",
   "sources": [
@@ -12282,6 +12446,10 @@
    [
     "ICI Mayenne : bilan 2026, 20 000 spectateurs (26/05/2026)",
     "https://www.radiofrance.fr/ici/podcasts/l-info-d-ici-ici-mayenne/frequentation-en-hausse-au-festival-les-3-elephants-a-laval-le-nouvel-emplacement-a-seduit-les-spectateurs-8731316"
+   ],
+   [
+    "Les 3 Éléphants : historique",
+    "https://www.les3elephants.com/historique/"
    ]
   ],
   "visiteurs": 20000,
@@ -12302,6 +12470,14 @@
    [
     "Projet participatif Fait Main",
     "https://www.les3elephants.com/fait-main/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.les3elephants.com/accessibilite/"
+   ],
+   [
+    "Historique",
+    "https://www.les3elephants.com/historique/"
    ]
   ]
  },
@@ -15034,6 +15210,22 @@
    [
     "Week-end + camping 3 nuits",
     "207,99 €"
+   ],
+   [
+    "Dimanche (2027)",
+    "70 €"
+   ],
+   [
+    "Vendredi + camping 3 nuits (2027)",
+    "118 €"
+   ],
+   [
+    "Samedi + camping 3 nuits (2027)",
+    "120 €"
+   ],
+   [
+    "Dimanche + camping 3 nuits (2027)",
+    "118 €"
    ]
   ],
   "prices_note": "Tarifs 2027 relevés sur le site officiel le 11/12/2026.",
@@ -15058,10 +15250,14 @@
    "Le festival se tient au Kristalpark, à Lommel (Limbourg).",
    "En train : descends à la gare de Mol, puis prends la navette du festival (environ toutes les 45 minutes, à réserver en ligne ; plus de bus vers Mol après 23 h).",
    "Un bus direct « Rampage Express » part de Bruxelles-Midi, et une liaison existe depuis l'aéroport de Zaventem.",
-   "Parking sur place, ticket à acheter au check-in."
+   "Parking sur place, ticket à acheter au check-in.",
+   "Navette Mol – festival à 14 € l'aller-retour, en ligne uniquement (2027) ; ticket parking vendu seulement à l'accueil du parking"
   ],
   "tips": [
-   "Pas de billet camping seul : il faut un billet festival + camping pour toute option d'hébergement (sauf Hotel & Resort)"
+   "Pas de billet camping seul : il faut un billet festival + camping pour toute option d'hébergement (sauf Hotel & Resort)",
+   "Pas de tabac ni de vape en vente sur place",
+   "Camping : 6 canettes d'alcool et 6 de soda maximum par personne, verre interdit",
+   "Pas de tarif réduit ni de billet accompagnateur PMR"
   ],
   "official": "https://www.rampageopenair.eu/",
   "sources": [
@@ -15080,6 +15276,10 @@
    [
     "FAQ officielle (édition 2027)",
     "https://rampageopenair.eu/faq/our-themepark"
+   ],
+   [
+    "Rampage Open Air : FAQ",
+    "https://www.rampageopenair.eu/faq"
    ]
   ],
   "visiteurs": null,
@@ -15151,12 +15351,17 @@
   "about": "Festival de musique électronique sur la plage d'Ostende. Il se tient au Klein Strand, à quelques minutes à pied de la gare d'Ostende.",
   "access": [
    "Le festival a lieu sur la plage, à quelques minutes à pied de la gare d'Ostende",
-   "Train, tram, bus, vélo ou voiture sont possibles"
+   "Train, tram, bus, vélo ou voiture sont possibles",
+   "Tram de la côte, arrêt Oostende-Station, à environ 300 m du site ; grand parking vélos gardé sur la digue",
+   "Navette du festival jusqu'à la fin des concerts, bus de nuit De Lijn en complément",
+   "Pas de parking du festival : parkings publics du centre, dont Zeedijk, le plus proche (2026)"
   ],
   "tips": [
    "Nourriture et boissons extérieures interdites sur le site",
    "Casiers à louer sur place, surveillés pendant les heures d'ouverture",
-   "Retour possible avec motif valable, mais après 00h (ven/sam) ou 22h (dim) la sortie est définitive"
+   "Retour possible avec motif valable, mais après 00h (ven/sam) ou 22h (dim) la sortie est définitive",
+   "Pas de camping sur le site : le festival oriente vers les campings de Bredene, à 5 km",
+   "Âge minimum 16 ans, pièce d'identité à présenter (2026)"
   ],
   "official": "https://www.ostendbeach.be/en/",
   "sources": [
@@ -15183,6 +15388,14 @@
    [
     "Ostend Beach : billets Next Gen 2027",
     "https://www.ostendbeach.be/en/news/next-gen-tickets"
+   ],
+   [
+    "Ostend Beach : transport",
+    "https://www.ostendbeach.be/en/info/transport"
+   ],
+   [
+    "Ostend Beach : hébergement",
+    "https://www.ostendbeach.be/en/info/sleeping"
    ]
   ],
   "visiteurs": null,
@@ -15203,6 +15416,14 @@
    [
     "Actualités du festival",
     "https://www.ostendbeach.be/en/news"
+   ],
+   [
+    "Venir au festival",
+    "https://www.ostendbeach.be/en/info/transport"
+   ],
+   [
+    "Hébergement",
+    "https://www.ostendbeach.be/en/info/sleeping"
    ]
   ]
  },
@@ -16474,7 +16695,9 @@
   "about": "Né en 1978 à Geel, en Campine anversoise, Reggae Geel se présente comme le plus ancien festival reggae d'Europe. Plusieurs scènes, dont une dédiée au dub et une au dancehall, avec des artistes jamaïcains et européens.",
   "access": [
    "Train conseillé : réduction sur le billet de train événement avec le code promo du billet festival, puis navettes gratuites depuis la gare de Geel",
-   "À pied ou à vélo depuis le centre de Geel par la Zandstraat"
+   "À pied ou à vélo depuis le centre de Geel par la Zandstraat",
+   "En voiture : GPS « Meerhoutseweg, Geel », puis fléchage Parking (camping-cars : Parking/Mobilhome) ; dépose-minute à Malosewaver (2026)",
+   "Parkings vélos à l'entrée de la zone piétonne"
   ],
   "tips": [
    "Billet de train à acheter en ligne avant de monter : pas de vente à bord (amende de 90 €)",
@@ -16497,12 +16720,28 @@
    [
     "Reggae Geel : tickets Comfort",
     "https://www.reggaegeel.com/news/your-guide-to-reggae-geels-comfort-tickets"
+   ],
+   [
+    "Reggae Geel : accessibilité",
+    "https://www.reggaegeel.com/practical/people-with-limited-mobility"
    ]
   ],
   "liens": [
    [
     "Infos pratiques (mobilité, camping, FAQ)",
     "https://www.reggaegeel.com/practical"
+   ],
+   [
+    "FAQ",
+    "https://www.reggaegeel.com/practical/faq"
+   ],
+   [
+    "Mobilité",
+    "https://www.reggaegeel.com/practical/mobility"
+   ],
+   [
+    "Accessibilité",
+    "https://www.reggaegeel.com/practical/people-with-limited-mobility"
    ]
   ],
   "geo": [
@@ -17285,7 +17524,8 @@
    "Camping à 5 minutes à pied du site, emplacements au premier arrivé : venir tôt ; glamping et emplacements caravane proposés sur la billetterie",
    "Les nuits sont fraîches sur la côte normande : prévoir duvet chaud et couvertures",
    "Alcool interdit sur le site du festival mais autorisé au camping ; chiens, feux et barbecues interdits",
-   "Festival ouvert à tous les âges, avec une programmation familiale en journée"
+   "Festival ouvert à tous les âges, avec une programmation familiale en journée",
+   "Safe Zone d'écoute en cas de violences sexistes et sexuelles ; évite de laisser des objets de valeur sous la tente (édition 2026)"
   ],
   "official": "https://petethemonkeyfestival.org/",
   "sources": [
@@ -17300,12 +17540,20 @@
    [
     "Pete the Monkey : le programme 2026",
     "https://petethemonkeyfestival.org/line-up"
+   ],
+   [
+    "Pete the Monkey : engagements",
+    "https://petethemonkeyfestival.org/en/festival-commitments"
    ]
   ],
   "liens": [
    [
     "Infos pratiques, accès et accessibilité",
     "https://petethemonkeyfestival.org/en/infos"
+   ],
+   [
+    "Engagements du festival",
+    "https://petethemonkeyfestival.org/en/festival-commitments"
    ]
   ],
   "geo": [
