@@ -1,3 +1,79 @@
+// Outils d'animation communs : l'élément grandit au lieu d'être remplacé, le texte s'enchaîne avec un léger flou, pulsation de confirmation.
+var FG = (function () {
+  var calme = matchMedia('(prefers-reduced-motion: reduce)');
+  function morph(el, change, lbl) {
+    if (calme.matches) { change(); return; }
+    var w0 = el.getBoundingClientRect().width;
+    if (lbl) { lbl.style.transition = 'none'; lbl.style.filter = 'blur(4px)'; lbl.style.opacity = '.25'; }
+    change();
+    var w1 = el.getBoundingClientRect().width;
+    if (Math.abs(w1 - w0) > 1) {
+      el.classList.add('morph'); el.style.width = w0 + 'px'; void el.offsetWidth;
+      el.style.transition = 'width .3s cubic-bezier(.34,1.3,.64,1), transform .12s'; el.style.width = w1 + 'px';
+      clearTimeout(el._m);
+      el._m = setTimeout(function () { el.style.width = ''; el.style.transition = ''; el.classList.remove('morph'); }, 320);
+    }
+    if (lbl) { void lbl.offsetWidth; lbl.style.transition = ''; lbl.style.filter = ''; lbl.style.opacity = ''; }
+  }
+  function pulse(el) {
+    if (calme.matches) return;
+    el.classList.remove('pulse'); void el.offsetWidth; el.classList.add('pulse');
+    el.addEventListener('animationend', function f(e) { if (e.animationName === 'pulse') { el.classList.remove('pulse'); el.removeEventListener('animationend', f); } });
+  }
+  // Fin de défilement : la liste dépasse un peu, freinée, puis revient comme un élastique.
+  function elastique(el, axe) {
+    if (!el || calme.matches) return;
+    var off = 0, t = null, v = axe === 'x' ? '--el-x' : '--el-y';
+    el.classList.add('elastique');
+    el.addEventListener('wheel', function (e) {
+      var d = axe === 'x' ? e.deltaX : e.deltaY;
+      if (!d) return;
+      var max = axe === 'x' ? el.scrollWidth - el.clientWidth : el.scrollHeight - el.clientHeight;
+      var pos = axe === 'x' ? el.scrollLeft : el.scrollTop;
+      if (max <= 0 || !((pos <= 0 && d < 0) || (pos >= max - 1 && d > 0))) return;
+      e.preventDefault();
+      el.classList.remove('retour');
+      off -= d * 0.35 * (1 - Math.min(Math.abs(off), 40) / 40);
+      off = Math.max(-40, Math.min(40, off));
+      el.style.setProperty(v, off + 'px');
+      clearTimeout(t);
+      t = setTimeout(function () { off = 0; el.classList.add('retour'); el.style.setProperty(v, '0px'); }, 90);
+    }, { passive: false });
+  }
+  return { morph: morph, pulse: pulse, elastique: elastique };
+})();
+FG.elastique(document.querySelector('.months'), 'x');
+FG.elastique(document.querySelector('.fav-list'), 'y');
+
+// Filtres secondaires repliés : moins de choix d'un coup, ouverts d'office si l'un d'eux sert déjà.
+(function () {
+  var b = document.querySelector('.f-plus-btn'), box = document.getElementById('f-plus');
+  if (!b || !box) return;
+  var sel = box.querySelectorAll('select'), n = b.querySelector('.f-plus-n');
+  function actifs() { var k = 0; sel.forEach(function (s) { if (s.value && !(s.id === 'tri' && s.value === 'date')) k++; }); return k; }
+  function maj() { var k = actifs(); n.textContent = k; n.hidden = !k || !box.hidden; }
+  b.addEventListener('click', function () {
+    box.hidden = !box.hidden; b.setAttribute('aria-expanded', box.hidden ? 'false' : 'true'); maj();
+    if (!box.hidden) sel[0].focus({ preventScroll: true });
+  });
+  sel.forEach(function (s) { s.addEventListener('change', maj); });
+  document.addEventListener('click', function (e) { if (e.target.closest('.gc')) setTimeout(maj, 0); });
+  if (actifs()) { box.hidden = false; b.setAttribute('aria-expanded', 'true'); }
+  maj();
+})();
+
+// Inscription à l'alerte : réponse immédiate (moins de 400 ms) pendant que la page de Brevo charge.
+document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
+  f.addEventListener('submit', function () {
+    var b = f.querySelector('button[type=submit], .btn');
+    if (!b || b.disabled) return;
+    var lbl = b.querySelector('.lbl');
+    if (!lbl) { lbl = document.createElement('span'); lbl.className = 'lbl'; lbl.textContent = b.textContent; b.textContent = ''; b.appendChild(lbl); }
+    FG.morph(b, function () { lbl.textContent = 'Inscription en cours…'; }, lbl);
+    FG.pulse(b);
+  });
+});
+
 // Affiches de la liste : elles apparaissent en douceur quand on les fait défiler (sans script, elles restent visibles).
 (function () {
   var imgs = document.querySelectorAll('.thumb img');
@@ -151,7 +227,7 @@
       var on = l.indexOf(b.dataset.slug) > -1;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       var t = b.querySelector('.fav-lbl');
-      if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
+      if (t && t.textContent !== (on ? 'Dans ma liste' : 'Ajouter à ma liste')) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
       else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
     });
     document.querySelectorAll('.fav-n').forEach(function (n) {
@@ -185,8 +261,10 @@
     e.preventDefault();
     var l = lire(), i = l.indexOf(b.dataset.slug);
     if (i > -1) l.splice(i, 1); else l.push(b.dataset.slug);
-    ecrire(l); maj();
+    var lbl = b.querySelector('.fav-lbl');
+    if (lbl) FG.morph(b, function () { ecrire(l); maj(); }, lbl); else { ecrire(l); maj(); }
     b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+    if (i < 0) FG.pulse(b);
   });
   addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
   addEventListener('pageshow', maj);
@@ -218,8 +296,16 @@
   b.addEventListener('click', function () {
     var msg = document.querySelector('.share-msg'), url = location.href.split('#')[0];
     if (navigator.share) { navigator.share({ title: b.dataset.title, url: url }).catch(function () {}); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { msg.textContent = 'Lien copié.'; }, function () { msg.textContent = url; });
-    else msg.textContent = url;
+    var lbl = b.querySelector('.lbl');
+    function fait() {
+      msg.textContent = 'Lien copié.'; msg.classList.remove('vis');
+      FG.morph(b, function () { b.classList.add('ok'); lbl.textContent = 'Lien copié'; }, lbl); FG.pulse(b);
+      clearTimeout(b._t);
+      b._t = setTimeout(function () { FG.morph(b, function () { b.classList.remove('ok'); lbl.textContent = 'Partager'; }, lbl); }, 2200);
+    }
+    function rate() { msg.textContent = url; msg.classList.add('vis'); }
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(fait, rate);
+    else rate();
   });
 })();
 
@@ -247,7 +333,7 @@
   var data = JSON.parse(src.textContent), hero = svg.parentNode, pts = svg.querySelectorAll('.c-pt');
   var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
-  bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle);
+  bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
   function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
   function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
   function montre(g) {
