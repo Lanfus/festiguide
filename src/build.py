@@ -792,7 +792,7 @@ def head(title, desc, canonical, extra=""):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v={CSS_V}">
-<script>(function(){{function r(a){{return a&&a.navigationType==="traverse"&&a.from&&a.entry&&a.entry.index<a.from.index}}addEventListener("pageswap",function(e){{if(e.viewTransition&&r(e.activation))e.viewTransition.types.add("retour")}});addEventListener("pagereveal",function(e){{if(e.viewTransition&&window.navigation&&r(navigation.activation))e.viewTransition.types.add("retour")}})}})();</script>
+<script>(function(){{var K="fg-vt-last",h=document.documentElement;function idx(){{var t=history.state;return t&&typeof t==="object"?t.fgi:undefined}}function sens(){{try{{var c=idx(),l=+sessionStorage.getItem(K);h.classList.toggle("vt-retour",c!==undefined&&!!l&&c<l)}}catch(x){{}}}}sens();try{{if(idx()===undefined){{var n=(+sessionStorage.getItem("fg-vt-max")||0)+1;sessionStorage.setItem("fg-vt-max",n);var t=history.state&&typeof history.state==="object"?history.state:{{}};t.fgi=n;history.replaceState(t,"")}}}}catch(x){{}}function quitte(){{try{{var i=idx();if(i!==undefined)sessionStorage.setItem(K,i)}}catch(x){{}}}}addEventListener("pageswap",quitte);addEventListener("pagehide",quitte);addEventListener("pageshow",function(e){{if(e.persisted)sens()}})}})();</script>
 {extra}</head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -1942,13 +1942,13 @@ a:hover{text-decoration-thickness:2px}
 .top{view-transition-name:entete}
 ::view-transition-old(root){animation:vt-sortie .38s var(--ease) both}
 ::view-transition-new(root){animation:vt-entree .38s var(--ease) both}
-html:active-view-transition-type(retour)::view-transition-old(root){animation-name:vt-sortie-retour}
-html:active-view-transition-type(retour)::view-transition-new(root){animation-name:vt-entree-retour}
+html.vt-retour::view-transition-old(root){animation-name:vt-sortie-retour}
+html.vt-retour::view-transition-new(root){animation-name:vt-entree-retour}
 @keyframes vt-entree{from{transform:translateX(100%)}}
 @keyframes vt-sortie{to{transform:translateX(-30%);opacity:.4}}
 @keyframes vt-entree-retour{from{transform:translateX(-30%);opacity:.4}}
 @keyframes vt-sortie-retour{to{transform:translateX(100%)}}
-html:active-view-transition-type(retour)::view-transition-old(root){z-index:2}
+html.vt-retour::view-transition-old(root){z-index:2}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
 @media (max-width:820px){
