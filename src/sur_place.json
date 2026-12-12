@@ -372,6 +372,18 @@
   ],
   "releve": "2026-12-04"
  },
+ "djadja-dinaz-plenitude-arena-2027": {
+  "eau": [
+   "Points d'eau gratuits dans les sanitaires.",
+   "https://www.plenitudearena.com/securite-et-objets-interdits/"
+  ],
+  "consigne": [
+   "Consigne réservée à certains objets interdits (pas de vestiaire), à récupérer dans les 30 minutes après la fin.",
+   "https://www.plenitudearena.com/securite-et-objets-interdits/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
+ },
  "dour-festival": {
   "animations": [
    "Animations sur les campings : yoga, beach-volley, piscines à Dour les Bains, jeux de type Far West au Ranch.",
@@ -556,28 +568,36 @@
   "releve": "2026-12-04"
  },
  "extrema-outdoor": {
-  "camping": [
-   "Camping 18+ pour tout le week-end (ouverture jeudi 16 h, départ avant lundi 11 h), avec bar, restauration et casiers à prise électrique.",
-   "https://extrema.be/faq"
+  "bar": [
+   "Bars avec un large choix de boissons, dont beaucoup sans alcool ; gobelets réutilisables.",
+   "https://extrema.be/food-and-drinks"
   ],
-  "cashless": [
-   "Paiement par carte bancaire ou téléphone ; carte rechargeable aux bornes pour les espèces (pas de recharge en espèces au camping).",
-   "https://extrema.be/faq"
-  ],
-  "consigne": [
-   "Casiers avec prise de recharge au camping.",
+  "restauration": [
+   "Stands de snacks et de repas, chacun avec au moins une option végétarienne ou végane.",
    "https://extrema.be/faq"
   ],
   "eau": [
    "Eau potable gratuite aux robinets des zones sanitaires.",
    "https://extrema.be/faq"
   ],
-  "edition": "2027",
-  "releve": "2026-12-12",
-  "restauration": [
-   "Stands de snacks et de repas, chacun avec au moins une option végétarienne ou végane.",
+  "camping": [
+   "Camping 18+ pour tout le week-end (ouverture jeudi 16 h, départ avant lundi 11 h), avec bar, restauration et casiers à prise électrique.",
    "https://extrema.be/faq"
-  ]
+  ],
+  "pmr": [
+   "Chemin pavé autour du site sauf au district 1 ; district 6 en forêt non accessible en fauteuil ; toilettes adaptées dans deux zones.",
+   "https://extrema.be/accessibility"
+  ],
+  "consigne": [
+   "Casiers avec prise de recharge au camping.",
+   "https://extrema.be/faq"
+  ],
+  "cashless": [
+   "Paiement par carte bancaire ou téléphone ; carte rechargeable aux bornes pour les espèces (pas de recharge en espèces au camping).",
+   "https://extrema.be/faq"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "family-piknik": {
   "camping": [
@@ -724,11 +744,10 @@
   "releve": "2026-12-11"
  },
  "festival-de-nimes": {
-  "consigne": [
-   "Consigne gratuite pour les casques de moto.",
+  "eau": [
+   "Bouteille d'eau plastique de 50 cl avec bouchon admise à l'entrée.",
    "https://festivaldenimes.com/infos-pratiques/"
   ],
-  "edition": "2027",
   "parking": [
    "Forfait parking les soirs de concert dans deux parkings du centre.",
    "https://festivaldenimes.com/infos-pratiques/"
@@ -737,7 +756,12 @@
    "Places PMR pour fauteuils et titulaires d'une carte d'invalidité à 80 %, à demander à l'avance à la billetterie.",
    "https://festivaldenimes.com/infos-pratiques/"
   ],
-  "releve": "2026-12-04"
+  "consigne": [
+   "Consigne gratuite pour les casques de moto.",
+   "https://festivaldenimes.com/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "festival-de-poupet": {
   "bar": [
@@ -851,6 +875,10 @@
    "Des foodtrucks colorés proposent de quoi manger sur le site.",
    "http://www.festivaldranouter.be/nl"
   ],
+  "eau": [
+   "Point d'eau potable gratuit dans chaque camping.",
+   "https://festivaldranouter.be/nl/praktisch/overnachten"
+  ],
   "animations": [
    "Le festival dispose d'une grande aire de jeux pour les enfants.",
    "http://www.festivaldranouter.be/nl"
@@ -868,7 +896,7 @@
    "http://www.festivaldranouter.be/nl/praktisch/ticketvragen"
   ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "festival-du-bout-du-monde": {
   "bar": [
@@ -1058,6 +1086,14 @@
    "https://fiestadessuds.com/infos-pratiques/"
   ]
  },
+ "fimu": {
+  "pmr": [
+   "Places réservées quai Vauban, accueil PMR dédié, prêt de fauteuils sur réservation et gilets vibrants.",
+   "https://www.fimu.com/le-fimu-pratique/le-fimu-pour-tous"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
+ },
  "francofolies-de-la-rochelle": {
   "cashless": [
    "Pas de cashless : paiement en espèces ou par carte bancaire.",
@@ -1141,6 +1177,34 @@
    "https://www.graspop.be/nl/info/toegankelijkheid"
   ],
   "releve": "2026-12-04"
+ },
+ "harry-styles-plenitude-arena-2027": {
+  "bar": [
+   "Buvettes à chaque niveau ; vente d'alcool parfois limitée selon l'événement.",
+   "https://www.plenitudearena.com/restauration/"
+  ],
+  "restauration": [
+   "Points de restauration à chaque niveau dès l'ouverture des portes.",
+   "https://www.plenitudearena.com/restauration/"
+  ],
+  "eau": [
+   "Eau potable gratuite dans les zones sanitaires.",
+   "https://www.plenitudearena.com/faq/"
+  ],
+  "pmr": [
+   "Entrée 38 dédiée, parcours balisés à chaque niveau, parking réservé.",
+   "https://www.plenitudearena.com/psh-pmr/"
+  ],
+  "consigne": [
+   "Pas de vestiaire ; consigne du parvis réservée aux objets interdits.",
+   "https://www.plenitudearena.com/faq/"
+  ],
+  "cashless": [
+   "Carte bancaire uniquement, pas d'espèces.",
+   "https://www.plenitudearena.com/restauration/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "hellfest": {
   "edition": "2027",
@@ -1322,19 +1386,22 @@
   "releve": "2026-12-11"
  },
  "la-folle-journee-de-nantes": {
-  "animations": [
-   "Concerts gratuits de 20 minutes toute la journée dans la Grande Halle.",
-   "https://www.follejournee.fr/fr/page/faq-1"
-  ],
   "bar": [
    "Deux bars à la Cité des Congrès, de la matinée au soir.",
    "https://www.follejournee.fr/fr/page/faq-1"
   ],
-  "consigne": [
-   "Vestiaire et dépôt de bagages à la Cité des Congrès.",
+  "restauration": [
+   "Café de la Cité le vendredi et le samedi.",
    "https://www.follejournee.fr/fr/page/faq-1"
   ],
-  "edition": "2027",
+  "eau": [
+   "Bouteilles d'eau et gourdes autorisées sur le site.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
+  "animations": [
+   "Concerts gratuits de 20 minutes toute la journée dans la Grande Halle.",
+   "https://www.follejournee.fr/fr/page/faq-1"
+  ],
   "parking": [
    "Parkings près des lieux du festival, parkings-relais avec tram ou busway conseillés.",
    "https://www.follejournee.fr/fr/page/faq-1"
@@ -1343,11 +1410,12 @@
    "Réservation obligatoire des places pour fauteuil roulant auprès du service accessibilité.",
    "https://www.follejournee.fr/fr/page/faq-1"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Café de la Cité le vendredi et le samedi.",
+  "consigne": [
+   "Vestiaire et dépôt de bagages à la Cité des Congrès.",
    "https://www.follejournee.fr/fr/page/faq-1"
-  ]
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "la-nuit-de-l-erdre": {
   "camping": [
