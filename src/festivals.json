@@ -5592,20 +5592,20 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates annoncées par le festival sur son compte Instagram officiel.",
-  "price_from": 41.0,
-  "price_label": "dès 41 € le billet jour (2026)",
+  "price_from": 43.0,
+  "price_label": "dès 43 € le billet jour (2027)",
   "prices": [
    [
-    "Pass 2 jours 2026",
-    "69 € (71 € avec camping)"
+    "Forfait 2 jours 2027, tarif « fan » (500 places)",
+    "56 €"
    ],
    [
-    "Billet vendredi ou samedi 2026",
-    "41 € (43 € avec camping)"
+    "Forfait 2 jours 2027",
+    "71 € (75 € avec camping)"
    ],
    [
-    "Prévente promo 2026 (pass 2 jours)",
-    "50 €, épuisée"
+    "Billet vendredi ou samedi 2027",
+    "43 € (45 € avec camping)"
    ],
    [
     "Moins de 12 ans",
@@ -5616,18 +5616,24 @@
     "gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026, hors frais de location, publiés sur la billetterie officielle. Ceux de 2027 ne sont pas encore annoncés.",
+  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur la billetterie officielle (relevé du 12/12/2026). Billetterie PSH et Pass Culture annoncées « à venir ».",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival indépendant de rock et de musiques actuelles à Malestroit, dans le Morbihan.",
-  "access": [],
+  "about": "Festival de rock et de musiques actuelles organisé par l'association Aux Arts Etc à Malestroit, dans le Morbihan, sur l'espace Maurice Melois. Deux soirées fin juillet, un camping réservé aux festivaliers et une démarche de développement durable mise en avant (transports en commun, tri des déchets).",
+  "access": [
+   "En train : gare de Vannes (2 h 30 depuis Paris) puis bus BreizhGo n°4 jusqu'à Malestroit, ou gare de Redon puis bus BreizhGo n°12 (via La Gacilly)",
+   "Bus BreizhGo : 2 € pour les moins de 26 ans, 2,50 € au-delà, avec des horaires supplémentaires le week-end du festival",
+   "En voiture : N24 puis D776 depuis Rennes (1 h), N165 depuis Nantes (1 h 30), 30 min depuis Vannes ; le festival conseille de passer par Guer (depuis Rennes) ou Redon (depuis Nantes) pour éviter les bouchons",
+   "Covoiturage encouragé par le festival (BlaBlaCar)"
+  ],
   "tips": [
-   "Le camping s'ajoute pour 2 € au billet : le prendre en même temps",
+   "Le camping coûte 2 € de plus avec un billet jour et 4 € de plus avec le forfait 2 jours (tarifs 2027) : le prendre en même temps",
    "Toute sortie est définitive, sauf pour les pass 2 jours",
    "Pass Culture accepté de 17 à 18 ans, camping inclus",
-   "Revente officielle des billets sur Reelax Tickets"
+   "Revente officielle des billets sur Reelax Tickets",
+   "Le verre est interdit au camping, qui n'accepte ni vans ni camions : un parking est prévu à 900 m"
   ],
   "official": "https://www.festival-aupontdurock.com/",
   "sources": [
@@ -5638,6 +5644,18 @@
    [
     "Au Pont du Rock : billetterie officielle (2026)",
     "https://aupontdurock.com/billetterie/"
+   ],
+   [
+    "Au Pont du Rock : comment venir",
+    "https://aupontdurock.com/comment-venir/"
+   ],
+   [
+    "Au Pont du Rock : camping",
+    "https://aupontdurock.com/ou-dormir/"
+   ],
+   [
+    "Au Pont du Rock : accessibilité",
+    "https://aupontdurock.com/acces-handicape/"
    ]
   ],
   "visiteurs": null,
@@ -5650,7 +5668,17 @@
    47.8076,
    -2.3867
   ],
-  "nom_seo": "Festival Au Pont du Rock"
+  "nom_seo": "Festival Au Pont du Rock",
+  "liens": [
+   [
+    "Comment venir",
+    "https://aupontdurock.com/comment-venir/"
+   ],
+   [
+    "Accessibilité",
+    "https://aupontdurock.com/acces-handicape/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -6485,13 +6513,14 @@
   "price_label": "Voir la billetterie officielle",
   "prices": [],
   "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
-  "last_label": "",
+  "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
    "Nadine Sierra",
    "Philippe Katerine",
    "Renaud Capuçon",
-   "Les Ballets de Monte-Carlo"
+   "Les Ballets de Monte-Carlo",
+   "La Traviata (Verdi)"
   ],
   "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
   "about": "Festival d'opéra et de musique classique dans le Théâtre antique d'Orange, l'un des plus anciens de France. Depuis 2017, le projet Pop the Opera fait découvrir l'opéra à des collégiens et lycéens.",
@@ -6505,7 +6534,8 @@
    "Aucune réservation n'est enregistrée sans paiement",
    "Frais de réservation : 1 € par billet",
    "Envoi postal en recommandé : 6 €, jusqu'à 15 jours ouvrables avant la représentation",
-   "PMR/PSH : contacter la billetterie à l'avance pour un placement adapté"
+   "PMR/PSH : contacter la billetterie à l'avance pour un placement adapté",
+   "Achat en ligne, par téléphone, par courrier ou au guichet (18 place Silvain, à côté du Théâtre antique) ; espèces, chèques et Chèques-Vacances acceptés au guichet"
   ],
   "official": "https://www.choregies.fr/",
   "sources": [
@@ -6532,7 +6562,17 @@
    44.1264,
    4.8031
   ],
-  "lineup_edition": "2026"
+  "lineup_edition": "2026",
+  "liens": [
+   [
+    "Venir à Orange",
+    "https://www.choregies.fr/venir-a-orange.html"
+   ],
+   [
+    "Modalités de réservation",
+    "https://www.choregies.fr/modalites-de-reservation.html"
+   ]
+  ]
  },
  {
   "short": "",
@@ -6674,6 +6714,14 @@
    [
     "Moins de 12 ans (billet Village)",
     "gratuit"
+   ],
+   [
+    "Soirée Collector Mariah Carey, 14 juillet 2027, place Royal (2e vague)",
+    "95 €"
+   ],
+   [
+    "Soirée Collector Mariah Carey, VIP Access",
+    "199 € (épuisé au 12/12/2026)"
    ]
   ],
   "prices_note": "Tarifs de l'édition 2026 annoncés par le festival et relayés par la RTBF. Les tarifs 2027 ne sont pas encore publiés.",
@@ -6690,13 +6738,14 @@
    "Juste Shani",
    "Zélie"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
-  "about": "Festival de chanson francophone et de musiques actuelles, à Spa.",
+  "lineup_note": "Premiers noms de l'édition 2027 relevés sur la page « Affiche 2027 » du site officiel le 12/12/2026. Vendredi 16 juillet : PLK (Place Royale, scène Pierre-Rapsat), Bamby (Club Galerie), Juste Shani et Zélie (Village Francofou, scène Proximus) ; samedi 17 : Loïc Nottet (Place Royale) ; dimanche 18 : Christophe Maé et Soprano (Place Royale), Marguerite (Village Francofou). Mariah Carey joue le mercredi 14 juillet 2027 lors d'une soirée « Collector » à billetterie séparée.",
+  "about": "Festival de chanson francophone et de musiques actuelles au cœur de Spa, organisé par l'ASBL Belgomania. Les concerts se partagent entre la Place Royale (grande scène Pierre-Rapsat), le Village Francofou (scène Proximus, Club Galerie) et des concerts en salle au Casino.",
   "access": [],
   "tips": [
    "Trois billets différents : Royal (grande scène et Village), Village (Village Francofou seulement) et Casino (concerts en salle, 1 000 places par soir)",
    "Des concerts gratuits sont aussi programmés dans le centre de Spa",
-   "Pass 3 jours moins cher pour les habitants de Spa"
+   "Pass 3 jours moins cher pour les habitants de Spa",
+   "Le concert de Mariah Carey du mercredi 14 juillet 2027 est une date « Collector » à part : les pass 3 jours Royal (16–18 juillet) n'y donnent pas accès"
   ],
   "official": "https://francofolies.be/",
   "sources": [
@@ -6707,6 +6756,14 @@
    [
     "RTBF : changements et tarifs des Francofolies de Spa 2026",
     "https://www.rtbf.be/article/francofolies-de-spa-plusieurs-changements-annonces-pour-l-edition-2026-11626064"
+   ],
+   [
+    "Francofolies de Spa : billetterie Collector Mariah Carey (14/07/2027)",
+    "https://tickets.francofolies.be/4ad12a3fb1f64fdeb81600d0923bc2dd/mariah-carey-or-140727-or-spa/tickets"
+   ],
+   [
+    "Francofolies de Spa : affiche 2027 (site officiel)",
+    "https://francofolies.be/affiche/"
    ]
   ],
   "visiteurs": null,
@@ -6719,7 +6776,17 @@
    50.4921,
    5.8628
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Programmation 2027",
+    "https://francofolies.be/affiche/"
+   ],
+   [
+    "Billetterie",
+    "https://francofolies.be/billeterie/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -7246,7 +7313,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musique classique à la basilique de Saint-Denis et dans d'autres lieux de la ville.",
+  "about": "Festival de musique classique créé en 1969 qui associe concerts et patrimoine : la plupart se jouent à la basilique de Saint-Denis et à la Maison d'éducation de la Légion d'honneur, d'autres au musée Paul-Éluard, à l'église Saint-Denys-de-l'Estrée et dans des lieux de quartier. La programmation s'ouvre aussi au jazz, aux musiques du monde et au jeune public.",
   "access": [
    "Transports en commun : arrêt Basilique de Saint-Denis (sortie centre-ville), juste à côté de la Basilique.",
    "Depuis la gare de Saint-Denis : 10 minutes à pied, ou correspondance en tramway jusqu'à l'arrêt Saint-Denis Basilique.",
@@ -7259,7 +7326,9 @@
    "Tu as moins de 26 ans ? La place est à 10 € dans toutes les catégories (et réservable via le pass Culture entre 15 et 21 ans).",
    "Le panier est limité (6 places en catégorie A, 4 en catégorie B) et les billets payés ne sont pas remboursés.",
    "Les portes de la Basilique ouvrent 45 minutes avant le concert ; la billetterie du parvis ouvre 2 heures avant.",
-   "En fauteuil roulant : un emplacement est réservé pour les concerts Grande scène de la Basilique (tarif spécial pour toi et ton accompagnateur) ; préviens la billetterie à la réservation. Le Chœur haut n'est pas accessible."
+   "En fauteuil roulant : un emplacement est réservé pour les concerts Grande scène de la Basilique (tarif spécial pour toi et ton accompagnateur) ; préviens la billetterie à la réservation. Le Chœur haut n'est pas accessible.",
+   "Place en fauteuil : le préciser à la réservation (reservations@festival-saint-denis.com, 01 48 13 06 07)",
+   "Carte cadeau dès 20 €, valable sur tous les concerts, en vente du 9 au 31 décembre 2026"
   ],
   "official": "https://festival-saint-denis.com/",
   "sources": [
@@ -7274,6 +7343,10 @@
    [
     "Site officiel : infos pratiques",
     "https://festival-saint-denis.com/infos-pratiques/"
+   ],
+   [
+    "Festival de Saint-Denis : à propos",
+    "https://festival-saint-denis.com/a-propos/"
    ]
   ],
   "visiteurs": null,
@@ -7294,6 +7367,10 @@
    [
     "Billetterie et tarifs",
     "https://festival-saint-denis.com/billetterie/"
+   ],
+   [
+    "À propos du festival",
+    "https://festival-saint-denis.com/a-propos/"
    ]
   ]
  },
@@ -9095,13 +9172,67 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates et nouveau lieu annoncés par l'organisateur le 16/11/2026 : le festival quitte l'abbaye de Floreffe (édition 2026 du 31 juillet au 2 août) pour le parc Nelson Mandela à Charleroi (Monceau-sur-Sambre).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 58,
+  "price_label": "dès 58 € le billet 1 jour (2027)",
+  "prices": [
+   [
+    "Pass Confiance 3 jours 2027 (prix valable jusqu'au 30 janvier)",
+    "120 €"
+   ],
+   [
+    "Pass 3 jours 2027 sur place",
+    "155 €"
+   ],
+   [
+    "Billet 1 jour 2027 (vendredi, samedi ou dimanche)",
+    "58 €"
+   ],
+   [
+    "Billet 1 jour 2027 sur place",
+    "68 €"
+   ],
+   [
+    "Ados 12-15 ans 2027, 1 jour / 3 jours",
+    "38 € / 90 €"
+   ],
+   [
+    "Enfants 6-11 ans 2027",
+    "prix libre dès 10 €"
+   ],
+   [
+    "Camping 2027, uniquement avec un billet festival",
+    "28 € par personne (gratuit pour les enfants jusqu'à 11 ans en camping famille)"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 (30 juillet – 1er août, parc Nelson Mandela à Charleroi), relevés sur la page billetterie du site officiel le 12/12/2026. Tarifs riverains, Article 27 et familles : voir les pages dédiées du site.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
+  "lineup": [
+   "Lia Kali",
+   "La Niña",
+   "Scylla & Furax Barbarossa",
+   "Nèg' Marrons",
+   "Luiza",
+   "Rokia Traoré",
+   "2L",
+   "Yoa",
+   "Ino Casablanca",
+   "Ana Frango Eletrico",
+   "Chezidek",
+   "Colt",
+   "Bamby",
+   "Bia Ferreira",
+   "Son Rompe Pera",
+   "Emel",
+   "Ibibio Sound Machine",
+   "Mathilde",
+   "Tukan",
+   "Melina",
+   "Les Vulves Assassines",
+   "Meryem Aboulouafa",
+   "Ko Shin Moon",
+   "Radio Gaza"
+  ],
   "lineup_note": "",
   "about": "Festival engagé de musiques du monde, qui s'installe en 2027 au parc Nelson Mandela à Charleroi. Pour sa 25e édition, il quitte l'abbaye de Floreffe, son site historique. Sept scènes et espaces d'arts de la rue s'y répartissent, presque tous en plein air : seule La Turbine est en intérieur.",
   "access": [
@@ -9109,7 +9240,8 @@
   ],
   "tips": [
    "Robinets d'eau potable gratuits près de tous les bars et dans les deux campings",
-   "Camping uniquement dans les espaces organisés : camping Famille (calme) ou camping Festif"
+   "Camping uniquement dans les espaces organisés : camping Famille (calme) ou camping Festif",
+   "Le Pass Confiance 3 jours (120 €) est annoncé jusqu'au 30 janvier ; sur place, le pass coûte 155 € et le billet jour 68 €"
   ],
   "official": "https://www.esperanzah.be/",
   "sources": [
@@ -9132,6 +9264,10 @@
    [
     "Esperanzah! : accès (site officiel)",
     "https://www.esperanzah.be/faq"
+   ],
+   [
+    "Esperanzah! : billetterie 2027 (site officiel)",
+    "https://www.esperanzah.be/tickets"
    ]
   ],
   "visiteurs": 26000,
@@ -9139,7 +9275,13 @@
   "slug": "esperanzah",
   "name": "Esperanzah!",
   "city": "Charleroi",
-  "country": "Belgique"
+  "country": "Belgique",
+  "liens": [
+   [
+    "Billetterie et tarifs 2027",
+    "https://www.esperanzah.be/tickets"
+   ]
+  ]
  },
  {
   "short": "",
@@ -9620,13 +9762,20 @@
    "The Scabs"
   ],
   "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
-  "about": "Festival de rock et de pop de trois jours, à Zottegem. Il se tient aux Bevegemse Vijvers.",
-  "access": [],
+  "about": "Festival de rock et de pop de trois jours, à Zottegem en Flandre-Orientale. Il se tient au complexe sportif des Bevegemse Vijvers, avec une grande scène et une scène dance, un camping et une zone de restauration.",
+  "access": [
+   "En train : la gare SNCB de Zottegem est à 15 minutes à pied du site ; pas de trains supplémentaires, horaires habituels",
+   "En voiture : E40 sortie 17 Wetteren (depuis Ostende) ou sortie Erpe-Mere/Zottegem (depuis Bruxelles), puis N42 ; GPS : Kastanjelaan, Zottegem",
+   "Parkings gratuits : campus OCMW (Deinsbekestraat) et parking de la gare (Broeder Marèslaan)",
+   "À vélo : parking vélos près de l'entrée ; taxi partenaire ULTIM8 Driving Services"
+  ],
   "tips": [
    "Interdits sur le site : bouteilles (verre et plastique), canettes, objets tranchants ou dangereux, armes, alcool, pointeurs laser",
    "Palpation possible à l'entrée ; refus = accès interdit",
    "Casiers à louer via l'appli Mobile Locker",
-   "Camping : 5 € de caution propreté (Trashpass) par personne"
+   "Camping : 5 € de caution propreté (Trashpass) par personne",
+   "Rends ton sac poubelle rempli au Trashpoint pour récupérer les 5 € de caution du camping",
+   "Les bons de boissons des éditions précédentes ne sont plus valables : le système change chaque année"
   ],
   "official": "https://www.rock-zottegem.be/",
   "sources": [
@@ -9657,7 +9806,17 @@
    50.8642,
    3.8103
   ],
-  "lineup_edition": "2026"
+  "lineup_edition": "2026",
+  "liens": [
+   [
+    "Infos pratiques (édition 2026)",
+    "https://rock-zottegem.be/praktische-info/"
+   ],
+   [
+    "Line-up 2026",
+    "https://rock-zottegem.be/line-up-2026/"
+   ]
+  ]
  },
  {
   "short": "Nuits de la Guitare",
@@ -10822,11 +10981,14 @@
   "access": [
    "Gare la plus proche : Bretenoux-Biars, à 4 km de Saint-Céré (ligne Brive-Aurillac)",
    "Navettes depuis les parkings vers les châteaux de Castelnau-Bretenoux et de Montal",
-   "Covoiturage proposé via une plateforme partenaire"
+   "Covoiturage proposé via une plateforme partenaire",
+   "En voiture : pas de parking dédié au Théâtre de l'Usine, mais plusieurs parkings à 5-10 minutes à pied (édition 2026)"
   ],
   "tips": [
    "Prévoir sa gourde",
-   "Repas sur place : réservation conseillée ou obligatoire selon la formule, auprès de la billetterie"
+   "Repas sur place : réservation conseillée ou obligatoire selon la formule, auprès de la billetterie",
+   "Handicap sensoriel, psychique ou mental : prévenir la billetterie avant le spectacle (05 65 38 28 08) (édition 2026)",
+   "Au château de Castelnau-Bretenoux, la cour est en gravier et le dîner se prend en plein air : prévoir un chapeau (édition 2026)"
   ],
   "official": "https://festival-saint-cere.com/",
   "sources": [
@@ -12386,15 +12548,41 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 confirmées par l'Office de tourisme des 2 Alpes (du 16 au 23 janvier 2027).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 669.0,
+  "price_label": "dès 669 € par personne le séjour de 7 jours (2027)",
+  "prices": [
+   [
+    "Séjour 7 jours, appartement à lits superposés 6 personnes (Les Clarines)",
+    "669 €/pers."
+   ],
+   [
+    "Séjour 7 jours, appartement 6 personnes (Les Clarines)",
+    "699 €/pers."
+   ],
+   [
+    "Séjour 7 jours, grand appartement 4 personnes (Les Clarines)",
+    "769 €/pers."
+   ],
+   [
+    "Séjour 7 jours, chambre double à l'hôtel Les Flocons***, petit-déjeuner inclus",
+    "1 058 €/pers."
+   ]
+  ],
+  "prices_note": "Prix par personne des formules hébergement de l'édition 2027 (16–23 janvier 2027), relevés le 12/12/2026 sur la page officielle Snowattack International. Le détail de ce qui est inclus en plus du logement n'est pas précisé sur la page.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de musique électronique à la montagne, aux Deux Alpes. Il est organisé par Festival Travel, qui fait partie de Sziget Zrt. et du groupe Meex.",
+  "lineup": [
+   "REDHEDII",
+   "DAVYBOI",
+   "Frederic.",
+   "Levi",
+   "Jauri",
+   "Fury",
+   "FLUFFY BOY",
+   "RotorMotor"
+  ],
+  "lineup_note": "Première vague de la programmation 2027 publiée sur la page officielle Snowattack International (relevé du 12/12/2026), dans l'ordre du site.",
+  "about": "Festival de musique électronique à la montagne, aux Deux Alpes : une semaine de ski le jour (220 km de pistes), d'après-ski et de soirées dans plusieurs lieux de la station (Pano Bar à 2 600 m, Le Diable au Cœur, Umbrella, Studio). Il est organisé par Festival Travel, qui fait partie de Sziget Zrt. et du groupe Meex.",
   "access": [
    "Transport en bus inclus dans le prix du séjour, avec l'hébergement et le forfait de ski"
   ],
@@ -12427,6 +12615,10 @@
    [
     "Billetterie officielle Snowattack International",
     "https://snowattack.com/international/tickets"
+   ],
+   [
+    "Snowattack International : formules et premiers noms 2027",
+    "https://snowattack.com/international"
    ]
   ],
   "visiteurs": null,
@@ -12443,8 +12635,13 @@
    [
     "Billetterie officielle Snowattack International",
     "https://snowattack.com/international/tickets"
+   ],
+   [
+    "Snowattack International : présentation et formules",
+    "https://snowattack.com/international"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -15996,11 +16193,16 @@
   "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel (relevé du 11/12/2026).",
   "about": "Festival de trois jours installé sur la plage de Cabourg, tourné vers la scène française émergente, avec concerts face à la mer et DJ sets sur le sable jusque tard dans la nuit. Le site est aménagé comme un petit village, avec stand de vinyles, pétanque et terrain de foot.",
   "access": [
-   "En train : gare de Dives-Cabourg, à environ 20 minutes à pied de la plage (page événement TER Normandie, édition 2026), une navette est aussi mentionnée."
+   "En train : gare de Dives-Cabourg, à 15 minutes à pied du festival ; ou gares de Caen et Deauville, puis bus Nomad 111 (arrêt Hôtel de Ville) et 15 minutes à pied",
+   "En bus longue distance : BlaBlaCar Bus et Flixbus jusqu'à Caen, puis bus Nomad 111",
+   "En voiture : autoroute A13 ; environ 2 h 20 depuis Paris, 1 h 20 depuis Rouen, 30 min depuis Caen ; covoiturage via le groupe Facebook du festival",
+   "Entrée directement sur la plage de Cap Cabourg, au niveau du poste de secours n°5"
   ],
   "tips": [
    "Le festival se tient sur le sable : prévois des chaussures adaptées et de quoi te couvrir, les soirées en bord de mer peuvent être fraîches même en juin.",
-   "Les premiers billets partent à prix réduit à l'ouverture de la billetterie (Tendance Ouest) : guette l'annonce sur le site officiel."
+   "Les premiers billets partent à prix réduit à l'ouverture de la billetterie (Tendance Ouest) : guette l'annonce sur le site officiel.",
+   "Horaires de l'édition 2026 : jeudi 18 h – 1 h, vendredi et samedi 17 h – 2 h",
+   "Logements rares ce week-end-là : réserve tôt (hôtels, Airbnb, campings de la côte)"
   ],
   "official": "https://cabourgmonamour.fr",
   "sources": [
@@ -16015,6 +16217,10 @@
    [
     "TER Normandie (accès en train, édition 2026)",
     "https://www.ter.sncf.com/normandie/decouvrir/evenements-normandie/cabourg-mon-amour"
+   ],
+   [
+    "Cabourg, Mon Amour : infos pratiques",
+    "https://cabourgmonamour.fr/infos-pratiques"
    ]
   ],
   "visiteurs": null,
@@ -16023,7 +16229,12 @@
   "name": "Cabourg, Mon Amour",
   "city": "Cabourg",
   "country": "France",
-  "liens": [],
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://cabourgmonamour.fr/infos-pratiques"
+   ]
+  ],
   "geo": [
    49.2837,
    -0.1201
@@ -16184,9 +16395,16 @@
    "Paradox Obscur (dimanche)",
    "Servo (dimanche)",
    "Laura Krieg (dimanche)",
-   "Years of Shame (dimanche)"
+   "Years of Shame (dimanche)",
+   "The Spoiled",
+   "Theo Vandenhoff",
+   "Body Shop",
+   "Lone Assembly",
+   "Abu Nein",
+   "Heimberg",
+   "SHV/ARZ"
   ],
-  "lineup_note": "Extrait des 24 groupes de l'édition 2027 annoncés sur la billetterie officielle Shotgun (relevé du 11/12/2026), avec le jour de passage.",
+  "lineup_note": "Extrait des 24 groupes de l'édition 2027 : jours de passage relevés sur la billetterie officielle Shotgun (11/12/2026), noms sans jour d'après les 15 premiers noms publiés sur l'agenda de la Ville de Paris (12/12/2026).",
   "about": "Festival de deux jours consacré aux musiques sombres (goth, post-punk, cold wave, darkwave, EBM, synth), organisé par Take Me Out. Il se déroule en parcours entre quatre salles du quartier Croix de Chavaux à Montreuil, avec 24 groupes français et internationaux.",
   "access": [
    "Les quatre salles (La Marbrerie, Bal Chavaux, Le Chinois, La Bicyclette) sont dans le quartier de la Croix de Chavaux à Montreuil ; La Marbrerie est au 21 rue Alexis-Lepère (agenda de la Ville de Paris)."

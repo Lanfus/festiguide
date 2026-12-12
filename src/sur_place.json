@@ -106,6 +106,30 @@
   ],
   "releve": "2026-12-04"
  },
+ "au-pont-du-rock": {
+  "bar": [
+   "Bars et stands de restauration sur le site, avec des points adaptés aux personnes en situation de handicap.",
+   "https://aupontdurock.com/acces-handicape/"
+  ],
+  "eau": [
+   "Le camping dispose de sanitaires et d'un point d'eau ; douches possibles le samedi.",
+   "https://aupontdurock.com/ou-dormir/"
+  ],
+  "camping": [
+   "Camping réservé aux détenteurs d'un billet avec camping, ouvert du vendredi 14 h au dimanche midi ; vans et camions refusés.",
+   "https://aupontdurock.com/ou-dormir/"
+  ],
+  "parking": [
+   "Un parking est mis à disposition à 900 m du site.",
+   "https://aupontdurock.com/ou-dormir/"
+  ],
+  "pmr": [
+   "Places de stationnement réservées à moins de 150 m, entrée dédiée, plateforme de 30 m² et toilettes adaptées sur le site et au camping ; accompagnateur gratuit.",
+   "https://aupontdurock.com/acces-handicape/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
+ },
  "bobital": {
   "bar": [
    "Bars et stands payables avec la monnaie du festival.",
@@ -195,7 +219,7 @@
    "Camping à 5 minutes à pied du festival, 5 € la nuit ; le bracelet camping se retire à la billetterie, à l'entrée du festival.",
    "https://cabourgmonamour.fr/infos-pratiques"
   ],
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "cactus-festival": {
   "animations": [
@@ -245,12 +269,16 @@
   "releve": "2026-12-11"
  },
  "choregies-d-orange": {
-  "edition": "2026",
   "parking": [
    "Plusieurs parkings en ville, dont celui du Théâtre antique et du hall des expositions.",
    "https://www.choregies.fr/venir-a-orange.html"
   ],
-  "releve": "2026-12-04"
+  "pmr": [
+   "Réservation directe auprès de la billetterie : le rang 0 est réservé aux fauteuils roulants et le rang 1 à leur accompagnateur.",
+   "https://www.choregies.fr/modalites-de-reservation.html"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "cognac-blues-passions": {
   "cashless": [
@@ -753,7 +781,7 @@
    "https://festival-saint-cere.com/infos-tarifs/"
   ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "festival-de-saint-denis": {
   "bar": [
@@ -2426,16 +2454,32 @@
    "Une zone de restauration propose des plats à tarifs démocratiques ; les barbecues personnels sont interdits.",
    "https://rock-zottegem.be/praktische-info/"
   ],
+  "eau": [
+   "Toilettes, douches, eau courante et point électrique au camping (certains services payants).",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
   "camping": [
    "Camping sur place : caution de 5 € contre un Trashpass et un sac poubelle, rendue au départ.",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
+  "parking": [
+   "Parkings gratuits au campus OCMW (Deinsbekestraat) et à la gare (Broeder Marèslaan).",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
+  "pmr": [
+   "Plateforme surélevée pour fauteuils roulants avec toilettes accessibles, dépose minute, 10 places de parking réservées et accueil par l'association Dito.",
    "https://rock-zottegem.be/praktische-info/"
   ],
   "consigne": [
    "Des casiers se louent sur place et se partagent via la webapp Mobile Locker.",
    "https://rock-zottegem.be/praktische-info/"
   ],
+  "cashless": [
+   "Bons de boissons et de repas achetés dans l'appli Swipedrinks, sans espèces.",
+   "https://rock-zottegem.be/praktische-info/"
+  ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "ronquieres-festival": {
   "eau": [
