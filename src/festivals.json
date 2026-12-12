@@ -1321,9 +1321,17 @@
    "Theodora (samedi 26)",
    "Kneecap (samedi 26)",
    "David Guetta (clôture, dimanche 27)",
-   "Ino Casablanca (dimanche 27)"
+   "Ino Casablanca (dimanche 27)",
+   "PLK (samedi 26)",
+   "Nico Moreno (samedi 26)",
+   "Trinix (samedi 26)",
+   "Vitalic (vendredi 25)",
+   "Bunt. (vendredi 25)",
+   "Ultra Vomit (vendredi 25)",
+   "Skip the Use (vendredi 25)",
+   "Yuston XIII (dimanche 27)"
   ],
-  "lineup_note": "Premiers noms annoncés pour 2027 ; d'autres sont attendus.",
+  "lineup_note": "Programmation 2027 du site officiel, relevé du 12/12/2026 : vendredi 25 (Placebo, Angèle, Vitalic…), samedi 26 (PLK, Theodora, Kneecap…), dimanche 27 (David Guetta, Ino Casablanca…) ; d'autres artistes sont annoncés.",
   "about": "Festival pluridisciplinaire de Marmande, entre rock, pop, rap et électro, qui se tient sur la plaine de la Filhole. Il avait réuni environ 55 000 festivaliers en 2023.",
   "access": [
    "Gare SNCF de Marmande à environ 10 min à pied de la plaine de la Filhole",
@@ -2675,7 +2683,8 @@
   "tips": [
    "Venir à pied, à vélo ou en transports en commun, comme le recommande le festival",
    "Le samedi est la journée Kernekiz pour les enfants : ateliers, flashmob, défilé en costume",
-   "Préférer les parkings relais au centre-ville les jours de grande affluence"
+   "Préférer les parkings relais au centre-ville les jours de grande affluence",
+   "PMR (2026) : places réservées au défilé devant la cathédrale Saint-Corentin ; gilets vibrants prêtés à l'espace Saint-Corentin contre caution"
   ],
   "official": "https://www.festival-cornouaille.bzh/",
   "sources": [
@@ -2694,6 +2703,10 @@
    [
     "Esprit Festivalier : infos pratiques",
     "https://esprit-festivalier.fr/festival/festival-de-cornouaille/"
+   ],
+   [
+    "Festival de Cornouaille : infos pratiques (2026)",
+    "https://www.festival-cornouaille.bzh/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -2705,6 +2718,12 @@
   "geo": [
    47.9982,
    -4.0972
+  ],
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://www.festival-cornouaille.bzh/infos-pratiques/"
+   ]
   ]
  },
  {
@@ -3628,16 +3647,20 @@
    "SCH (18 juillet)"
   ],
   "lineup_note": "Concerts 2027 affichés sur le site officiel au 1er décembre 2026 (SCH le 18 juillet et Placebo le 29 juin font partie des dernières annonces). Le programme compte aussi un spectacle du Béjart Ballet Lausanne le 3 juillet. La programmation peut encore se compléter. Pour mémoire, 2026 comprenait The Cure, Sting, Nick Cave, Lenny Kravitz et Jamiroquai.",
-  "about": "Chaque été, le Festival de Nîmes réunit des têtes d'affiche du rock, de la pop et de la chanson dans les Arènes de Nîmes, un amphithéâtre romain en plein air.",
+  "about": "Chaque été, le Festival de Nîmes accueille de grands noms du rock, de la pop et de la chanson dans les Arènes, amphithéâtre romain en plein air au cœur de la ville. Le site officiel présente l'édition 2027 comme celle de son 30e anniversaire.",
   "access": [
    "Parking Q-Park Gare Feuchères à 10 min à pied, forfait soirée à 8 € les soirs de concert",
    "Ligne T1 du réseau TANGO, jusqu'à une heure après la fin des concerts",
-   "Parkings-relais gratuits A54/Caissargues et Costières/Parnasse"
+   "Parkings-relais gratuits A54/Caissargues et Costières/Parnasse",
+   "Gare de Nîmes Centre à 5 minutes à pied des Arènes",
+   "Parkings Q-Park Gare Feuchères et Jean-Jaurès à tarif concert ; trambus T1 et T2 jusqu'à 1 h après le concert, depuis les parkings-relais (édition 2027)"
   ],
   "tips": [
    "Réserver tôt pour les têtes d'affiche : les prix varient beaucoup selon l'artiste",
    "Concerts en plein air : prévoir une tenue adaptée à la météo",
-   "Combiner voiture et parking-relais, ou bus T1, pour éviter la saturation du centre"
+   "Combiner voiture et parking-relais, ou bus T1, pour éviter la saturation du centre",
+   "Fouille à l'entrée ; sacs à dos de moins de 20 L seulement, ni chaise, ni GoPro, ni drone",
+   "Bouteille d'eau plastique de 50 cl avec bouchon et en-cas autorisés ; alcool et canettes interdits ; toute sortie est définitive"
   ],
   "official": "https://www.festivaldenimes.com",
   "sources": [
@@ -3660,6 +3683,10 @@
    [
     "Sortiraparis : SCH et Placebo au Festival de Nîmes 2027 (mis à jour le 01/12/2026)",
     "https://www.sortiraparis.com/en/getaways-from-paris/southwest/articles/50325-nimes-festival-2027-placebo-a-new-name-on-the-lineup"
+   ],
+   [
+    "Festival de Nîmes : infos pratiques (2027)",
+    "https://festivaldenimes.com/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -3672,7 +3699,13 @@
    43.8322,
    4.3429
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://festivaldenimes.com/infos-pratiques/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -7747,7 +7780,8 @@
    "Si tu as moins de 26 ans, tu as droit au tarif abonnement dès le premier concert, dans la limite des places prévues.",
    "Dès 3 concerts achetés en même temps, tu passes au tarif abonnement : groupe tes achats.",
    "Abonne-toi à la lettre d'information du festival pour être prévenu de l'ouverture de la billetterie 2027.",
-   "Pour rentrer tard, les Noctilien partent de Porte de Pantin et de Porte de la Villette."
+   "Pour rentrer tard, les Noctilien partent de Porte de Pantin et de Porte de la Villette.",
+   "Tarif réduit PMR réservable uniquement par téléphone (édition 2026)"
   ],
   "official": "https://jazzalavillette.com/en/",
   "sources": [
@@ -8721,7 +8755,11 @@
   "about": "Festival de musique classique à Nantes. 33e édition en 2027. L'édition 2027 a pour thème « Galaxies Beethoven ». Les concerts ont lieu à la Cité des Congrès, chacun avec son propre tarif, de 2 à 39 €.",
   "access": [
    "Concerts à la Cité des Congrès de Nantes, plus quelques salles en ville (Conservatoire, Théâtre Graslin)",
-   "Transports adaptés pour les personnes à mobilité réduite : Titi Floris (02 40 76 38 44) et Proxicab (02 40 50 10 20)"
+   "Transports adaptés pour les personnes à mobilité réduite : Titi Floris (02 40 76 38 44) et Proxicab (02 40 50 10 20)",
+   "Tram 1 (Duchesse Anne – Château) ou busway 4 (Cité des Congrès)",
+   "Avec un billet de concert du jour, réseau Naolib gratuit de 2 h avant à 2 h après le concert",
+   "Navette gratuite Cité des Congrès – Conservatoire du vendredi au dimanche ; tarif festival dans plusieurs parkings sur présentation du billet",
+   "Parcs vélos sécurisés à la Cité des Congrès et à la gare ; à pied depuis la gare par le canal Saint-Félix"
   ],
   "tips": [
    "Billetterie ouverte le samedi 5 décembre 2026 à 9 h : les concerts les plus demandés partent vite",
@@ -8729,7 +8767,11 @@
    "Tout le monde, bébés compris, doit avoir un billet daté du jour",
    "Places numérotées seulement à la salle Orphée, à l'Auditorium du Conservatoire et au Théâtre Graslin ; ailleurs, placement libre",
    "Places en fauteuil roulant à réserver uniquement auprès du service accessibilité (02 51 88 21 50) ; place gratuite pour l'accompagnant si la carte le mentionne",
-   "Revente sur Reelax Tickets ; éviter Le Bon Coin, Marketplace et Viagogo"
+   "Revente sur Reelax Tickets ; éviter Le Bon Coin, Marketplace et Viagogo",
+   "Grand Auditorium en travaux : entrée par le parvis de la Grande Halle",
+   "Lieux satellites ouverts 30 minutes avant le concert seulement",
+   "Repas apporté autorisé sur le site, mais pas dans les salles ; bouteilles et gourdes autorisées",
+   "Audiodescription et gilets SUBPAC sur certains concerts, sur réservation"
   ],
   "official": "https://www.follejournee.fr/",
   "sources": [
@@ -8744,6 +8786,14 @@
    [
     "La Folle Journée : accessibilité",
     "https://www.follejournee.fr/fr/page/accessibilite"
+   ],
+   [
+    "La Folle Journée : comment venir",
+    "https://www.follejournee.fr/fr/page/acces-au-festival"
+   ],
+   [
+    "La Folle Journée : FAQ 2027",
+    "https://www.follejournee.fr/fr/page/faq-1"
    ]
   ],
   "visiteurs": null,
@@ -8768,6 +8818,14 @@
    [
     "Venir avec des enfants",
     "https://www.follejournee.fr/fr/page/venir-avec-des-enfants"
+   ],
+   [
+    "Comment venir",
+    "https://www.follejournee.fr/fr/page/acces-au-festival"
+   ],
+   [
+    "FAQ 2027",
+    "https://www.follejournee.fr/fr/page/faq-1"
    ]
   ],
   "geo": [
@@ -9885,7 +9943,8 @@
    "Gare la plus proche : Le Grand-Lemps, à 15 minutes en voiture ; Grenoble à 40 minutes, Lyon Part-Dieu à 1 heure.",
    "En voiture : A48, sortie 9 (aéroport Grenoble-Isère), puis D119 et D71.",
    "Pas de stationnement au château Louis XI : gare-toi sur les parkings fléchés et prends la navette gratuite depuis la place Hector-Berlioz (toutes les 15 minutes de 19 h à 20 h 40, retour après les concerts).",
-   "Covoiturage : le festival est inscrit sur CoviEvent."
+   "Covoiturage : le festival est inscrit sur CoviEvent.",
+   "Aéroport Grenoble-Isère à une dizaine de minutes, Lyon Saint-Exupéry à environ 50 minutes"
   ],
   "tips": [
    "Prends la dernière navette au plus tard à 20 h 40 pour les concerts du soir au château.",
@@ -9938,6 +9997,10 @@
    [
     "Billetterie et tarifs",
     "https://www.festivalberlioz.com/billetterie/"
+   ],
+   [
+    "Les lieux du festival",
+    "https://www.festivalberlioz.com/les-lieux/"
    ]
   ]
  },
@@ -10129,14 +10192,18 @@
   "about": "Festival folk, roots et musiques du monde dans le village de Dranouter, en Flandre-Occidentale. Il accueille environ 55 000 festivaliers par an ; l'édition 2026 était complète en prévente, pour la troisième année de suite.",
   "access": [
    "Village de Dranouter, commune de Heuvelland (Flandre-Occidentale), près de la frontière française",
-   "Parking payant à réserver avec les billets"
+   "Parking payant à réserver avec les billets",
+   "Train jusqu'à Ypres, puis bus De Lijn et navette du festival (édition 2026)",
+   "Village et rues voisines fermés aux voitures pendant le festival ; stationnement interdit le long des routes",
+   "Deux parkings vélos gratuits, près de Park Bazaar et de l'église"
   ],
   "tips": [
    "Festival souvent complet en prévente : acheter tôt, les prix montent après l'early bird",
    "Paiement cashless avec des « bongs » : 1 bong = 1 €",
    "Nouveau en 2027 : un camping à part pour les groupes avec mobilhome ou caravane ; le camping calme est réservé aux tentes",
    "Le jeudi (journée d'ouverture) est gratuit avec un ticket week-end",
-   "Revente seulement sur la plateforme Resale officielle ; prévoir une preuve d'âge (Kids-ID) pour les enfants"
+   "Revente seulement sur la plateforme Resale officielle ; prévoir une preuve d'âge (Kids-ID) pour les enfants",
+   "Camping : verre interdit, pas de voiture, un ticket camping par personne"
   ],
   "official": "http://www.festivaldranouter.be/",
   "sources": [
@@ -10151,6 +10218,14 @@
    [
     "Festival Dranouter : tickets 2027",
     "http://www.festivaldranouter.be/nl/tickets"
+   ],
+   [
+    "Dranouter : transport et parking",
+    "https://festivaldranouter.be/nl/praktisch/vervoer-en-parking"
+   ],
+   [
+    "Dranouter : camping",
+    "https://festivaldranouter.be/nl/praktisch/overnachten"
    ]
   ],
   "visiteurs": null,
@@ -10163,6 +10238,18 @@
    [
     "Billetterie et questions sur les tickets (en néerlandais)",
     "http://www.festivaldranouter.be/nl/praktisch/ticketvragen"
+   ],
+   [
+    "Transport et parking (néerlandais)",
+    "https://festivaldranouter.be/nl/praktisch/vervoer-en-parking"
+   ],
+   [
+    "Accessibilité (néerlandais)",
+    "https://festivaldranouter.be/nl/op-jouw-maat/mensen-met-beperking"
+   ],
+   [
+    "Camping (néerlandais)",
+    "https://festivaldranouter.be/nl/praktisch/overnachten"
    ]
   ],
   "geo": [
@@ -10427,6 +10514,22 @@
    [
     "Pass festival complet",
     "550 €"
+   ],
+   [
+    "Pass journée (page tarifs)",
+    "50 €"
+   ],
+   [
+    "Pass Club, 2 soirées (page tarifs)",
+    "40 €"
+   ],
+   [
+    "Pass Jeunes Talents, 6 concerts du matin (page tarifs)",
+    "90 €"
+   ],
+   [
+    "Musique en famille : duo / trio",
+    "60 € / 100 €"
    ]
   ],
   "prices_note": "Relevé sur le site officiel le 11/12/2026 ; la page ne précise pas l'édition.",
@@ -10441,14 +10544,15 @@
    "Lisa Strauss"
   ],
   "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
-  "about": "Festival de musique classique à Prades, dans les Pyrénées-Orientales. Il est consacré à la musique de chambre. Les concerts du soir ont lieu à l'abbaye Saint-Michel de Cuxa, d'autres dans le parc du château Pams.",
+  "about": "Festival de musique de chambre créé en 1950 à Prades (Pyrénées-Orientales) autour de Pablo Casals, d'abord pour le bicentenaire de la mort de Bach. Les concerts du soir ont lieu à l'abbaye Saint-Michel-de-Cuxa, d'autres au parc du château Pams ; Pierre Bleuse en assure la direction artistique depuis 2020.",
   "access": [
    "Les soirées ont lieu à l'abbaye Saint-Michel de Cuxa : des minibus partent de Prades à partir de 18 h et ramènent le public après le concert (réservation sur Caroster).",
    "Le festival propose un espace de covoiturage entre festivaliers sur Caroster, notamment pour monter à Cuxa.",
    "Une équipe de bénévoles accompagne les personnes à mobilité réduite sur les sites patrimoniaux."
   ],
   "tips": [
-   "Entrée gratuite sur tous les concerts pour les enfants de moins de 12 ans"
+   "Entrée gratuite sur tous les concerts pour les enfants de moins de 12 ans",
+   "Tarif Passerelle -50 % (12 – 25 ans, demandeurs d'emploi, familles nombreuses) ; -20 % pour les habitants de Prades ; gratuit pour les moins de 12 ans"
   ],
   "official": "https://www.festivalpablocasals.fr/",
   "sources": [
@@ -11754,7 +11858,8 @@
   "tips": [
    "Les concerts gratuits (OFF, Midis du Château) se réservent quand même à l'avance.",
    "Les billetteries des lieux ouvrent une heure avant chaque concert ; on peut aussi réserver par téléphone ou par e-mail auprès du festival.",
-   "Vérifie le lieu de ton concert : le festival se joue à l'église Notre-Dame et au château d'Auvers, mais aussi au château et à l'église Saint-Denis de Méry-sur-Oise."
+   "Vérifie le lieu de ton concert : le festival se joue à l'église Notre-Dame et au château d'Auvers, mais aussi au château et à l'église Saint-Denis de Méry-sur-Oise.",
+   "Billets payables par carte, chèque, Chèque Culture ou virement ; ni repris ni échangés"
   ],
   "official": "https://festival-auvers.com/en/",
   "sources": [
@@ -11773,6 +11878,10 @@
    [
     "Site officiel",
     "https://festival-auvers.com/"
+   ],
+   [
+    "Festival d'Auvers : infos pratiques",
+    "https://festival-auvers.com/a-voir/"
    ]
   ],
   "visiteurs": null,
@@ -11793,6 +11902,10 @@
    [
     "Informations pratiques",
     "https://festival-auvers.com/en/practical-information/"
+   ],
+   [
+    "Infos pratiques",
+    "https://festival-auvers.com/a-voir/"
    ]
   ]
  },
@@ -11942,7 +12055,9 @@
   "tips": [
    "Billets payés ni échangeables ni remboursables",
    "Réservations non payées annulées après 7 jours",
-   "Les réductions ne se cumulent pas"
+   "Les réductions ne se cumulent pas",
+   "Nourriture et boissons apportées interdites aux concerts ; seuls les chiens d'assistance sont admis",
+   "Concerts accessibles en fauteuil, selon la salle : préviens l'équipe après l'achat"
   ],
   "official": "https://www.gentfestival.be/en/",
   "sources": [
@@ -11986,6 +12101,10 @@
    [
     "Programme (édition 2026)",
     "https://www.gentfestival.be/en/programme"
+   ],
+   [
+    "Préparer sa visite",
+    "https://www.gentfestival.be/en/plan-your-visit"
    ]
   ]
  },
@@ -12718,18 +12837,21 @@
    "Wade (samedi)"
   ],
   "lineup_note": "Extrait des 40 noms de l'édition 2027 publiés sur extrema.be/lineup (relevé du 12/12/2026).",
-  "about": "Festival de musique électronique en plein air, au week-end de l'Ascension.",
+  "about": "Festival de musique électronique en plein air, le week-end férié de mai, autour du lac De Plas à Houthalen-Helchteren (Limbourg belge). Le site est découpé en sept « districts », chacun avec son style (hard techno, trance, house, techno mélodique, afro house…) et sa scène.",
   "access": [
    "Le festival se tient autour du lac De Plas à Houthalen-Helchteren (Limbourg).",
    "Le camping s'ouvre par l'entrée rouge, côté Kelchterhoef.",
-   "Les infos de mobilité 2027 (navettes, parkings) ne sont pas encore publiées sur le site officiel."
+   "Les infos de mobilité 2027 (navettes, parkings) ne sont pas encore publiées sur le site officiel.",
+   "PMR : ticket de parking accessible à demander avant le festival via le formulaire officiel"
   ],
   "tips": [
    "Festival réservé aux 18 ans et plus : prends ta pièce d'identité.",
    "Les billets sont vendus par vagues de plus en plus chères : achète tôt, uniquement sur tickets.extrema.be.",
    "Billet 1 jour : pas de retour possible une fois sorti ; les détenteurs du pass week-end ou camping peuvent ressortir.",
    "Paiement par carte ou téléphone ; carte de paiement rechargeable en espèces aux bornes (150 € maximum, 3 € de frais, pas de billets de 200 ou 500 €).",
-   "Pas de nourriture ni de boissons apportées sur le site du festival."
+   "Pas de nourriture ni de boissons apportées sur le site du festival.",
+   "Voitures, vélos et remorques interdits au camping",
+   "Gobelets rigides réutilisables à rendre à chaque nouvelle boisson"
   ],
   "official": "https://extrema.be/",
   "sources": [
@@ -12748,6 +12870,18 @@
    [
     "Site officiel : FAQ",
     "https://extrema.be/faq"
+   ],
+   [
+    "Extrema : accessibilité",
+    "https://extrema.be/accessibility"
+   ],
+   [
+    "Extrema : districts",
+    "https://extrema.be/districts"
+   ],
+   [
+    "Extrema : food & drinks",
+    "https://extrema.be/food-and-drinks"
    ]
   ],
   "visiteurs": null,
@@ -12773,6 +12907,14 @@
    [
     "Billetterie officielle",
     "https://tickets.extrema.be"
+   ],
+   [
+    "Accessibilité",
+    "https://extrema.be/accessibility"
+   ],
+   [
+    "Districts et plan",
+    "https://extrema.be/districts"
    ]
   ]
  },
@@ -13985,7 +14127,7 @@
    "Dérapage & La Fièvre (dimanche 16 mai, nuit)"
   ],
   "lineup_note": "Premiers noms de la 12e édition (2027) publiés sur la billetterie officielle Shotgun, relevé du 12/12/2026 ; programmation à compléter.",
-  "about": "Festival de musique électronique à Marseille.",
+  "about": "Festival de musiques électroniques à Marseille, sur trois jours et deux nuits, à la Friche la Belle de Mai, ancienne manufacture de tabac. Il mise sur des scénographies immersives et des performances déambulatoires, avec une cinquantaine d'artistes et collectifs locaux et internationaux.",
   "access": [
    "Site : Friche la Belle de Mai, 41 rue Jobin, Marseille 3e.",
    "Tram T2, arrêt Longchamp, puis une dizaine de minutes à pied.",
@@ -16628,7 +16770,10 @@
   ],
   "lineup_note": "Aucun artiste 2027 annoncé. En 2026, le duo belge Colt était le parrain de l'édition ; le reste de l'affiche réunit des musiciens étudiants et amateurs du monde entier sélectionnés sur candidature.",
   "about": "Créé par la Ville de Belfort avec les associations étudiantes, le Festival International de Musique (FIMU) transforme chaque week-end de Pentecôte le centre et la Vieille Ville en une vingtaine de scènes en plein air et en salle. Les groupes sont des formations d'étudiants et d'amateurs venues d'Europe, d'Afrique, d'Asie et des Amériques, et tous les styles s'y croisent : classique, jazz, musiques du monde, rock, électro, chanson. Chaque édition met un pays à l'honneur (la Belgique en 2026). Tout est gratuit.",
-  "access": [],
+  "access": [
+   "En train : gare TGV de Belfort-Montbéliard, puis bus Optymo ligne 3 vers le centre-ville",
+   "En voiture : A36 sortie « Belfort Centre » ; parking Techn'hom conseillé, avec navettes Optymo gratuites jusqu'au festival"
+  ],
   "tips": [
    "Programme complet, horaires et plan sur l'application officielle du FIMU",
    "Avec plus de 200 concerts répartis dans la ville, mieux vaut choisir ses créneaux à l'avance : certaines salles affichent complet"
@@ -16650,6 +16795,18 @@
    [
     "FIMU : compte Instagram officiel (13 au 16 mai 2027)",
     "https://www.instagram.com/fimubelfort/"
+   ],
+   [
+    "FIMU : venir en train",
+    "https://www.fimu.com/le-fimu-pratique/venir-au-fimu/en-train"
+   ],
+   [
+    "FIMU : venir en voiture",
+    "https://www.fimu.com/le-fimu-pratique/venir-au-fimu/en-voiture"
+   ],
+   [
+    "FIMU pour tous",
+    "https://www.fimu.com/le-fimu-pratique/le-fimu-pour-tous"
    ]
   ],
   "visiteurs": 103796,
@@ -18528,7 +18685,9 @@
   "tips": [
    "Achète uniquement sur la billetterie officielle de la Plenitude Arena ou ses revendeurs agréés (Fnac Spectacles)",
    "Pour revendre ou racheter une place, passe par la revente officielle de la salle",
-   "Privilégie le RER A ou le métro 1 : les parkings du quartier se remplissent vite les soirs de concert"
+   "Privilégie le RER A ou le métro 1 : les parkings du quartier se remplissent vite les soirs de concert",
+   "Seuls les petits sacs (format A4) sont admis ; sacs à dos, verre, gourdes en métal et appareils photo interdits",
+   "Petite bouteille plastique souple vide tolérée, à remplir aux points d'eau gratuits des sanitaires"
   ],
   "official": "https://www.plenitudearena.com/evenement/djadja-dinaz/",
   "sources": [
@@ -18543,6 +18702,10 @@
    [
     "Plenitude Arena : comment venir",
     "https://www.plenitudearena.com/comment-venir-a-la-plenitude-arena/"
+   ],
+   [
+    "Plenitude Arena : sécurité et objets interdits",
+    "https://www.plenitudearena.com/securite-et-objets-interdits/"
    ]
   ],
   "visiteurs": null,
@@ -18796,12 +18959,17 @@
   "access": [
    "RER A (La Défense ou Nanterre Préfecture), RER E (La Défense ou Nanterre-La-Folie), métro 1 et tramway T2 (La Défense), Transilien L et U",
    "En voiture : environ 15 000 places autour de la salle, réservation conseillée auprès du partenaire Indigo (parkings Valmy et CNIT)",
-   "Taxis G7 derrière l'hôtel CitizenM, VTC rue des Trois Fontanots ; Vélib' place Nelson-Mandela"
+   "Taxis G7 derrière l'hôtel CitizenM, VTC rue des Trois Fontanots ; Vélib' place Nelson-Mandela",
+   "Motos et scooters : parking place Nelson-Mandela côté Nanterre, sans surveillance",
+   "PMR : entrée dédiée 38 et stationnement réservé (carte européenne de stationnement)"
   ],
   "tips": [
    "Achète sur la billetterie officielle de la Plenitude Arena (opérée par Ticketmaster) : 8 billets maximum par commande, e-billet gratuit",
    "Pour revendre ou racheter une place, passe par la revente certifiée de la billetterie officielle : un billet d'un site non autorisé peut être refusé",
-   "Portes à 17h45 : vérifie la liste des objets interdits avant de partir"
+   "Portes à 17h45 : vérifie la liste des objets interdits avant de partir",
+   "Pas de vestiaire : la consigne du parvis ne prend que les objets interdits en salle ; valises refusées",
+   "Moins de 16 ans accompagnés d'un adulte ayant un billet dans la même zone",
+   "Pas d'espèces aux points de restauration : carte bancaire uniquement"
   ],
   "official": "https://www.plenitudearena.com/evenement/harry-styles/",
   "sources": [
@@ -18812,6 +18980,18 @@
    [
     "Plenitude Arena : comment venir",
     "https://www.plenitudearena.com/comment-venir-a-la-plenitude-arena/"
+   ],
+   [
+    "Plenitude Arena : FAQ",
+    "https://www.plenitudearena.com/faq/"
+   ],
+   [
+    "Plenitude Arena : accessibilité",
+    "https://www.plenitudearena.com/psh-pmr/"
+   ],
+   [
+    "Plenitude Arena : restauration",
+    "https://www.plenitudearena.com/restauration/"
    ]
   ],
   "visiteurs": null,
@@ -18836,6 +19016,14 @@
    [
     "Plan de la salle",
     "https://www.plenitudearena.com/plan-de-la-salle/"
+   ],
+   [
+    "FAQ de la salle",
+    "https://www.plenitudearena.com/faq/"
+   ],
+   [
+    "Accessibilité PSH/PMR",
+    "https://www.plenitudearena.com/psh-pmr/"
    ]
   ],
   "lineup_edition": "2027",
