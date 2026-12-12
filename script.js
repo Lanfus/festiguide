@@ -240,3 +240,63 @@
   box.addEventListener('input', calc);
   calc();
 })();
+
+(function () {
+  var svg = document.querySelector('.carte'), src = document.getElementById('carte-data');
+  if (!svg || !src) return;
+  var data = JSON.parse(src.textContent), hero = svg.parentNode, pts = svg.querySelectorAll('.c-pt');
+  var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
+  bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle);
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
+  function montre(g) {
+    clearTimeout(tempo);
+    if (actif) actif.classList.remove('on');
+    actif = g; g.classList.add('on');
+    bulle.textContent = '';
+    data[+g.getAttribute('data-i')][2].forEach(function (f) {
+      var a = document.createElement('a'); a.href = f[3] + '.html';
+      a.appendChild(el('b', f[0])); a.appendChild(el('span', f[1] + ' · ' + f[2]));
+      bulle.appendChild(a);
+    });
+    bulle.hidden = false;
+    var r = g.getBoundingClientRect(), h = hero.getBoundingClientRect();
+    var x = r.left + r.width / 2 - h.left, y = r.top + r.height / 2 - h.top, bw = bulle.offsetWidth, bh = bulle.offsetHeight;
+    var gx = x + 16 + bw > h.width - 8 ? x - 16 - bw : x + 16;
+    bulle.style.left = Math.max(8, gx) + 'px';
+    bulle.style.top = Math.max(8, Math.min(y - 24, h.height - bh - 8)) + 'px';
+  }
+  function proche(ev) {
+    // le point le plus proche du clic, à 26 px près : facile à viser au doigt
+    var m = svg.getScreenCTM(); if (!m) return null;
+    var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
+    var best = null, d = Infinity, k = 26 / m.a;
+    data.forEach(function (g, i) { var dd = Math.hypot(g[0] - pt.x, g[1] - pt.y); if (dd < d) { d = dd; best = i; } });
+    return d <= k + 15 ? svg.querySelector('.c-pt[data-i="' + best + '"]') : null;
+  }
+  svg.addEventListener('click', function (ev) {
+    var g = ev.target.closest('.c-pt') || proche(ev);
+    if (!g) { ferme(); return; }
+    if (fixe === g) { ferme(); return; }
+    montre(g); fixe = g;
+    var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
+  });
+  if (fin) {
+    svg.addEventListener('pointerover', function (ev) {
+      var g = ev.target.closest('.c-pt');
+      if (g && !fixe) montre(g);
+      var d = ev.target.closest('.c-deps path');
+      if (nomDep) nomDep.textContent = d ? d.getAttribute('data-n') : '';
+    });
+    svg.addEventListener('pointerleave', function () { if (nomDep) nomDep.textContent = ''; });
+    svg.addEventListener('pointerout', function (ev) {
+      if (fixe || !ev.target.closest('.c-pt')) return;
+      tempo = setTimeout(function () { if (!fixe && !bulle.matches(':hover')) ferme(); }, 250);
+    });
+    bulle.addEventListener('pointerleave', function () { if (!fixe) ferme(); });
+  }
+  document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !bulle.hidden) ferme(); });
+  addEventListener('resize', ferme);
+})();

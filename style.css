@@ -49,14 +49,41 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
 .hero{position:relative;overflow:hidden;color:#fff;padding:40px 0 48px;background:#7b1e3a}
-.carte{position:absolute;pointer-events:none;top:50%;right:-28%;height:118%;width:auto;aspect-ratio:1000/987;transform:translateY(-50%);opacity:.16;animation:carte .9s var(--ease) .15s both}
+.hero{display:flex;flex-direction:column}
+.carte{order:2;display:block;width:calc(100% - 24px);max-width:620px;height:auto;margin:22px auto 0;overflow:visible;animation:carte .9s var(--ease) .15s both;-webkit-tap-highlight-color:transparent}
 .c-voisins{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.6;stroke-linejoin:round}
-.c-pays{fill:#8a2747;stroke:rgba(255,255,255,.5);stroke-width:2.2;stroke-linejoin:round}
-.c-points circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5}
+.c-pays{fill:#8a2747}
+.c-deps path{fill:transparent;stroke:rgba(255,255,255,.17);stroke-width:1.1;stroke-linejoin:round;transition:fill .15s}
+.c-bord{fill:none;stroke:rgba(255,255,255,.55);stroke-width:2.2;stroke-linejoin:round;pointer-events:none}
+.c-villes{pointer-events:none}
+.c-v circle{fill:#fbf8f4;opacity:.7}
+.c-v text{font-size:19px;font-weight:500;fill:rgba(255,255,255,.78);paint-order:stroke;stroke:#7b1e3a;stroke-width:5px;stroke-linejoin:round}
+.c-v:not(.v1){display:none}
+.c-v.v1 text{font-size:30px}
+.c-pt{cursor:pointer}
+.c-pt circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5;transition:r .15s var(--ease),stroke .15s}
+.c-pt text{font-size:17px;font-weight:700;fill:#2b0e26;text-anchor:middle;pointer-events:none}
+.c-pt.on circle{stroke:#fff;stroke-width:4}
+.c-pt.on:not(.c-n) circle{r:13px}
+.c-depn{font-size:26px;font-weight:600;fill:#fff;pointer-events:none}
+.carte-bulle{position:absolute;z-index:5;width:min(290px,calc(100% - 24px));max-height:280px;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:10px;background:#fbf8f4;color:#2b2623;box-shadow:0 10px 30px rgba(43,14,38,.35);animation:bulle .16s var(--ease)}
+.carte-bulle[hidden]{display:none}
+.carte-bulle a{display:block;padding:8px 10px;border-radius:7px;color:inherit;text-decoration:none}
+.carte-bulle a+a{border-top:1px solid rgba(43,38,35,.08)}
+.carte-bulle b{display:block;color:#7b1e3a;font-size:.98rem;line-height:1.25}
+.carte-bulle span{display:block;color:#6b625b;font-size:.84rem;margin-top:2px}
+.carte-bulle a:focus-visible{outline:2px solid #7b1e3a;outline-offset:-2px}
+@media (hover:hover) and (pointer:fine){.c-deps path:hover{fill:rgba(255,255,255,.07)}.carte-bulle a:hover{background:#f1e7de}.c-pt:hover circle{stroke:#fff}}
 @keyframes carte{from{opacity:0}}
+@keyframes bulle{from{opacity:0;transform:translateY(4px)}}
 @media (min-width:980px){
-.carte{--W:min(1120px,100%);--T:min(660px,calc((var(--W) - 40px)*.58));right:auto;left:calc((100% - var(--W))/2 + 60px + var(--T));width:calc(var(--W) - 20px - var(--T));height:auto;max-height:min(640px,calc(100% - 40px));opacity:1}
-.hero .wrap>*{max-width:min(660px,58%)}
+.hero{display:block}
+.c-v:not(.v1){display:inline}
+.c-v.v1 text{font-size:19px}
+.c-v:first-child text{font-weight:700}
+.carte{--W:min(1120px,100%);--T:min(560px,calc((var(--W) - 40px)*.5));position:absolute;z-index:2;margin:0;max-width:none;top:50%;transform:translateY(-50%);left:calc((100% - var(--W))/2 + 52px + var(--T));width:min(760px,calc(100% - ((100% - var(--W))/2 + 52px + var(--T)) - 12px));max-height:calc(100% - 28px)}
+.hero .wrap>*{max-width:min(560px,calc((min(1120px,100vw) - 40px)*.5))}
+.hero .chiffres li{flex-basis:100px;padding-right:12px}.hero .chiffres li+li{padding-left:14px}
 }
 .hero .wrap{position:relative;z-index:1}
 .chiffres{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;max-width:820px;border-top:1px solid rgba(255,255,255,.28)}
@@ -332,7 +359,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
 .fav-n.bump{animation:bump .4s var(--ease)}
 @keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
-@media (prefers-reduced-motion:reduce){.carte{animation:none}}
+@media (prefers-reduced-motion:reduce){.carte,.carte-bulle{animation:none}.c-pt circle{transition:none}}
 @media (prefers-reduced-motion:reduce){.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
