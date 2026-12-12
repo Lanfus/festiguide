@@ -1497,11 +1497,18 @@
   "releve": "2026-12-11"
  },
  "les-ardentes": {
-  "cashless": [
-   "Paiement cashless, solde remboursable après le festival.",
+  "restauration": [
+   "Zone de cuisson dans le village d'accueil du camping.",
    "https://lesardentes.be/f-a-q/"
   ],
-  "edition": "2027",
+  "eau": [
+   "Gourdes vides de 1 L maximum autorisées.",
+   "https://lesardentes.be/f-a-q/"
+  ],
+  "camping": [
+   "Camping outdoor (bar, barbecue, restauration) et indoor (bar, coin cuisine) ; douches payantes.",
+   "https://lesardentes.be/camping/"
+  ],
   "parking": [
    "Un parking près de l'entrée PMR et un autre près du camping.",
    "https://lesardentes.be/f-a-q/"
@@ -1510,39 +1517,48 @@
    "Formulaire de demande de ticket PMR/PSH, puis lien d'achat personnel envoyé par le festival.",
    "https://lesardentes.be/pmr/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Zone de cuisson dans le village d'accueil du camping.",
+  "consigne": [
+   "Casiers dans les deux campings.",
+   "https://lesardentes.be/camping/"
+  ],
+  "cashless": [
+   "Paiement cashless, solde remboursable après le festival.",
    "https://lesardentes.be/f-a-q/"
-  ]
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "les-deferlantes": {
   "bar": [
    "Bar premium dans l'espace Panorama.",
    "https://lesdeferlantes.fr/f-a-q/"
   ],
+  "restauration": [
+   "Food trucks matin, midi et soir au camping Def'Camp.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
+  "eau": [
+   "Gourdes et thermos de 1 L maximum admis ; douches gratuites au Def'Camp.",
+   "https://lesdeferlantes.fr/f-a-q/"
+  ],
   "camping": [
    "Camping du festival, le Def'Camp, avec son propre parking.",
    "https://lesdeferlantes.fr/f-a-q/"
   ],
-  "cashless": [
-   "Paiement cashless, rechargeable depuis son espace client.",
+  "pmr": [
+   "Demande d'accès PMR par formulaire en ligne.",
    "https://lesdeferlantes.fr/f-a-q/"
   ],
   "consigne": [
    "Casiers au camping.",
    "https://lesdeferlantes.fr/f-a-q/"
   ],
-  "edition": "2027",
-  "pmr": [
-   "Demande d'accès PMR par formulaire en ligne.",
+  "cashless": [
+   "Paiement cashless, rechargeable depuis son espace client.",
    "https://lesdeferlantes.fr/f-a-q/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Food trucks matin, midi et soir au camping Def'Camp.",
-   "https://lesdeferlantes.fr/f-a-q/"
-  ]
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "les-escales": {
   "bar": [
@@ -2031,6 +2047,10 @@
    "Un camping du festival est proposé sur la côte, à côté d'hôtels et d'appartements à Ostende.",
    "https://www.ostendbeach.be/en/info"
   ],
+  "parking": [
+   "Pas de parking du festival ; parkings publics à distance de marche.",
+   "https://www.ostendbeach.be/en/faq"
+  ],
   "pmr": [
    "Le sol sableux rend l'entrée difficile en fauteuil roulant.",
    "https://www.ostendbeach.be/en/faq"
@@ -2039,7 +2059,12 @@
    "Des casiers surveillés se louent sur le site, en plusieurs tailles.",
    "https://www.ostendbeach.be/en/faq"
   ],
-  "releve": "2026-12-11"
+  "cashless": [
+   "Bracelet personnel cashless, paiement en « Shells » (2026).",
+   "https://www.ostendbeach.be/en/faq"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "panoramas-festival": {
   "camping": [
@@ -2182,9 +2207,17 @@
   ]
  },
  "pete-the-monkey": {
+  "bar": [
+   "Boissons servies en gobelets réutilisables.",
+   "https://petethemonkeyfestival.org/en/festival-commitments"
+  ],
   "restauration": [
    "De nombreux stands food sont présents sur le festival.",
    "https://petethemonkeyfestival.org/infos"
+  ],
+  "eau": [
+   "Fontaines à eau sur le site ; gourde conseillée.",
+   "https://petethemonkeyfestival.org/en/festival-commitments"
   ],
   "animations": [
    "Espace saunas et bains froids, Cosmic Cocoon (yoga, massage, art-thérapie), activités en plein air et parade le samedi.",
@@ -2194,8 +2227,12 @@
    "Le camping est à 5 minutes à pied du festival, avec un tipi village ; pass camping et tipi uniques.",
    "https://petethemonkeyfestival.org/infos"
   ],
+  "pmr": [
+   "Toilettes accessibles, cheminement dédié, estrade devant la grande scène, parking réservé sur carte.",
+   "https://petethemonkeyfestival.org/en/infos"
+  ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "positiv-festival": {
   "animations": [
@@ -2322,16 +2359,24 @@
   ]
  },
  "reggae-geel": {
+  "restauration": [
+   "Des burgers aux plats entièrement végétaliens.",
+   "https://www.reggaegeel.com/practical/food-court"
+  ],
   "camping": [
    "Pour camper sans stress, on peut louer une FestTent.",
    "https://www.reggaegeel.com/"
+  ],
+  "pmr": [
+   "Parking PMR guidé par des bénévoles, toilettes adaptées, plateforme devant la grande scène.",
+   "https://www.reggaegeel.com/practical/people-with-limited-mobility"
   ],
   "consigne": [
    "Des casiers sont à louer pour ranger ses objets de valeur.",
    "https://www.reggaegeel.com/"
   ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "rendez-vous-de-l-erdre": {
   "camping": [
