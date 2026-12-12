@@ -173,6 +173,30 @@ def date_block(f):
             f'<span class="sr">dates à confirmer</span></div>')
 
 
+_fr = Path(__file__).parent / "frontieres.json"
+FRONTIERES = json.loads(_fr.read_text(encoding="utf-8")) if _fr.exists() else None
+
+
+def carte_html(fests):
+    """Carte du bandeau d'accueil : frontières (Natural Earth, domaine public, voir src/frontieres.py)
+    et un point par festival à son vrai emplacement (coordonnées de festivals.json)."""
+    if not FRONTIERES:
+        return ""
+    lon0, lon1, lat0, lat1 = FRONTIERES["cadre"]
+    w, h = FRONTIERES["largeur"], FRONTIERES["hauteur"]
+    pts = []
+    for f in fests:
+        g = f.get("geo")
+        if not g or not (lat0 < g[0] < lat1 and lon0 < g[1] < lon1):
+            continue
+        x, y = (g[1] - lon0) / (lon1 - lon0) * w, (lat1 - g[0]) / (lat1 - lat0) * h
+        r = 11 if (f.get("visiteurs") or 0) >= 100000 else 8
+        pts.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}"/>')
+    return (f'<svg class="carte" viewBox="0 0 {w} {h}" aria-hidden="true" focusable="false">'
+            f'<path class="c-voisins" d="{FRONTIERES["voisins"]}"/><path class="c-pays" d="{FRONTIERES["principaux"]}"/>'
+            f'<g class="c-points">{"".join(pts)}</g></svg>')
+
+
 _sp = Path(__file__).parent / "sur_place.json"
 SUR_PLACE = json.loads(_sp.read_text(encoding="utf-8")) if _sp.exists() else {}
 SP_LABELS = [("bar", "Bar"), ("restauration", "Restauration"), ("eau", "Eau potable"), ("animations", "Animations et jeux"),
@@ -966,7 +990,7 @@ def build(fests):
         f"{BASE_URL}/",
         extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Annuaire gratuit de festivals de musique en France et en Belgique."}, ensure_ascii=False) + "</script>\n")
     idx += f'''<main id="contenu">
-<section class="hero"><div class="wrap">
+<section class="hero">{carte_html(fests)}<div class="wrap">
 <h1>Trouve ton festival de musique en France et en Belgique</h1>
 {chiffres}
 {newsletter_form(None, top_g)}
@@ -1738,8 +1762,16 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin p{margin:0 0 8px}
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
-.hero{--scene:clamp(150px,15vw,260px);position:relative;overflow:hidden;color:#fff;padding:36px 0 calc(var(--scene) + 12px);background:#7b1e3a}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--scene);background:url(fond-hero.svg?v=@@FOND@@) center bottom/cover no-repeat;pointer-events:none}
+.hero{position:relative;overflow:hidden;color:#fff;padding:40px 0 48px;background:#7b1e3a}
+.carte{position:absolute;pointer-events:none;top:50%;right:-28%;height:118%;width:auto;aspect-ratio:1000/987;transform:translateY(-50%);opacity:.16;animation:carte .9s var(--ease) .15s both}
+.c-voisins{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.6;stroke-linejoin:round}
+.c-pays{fill:#8a2747;stroke:rgba(255,255,255,.5);stroke-width:2.2;stroke-linejoin:round}
+.c-points circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5}
+@keyframes carte{from{opacity:0}}
+@media (min-width:980px){
+.carte{right:max(0px,calc((100% - 1120px)/2));height:calc(100% - 40px);max-height:640px;opacity:1}
+.hero .wrap>*{max-width:min(660px,58%)}
+}
 .hero .wrap{position:relative;z-index:1}
 .chiffres{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;max-width:820px;border-top:1px solid rgba(255,255,255,.28)}
 .chiffres li{flex:1 1 140px;display:flex;flex-direction:column;gap:4px;padding:14px 20px 4px 0}
@@ -2014,6 +2046,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
 .fav-n.bump{animation:bump .4s var(--ease)}
 @keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.carte{animation:none}}
 @media (prefers-reduced-motion:reduce){.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
