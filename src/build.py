@@ -177,24 +177,77 @@ _fr = Path(__file__).parent / "frontieres.json"
 FRONTIERES = json.loads(_fr.read_text(encoding="utf-8")) if _fr.exists() else None
 
 
+VILLES_MOBILE = {"Paris", "Bruxelles", "Lyon", "Marseille", "Lille", "Toulouse", "Bordeaux", "Strasbourg", "Nantes",
+                 "Rennes", "Montpellier", "Nice", "Liège", "Clermont-Ferrand", "Dijon", "Brest", "Limoges"}
+
+
+def _etiquettes_villes(villes, w, h):
+    """Place les noms de villes sans qu'ils se chevauchent (à droite, à gauche, au-dessus ou en dessous du point)."""
+    prises, out = [], []
+    for v in villes:
+        lw, lh = 10.6 * len(v["n"]) + 4, 22
+        for dx, dy, ancre in ((9, 7, "start"), (-9, 7, "end"), (0, -11, "middle"), (0, 25, "middle")):
+            x0 = v["x"] + dx - (lw if ancre == "end" else lw / 2 if ancre == "middle" else 0)
+            y0 = v["y"] + dy - 17
+            boite = (x0, y0, x0 + lw, y0 + lh)
+            if boite[0] < 4 or boite[2] > w - 4 or boite[1] < 4 or boite[3] > h - 4:
+                continue
+            if all(boite[2] < b[0] or boite[0] > b[2] or boite[3] < b[1] or boite[1] > b[3] for b in prises):
+                prises.append(boite)
+                out.append((v, v["x"] + dx, v["y"] + dy, ancre))
+                break
+    return out
+
+
 def carte_html(fests):
-    """Carte du bandeau d'accueil : frontières (Natural Earth, domaine public, voir src/frontieres.py)
-    et un point par festival à son vrai emplacement (coordonnées de festivals.json)."""
+    """Carte interactive du bandeau d'accueil, régénérée à chaque build à partir de festivals.json :
+    frontières, départements, provinces et grandes villes (Natural Earth, domaine public, voir src/frontieres.py)
+    et un point par festival ou concert à son vrai emplacement. Les points proches sont regroupés."""
     if not FRONTIERES:
         return ""
     lon0, lon1, lat0, lat1 = FRONTIERES["cadre"]
     w, h = FRONTIERES["largeur"], FRONTIERES["hauteur"]
-    pts = []
-    for f in fests:
+    places, hors = [], []
+    for f in sorted(fests, key=lambda f: -(f.get("visiteurs") or 0)):
         g = f.get("geo")
         if not g or not (lat0 < g[0] < lat1 and lon0 < g[1] < lon1):
+            hors.append(f["slug"])
             continue
-        x, y = (g[1] - lon0) / (lon1 - lon0) * w, (lat1 - g[0]) / (lat1 - lat0) * h
-        r = 11 if (f.get("visiteurs") or 0) >= 100000 else 8
-        pts.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}"/>')
-    return (f'<svg class="carte" viewBox="0 0 {w} {h}" aria-hidden="true" focusable="false">'
+        places.append(((g[1] - lon0) / (lon1 - lon0) * w, (lat1 - g[0]) / (lat1 - lat0) * h, f))
+    if hors:
+        print(f"Carte d'accueil : {len(hors)} sans coordonnées (pas de point) : {', '.join(hors)}")
+    groupes = []  # [x, y, [festivals]]
+    for x, y, f in places:
+        for gr in groupes:
+            if (gr[0] - x) ** 2 + (gr[1] - y) ** 2 < 15 ** 2:
+                gr[2].append(f)
+                break
+        else:
+            groupes.append([x, y, [f]])
+    groupes.sort(key=lambda gr: len(gr[2]))  # les gros groupes dessinés en dernier, au-dessus
+    pts, data = [], []
+    for k, (x, y, fs) in enumerate(groupes):
+        fs.sort(key=lambda f: norm(f["name"]))
+        data.append([round(x), round(y), [[f["name"], f.get("city") or "", f.get("dates") or "Dates à confirmer", f["slug"]] for f in fs]])
+        if len(fs) > 1:
+            pts.append(f'<g class="c-pt c-n" data-i="{k}"><circle cx="{x:.0f}" cy="{y:.0f}" r="15"/>'
+                       f'<text x="{x:.0f}" y="{y + 6:.0f}">{len(fs)}</text></g>')
+        else:
+            pts.append(f'<g class="c-pt" data-i="{k}"><circle cx="{x:.0f}" cy="{y:.0f}" r="9"/></g>')
+    deps = "".join(f'<path d="{d["d"]}" data-n="{esc(d["n"])}{"" if d["c"] == "BE" else " (" + d["c"] + ")"}"/>'
+                   for d in FRONTIERES.get("departements", []))
+    villes = "".join(
+        f'<g class="c-v{" v1" if v["n"] in VILLES_MOBILE else ""}"><circle cx="{v["x"]}" cy="{v["y"]}" r="4"/>'
+        f'<text x="{tx}" y="{ty}" text-anchor="{a}">{esc(v["n"])}</text></g>'
+        for v, tx, ty, a in _etiquettes_villes(FRONTIERES.get("villes", []), w, h))
+    donnees = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return (f'<svg class="carte" viewBox="0 0 {w} {h}" role="img" aria-label="Carte des {len(places)} festivals et concerts du guide en France et en Belgique">'
             f'<path class="c-voisins" d="{FRONTIERES["voisins"]}"/><path class="c-pays" d="{FRONTIERES["principaux"]}"/>'
-            f'<g class="c-points">{"".join(pts)}</g></svg>')
+            f'<g class="c-deps">{deps}</g><path class="c-bord" d="{FRONTIERES["principaux"]}"/>'
+            f'<g class="c-villes" aria-hidden="true">{villes}</g>'
+            f'<g class="c-points">{"".join(pts)}</g>'
+            f'<text class="c-depn" x="24" y="{h - 26}" aria-hidden="true"></text></svg>'
+            f'<script type="application/json" id="carte-data">{donnees}</script>')
 
 
 _sp = Path(__file__).parent / "sur_place.json"
@@ -1763,14 +1816,41 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
 .hero{position:relative;overflow:hidden;color:#fff;padding:40px 0 48px;background:#7b1e3a}
-.carte{position:absolute;pointer-events:none;top:50%;right:-28%;height:118%;width:auto;aspect-ratio:1000/987;transform:translateY(-50%);opacity:.16;animation:carte .9s var(--ease) .15s both}
+.hero{display:flex;flex-direction:column}
+.carte{order:2;display:block;width:calc(100% - 24px);max-width:620px;height:auto;margin:22px auto 0;overflow:visible;animation:carte .9s var(--ease) .15s both;-webkit-tap-highlight-color:transparent}
 .c-voisins{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.6;stroke-linejoin:round}
-.c-pays{fill:#8a2747;stroke:rgba(255,255,255,.5);stroke-width:2.2;stroke-linejoin:round}
-.c-points circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5}
+.c-pays{fill:#8a2747}
+.c-deps path{fill:transparent;stroke:rgba(255,255,255,.17);stroke-width:1.1;stroke-linejoin:round;transition:fill .15s}
+.c-bord{fill:none;stroke:rgba(255,255,255,.55);stroke-width:2.2;stroke-linejoin:round;pointer-events:none}
+.c-villes{pointer-events:none}
+.c-v circle{fill:#fbf8f4;opacity:.7}
+.c-v text{font-size:19px;font-weight:500;fill:rgba(255,255,255,.78);paint-order:stroke;stroke:#7b1e3a;stroke-width:5px;stroke-linejoin:round}
+.c-v:not(.v1){display:none}
+.c-v.v1 text{font-size:30px}
+.c-pt{cursor:pointer}
+.c-pt circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5;transition:r .15s var(--ease),stroke .15s}
+.c-pt text{font-size:17px;font-weight:700;fill:#2b0e26;text-anchor:middle;pointer-events:none}
+.c-pt.on circle{stroke:#fff;stroke-width:4}
+.c-pt.on:not(.c-n) circle{r:13px}
+.c-depn{font-size:26px;font-weight:600;fill:#fff;pointer-events:none}
+.carte-bulle{position:absolute;z-index:5;width:min(290px,calc(100% - 24px));max-height:280px;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:10px;background:#fbf8f4;color:#2b2623;box-shadow:0 10px 30px rgba(43,14,38,.35);animation:bulle .16s var(--ease)}
+.carte-bulle[hidden]{display:none}
+.carte-bulle a{display:block;padding:8px 10px;border-radius:7px;color:inherit;text-decoration:none}
+.carte-bulle a+a{border-top:1px solid rgba(43,38,35,.08)}
+.carte-bulle b{display:block;color:#7b1e3a;font-size:.98rem;line-height:1.25}
+.carte-bulle span{display:block;color:#6b625b;font-size:.84rem;margin-top:2px}
+.carte-bulle a:focus-visible{outline:2px solid #7b1e3a;outline-offset:-2px}
+@media (hover:hover) and (pointer:fine){.c-deps path:hover{fill:rgba(255,255,255,.07)}.carte-bulle a:hover{background:#f1e7de}.c-pt:hover circle{stroke:#fff}}
 @keyframes carte{from{opacity:0}}
+@keyframes bulle{from{opacity:0;transform:translateY(4px)}}
 @media (min-width:980px){
-.carte{--W:min(1120px,100%);--T:min(660px,calc((var(--W) - 40px)*.58));right:auto;left:calc((100% - var(--W))/2 + 60px + var(--T));width:calc(var(--W) - 20px - var(--T));height:auto;max-height:min(640px,calc(100% - 40px));opacity:1}
-.hero .wrap>*{max-width:min(660px,58%)}
+.hero{display:block}
+.c-v:not(.v1){display:inline}
+.c-v.v1 text{font-size:19px}
+.c-v:first-child text{font-weight:700}
+.carte{--W:min(1120px,100%);--T:min(560px,calc((var(--W) - 40px)*.5));position:absolute;z-index:2;margin:0;max-width:none;top:50%;transform:translateY(-50%);left:calc((100% - var(--W))/2 + 52px + var(--T));width:min(760px,calc(100% - ((100% - var(--W))/2 + 52px + var(--T)) - 12px));max-height:calc(100% - 28px)}
+.hero .wrap>*{max-width:min(560px,calc((min(1120px,100vw) - 40px)*.5))}
+.hero .chiffres li{flex-basis:100px;padding-right:12px}.hero .chiffres li+li{padding-left:14px}
 }
 .hero .wrap{position:relative;z-index:1}
 .chiffres{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;max-width:820px;border-top:1px solid rgba(255,255,255,.28)}
@@ -2046,7 +2126,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
 .fav-n.bump{animation:bump .4s var(--ease)}
 @keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
-@media (prefers-reduced-motion:reduce){.carte{animation:none}}
+@media (prefers-reduced-motion:reduce){.carte,.carte-bulle{animation:none}.c-pt circle{transition:none}}
 @media (prefers-reduced-motion:reduce){.fav.pop .i,.fav-n.bump{animation:none}.card:hover,.card:active{transform:none}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn,.mt,.gc,a{transition:none}.hero .wrap>*{animation:none}}
@@ -2321,6 +2401,66 @@ JS = r'''
   }
   box.addEventListener('input', calc);
   calc();
+})();
+
+(function () {
+  var svg = document.querySelector('.carte'), src = document.getElementById('carte-data');
+  if (!svg || !src) return;
+  var data = JSON.parse(src.textContent), hero = svg.parentNode, pts = svg.querySelectorAll('.c-pt');
+  var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
+  bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle);
+  function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
+  function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
+  function montre(g) {
+    clearTimeout(tempo);
+    if (actif) actif.classList.remove('on');
+    actif = g; g.classList.add('on');
+    bulle.textContent = '';
+    data[+g.getAttribute('data-i')][2].forEach(function (f) {
+      var a = document.createElement('a'); a.href = f[3] + '.html';
+      a.appendChild(el('b', f[0])); a.appendChild(el('span', f[1] + ' · ' + f[2]));
+      bulle.appendChild(a);
+    });
+    bulle.hidden = false;
+    var r = g.getBoundingClientRect(), h = hero.getBoundingClientRect();
+    var x = r.left + r.width / 2 - h.left, y = r.top + r.height / 2 - h.top, bw = bulle.offsetWidth, bh = bulle.offsetHeight;
+    var gx = x + 16 + bw > h.width - 8 ? x - 16 - bw : x + 16;
+    bulle.style.left = Math.max(8, gx) + 'px';
+    bulle.style.top = Math.max(8, Math.min(y - 24, h.height - bh - 8)) + 'px';
+  }
+  function proche(ev) {
+    // le point le plus proche du clic, à 26 px près : facile à viser au doigt
+    var m = svg.getScreenCTM(); if (!m) return null;
+    var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
+    var best = null, d = Infinity, k = 26 / m.a;
+    data.forEach(function (g, i) { var dd = Math.hypot(g[0] - pt.x, g[1] - pt.y); if (dd < d) { d = dd; best = i; } });
+    return d <= k + 15 ? svg.querySelector('.c-pt[data-i="' + best + '"]') : null;
+  }
+  svg.addEventListener('click', function (ev) {
+    var g = ev.target.closest('.c-pt') || proche(ev);
+    if (!g) { ferme(); return; }
+    if (fixe === g) { ferme(); return; }
+    montre(g); fixe = g;
+    var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
+  });
+  if (fin) {
+    svg.addEventListener('pointerover', function (ev) {
+      var g = ev.target.closest('.c-pt');
+      if (g && !fixe) montre(g);
+      var d = ev.target.closest('.c-deps path');
+      if (nomDep) nomDep.textContent = d ? d.getAttribute('data-n') : '';
+    });
+    svg.addEventListener('pointerleave', function () { if (nomDep) nomDep.textContent = ''; });
+    svg.addEventListener('pointerout', function (ev) {
+      if (fixe || !ev.target.closest('.c-pt')) return;
+      tempo = setTimeout(function () { if (!fixe && !bulle.matches(':hover')) ferme(); }, 250);
+    });
+    bulle.addEventListener('pointerleave', function () { if (!fixe) ferme(); });
+  }
+  document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !bulle.hidden) ferme(); });
+  addEventListener('resize', ferme);
 })();
 '''
 
