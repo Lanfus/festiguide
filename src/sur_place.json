@@ -52,7 +52,12 @@
    "Parking réservé, portail élargissable à l'entrée, rampes sur toutes les tentes-scènes et toilettes adaptées.",
    "https://antilliaansefeesten.be/nl/faq"
   ],
-  "releve": "2026-12-11"
+  "consigne": [
+   "Vestiaire gratuit à gauche en entrant.",
+   "https://antilliaansefeesten.be/en/news/frequently-asked-questions"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "art-rock": {
   "animations": [
@@ -289,11 +294,14 @@
   "releve": "2026-12-12"
  },
  "cognac-blues-passions": {
-  "cashless": [
-   "Carte bancaire acceptée sur tous les stands ; carte cashless à charger sur place pour payer en espèces (1 € d'activation), solde remboursable en ligne après le festival.",
-   "https://bluespassions.com/infos-pratiques/billetterie/"
+  "restauration": [
+   "Restauration du festival dès midi, l'après-midi et le soir.",
+   "https://bluespassions.com/infos-pratiques/hebergement-et-restauration/"
   ],
-  "edition": "2027",
+  "eau": [
+   "Six fontaines à eau au Jardin public ; gourdes autorisées.",
+   "https://bluespassions.com/infos-pratiques/faq/"
+  ],
   "parking": [
    "Parking 3000 à Cognac, d'où partent des navettes vers le site le soir.",
    "https://bluespassions.com/infos-pratiques/bien-preparer-son-festival/"
@@ -302,11 +310,16 @@
    "Espace réservé devant la grande scène de Cognac et à Jarnac, sur réservation par formulaire en ligne ; accompagnement jusqu'à l'espace à l'arrivée.",
    "https://bluespassions.com/infos-pratiques/personnes-a-mobilite-reduite/"
   ],
-  "releve": "2026-12-11",
-  "restauration": [
-   "Restauration du festival dès midi, l'après-midi et le soir.",
-   "https://bluespassions.com/infos-pratiques/hebergement-et-restauration/"
-  ]
+  "consigne": [
+   "Pas de consigne.",
+   "https://bluespassions.com/infos-pratiques/faq/"
+  ],
+  "cashless": [
+   "Carte bancaire acceptée sur tous les stands ; carte cashless à charger sur place pour payer en espèces (1 € d'activation), solde remboursable en ligne après le festival.",
+   "https://bluespassions.com/infos-pratiques/billetterie/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "couleur-cafe": {
   "animations": [
@@ -461,6 +474,10 @@
    "Camping sur place avec droit d'entrée de 10 € en cash, bracelet camping obligatoire ; feu, véhicules et verre interdits.",
    "https://www.durbuyrock.be/camping/"
   ],
+  "cashless": [
+   "Plus de jetons : bar et foodtrucks se paient directement par carte bancaire.",
+   "https://www.durbuyrock.be/infos/"
+  ],
   "releve": "2026-12-11"
  },
  "ecaussysteme": {
@@ -608,31 +625,26 @@
   ]
  },
  "festival-beauregard": {
-  "animations": [
-   "Espace enfants avec sport, cirque et arts graphiques, sous la surveillance des parents.",
-   "https://www.festivalbeauregard.com/infos-pratiques"
-  ],
   "bar": [
    "Plusieurs bars, dont un bar à vins bio, un bar à bières normandes et un bar à cidres.",
    "https://www.festivalbeauregard.com/infos-pratiques"
   ],
-  "camping": [
-   "Option camping disponible avec tous les pass.",
-   "https://www.festivalbeauregard.com/infos-pratiques"
-  ],
-  "cashless": [
-   "Paiement cashless sur tout le festival, sauf aux stands de merchandising des artistes.",
-   "https://www.festivalbeauregard.com/johnecash"
-  ],
-  "consigne": [
-   "Consigne et espace de recharge pour téléphones.",
+  "restauration": [
+   "Large choix de stands, chacun avec au moins une option végétarienne.",
    "https://www.festivalbeauregard.com/infos-pratiques"
   ],
   "eau": [
    "Points d'eau potable en libre accès pour remplir sa gourde (75 cl maximum, pas en verre).",
    "https://www.festivalbeauregard.com/infos-pratiques"
   ],
-  "edition": "2027",
+  "animations": [
+   "Espace enfants avec sport, cirque et arts graphiques, sous la surveillance des parents.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
+  "camping": [
+   "Option camping disponible avec tous les pass.",
+   "https://www.festivalbeauregard.com/infos-pratiques"
+  ],
   "parking": [
    "Parking public gratuit à environ 1,9 km à pied du festival.",
    "https://www.festivalbeauregard.com/infos-pratiques"
@@ -641,11 +653,16 @@
    "Parking PMR aux portes du festival pour les titulaires d'une carte de stationnement ou d'une carte mobilité inclusion.",
    "https://www.festivalbeauregard.com/infos-pratiques"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Large choix de stands, chacun avec au moins une option végétarienne.",
+  "consigne": [
+   "Consigne et espace de recharge pour téléphones.",
    "https://www.festivalbeauregard.com/infos-pratiques"
-  ]
+  ],
+  "cashless": [
+   "Paiement cashless sur tout le festival, sauf aux stands de merchandising des artistes.",
+   "https://www.festivalbeauregard.com/johnecash"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "festival-berlioz": {
   "bar": [
@@ -852,12 +869,20 @@
    "Les bars du festival sont tenus par des bénévoles.",
    "https://www.festivaldjangoreinhardt.com/informations-pratiques/benevoles/"
   ],
+  "restauration": [
+   "Une quinzaine de restaurateurs partenaires sur le site, cuisines variées.",
+   "https://www.festivaldjangoreinhardt.com/informations-pratiques/restauration/"
+  ],
   "camping": [
    "Pas de camping sur le site : le camping de Samoreau est relié au festival par une navette gratuite toutes les heures ; celui de Samois est fermé au public.",
    "https://www.festivaldjangoreinhardt.com/informations-pratiques/ou-dormir/"
   ],
   "parking": [
    "Un parking à vélo gratuit et surveillé, avec racks pour les antivols.",
+   "https://www.festivaldjangoreinhardt.com/informations-pratiques/festival-django-reinhardt/"
+  ],
+  "consigne": [
+   "Consigne à l'intérieur du festival.",
    "https://www.festivaldjangoreinhardt.com/informations-pratiques/festival-django-reinhardt/"
   ],
   "releve": "2026-12-11"
@@ -967,24 +992,28 @@
   "releve": "2026-12-12"
  },
  "festival-du-roi-arthur": {
+  "restauration": [
+   "Tavernes et cantines au Château, food trucks au Village.",
+   "https://www.festivalduroiarthur.fr/royaume/pratique/manger-boire/"
+  ],
   "camping": [
    "Camping gratuit pour tous les festivaliers au pied du Château, avec douches et restauration.",
    "https://www.festivalduroiarthur.fr/royaume/pratique/dormir/"
+  ],
+  "pmr": [
+   "Demande d'accueil par e-mail avec numéro de billet et justificatif (adresse sur la page officielle) ; pas de tarif réduit, l'accompagnant prend aussi un billet.",
+   "https://www.festivalduroiarthur.fr/accueils-specifiques/accueil-psh/"
+  ],
+  "consigne": [
+   "Vestiaires juste avant l'entrée du festival et du camping, 2 € par dépôt (2026).",
+   "https://www.festivalduroiarthur.fr/royaume/pratique/services/"
   ],
   "cashless": [
    "Bracelet Kartenn'Go seul moyen de paiement sur le site (sauf la boutique), rechargeable sur place ou dans l'application.",
    "https://www.festivalduroiarthur.fr/royaume/pratique/payer/"
   ],
   "edition": "2025 et 2026",
-  "pmr": [
-   "Demande d'accueil par e-mail avec numéro de billet et justificatif (adresse sur la page officielle) ; pas de tarif réduit, l'accompagnant prend aussi un billet.",
-   "https://www.festivalduroiarthur.fr/accueils-specifiques/accueil-psh/"
-  ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Tavernes et cantines au Château, food trucks au Village.",
-   "https://www.festivalduroiarthur.fr/royaume/pratique/manger-boire/"
-  ]
+  "releve": "2026-12-04"
  },
  "festival-interceltique-de-lorient": {
   "cashless": [
@@ -2541,8 +2570,12 @@
    "Seules sont admises à l'entrée une bouteille d'eau de 1,5 L pleine et scellée et une gourde vide de 500 ml maximum.",
    "https://ronquieresfestival.be/infos/f-a-q/"
   ],
+  "camping": [
+   "Camping avec douches et toilettes gratuites, points d'eau, zones d'ombre ; village tipi en option.",
+   "https://ronquieresfestival.be/infos/logement/"
+  ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "rose-festival": {
   "bar": [
@@ -2761,31 +2794,26 @@
   "releve": "2026-12-11"
  },
  "yardland-festival": {
-  "animations": [
-   "Nombreuses animations sur le site.",
-   "https://yardland.paris/infos-pratiques/"
-  ],
   "bar": [
    "Bars sur le site, avec bouchons d'oreilles gratuits.",
    "https://yardland.paris/infos-pratiques/"
   ],
-  "camping": [
-   "Pas de camping.",
-   "https://yardland.paris/infos-pratiques/"
-  ],
-  "cashless": [
-   "Cashless, seul moyen de paiement sur tous les stands.",
-   "https://yardland.paris/infos-pratiques/"
-  ],
-  "consigne": [
-   "Consigne aux portes pour les casques, gros bagages et matériel.",
+  "restauration": [
+   "Food trucks et stands de restauration.",
    "https://yardland.paris/infos-pratiques/"
   ],
   "eau": [
    "Points d'eau gratuits.",
    "https://yardland.paris/infos-pratiques/"
   ],
-  "edition": "2026",
+  "animations": [
+   "Nombreuses animations sur le site.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "camping": [
+   "Pas de camping.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
   "parking": [
    "Parking réservé aux personnes à mobilité réduite.",
    "https://yardland.paris/infos-pratiques/"
@@ -2794,10 +2822,15 @@
    "Contacter le festival jusqu'à deux jours avant pour organiser sa venue.",
    "https://yardland.paris/infos-pratiques/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Food trucks et stands de restauration.",
+  "consigne": [
+   "Consigne aux portes pour les casques, gros bagages et matériel.",
    "https://yardland.paris/infos-pratiques/"
-  ]
+  ],
+  "cashless": [
+   "Cashless, seul moyen de paiement sur tous les stands.",
+   "https://yardland.paris/infos-pratiques/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  }
 }

@@ -1436,12 +1436,16 @@
   "about": "Festival normand qui se tient dans le parc du château de Beauregard, près de Caen. Il propose des pass de 1 à 4 jours, avec camping.",
   "access": [
    "Train jusqu'à la gare de Caen, puis tramway ou navette gratuite vers le site",
-   "Château de Beauregard, 14200 Hérouville-Saint-Clair"
+   "Château de Beauregard, 14200 Hérouville-Saint-Clair",
+   "Navettes gratuites depuis l'arrêt Saint-Clair (terminus du tram T1) à Hérouville, dès une heure avant l'ouverture (2027)",
+   "À vélo : itinéraires fléchés depuis Caen, Colombelles et Ouistreham, grand parking vélos (2027)",
+   "En voiture : suivre le fléchage du parking gratuit, pas « parc de Beauregard » sur le GPS ; stationnement hors parking verbalisé"
   ],
   "tips": [
    "Les pass multi-jours sont indivisibles : impossible de céder une journée à quelqu'un d'autre",
    "Avec un pass 1 jour, toute sortie est définitive",
-   "Les pass 1, 3 et 4 jours sont disponibles sur l'appli Pass Culture"
+   "Les pass 1, 3 et 4 jours sont disponibles sur l'appli Pass Culture",
+   "Moins de 3 ans interdits ; moins de 12 ans gratuits du jeudi au dimanche (2027)"
   ],
   "official": "https://www.festivalbeauregard.com",
   "sources": [
@@ -1456,6 +1460,14 @@
    [
     "actu.fr : offre Fan, 5 000 pass",
     "https://actu.fr/normandie/caen_14118/beauregard-2027-cest-votre-seule-chance-davoir-des-prix-reduits-pour-le-festival-5-000-pass-mis-en-vente-vendredi_64927996.html"
+   ],
+   [
+    "Beauregard : infos pratiques 2027",
+    "https://www.festivalbeauregard.com/infos-pratiques"
+   ],
+   [
+    "Beauregard : camping 2027",
+    "https://www.festivalbeauregard.com/camping"
    ]
   ],
   "visiteurs": null,
@@ -1468,6 +1480,10 @@
    [
     "Infos pratiques",
     "https://www.festivalbeauregard.com/infos-pratiques"
+   ],
+   [
+    "Camping",
+    "https://www.festivalbeauregard.com/camping"
    ]
   ],
   "geo": [
@@ -2997,12 +3013,16 @@
   "access": [
    "RER A jusqu'à Joinville-le-Pont, environ 10 min à pied",
    "Métro 1 jusqu'à Château de Vincennes, puis 20 à 25 min de marche, ou bus 112",
-   "Voiture fortement déconseillée : stationnement limité"
+   "Voiture fortement déconseillée : stationnement limité",
+   "Bus 201, arrêt Mortemart, à une minute ; bus 77, arrêt École du Breuil (édition 2026)",
+   "Pas de stationnement autorisé aux abords ; parking vélos près de l'entrée et dépose taxis/VTC"
   ],
   "tips": [
    "Paiement par bracelet cashless en 2026 : recharger son compte avant l'événement",
    "Site très ensoleillé et sol sableux : casquette et chaussures fermées recommandées",
-   "Télécharger billet, plan et programme à l'avance, le réseau est instable"
+   "Télécharger billet, plan et programme à l'avance, le réseau est instable",
+   "Nourriture extérieure, verre, alcool, enceintes et grands sacs interdits ; toute sortie est définitive (2026)",
+   "Consigne payante, 5 € par objet (2026)"
   ],
   "official": "https://yardland.paris",
   "sources": [
@@ -3021,6 +3041,10 @@
    [
     "Onivapp : billets et accès 2026",
     "https://onivapp.com/blog/yardland-festival-paris-2026"
+   ],
+   [
+    "Yardland : infos pratiques (2026)",
+    "https://yardland.paris/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -3032,6 +3056,12 @@
   "geo": [
    48.8589,
    2.347
+  ],
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://yardland.paris/infos-pratiques/"
+   ]
   ]
  },
  {
@@ -4420,13 +4450,17 @@
   "about": "Grand rendez-vous européen du metal, à Dessel en province d'Anvers, sur quatre jours. Le festival compte cinq scènes. Les festivaliers dorment aux campings Boneyard et The Crypt, les camping-cars à Metal Town.",
   "access": [
    "Quatre jours et cinq scènes à Dessel : le billet de train n'est pas inclus dans le prix d'entrée (billetterie Ticketmaster).",
-   "Le site officiel permet de réserver un hébergement en même temps que le billet."
+   "Le site officiel permet de réserver un hébergement en même temps que le billet.",
+   "Navettes festival depuis une vingtaine de villes de Belgique et des Pays-Bas, et navettes depuis les aéroports et gares (2026)",
+   "Autocars privés : inscription préalable, stationnement réservé près de l'entrée"
   ],
   "tips": [
    "Achète sur le site officiel ou via Ticketmaster, les revendeurs non officiels n'offrent aucune garantie.",
    "Pour la 30e édition, 110 groupes sont déjà confirmés : compare le line-up complet avant de choisir un pass 4 jours ou un billet à la journée.",
    "Pas d'entrée gratuite ni de réduction pour les enfants, et l'organisation déconseille de venir avec de jeunes enfants",
-   "Tous les campings sont payants en 2027 : prendre le billet camping en même temps que le pass"
+   "Tous les campings sont payants en 2027 : prendre le billet camping en même temps que le pass",
+   "Le bracelet camping ne donne accès qu'à son propre camping",
+   "Ticket parking obligatoire, en prévente environ un mois avant le festival"
   ],
   "official": "https://www.graspop.be/",
   "sources": [
@@ -4449,6 +4483,14 @@
    [
     "Graspop Metal Meeting : programmation (site officiel)",
     "https://www.graspop.be/nl/nieuws/101-nieuwe-namen-voor-gmm-2027"
+   ],
+   [
+    "Graspop : navettes",
+    "https://www.graspop.be/fr/info/shuttles"
+   ],
+   [
+    "Graspop : festival essentials",
+    "https://www.graspop.be/fr/info/festival-essentials"
    ]
   ],
   "visiteurs": null,
@@ -4465,6 +4507,18 @@
    [
     "Personnes à mobilité réduite",
     "https://www.graspop.be/fr/info/inter"
+   ],
+   [
+    "Navettes",
+    "https://www.graspop.be/fr/info/shuttles"
+   ],
+   [
+    "Festival essentials",
+    "https://www.graspop.be/fr/info/festival-essentials"
+   ],
+   [
+    "Hébergements",
+    "https://www.graspop.be/fr/info/hebergements"
    ]
   ],
   "geo": [
@@ -6363,7 +6417,9 @@
    "Le pass 4 jours revient moins cher que quatre billets jour.",
    "Fouille et détecteur de métaux à l'entrée : pas de verre, d'alcool apporté, de chaise pliante ni d'appareil photo ; il n'y a pas de consigne.",
    "Toute sortie est définitive le soir : prends ce qu'il te faut avant d'entrer.",
-   "La carte bancaire est acceptée partout ; pour payer en espèces il faut charger une carte cashless sur place (1 € d'activation), le solde se rembourse en ligne après le festival."
+   "La carte bancaire est acceptée partout ; pour payer en espèces il faut charger une carte cashless sur place (1 € d'activation), le solde se rembourse en ligne après le festival.",
+   "Gourdes autorisées (sans alcool) et six fontaines à eau au Jardin public",
+   "Sandwiches autorisés, glacières interdites ; pas de consigne"
   ],
   "official": "https://www.bluespassions.com/",
   "sources": [
@@ -6398,6 +6454,10 @@
    [
     "Cognac Blues Passions : personnes à mobilité réduite",
     "https://bluespassions.com/infos-pratiques/personnes-a-mobilite-reduite/"
+   ],
+   [
+    "Cognac Blues Passions : FAQ",
+    "https://bluespassions.com/infos-pratiques/faq/"
    ]
   ],
   "visiteurs": null,
@@ -6427,6 +6487,10 @@
    [
     "FAQ",
     "https://bluespassions.com/infos-pratiques/faq/"
+   ],
+   [
+    "Hébergement et restauration",
+    "https://bluespassions.com/infos-pratiques/hebergement-et-restauration/"
    ]
   ]
  },
@@ -8004,7 +8068,8 @@
    "Tu as moins de 28 ans ? La formule 3 concerts pour 21 € (tarif 2026) est la plus avantageuse ; étudiants, pense aussi au pass Culture.",
    "Achète sur la billetterie officielle (billetterie.lefestival.eu), par téléphone ou au guichet du boulevard Bonne-Nouvelle à côté du Musée Fabre.",
    "Le soir du concert, la billetterie ouvre sur place 1 h avant au Corum et 30 min avant dans les autres lieux.",
-   "En situation de handicap, contacte la billetterie avant d'acheter : placement adapté et tarifs dédiés."
+   "En situation de handicap, contacte la billetterie avant d'acheter : placement adapté et tarifs dédiés.",
+   "E-billets uniquement dans « mon compte » sur le site officiel, ajoutables au portefeuille du téléphone"
   ],
   "official": "https://lefestival.eu/",
   "sources": [
@@ -8917,7 +8982,7 @@
    "Stand High Patrol DJ set feat. Marina P (vendredi 2 juillet)"
   ],
   "lineup_note": "Premiers noms 2027 publiés sur le site officiel, relevés le 9 décembre 2026. Aucun artiste encore annoncé pour le dimanche.",
-  "about": "Festival engagé de Mayenne, porté par une association de bénévoles installée depuis 2000 à Saint-Denis-de-Gastines, commune rurale d'environ 1 500 habitants. Pas d'édition en 2026 : l'association a annoncé une pause, avec un retour du 2 au 4 juillet 2027.",
+  "about": "Festival engagé porté depuis 2000 par une association de bénévoles à Saint-Denis-de-Gastines, commune rurale de Mayenne. Il est reconnu comme précurseur en France pour l'accessibilité, grâce à sa commission « Accès pour tous ». Après une pause en 2026, il revient du 2 au 4 juillet 2027.",
   "access": [
    "Navettes « Navetto-foin » depuis la gare SNCF de Laval et la gare routière de Mayenne, 5 € l'aller (édition 2025)",
    "Billet TER Live à 5 € depuis toute gare des Pays de la Loire, sur présentation du billet du festival (édition 2025)",
@@ -12248,7 +12313,8 @@
    "Interdits : sacs de plus de 25 L, parapluies, appareils reflex, poussettes, canettes et verre",
    "Revente seulement sur la plateforme officielle, entre 90 et 100 % du prix d'achat",
    "Moins de 16 ans sans adulte : autorisation parentale et copie de la carte d'identité des parents",
-   "Casiers à réserver à l'avance ; objets perdus à l'office du tourisme de Braine-le-Comte"
+   "Casiers à réserver à l'avance ; objets perdus à l'office du tourisme de Braine-le-Comte",
+   "Camping : voitures, camping-cars et enceintes interdits (édition 2026)"
   ],
   "official": "https://ronquieresfestival.be/",
   "sources": [
@@ -12263,6 +12329,10 @@
    [
     "Ronquières Festival : FAQ (édition 2026)",
     "https://ronquieresfestival.be/infos/f-a-q/"
+   ],
+   [
+    "Ronquières : logement et camping (2026)",
+    "https://ronquieresfestival.be/infos/logement/"
    ]
   ],
   "visiteurs": null,
@@ -12275,6 +12345,10 @@
    [
     "FAQ",
     "https://ronquieresfestival.be/infos/f-a-q/"
+   ],
+   [
+    "Logement et camping",
+    "https://ronquieresfestival.be/infos/logement/"
    ]
   ],
   "geo": [
@@ -14891,7 +14965,9 @@
   "lineup_note": "10 premiers noms de l'édition 2027 publiés sur le site officiel (page « Programmation 2027 », annonce du 8 décembre 2026 relayée par JDS), avec leur jour. D'autres artistes suivront.",
   "about": "Festival associatif et indépendant créé en 2008 à Bréal-sous-Montfort, à une vingtaine de minutes de Rennes, sur la route de Brocéliande. Trois jours de concerts en plein air de la fin août, avec une cinquantaine d'artistes de styles très variés, six espaces scéniques, un village gratuit et un décor de royaume médiéval.",
   "access": [
-   "À une vingtaine de minutes de Rennes ; le festival propose voiture, transports en commun, navettes et covoiturage (détails sur la page « Venir » du site officiel)"
+   "À une vingtaine de minutes de Rennes ; le festival propose voiture, transports en commun, navettes et covoiturage (détails sur la page « Venir » du site officiel)",
+   "Navettes payantes en 2026 depuis Rennes (métro Gaîté), Montfort-sur-Meu, Bruz et Plélan-le-Grand, 5 € le trajet ; PMR sur réservation",
+   "Station de taxis près du site ; covoiturage via le groupe Facebook du festival"
   ],
   "tips": [
    "Camping gratuit pour tous les festivaliers, au pied du site",
@@ -14921,6 +14997,14 @@
    [
     "JDS : le Festival du Roi Arthur 2027 dévoile ses 10 premiers noms (8 décembre 2026)",
     "https://www.jds.fr/rennes/actu/soprano-plk-jain-le-festival-du-roi-arthur-2027-devoile-ses-10-premiers-noms-1884685_A"
+   ],
+   [
+    "Roi Arthur : venir",
+    "https://www.festivalduroiarthur.fr/royaume/pratique/venir/"
+   ],
+   [
+    "Roi Arthur : services",
+    "https://www.festivalduroiarthur.fr/royaume/pratique/services/"
    ]
   ],
   "liens": [
@@ -14931,6 +15015,18 @@
    [
     "Billetterie et conditions d'accès",
     "https://www.festivalduroiarthur.fr/billetterie/"
+   ],
+   [
+    "Venir",
+    "https://www.festivalduroiarthur.fr/royaume/pratique/venir/"
+   ],
+   [
+    "Plan d'accès",
+    "https://www.festivalduroiarthur.fr/royaume/pratique/plan-dacces/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.festivalduroiarthur.fr/accueils-specifiques/accueil-psh/"
    ]
   ],
   "visiteurs": 75000,
@@ -16014,7 +16110,8 @@
    "Festival de soirée et de nuit : les concerts finissent au petit matin",
    "Pour camper, il faut un billet festival pour chaque jour de présence en plus du camping",
    "Une fois sorti du site, on ne peut plus y rentrer avec un billet journée",
-   "Jetons boissons au même prix en ligne et sur place ; la restauration se paie en espèces ou par carte"
+   "Jetons boissons au même prix en ligne et sur place ; la restauration se paie en espèces ou par carte",
+   "Vestiaire gratuit à gauche juste après l'entrée"
   ],
   "official": "https://antilliaansefeesten.be/",
   "sources": [
@@ -16033,6 +16130,10 @@
    [
     "Antilliaanse Feesten : accès (en néerlandais)",
     "https://antilliaansefeesten.be/nl/bereikbaarheid"
+   ],
+   [
+    "Antilliaanse Feesten : FAQ",
+    "https://antilliaansefeesten.be/en/news/frequently-asked-questions"
    ]
   ],
   "liens": [
@@ -16043,6 +16144,14 @@
    [
     "Camping (en néerlandais)",
     "https://antilliaansefeesten.be/nl/camping"
+   ],
+   [
+    "Accès et navette (néerlandais)",
+    "https://antilliaansefeesten.be/nl/bereikbaarheid"
+   ],
+   [
+    "FAQ (néerlandais)",
+    "https://antilliaansefeesten.be/nl/faq"
    ]
   ],
   "geo": [
@@ -16869,7 +16978,8 @@
   "about": "Festival metal, stoner et hardcore organisé par une asbl dans la commune de Durbuy, sur la plaine du Sassin à Bomal, en bord d'Ourthe. Il fêtera sa 30e édition en 2027 avec 22 groupes belges et internationaux répartis sur deux scènes en plein air.",
   "access": [
    "Gare SNCB de Bomal-sur-Ourthe à 100 m du festival",
-   "Covoiturage encouragé via l'application ComeOn"
+   "Covoiturage encouragé via l'application ComeOn",
+   "Site entre l'autoroute E25 et les nationales N4 et N63"
   ],
   "tips": [
    "Le combi 2 jours (99 €) revient moins cher que vendredi + samedi achetés séparément (120 €).",
@@ -17000,6 +17110,10 @@
    [
     "Seine-et-Marne Tourisme (création en 1983)",
     "https://www.tourisme-seine-et-marne.fr/en/agenda/6028327-django-reinhardt-festival"
+   ],
+   [
+    "Festival Django Reinhardt : restauration",
+    "https://www.festivaldjangoreinhardt.com/informations-pratiques/restauration/"
    ]
   ],
   "visiteurs": null,
@@ -17020,6 +17134,10 @@
    [
     "Où manger",
     "https://www.festivaldjangoreinhardt.com/informations-pratiques/restauration/"
+   ],
+   [
+    "FAQ",
+    "https://www.festivaldjangoreinhardt.com/informations-pratiques/faq/"
    ]
   ],
   "geo": [
@@ -17550,6 +17668,10 @@
    [
     "Accessibilité (festivaliers en situation de handicap)",
     "https://www.werchterparklife.be/en/info/werchter-parklife-for-festivalgoers-with-a-disability"
+   ],
+   [
+    "Infos pratiques",
+    "https://www.werchterparklife.be/en/info"
    ]
   ],
   "geo": [
@@ -18300,7 +18422,9 @@
   "about": "Le rappeur marseillais transforme les stades en karaoké géant pour sa tournée 2027, produite par PAV Prod et Only Pro. Le Groupama Stadium, stade de l'OL, est l'étape lyonnaise.",
   "access": [
    "Tram T7 jusqu'à l'arrêt « Décines OL Vallée », ou tram T3 jusqu'à « Décines Grand Large » puis 15 minutes à pied (TCL)",
-   "Les soirs d'événement, navettes tram directes depuis Part-Dieu Villette Sud et Vaulx-en-Velin La Soie (Agence des mobilités du Grand Lyon)"
+   "Les soirs d'événement, navettes tram directes depuis Part-Dieu Villette Sud et Vaulx-en-Velin La Soie (Agence des mobilités du Grand Lyon)",
+   "Navettes TCL aussi depuis Meyzieu Les Panettes et Eurexpo ; titre TCL zone 1 obligatoire (règles habituelles du stade)",
+   "Parking vélos gratuit et surveillé au stade, par la rampe nord-ouest"
   ],
   "tips": [
    "Achète sur Fnac Spectacles ou les autres billetteries officielles : 6 places maximum par commande",
