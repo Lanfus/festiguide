@@ -92,16 +92,24 @@
    "Bières de brasseurs locaux et vins nature ou bio.",
    "https://astropolis.org/infos-pratiques-hiver/"
   ],
+  "restauration": [
+   "Restaurants et traiteurs locaux, avec options végétariennes.",
+   "https://astropolis.org/infos-pratiques-hiver/"
+  ],
   "eau": [
    "Bars à eau gratuits sur les sites.",
    "https://astropolis.org/infos-pratiques-hiver/"
   ],
-  "edition": "2026",
-  "releve": "2026-12-04",
-  "restauration": [
-   "Restaurants et traiteurs locaux, avec options végétariennes.",
+  "camping": [
+   "Pas de camping officiel ; le festival oriente vers le camping chez l'habitant et une auberge de jeunesse.",
+   "https://astropolis.org/infos-pratiques-ete/"
+  ],
+  "pmr": [
+   "La Carène est accessible ; certaines salles, dont La Suite, ne le sont pas. Contact dédié sur le site.",
    "https://astropolis.org/infos-pratiques-hiver/"
-  ]
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "au-foin-de-la-rue": {
   "camping": [
@@ -235,6 +243,10 @@
   "releve": "2026-12-12"
  },
  "cactus-festival": {
+  "restauration": [
+   "Au camping : petit-déjeuner et stands de restauration à petits prix.",
+   "https://cactusfestival.be/info/camping-en/"
+  ],
   "animations": [
    "Table de ping-pong et feux de camp (zones prévues) au camping.",
    "https://cactusfestival.be/info/camping-en/"
@@ -243,7 +255,6 @@
    "Camping à Assebroek, ouvert du vendredi midi au lundi midi, avec petit-déjeuner, bar ouvert jour et nuit, restauration, sanitaires (douches à pièces), premiers secours et feux autorisés dans les zones prévues.",
    "https://cactusfestival.be/info/camping-en/"
   ],
-  "edition": "2027",
   "parking": [
    "Stationnement gratuit à l'extérieur du camping ; camping-cars au parking Interparking du canal (entrée Bargeweg).",
    "https://cactusfestival.be/info/camping-en/"
@@ -252,11 +263,12 @@
    "Accompagnement par l'association Inter, entrée séparée, chemins revêtus, toilettes adaptées, plateforme surélevée pour fauteuils avec prise électrique et parking réservé près de l'entrée (sur réservation).",
    "https://cactusfestival.be/info/visitors-with-disability-en/"
   ],
-  "releve": "2026-12-11",
-  "restauration": [
-   "Au camping : petit-déjeuner et stands de restauration à petits prix.",
-   "https://cactusfestival.be/info/camping-en/"
-  ]
+  "cashless": [
+   "Boissons et repas payés avec des bons, achetés en espèces ou par carte ; bons non remboursés.",
+   "https://cactusfestival.be/info/ticket-info-nov2026/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "chauffer-dans-la-noirceur": {
   "bar": [
@@ -291,6 +303,14 @@
    "https://www.choregies.fr/modalites-de-reservation.html"
   ],
   "edition": "2026",
+  "releve": "2026-12-12"
+ },
+ "clouseau-stade-roi-baudouin-2027": {
+  "pmr": [
+   "Tribunes 1 à 4 accessibles seulement par escaliers ; plateforme PMR sur justificatif.",
+   "https://www.greenhousetalent.com/benl/clouseauinbrussel"
+  ],
+  "edition": "2027",
   "releve": "2026-12-12"
  },
  "cognac-blues-passions": {
@@ -350,39 +370,54 @@
    "Bière et boissons sans alcool aux stands répartis sur le terrain.",
    "https://crammerock.be/info"
   ],
-  "camping": [
-   "Camping ouvert sans interruption du vendredi matin au dimanche midi.",
-   "https://crammerock.be/info"
-  ],
-  "cashless": [
-   "Nourriture et boissons se paient avec des bons achetés sur place.",
-   "https://crammerock.be/info"
-  ],
-  "consigne": [
-   "Casiers payants à la journée sur le terrain.",
+  "restauration": [
+   "Pizzas, sandwichs, plats vietnamiens et wok, entre autres.",
    "https://crammerock.be/info"
   ],
   "eau": [
    "Eau chaude gratuite au camping (café, nouilles).",
    "https://crammerock.be/info"
   ],
-  "edition": "2026",
+  "camping": [
+   "Camping ouvert sans interruption du vendredi matin au dimanche midi.",
+   "https://crammerock.be/info"
+  ],
   "parking": [
    "Parkings du festival et du camping fléchés depuis la sortie d'autoroute.",
    "https://crammerock.be/info"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Pizzas, sandwichs, plats vietnamiens et wok, entre autres.",
+  "pmr": [
+   "Parking réservé à distance de marche, plateforme fauteuil roulant, sanitaires adaptés ; terrain plat en herbe.",
+   "https://www.crammerock.be/toegankelijkheid"
+  ],
+  "consigne": [
+   "Casiers payants à la journée sur le terrain.",
    "https://crammerock.be/info"
-  ]
+  ],
+  "cashless": [
+   "Nourriture et boissons se paient avec des bons achetés sur place.",
+   "https://crammerock.be/info"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "decibulles": {
+  "bar": [
+   "Cinq bars, 55 bières pression de 32 brasseries ; gobelets réutilisables non consignés.",
+   "https://www.decibulles.com/boisson-et-restauration/"
+  ],
+  "restauration": [
+   "Restauration tenue par l'association, avec options végétariennes, véganes et sans gluten.",
+   "https://www.decibulles.com/boisson-et-restauration/"
+  ],
+  "eau": [
+   "Un point d'eau potable sur le site, plusieurs au camping.",
+   "https://www.decibulles.com/infos-festival/"
+  ],
   "camping": [
    "Camping réservé aux personnes à mobilité réduite.",
    "https://www.decibulles.com/accessibilite/"
   ],
-  "edition": "2026",
   "parking": [
    "Parking réservé aux personnes à mobilité réduite.",
    "https://www.decibulles.com/accessibilite/"
@@ -391,7 +426,16 @@
    "Billet au tarif normal, puis passage à l'accueil PMR à l'arrivée.",
    "https://www.decibulles.com/accessibilite/"
   ],
-  "releve": "2026-12-04"
+  "consigne": [
+   "Casiers payants à l'entrée et au camping, à réserver à l'avance.",
+   "https://www.decibulles.com/infos-festival/"
+  ],
+  "cashless": [
+   "Carte bancaire et paiement mobile acceptés ; espèces à échanger contre une carte gratuite.",
+   "https://www.decibulles.com/infos-festival/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "dour-festival": {
   "animations": [
@@ -2250,31 +2294,26 @@
   "releve": "2026-12-11"
  },
  "paradise-city": {
-  "animations": [
-   "Programme d'activités au camping (sport du matin, yoga) et espace Milk & Chill pour les jeunes parents.",
-   "https://www.paradisecity.be/en/faq"
-  ],
   "bar": [
    "Plusieurs bars sont présents sur le site et au camping ; l'alcool personnel est interdit.",
    "https://www.paradisecity.be/en/faq"
   ],
-  "camping": [
-   "Le camping ouvre dès 11h le vendredi.",
-   "https://www.paradisecity.be/en/faq"
-  ],
-  "cashless": [
-   "Le festival est cashless : on recharge son bracelet par carte ou paiement mobile.",
-   "https://www.paradisecity.be/en/faq"
-  ],
-  "consigne": [
-   "Des casiers payants sont disponibles près de l'entrée (7 € petit, 9 € grand).",
+  "restauration": [
+   "Nombreux food trucks sur le site ; nourriture et boissons personnelles interdites.",
    "https://www.paradisecity.be/en/faq"
   ],
   "eau": [
    "Des fontaines d'eau potable gratuites sont installées sur le site ; les gourdes en plastique réutilisable vides sont admises.",
    "https://www.paradisecity.be/en/faq"
   ],
-  "edition": "2026",
+  "animations": [
+   "Programme d'activités au camping (sport du matin, yoga) et espace Milk & Chill pour les jeunes parents.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "camping": [
+   "Le camping ouvre dès 11h le vendredi.",
+   "https://www.paradisecity.be/en/faq"
+  ],
   "parking": [
    "Parkings payants près du site selon le type de billet, moins chers en ligne qu'au guichet (25 € / 40 € contre 30 € / 45 € en 2026).",
    "https://www.paradisecity.be/en/faq"
@@ -2283,11 +2322,16 @@
    "L'accès en fauteuil roulant n'est pas garanti : le terrain n'est pas pavé et peut devenir impraticable sous la pluie.",
    "https://www.paradisecity.be/en/faq"
   ],
-  "releve": "2026-12-11",
-  "restauration": [
-   "Nombreux food trucks sur le site ; nourriture et boissons personnelles interdites.",
+  "consigne": [
+   "Des casiers payants sont disponibles près de l'entrée (7 € petit, 9 € grand).",
    "https://www.paradisecity.be/en/faq"
-  ]
+  ],
+  "cashless": [
+   "Le festival est cashless : on recharge son bracelet par carte ou paiement mobile.",
+   "https://www.paradisecity.be/en/faq"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "paris-jazz-festival": {
   "animations": [
@@ -2334,24 +2378,24 @@
   ]
  },
  "peacock-society": {
-  "consigne": [
-   "Consigne aux portes pour les casques, gros bagages et matériel.",
+  "restauration": [
+   "Nourriture et boissons extérieures interdites.",
    "https://peacocksociety.fr/faq/"
   ],
   "eau": [
    "Fontaines à eau pour remplir sa gourde.",
    "https://peacocksociety.fr/infos-pratiques/"
   ],
-  "edition": "2026",
   "parking": [
    "Pas de parking voiture à proximité : métro, bus ou vélo.",
    "https://peacocksociety.fr/infos-pratiques/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Nourriture et boissons extérieures interdites.",
+  "consigne": [
+   "Consigne aux portes pour les casques, gros bagages et matériel.",
    "https://peacocksociety.fr/faq/"
-  ]
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "pete-the-monkey": {
   "restauration": [
@@ -2410,27 +2454,26 @@
   ]
  },
  "pukkelpop": {
-  "animations": [
-   "Soirée d'avant-festival le jeudi pour les détenteurs de certains billets.",
-   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
-  ],
   "bar": [
    "Bar ouvert jour et nuit dans les campings.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
   ],
-  "camping": [
-   "Deux campings ouverts jour et nuit du jeudi matin au lundi midi.",
-   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
-  ],
-  "consigne": [
-   "Casiers à réserver en ligne ; pas de bagagerie.",
+  "restauration": [
+   "Food trucks, traiteur et stand de petit-déjeuner.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
   ],
   "eau": [
    "Points d'eau gratuits dans les deux campings.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
   ],
-  "edition": "2026",
+  "animations": [
+   "Soirée d'avant-festival le jeudi pour les détenteurs de certains billets.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "camping": [
+   "Deux campings ouverts jour et nuit du jeudi matin au lundi midi.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
   "parking": [
    "Parking sans réservation préalable, paiement par carte conseillé.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
@@ -2439,11 +2482,16 @@
    "Demande d'aménagements par formulaire d'inscription en ligne.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Food trucks, traiteur et stand de petit-déjeuner.",
+  "consigne": [
+   "Casiers à réserver en ligne ; pas de bagagerie.",
    "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
-  ]
+  ],
+  "cashless": [
+   "Repas et boissons payés en jetons de 3,60 € (20 pour 72 €), à commander à l'avance, non remboursés.",
+   "https://www.pukkelpop.be/nl/info/veelgestelde-vragen"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "rampage": {
   "consigne": [
@@ -2681,6 +2729,18 @@
   "edition": "2026",
   "releve": "2026-12-11"
  },
+ "sdm-stade-de-france-2027": {
+  "pmr": [
+   "Places PMR et accompagnant à réserver uniquement en ligne ; parking PMR conseillé en P1 ou P3.",
+   "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
+  ],
+  "consigne": [
+   "Consigne gratuite à droite de chaque entrée du stade.",
+   "https://www.stadefrance.com/en/practical-information/prohibited-items"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
+ },
  "snowboxx": {
   "restauration": [
    "Des brunchs à volonté lancent la journée.",
@@ -2690,8 +2750,16 @@
    "Des soirées après-ski ont lieu chaque jour dès midi à La Folie Douce.",
    "https://www.snowboxx.com/faq"
   ],
+  "camping": [
+   "Pas de camping : hébergement en studios, chalets, hôtels ou appartements.",
+   "https://www.snowboxx.com/faq"
+  ],
+  "cashless": [
+   "Festival entièrement cashless : bracelet rechargeable en ligne ou aux bornes.",
+   "https://www.snowboxx.com/faq"
+  ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "solidays": {
   "animations": [
@@ -2730,19 +2798,22 @@
   "releve": "2026-12-04"
  },
  "terres-du-son": {
-  "animations": [
-   "À l'Éco-Village, massages pour bébés, ateliers de portage et espace allaitement.",
-   "https://www.terresduson.com/infos-pratiques/acces-pour-tous/"
-  ],
   "bar": [
    "Bar au camping en journée (bières, vins, sodas).",
    "https://www.terresduson.com/infos-pratiques/camping/"
+  ],
+  "restauration": [
+   "Tente de restauration au camping.",
+   "https://www.terresduson.com/infos-pratiques/camping/"
+  ],
+  "animations": [
+   "À l'Éco-Village, massages pour bébés, ateliers de portage et espace allaitement.",
+   "https://www.terresduson.com/infos-pratiques/acces-pour-tous/"
   ],
   "camping": [
    "Camping gratuit avec un pass 1, 2 ou 3 jours.",
    "https://www.terresduson.com/infos-pratiques/camping/"
   ],
-  "edition": "2027",
   "parking": [
    "Véhicules aménagés acceptés sur le parking du camping.",
    "https://www.terresduson.com/infos-pratiques/camping/"
@@ -2751,11 +2822,12 @@
    "Un responsable accessibilité répond aux questions avant la venue (contact sur la page officielle).",
    "https://www.terresduson.com/infos-pratiques/acces-pour-tous/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Tente de restauration au camping.",
-   "https://www.terresduson.com/infos-pratiques/camping/"
-  ]
+  "cashless": [
+   "À La Prairie, paiement par bracelet ou carte K7 ; carte bancaire acceptée à l'Éco-Village.",
+   "https://www.terresduson.com/infos-pratiques/carte-k7/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-04"
  },
  "tomorrowland-belgium": {
   "camping": [
@@ -2764,6 +2836,18 @@
   ],
   "edition": "2027",
   "releve": "2026-12-11"
+ },
+ "u2-stade-de-france-2027": {
+  "pmr": [
+   "Places PMR et accompagnant à réserver uniquement en ligne ; parking PMR conseillé en P1 ou P3.",
+   "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
+  ],
+  "consigne": [
+   "Consigne gratuite à droite de chaque entrée du stade.",
+   "https://www.stadefrance.com/en/practical-information/prohibited-items"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "v-and-b-fest": {
   "pmr": [
@@ -2834,12 +2918,24 @@
   ]
  },
  "wecandance": {
+  "restauration": [
+   "Options végétariennes, vegan, sans gluten et sans lactose ; allergènes affichés aux stands.",
+   "https://www.wecandance.be/info-faq"
+  ],
+  "pmr": [
+   "Fauteuils de plage en location, toilettes adaptées, parking réservé ; le sable limite l'accès par endroits.",
+   "https://www.wecandance.be/info-faq"
+  ],
+  "consigne": [
+   "Casiers pour ranger ses affaires, avec recharge de téléphone payante.",
+   "https://www.wecandance.be/info-faq"
+  ],
   "cashless": [
    "Le festival est entièrement cashless : le bracelet sert d'entrée et de porte-monnaie pour boissons, nourriture et merchandising.",
    "https://www.wecandance.be/info-faq"
   ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "werchter-boutique": {
   "animations": [
