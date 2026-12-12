@@ -1990,14 +1990,19 @@
   "about": "Festival pluridisciplinaire (musique, danse, théâtre, cirque) installé dans le cadre antique des théâtres romains de Lyon. Il s'étend sur environ deux mois chaque été.",
   "access": [
    "Théâtre antique sur la colline de Fourvière, à Lyon",
-   "Détails d'accès (funiculaire, métro, parkings) à vérifier sur le site officiel"
+   "Détails d'accès (funiculaire, métro, parkings) à vérifier sur le site officiel",
+   "Funiculaire F1 depuis Vieux Lyon – Cathédrale Saint-Jean, arrêt « Minimes – Théâtres romains » (titre TCL valable)",
+   "Stationnement limité autour des théâtres : parcs relais TCL conseillés, avec métro prolongé jusqu'à 2 h certains soirs",
+   "Parking à vélos gratuit et gardé place des Minimes les soirs de spectacle ; covoiturage avec l'appli En Covoit' Grand Lyon"
   ],
   "tips": [
    "Surveiller la vente de Noël du 18 novembre 2026 à midi : premiers billets et artistes en avant-première",
    "En 2026, le programme complet est sorti le 10 mars et la billetterie a ouvert le 18 mars : prévoir une échéance comparable",
    "S'inscrire à la newsletter du festival pour recevoir les annonces",
    "Dans les théâtres romains, le placement est libre et non numéroté : arriver tôt pour être bien assis",
-   "Réductions jeunes et demandeurs d'emploi sur justificatif, à présenter à l'entrée"
+   "Réductions jeunes et demandeurs d'emploi sur justificatif, à présenter à l'entrée",
+   "Portes ouvertes 1 h 30 avant au Grand théâtre, 1 h avant à l'Odéon ; arrive au moins 15 minutes avant le début",
+   "Parapluies interdits : ponchos vendus 1 € sur place ; contenants de plus d'un litre à déposer à la consigne"
   ],
   "official": "https://www.nuitsdefourviere.com/",
   "sources": [
@@ -2020,6 +2025,14 @@
    [
     "Sortiraparis : premiers noms 2027 (18/11/2026)",
     "https://www.sortiraparis.com/en/getaways-from-paris/southeast/articles/51302-les-nuits-de-fourviere-2027-angine-de-poitrine-and-jain-among-the-first-acts-announced"
+   ],
+   [
+    "Nuits de Fourvière : comment venir",
+    "https://www.nuitsdefourviere.com/infos-pratiques/comment-venir"
+   ],
+   [
+    "Nuits de Fourvière : FAQ",
+    "https://www.nuitsdefourviere.com/faq"
    ]
   ],
   "visiteurs": null,
@@ -2032,7 +2045,17 @@
    45.758,
    4.8351
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Comment venir",
+    "https://www.nuitsdefourviere.com/infos-pratiques/comment-venir"
+   ],
+   [
+    "FAQ",
+    "https://www.nuitsdefourviere.com/faq"
+   ]
+  ]
  },
  {
   "short": "",
@@ -2316,12 +2339,17 @@
   "access": [
    "Depuis Bordeaux ou Pau : A65, sortie 6 ou 8 ; depuis Tarbes : A64 sortie 12 puis D935 ; depuis Toulouse : N21 vers Auch puis D3",
    "Bus lignes 961 (Tarbes – Marciac – Mont-de-Marsan) et 931 (Auch – Marciac), plus une navette Marciac – Tarbes pendant le festival",
-   "Gares les plus proches : Tarbes (40 km), Auch (47 km), Pau (66 km)"
+   "Gares les plus proches : Tarbes (40 km), Auch (47 km), Pau (66 km)",
+   "Navettes liO à 2 € le trajet : lignes 961 (Tarbes – Marciac) et 931 (Auch – Marciac) pendant le festival (édition 2026)",
+   "Aéroports : Tarbes-Lourdes (50 km), Pau (60 km), Toulouse-Blagnac (130 km)"
   ],
   "tips": [
    "Les places sont assises et numérotées sauf mention contraire : réserver tôt pour avoir une bonne place",
    "Un covoiturage est organisé par le festival et plusieurs parkings numérotés entourent la bastide",
-   "Le Festival Bis propose des concerts gratuits en journée sur la place de l'Hôtel de ville"
+   "Le Festival Bis propose des concerts gratuits en journée sur la place de l'Hôtel de ville",
+   "Covoiturage proposé par le festival sur covoiturage-simple.com (édition 2026)",
+   "Hébergement rare dans le village : l'office de tourisme propose des chambres chez l'habitant (05 62 08 26 60)",
+   "Restaurant La Table de JIM sur le site du chapiteau, 18 h 30 – 21 h 30, accessible sans billet (édition 2026)"
   ],
   "official": "https://www.jazzinmarciac.com/",
   "sources": [
@@ -2336,6 +2364,22 @@
    [
     "JDS : dates, accès et programme",
     "https://www.jds.fr/manifestations/festival/jazz-in-marciac-265192_A"
+   ],
+   [
+    "Jazz in Marciac : comment venir",
+    "https://www.jazzinmarciac.com/lieux-et-acces"
+   ],
+   [
+    "Jazz in Marciac : navettes 2026",
+    "https://jazzinmarciac.com/le-journal/navettes-festival-2026"
+   ],
+   [
+    "Jazz in Marciac : La Table de JIM",
+    "https://jazzinmarciac.com/le-journal/la-table-de-jim"
+   ],
+   [
+    "Jazz in Marciac : cashless",
+    "https://jazzinmarciac.com/le-journal/cashless"
    ]
   ],
   "visiteurs": null,
@@ -2347,6 +2391,20 @@
   "geo": [
    43.5209,
    0.1544
+  ],
+  "liens": [
+   [
+    "Comment venir",
+    "https://www.jazzinmarciac.com/lieux-et-acces"
+   ],
+   [
+    "Où dormir",
+    "https://jazzinmarciac.com/votre-sejour"
+   ],
+   [
+    "Accessibilité",
+    "https://www.jazzinmarciac.com/accessibilite"
+   ]
   ]
  },
  {
@@ -3117,19 +3175,33 @@
   "last_label": "Édition 2026",
   "last_dates": "12 – 14 juin 2026",
   "lineup": [
-   "Orelsan (soirée d'ouverture du 10 juin 2027)"
+   "Orelsan",
+   "Tiakola",
+   "La Fève",
+   "Nono La Grinta",
+   "Ino Casablanca",
+   "Asinine",
+   "Supremnova",
+   "Makala",
+   "Linlin",
+   "Miimii KDS"
   ],
-  "lineup_note": "Seul Orelsan est annoncé pour 2027, en tête d'affiche de l'ouverture. Pour mémoire, 2026 affichait Niska, Disiz, Theodora, ElGrandeToto et La Rvfleuze.",
+  "lineup_note": "Premiers noms de l'édition 2027 (10 – 13 juin, parc Borély) sur le site officiel, relevé du 12/12/2026 : Orelsan le jeudi 10 ; La Fève, Nono La Grinta, Asinine, Supremnova le vendredi 11 ; Tiakola, Ino Casablanca, Makala, Linlin, Miimii KDS le samedi 12 ; dimanche 13 à venir.",
   "about": "Festival marseillais mêlant rap, musiques urbaines et électro, installé au Parc Borély depuis quatre ans. Il passe à quatre jours pour sa 29e édition. Le festival n'est pas accessible aux enfants de moins de 12 ans.",
   "access": [
    "Métro M2 jusqu'à Rond-Point du Prado, puis bus 19, 19B ou 83 jusqu'à l'arrêt Parc Borély",
    "Navettes en 2026 depuis le centre de Marseille, Aix-en-Provence et Aubagne",
-   "Parking vélo et trottinette gratuit et surveillé"
+   "Parking vélo et trottinette gratuit et surveillé",
+   "Pas de parking voiture, sauf places réservées aux personnes handicapées (carte CMI, demande préalable) ; navettes spéciales 2027 annoncées « à venir »",
+   "Parkings temporaires pour vélos et trottinettes"
   ],
   "tips": [
    "Mineurs de 12 à 17 ans accompagnés d'un adulte (règle 2026)",
    "Acheter sur la billetterie officielle",
-   "Des équipes de réduction des risques sont présentes sur place"
+   "Des équipes de réduction des risques sont présentes sur place",
+   "Horaires 2027 : jeudi 19 h – 23 h, vendredi et samedi 17 h – 1 h, dimanche 14 h – 21 h ; toute sortie est définitive",
+   "Pas de vestiaire (sauf casques de moto) ; gourde plastique de 50 cl maximum, vide",
+   "Solde cashless remboursable jusqu'à deux semaines après le festival"
   ],
   "official": "https://marsatac.com",
   "sources": [
@@ -3144,6 +3216,22 @@
    [
     "Marseille Tourisme : accès et conseils",
     "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/festival-marsatac/"
+   ],
+   [
+    "Marsatac : site officiel (premiers noms 2027)",
+    "https://marsatac.com"
+   ],
+   [
+    "Marsatac : infos pratiques",
+    "https://marsatac.com/infos-pratiques/"
+   ],
+   [
+    "Marsatac : infos générales",
+    "https://marsatac.com/infos-pratiques/generales"
+   ],
+   [
+    "Marsatac : accessibilité",
+    "https://marsatac.com/infos-pratiques/accessibilite"
    ]
   ],
   "visiteurs": null,
@@ -3156,7 +3244,21 @@
    43.2803,
    5.3806
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://marsatac.com/infos-pratiques/"
+   ],
+   [
+    "Infos générales",
+    "https://marsatac.com/infos-pratiques/generales"
+   ],
+   [
+    "Accessibilité",
+    "https://marsatac.com/infos-pratiques/accessibilite"
+   ]
+  ]
  },
  {
   "short": "",
@@ -3282,16 +3384,20 @@
    "La Rat"
   ],
   "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026 : la programmation privilégie les artistes émergents plutôt que les grosses têtes d'affiche.",
-  "about": "Festival d'électro en plein air et gratuit, installé dans le jardin japonais de Toulouse. Sa programmation exigeante mais détendue mêle lives, DJ sets et un rendez-vous jeune public.",
+  "about": "Festival né à Toulouse en 2002, l'un des premiers en France à proposer une écoute gratuite, en journée et en plein air. Chaque mois de juin, il mêle projets pointus et programmation éclectique au jardin Compans-Caffarelli.",
   "access": [
    "Métro ligne B, station Compans-Caffarelli",
    "Bus L1, L14, 45 ou 63",
-   "Environ 30 min à pied depuis la gare Toulouse-Matabiau"
+   "Environ 30 min à pied depuis la gare Toulouse-Matabiau",
+   "Métro B, arrêts Compans-Caffarelli ou Canal du Midi ; bus L1 et L14 (édition 2026)",
+   "Depuis la gare Matabiau : 30 minutes à pied, une dizaine à vélo"
   ],
   "tips": [
    "Accès libre : arriver tôt en fin d'après-midi pour trouver sa place sur la pelouse",
    "Le samedi s'ouvre par un concert pour enfants",
-   "Les horaires publiés en 2026 se limitaient au samedi : consulter le site officiel"
+   "Les horaires publiés en 2026 se limitaient au samedi : consulter le site officiel",
+   "Horaires 2026 : jeudi et vendredi 19 h – 22 h, samedi 17 h – 22 h",
+   "Gilets vibrants au point info, programme en audiodescription et en FALC"
   ],
   "official": "https://les-siestes.com",
   "sources": [
@@ -3306,6 +3412,18 @@
    [
     "Festival en France : Les Siestes Électroniques",
     "https://www.festivalenfrance.com/festival/les-siestes-electroniques"
+   ],
+   [
+    "Les Siestes : qui sommes-nous",
+    "https://www.les-siestes.com/qui-sommes-nous/"
+   ],
+   [
+    "Les Siestes : édition 2026",
+    "https://www.les-siestes.com/25-ans-de-siestes/"
+   ],
+   [
+    "Les Siestes : accessibilité",
+    "https://www.les-siestes.com/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -3317,6 +3435,16 @@
   "geo": [
    43.6007,
    1.4328
+  ],
+  "liens": [
+   [
+    "Accessibilité",
+    "https://www.les-siestes.com/accessibilite/"
+   ],
+   [
+    "Qui sommes-nous",
+    "https://www.les-siestes.com/qui-sommes-nous/"
+   ]
   ]
  },
  {
@@ -3673,11 +3801,19 @@
   "about": "Rendez-vous de décembre à Rennes consacré à la découverte : le festival programme des artistes émergents des musiques actuelles, avec des concerts publics et un volet professionnel (rencontres, conférences-concerts).",
   "access": [
    "Parc Expo à Bruz, à une dizaine de kilomètres du centre de Rennes (édition 2025)",
-   "Consulter l'itinéraire et les navettes sur le site officiel pour l'édition 2026"
+   "Consulter l'itinéraire et les navettes sur le site officiel pour l'édition 2026",
+   "Navettes STAR depuis l'esplanade Charles-de-Gaulle vers le Parc Expo, au tarif STAR (1,70 € le trajet, 3,40 € l'aller-retour) (édition 2026)",
+   "Vendredi et samedi, 6 lignes directes entre le Parc Expo et 25 communes de Rennes Métropole (édition 2026)",
+   "Parkings relais aux terminus des métros A et B ; parking du Parc Expo par la 2x2 voies Rennes – Redon, porte A",
+   "TER Bretagne : aller-retour à 19 € depuis toute gare bretonne (édition 2026)",
+   "À vélo : environ 35 minutes depuis Rennes, parking vélo surveillé toute la nuit au Parc Expo"
   ],
   "tips": [
    "Décembre en Bretagne : prévoir des vêtements chauds, une partie des trajets se fait à pied entre les lieux",
-   "Vérifier quel lieu accueille quel concert avant de réserver : l'événement se répartit sur plusieurs salles"
+   "Vérifier quel lieu accueille quel concert avant de réserver : l'événement se répartit sur plusieurs salles",
+   "Toute sortie du Parc Expo est définitive ; sacs de plus de 35 L, verre, canettes et alcool interdits",
+   "Mineurs non accompagnés : autorisation parentale exigée",
+   "Bouchons d'oreilles gratuits au stand prévention et aux bars"
   ],
   "official": "https://www.lestrans.com",
   "sources": [
@@ -3700,6 +3836,18 @@
    [
     "Les Trans : programmation 2026 (document officiel, octobre 2026)",
     "https://www.lestrans.com/wp-content/uploads/2026/10/trans2026-synthesevocale-programmation.pdf"
+   ],
+   [
+    "Les Trans : venir au festival (2026)",
+    "https://www.lestrans.com/le-festival/infos-pratiques/venir-au-festival/"
+   ],
+   [
+    "Les Trans : FAQ (2026)",
+    "https://www.lestrans.com/le-festival/infos-pratiques/faq-trans-musicales-publics/"
+   ],
+   [
+    "Les Trans : accessibilité (2026)",
+    "https://www.lestrans.com/le-festival/infos-pratiques/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -3711,6 +3859,20 @@
   "geo": [
    48.1159,
    -1.6884
+  ],
+  "liens": [
+   [
+    "Venir au festival",
+    "https://www.lestrans.com/le-festival/infos-pratiques/venir-au-festival/"
+   ],
+   [
+    "FAQ",
+    "https://www.lestrans.com/le-festival/infos-pratiques/faq-trans-musicales-publics/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.lestrans.com/le-festival/infos-pratiques/accessibilite/"
+   ]
   ]
  },
  {
@@ -4571,13 +4733,18 @@
   "about": "Festival de jazz en bord de mer, dans la pinède Gould de Juan-les-Pins. 66e édition en 2027. Le festival reçoit les grands noms du jazz depuis 1960. La pinède Gould ouvre ses portes dès 18 h 30, par deux entrées.",
   "access": [
    "Les portes de la Pinède Gould ouvrent à 18 h 30. Deux entrées : boulevard Baudoin côté Juan-les-Pins, et dans les jardins de la Pinède près du parc d'enfants.",
-   "Billets aux offices de tourisme d'Antibes (2 bis rue Fontvieille) et de Juan-les-Pins (60 chemin des Sables), et sur place à l'entrée de la Pinède côté ville les soirs de concert dès 18 h 30."
+   "Billets aux offices de tourisme d'Antibes (2 bis rue Fontvieille) et de Juan-les-Pins (60 chemin des Sables), et sur place à l'entrée de la Pinède côté ville les soirs de concert dès 18 h 30.",
+   "En voiture : sortie 44 « Antibes » de l'A8, puis Juan-les-Pins ; aéroport de Nice à environ 25 km",
+   "Parkings payants : Palais des Congrès (376 places), Garden Beach (283), Port Gallice (500), Ambassadeurs (50)",
+   "Bus Envibus et Zou ; la gare d'Antibes a un guichet ouvert du lundi au samedi, celui de Juan-les-Pins est fermé"
   ],
   "tips": [
    "Le billet est personnel et nominatif : seuls ceux achetés sur le site officiel ou aux guichets des offices de tourisme sont valables.",
    "Le tarif réduit (moins de 18 ans, étudiants, carte LOL1625) ne s'applique qu'aux places en tribune de catégorie 3, justificatif contrôlé à l'entrée.",
    "Deux soirées sont offertes par la ville (le 14 juillet et la soirée gospel), sur invitation à demander à l'avance.",
-   "Places pour personnes à mobilité réduite : réservation auprès des offices de tourisme ou au +33 4 22 10 60 01."
+   "Places pour personnes à mobilité réduite : réservation auprès des offices de tourisme ou au +33 4 22 10 60 01.",
+   "Valises, grands sacs à dos, canettes, verre et bouteilles de plus de 50 cl interdits (règles 2026)",
+   "Pas de casiers ni de vestiaire ; seuls les casques se laissent à l'entrée"
   ],
   "official": "https://jazzajuan.com/en/",
   "sources": [
@@ -4592,6 +4759,18 @@
    [
     "Page billetterie officielle (édition 2026)",
     "https://jazzajuan.com/informations-pratiques/informations-billetterie/"
+   ],
+   [
+    "Jazz à Juan : infos pratiques",
+    "https://jazzajuan.com/en/useful-information/"
+   ],
+   [
+    "Jazz à Juan : sécurité (2026)",
+    "https://jazzajuan.com/en/useful-information/a-word-about-security/"
+   ],
+   [
+    "Jazz à Juan : manger et dormir",
+    "https://jazzajuan.com/en/useful-information/eat-and-sleep/"
    ]
   ],
   "visiteurs": null,
@@ -4604,7 +4783,21 @@
    43.5823,
    7.1048
   ],
-  "lineup_edition": "2026"
+  "lineup_edition": "2026",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://jazzajuan.com/en/useful-information/"
+   ],
+   [
+    "Sécurité",
+    "https://jazzajuan.com/en/useful-information/a-word-about-security/"
+   ],
+   [
+    "Manger et dormir",
+    "https://jazzajuan.com/en/useful-information/eat-and-sleep/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -5202,9 +5395,21 @@
    [
     "Moins de 12 ans",
     "gratuit"
+   ],
+   [
+    "Dimanche 25 juillet 2027, tarif unique",
+    "18 €"
+   ],
+   [
+    "12 – 17 ans 2027 (jeudi à samedi / dimanche)",
+    "38 € / 11 €"
+   ],
+   [
+    "Tarif accessibilité 2027 (jeudi à samedi)",
+    "38 €"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 relevés par Ouest-France. Les tarifs 2027 sont publiés sur la billetterie officielle depuis le 1er décembre 2026 (tarifs par vagues), mais la page affichait des montants incohérents lors du relevé : ils ne sont pas repris ici.",
+  "prices_note": "Billetterie officielle 2027 ouverte (relevé du 12/12/2026) : billets vendus par vagues successives (Première vague, Bon vent, Pleine mer), chaque tarif s'ouvrant quand le précédent est épuisé. Les lignes 2027 sont celles affichées en clair sur la page ; les autres lignes datent de 2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -5232,7 +5437,10 @@
    "Toute sortie du site est définitive",
    "Gratuit pour les moins de 12 ans ; les moins de 16 ans doivent être accompagnés d'un adulte",
    "Interdits : nourriture, bouteilles et canettes, aérosols, casques et appareils photo",
-   "Pas de camping du festival : campings de la côte ou groupe Facebook d'hébergement solidaire « Prête-moi un toit »"
+   "Pas de camping du festival : campings de la côte ou groupe Facebook d'hébergement solidaire « Prête-moi un toit »",
+   "Mercredi 21 juillet 2027 : concerts gratuits en ville",
+   "Paiement uniquement par bracelet cashless : crée ton compte et recharge-le avant",
+   "Pas de camping du festival : campings voisins à Saint-Marc-sur-Mer, Pornichet, Saint-Brevin et Guérande"
   ],
   "official": "https://www.festival-les-escales.com/",
   "sources": [
@@ -5259,6 +5467,10 @@
    [
     "Les Escales : billetterie 2027",
     "https://www.festival-les-escales.com/billetterie/"
+   ],
+   [
+    "Les Escales : cashless",
+    "https://www.festival-les-escales.com/cashless/"
    ]
   ],
   "visiteurs": null,
@@ -5271,7 +5483,21 @@
    47.2768,
    -2.2392
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "FAQ",
+    "https://www.festival-les-escales.com/faq/"
+   ],
+   [
+    "Infos pratiques",
+    "https://www.festival-les-escales.com/pratique/"
+   ],
+   [
+    "Accessibilité",
+    "https://www.festival-les-escales.com/accessibilite/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -7491,30 +7717,34 @@
   "status": "Dates annoncées",
   "status_note": "25e édition. La billetterie officielle, ouverte le 19 novembre 2026, vend les journées du vendredi 23, samedi 24 et dimanche 25 (juillet 2027) ; Theodora est le premier nom annoncé.",
   "price_from": 40.0,
-  "price_label": "dès 40 € le billet jour (2027)",
+  "price_label": "dès 40 € le dimanche (2027)",
   "prices": [
    [
-    "Samedi 24 juillet 2027, tarif early bird",
+    "Samedi 24 juillet 2027",
+    "50 €"
+   ],
+   [
+    "Dimanche 25 juillet 2027 (early bird)",
     "40 € (puis 50 €)"
    ],
    [
-    "Pass 2 jours samedi + dimanche, early bird",
+    "Pass 2 jours samedi + dimanche 2027 (early bird)",
     "70 € (puis 90 €)"
    ],
    [
-    "Pass 3 jours, early bird",
+    "Pass 3 jours 2027 (early bird)",
     "100 € (puis 110 €)"
    ],
    [
-    "Enfants jusqu'à 10 ans et accompagnant d'une personne handicapée",
-    "gratuit, billet exonéré à retirer"
+    "Vendredi 23 juillet 2027",
+    "pas encore en vente"
    ],
    [
-    "Camping",
-    "pass camping à réserver à part"
+    "Enfants jusqu'à 10 ans",
+    "gratuit, billet exonéré à demander"
    ]
   ],
-  "prices_note": "Tarifs early bird de l'édition 2027, hors frais de service, publiés sur la billetterie officielle : ils augmentent par paliers. Tarifs réduits pour les habitants d'Aulnoye-Aymeries et remise pour les groupes de 4 à 6.",
+  "prices_note": "Tarifs early bird 2027 de la billetterie officielle, hors frais, relevés le 12/12/2026 ; ils montent par paliers. Pass camping vendu à part ; tarif habitants d'Aulnoye-Aymeries.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -7531,7 +7761,9 @@
    "Les prix montent par paliers : acheter dès l'ouverture de la billetterie",
    "Paiement en 3 fois sans frais ; Pass Culture, chèques vacances ANCV et chèques culture acceptés",
    "Billets nominatifs : n'acheter que via le Pass Culture, Francebillet, Ticketmaster, Shotgun ou les points de vente officiels",
-   "Cagnotte « Nuits suspendues » : tu peux offrir une place à quelqu'un qui n'en a pas les moyens"
+   "Cagnotte « Nuits suspendues » : tu peux offrir une place à quelqu'un qui n'en a pas les moyens",
+   "Pass 2 et 3 jours : bracelet à puce à retirer en personne",
+   "Moins de 16 ans avec un parent ou tuteur, 16 – 17 ans avec un adulte"
   ],
   "official": "https://www.lesnuitssecretes.com/",
   "sources": [
@@ -7558,7 +7790,17 @@
    50.2036,
    3.8312
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Billetterie 2027",
+    "https://lesnuitssecretes.com/billetterie/"
+   ],
+   [
+    "Pass camping",
+    "https://lesnuitssecretes.com/billetterie/billetterie-camping/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -7830,7 +8072,33 @@
    "Bathing Suits (samedi 22 mai)",
    "DC Lou (dimanche 23 mai)",
    "Supremnova (jeudi 20 mai)",
-   "Obsidian Dust (15 et 16 mai)"
+   "Obsidian Dust (15 et 16 mai)",
+   "Kynato",
+   "D(Juno)",
+   "daine",
+   "Groupie",
+   "haloplus+",
+   "Helen Sun",
+   "Lowertown",
+   "Nūn",
+   "Brainrot Cowboy",
+   "Dééfait",
+   "le talu",
+   "Bloody$anjy",
+   "Al-Walid",
+   "a6el",
+   "Asfar Shamsi",
+   "arøne",
+   "Ariane Bonzini",
+   "Persephone",
+   "Alma Rechtman",
+   "ANJEES G.G",
+   "Louve",
+   "Mitty",
+   "Caoilfhionn Rose",
+   "Jasper Llewellyn",
+   "Curbside Lambsear",
+   "Housepainters"
   ],
   "lineup_note": "Programmation 2027 partielle publiée sur le site officiel lesnuits.be (relevé du 11/12/2026) ; Lou Doillon et Girls In Hawaii annoncés en têtes d'affiche le 12/11/2026 (DH). Les 15 et 16 mai accueillent le festival métal Obsidian Dust, avec sa propre billetterie.",
   "about": "Festival du Botanique, au cœur de Bruxelles, depuis 1988. 34e édition en 2027. Il se tient au Botanique, rue Royale 236.",
@@ -7838,7 +8106,9 @@
    "Le Botanique est à 10-15 min à pied de la gare de Bruxelles-Nord ou 20 min de Bruxelles-Central",
    "Métro lignes 2 et 6, trams 92 et 93, bus 61 (aussi 270, 271, 272, 470, 620)",
    "Bravo!Ticket Botanique : -40 % sur l'aller-retour en train depuis toute gare belge",
-   "Collecto de 23 h à 6 h : -30 % avec le code BOTA30"
+   "Collecto de 23 h à 6 h : -30 % avec le code BOTA30",
+   "Noctis 04 (STIB) les vendredis et samedis soir ; bus De Lijn arrêt Kruidtuin",
+   "Station Villo 055 à 3 minutes ; zone de basses émissions à Bruxelles : vérifie ton véhicule"
   ],
   "tips": [
    "Un seul billet par jour donne accès à toutes les salles et au chapiteau ce jour-là.",
@@ -7846,7 +8116,8 @@
    "Le paiement se fait uniquement par carte, y compris pour les jetons du bar et le vestiaire : prévois ta carte bancaire.",
    "Laisse ton grand sac chez toi : rien de plus grand qu'une feuille A4 n'entre en salle, et le vestiaire comme les casiers sont vite pleins.",
    "Les moins de 12 ans entrent gratuitement avec un adulte ; dès 12 ans, il faut un billet plein tarif. Des protections auditives pour enfants sont prêtées contre caution.",
-   "Tu as la carte européenne du handicap ? Ton accompagnant entre gratuitement ; préviens l'équipe d'accueil avant ta venue."
+   "Tu as la carte européenne du handicap ? Ton accompagnant entre gratuitement ; préviens l'équipe d'accueil avant ta venue.",
+   "Poussettes interdites à l'intérieur ; accueil ouvert jusqu'à 22 h 30 les soirs de festival"
   ],
   "official": "https://www.lesnuits.be/",
   "sources": [
@@ -7873,6 +8144,10 @@
    [
     "DH : Lou Doillon et Girls In Hawaii en tête d'affiche 2027 (12/11/2026)",
     "https://www.dhnet.be/dernieres-depeches/2026/11/12/lou-doillon-et-girls-in-hawaii-en-tete-daffiche-des-nuits-botanique-2027-MDRAFNHWUBAHNNRDARPXZY5U2U/"
+   ],
+   [
+    "Les Nuits Botanique : line-up 2027",
+    "https://www.lesnuits.be/line-up"
    ]
   ],
   "visiteurs": null,
@@ -7898,6 +8173,10 @@
    [
     "Billet train SNCB Bravo!",
     "https://www.belgiantrain.be/bravo"
+   ],
+   [
+    "Line-up 2027",
+    "https://www.lesnuits.be/line-up"
    ]
   ]
  },
@@ -8804,7 +9083,10 @@
    "Portes ouvertes de 19 h à 5 h (fin du son à 4 h 30) ; contrôle des sacs à l'entrée, arriver en avance",
    "Paiement cashless, à recharger de préférence avant le festival",
    "Gourde de 50 cl maximum, vide ; verre, canettes, aérosols et gros sacs interdits",
-   "Camping de Kerroyal à réserver par téléphone, paiement sans carte bancaire ; auberge de jeunesse à 100 m du site"
+   "Camping de Kerroyal à réserver par téléphone, paiement sans carte bancaire ; auberge de jeunesse à 100 m du site",
+   "Sacs à dos, valises et gros sacs refusés à l'entrée",
+   "Animaux interdits sur le site et au camping",
+   "Camping de Kerroyal : paiement en espèces, chèque ou chèques-vacances"
   ],
   "official": "https://www.festivalpanoramas.com/",
   "sources": [
@@ -8834,6 +9116,16 @@
   "geo": [
    48.5971,
    -3.8215
+  ],
+  "liens": [
+   [
+    "Informations pratiques",
+    "https://www.festivalpanoramas.com/informations/"
+   ],
+   [
+    "Billetterie",
+    "https://www.festivalpanoramas.com/billetterie/"
+   ]
   ]
  },
  {
@@ -8884,7 +9176,8 @@
   "tips": [
    "Achète tes pass uniquement via la billetterie du site officiel.",
    "Le paiement sur place se fait en cashless : crée et recharge ton compte avant d'arriver (fonctionnement de l'édition 2026).",
-   "Un camping festival existe : vérifie les conditions sur le site officiel avant de réserver."
+   "Un camping festival existe : vérifie les conditions sur le site officiel avant de réserver.",
+   "Billetterie 2027 ouverte : pass 1, 2 ou 3 jours, VIP, tarif enfants, billets PMR et camping (relevé du 12/12/2026)"
   ],
   "official": "https://landerneau.festival-fetedubruit.com/",
   "sources": [
@@ -9081,13 +9374,21 @@
    [
     "Enfants de moins de 12 ans",
     "gratuit, billet à réserver en ligne"
+   ],
+   [
+    "Pass Tous Concerts 2027",
+    "140 €"
+   ],
+   [
+    "Pass Soirées + Nuits Suds 2027",
+    "110 €"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 hors frais de location, publiés sur le site officiel ; plusieurs pass étaient complets. Tarifs 2027 non publiés. Tarif réduit : étudiants, 12 – 18 ans, RSA, ASS, AAH, demandeurs d'emploi.",
+  "prices_note": "Deux pass de l'édition 2027 sont publiés sur la billetterie officielle (relevé du 12/12/2026) ; les tarifs par concert 2027 ne le sont pas encore, les autres lignes sont celles de 2026. Tarif réduit : étudiants, 12 – 18 ans, RSA, ASS, AAH, demandeurs d'emploi.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
-  "lineup_note": "",
+  "lineup_note": "Programmation 2027 pas encore publiée : le site annonce une révélation progressive au premier trimestre 2027 (relevé du 12/12/2026).",
   "about": "Festival de musiques du monde à Arles. Une édition d'hiver existe aussi, de novembre 2026 à mars 2027.",
   "access": [
    "Voiture : A54 sortie Arles centre (depuis Paris par A7/A9, depuis l'Italie par A7, depuis l'Espagne par A9) ; 3 500 places payantes en centre-ville",
@@ -9098,7 +9399,9 @@
    "Billets aussi à la librairie Actes Sud et à l'office de tourisme d'Arles, ou sur place 30 minutes à 1 h avant les concerts selon les places",
    "Le carré réservé au Théâtre antique garde la place assise jusqu'à l'entracte",
    "Pass Culture, e-PASS JEUNE et carte CJeune de Provence acceptés",
-   "Accompagnateur gratuit pour les personnes en situation de handicap, sur demande à billetterie@suds-arles.com"
+   "Accompagnateur gratuit pour les personnes en situation de handicap, sur demande à billetterie@suds-arles.com",
+   "Centre historique fermé aux voitures ; les lieux hors centre (ENSP, abbaye de Montmajour, Alyscamps) ont des parkings proches",
+   "Portes 1 h avant au Théâtre antique, 30 min ailleurs ; on peut sortir et revenir pendant un concert"
   ],
   "official": "https://www.suds-arles.com/",
   "sources": [
@@ -9117,6 +9420,14 @@
    [
     "Facebook officiel Les Suds, à Arles (dates 2027)",
     "https://www.facebook.com/sudsarles/"
+   ],
+   [
+    "Les Suds, à Arles : pass 2027",
+    "https://www.suds-arles.com/billetterie/fr/2027/festival/pass"
+   ],
+   [
+    "Les Suds, à Arles : accessibilité",
+    "https://www.suds-arles.com/festival-2/accessibilite-2/"
    ]
   ],
   "visiteurs": null,
@@ -9137,6 +9448,10 @@
    [
     "Accessibilité",
     "https://www.suds-arles.com/festival-2/accessibilite-2/"
+   ],
+   [
+    "Pass 2027",
+    "https://www.suds-arles.com/billetterie/fr/2027/festival/pass"
    ]
   ],
   "geo": [
@@ -10374,7 +10689,8 @@
    "Le Théâtre de la Citadelle n'est pas accessible en fauteuil roulant : réserver auprès de la billetterie (04 92 61 06 00)",
    "Buvette ouverte dès 20 h avant les spectacles (boissons seulement)",
    "Billets ni repris ni échangés, remboursés seulement si l'organisateur annule",
-   "Hébergement : office de tourisme Sisteron Buëch, 04 92 61 36 50"
+   "Hébergement : office de tourisme Sisteron Buëch, 04 92 61 36 50",
+   "Billetterie à l'année : 1 allée de Verdun à Sisteron, 04 92 61 06 00, en semaine"
   ],
   "official": "https://www.nuitsdelacitadelle.fr/",
   "sources": [
@@ -10393,6 +10709,10 @@
    [
     "Nuits de la Citadelle : infos pratiques",
     "https://www.nuitsdelacitadelle.fr/informations-pratiques/"
+   ],
+   [
+    "Nuits de la Citadelle : nous trouver",
+    "https://www.nuitsdelacitadelle.fr/nous-trouver"
    ]
   ],
   "visiteurs": null,
@@ -10409,6 +10729,10 @@
    [
     "Informations pratiques",
     "https://www.nuitsdelacitadelle.fr/informations-pratiques/"
+   ],
+   [
+    "Nous trouver",
+    "https://www.nuitsdelacitadelle.fr/nous-trouver"
    ]
   ],
   "geo": [
@@ -10587,12 +10911,17 @@
   "access": [
    "Festival sur l'esplanade des Chais Magelis, à Angoulême",
    "Parking de Bourgine à 700 m (9 min à pied)",
-   "Gare d'Angoulême desservie depuis Bordeaux, La Rochelle, Poitiers, Saintes et Paris"
+   "Gare d'Angoulême desservie depuis Bordeaux, La Rochelle, Poitiers, Saintes et Paris",
+   "Bus lignes 3 et 5, arrêt « Pôle Image » ; depuis la gare, 20 à 25 minutes à pied",
+   "En voiture : environ 35 min depuis Cognac ou Ruffec, 1 h 30 depuis Bordeaux, Poitiers, Limoges ou Périgueux ; covoiturage encouragé (édition 2026)",
+   "Entrée rue des Papetiers par le hall des Chais Magelis ; la passerelle Magelis étant fermée, passer par le pont Saint-Cybard (édition 2026)"
   ],
   "tips": [
    "Pique-niques et bouteilles interdits sur le site",
    "Gourdes vides autorisées, fontaines à eau sur place",
-   "Parking vélos et parking PMR près de l'entrée"
+   "Parking vélos et parking PMR près de l'entrée",
+   "Animaux interdits sur le site, même en laisse",
+   "Solde de la carte cashless remboursable en ligne après le festival (2 € minimum)"
   ],
   "official": "https://www.angouleme-tourisme.com/en/agenda/les-festivals/musiques-metisses/",
   "sources": [
@@ -10623,7 +10952,13 @@
    45.6458,
    0.145
   ],
-  "lineup_edition": "2026"
+  "lineup_edition": "2026",
+  "liens": [
+   [
+    "Infos pratiques (accès, parkings, accessibilité)",
+    "https://www.musiques-metisses.com/infos-pratiques/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -11133,16 +11468,19 @@
    "Anchi Mai"
   ],
   "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
-  "about": "Festival de musique classique à Colmar, chaque début juillet. Il est organisé par l'Office de Tourisme de Colmar et sa région, sous la direction artistique d'Alain Altinoglu. Tous les concerts ont lieu dans des bâtiments historiques, et le Koïfhus sert de maison du festival pendant ses deux semaines.",
+  "about": "Festival de musique classique de Colmar, au début de juillet. Né en 1979, il devient international en 1989 sous la direction de Vladimir Spivakov ; il est organisé par l'Office de tourisme de Colmar, avec Alain Altinoglu à la direction artistique. Les concerts ont lieu dans des bâtiments historiques (église Saint-Matthieu, théâtre municipal, Koïfhus, qui sert de maison du festival).",
   "access": [
    "Théâtre municipal (3 rue des Unterlinden) : A35 sortie « Colmar Centre », parking Rapp à 5 minutes à pied ; bus A, B, C, D ou F arrêt Théâtre (8 minutes depuis la gare)",
    "Église Saint-Matthieu (3 Grand Rue) : parkings Jeanne-d'Arc, Montagne Verte ou Saint-Josse ; bus A ou B arrêt Vauban",
    "Koïfhus (29 Grand Rue) : navette Cœur de Ville arrêt Koïfhus, du lundi au samedi de 9 h à 19 h",
-   "Depuis la gare : 15 à 18 minutes à pied, ou Vélo Fluo en libre-service"
+   "Depuis la gare : 15 à 18 minutes à pied, ou Vélo Fluo en libre-service",
+   "Théâtre municipal : navette Cœur de Ville, arrêt Unterlinden à une minute à pied (lundi au samedi, 9 h – 19 h) ; horaires sur trace-colmar.fr"
   ],
   "tips": [
    "Les dimanches et le 14 juillet, la navette Cœur de Ville ne circule pas et les bus ont des horaires réduits",
-   "Concerts à 12 h 30 (jeunes talents) et à 18 h, en plus des grandes soirées : de quoi assister à plusieurs concerts dans la journée"
+   "Concerts à 12 h 30 (jeunes talents) et à 18 h, en plus des grandes soirées : de quoi assister à plusieurs concerts dans la journée",
+   "Concerts du soir à l'église Saint-Matthieu (750 places), de 18 h au théâtre municipal (400 places), de 12 h 30 au Koïfhus (200 places) (édition 2026)",
+   "Billets et informations au Koïfhus pendant le festival ; bureau au 8 rue Kléber, 03 89 20 68 97"
   ],
   "official": "https://www.festival-colmar.com/en/",
   "sources": [
@@ -11161,6 +11499,18 @@
    [
     "Festival international de Colmar : programmation (site officiel)",
     "https://www.festival-colmar.com/en/the-festival/the-artistic-director"
+   ],
+   [
+    "Festival de Colmar : présentation",
+    "https://www.festival-colmar.com/en/the-festival"
+   ],
+   [
+    "Festival de Colmar : lieux de concert",
+    "https://www.festival-colmar.com/en/the-festival/concert-venues"
+   ],
+   [
+    "Festival de Colmar : venir au festival",
+    "https://www.festival-colmar.com/en/the-festival/how-do-i-get-to-the-festival"
    ]
   ],
   "visiteurs": null,
@@ -11177,6 +11527,14 @@
    [
     "Billetterie et programme",
     "https://www.festival-colmar.com/fr/billetterie"
+   ],
+   [
+    "Lieux de concert",
+    "https://www.festival-colmar.com/en/the-festival/concert-venues"
+   ],
+   [
+    "Venir au festival",
+    "https://www.festival-colmar.com/en/the-festival/how-do-i-get-to-the-festival"
    ]
   ],
   "geo": [
@@ -12803,7 +13161,8 @@
    "Achète uniquement sur les points de vente officiels (Digitick, boutique NJP, billetteries des salles, Destination Nancy place Stanislas) ; une bourse de revente officielle ouvre en septembre.",
    "Tu as entre 13 et 30 ans ? Le tarif réduit s'applique sur présentation d'un justificatif à l'entrée.",
    "Des bouchons d'oreilles sont distribués gratuitement, au stand prévention devant le Chapiteau.",
-   "Garde ton bracelet cashless : son code au dos sert à demander le remboursement du solde après le festival, sans frais, dans un délai limité."
+   "Garde ton bracelet cashless : son code au dos sert à demander le remboursement du solde après le festival, sans frais, dans un délai limité.",
+   "Interdits sur le site : alcool apporté, verre, aérosols, parapluies non rétractables, poussettes, chaises pliantes ; bagagerie pour les sacs volumineux et les casques"
   ],
   "official": "https://nancyjazzpulsations.com/",
   "sources": [
@@ -12834,6 +13193,10 @@
    [
     "Page Facebook officielle : bilan 2026 et rendez-vous 2027",
     "https://www.facebook.com/nancyjazzpulsationsfestival/posts/%C3%A7a-y-est-octobre-est-pass%C3%A9-et-njp-avec-pendant-deux-belles-semaines-le-festival/1636387327956670/"
+   ],
+   [
+    "Nancy Jazz Pulsations : sécurité et objets interdits",
+    "https://nancyjazzpulsations.com/securite-objets-interdits/"
    ]
   ],
   "visiteurs": null,
@@ -13571,9 +13934,47 @@
   "prices_note": "Édition 2027 (15e, 15–16 mai) : site officiel relevé le 12/12/2026. Les prix en ligne (vagues successives sur Shotgun, pass 2 jours, camping, VIP) ne s'affichent que dans le module de vente et n'ont pas pu être lus ; la page mélange encore des mentions 2026, à revérifier.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
-  "about": "Festival de musique électronique à Paris.",
+  "lineup": [
+   "Etienne de Crécy",
+   "Worakls",
+   "Fakear",
+   "Kobosil",
+   "Eczodia",
+   "999999999",
+   "Creeds",
+   "LB aka Labat",
+   "Schrotthagen",
+   "Somewhen",
+   "NTO",
+   "Ogazón",
+   "Paramida",
+   "Vendex",
+   "2hot2play",
+   "Alycia Bezgo",
+   "Bérou",
+   "DJ Schnake",
+   "Eshka",
+   "Meyem",
+   "Nyco",
+   "Parallelle",
+   "Piazza",
+   "Thelma",
+   "Urumi",
+   "Yenkov",
+   "25emeheure",
+   "Agathe Mougin",
+   "Automatic Writing",
+   "Bella Claxton",
+   "Emma B",
+   "Gabrielle Kwarteng",
+   "Iman Janes",
+   "Maco Maria",
+   "Pureblast",
+   "Two Dots",
+   "Vel"
+  ],
+  "lineup_note": "Programmation de la 15e édition (15 – 16 mai 2027) publiée sur le site officiel, relevé du 12/12/2026 ; d'autres noms sont annoncés.",
+  "about": "Festival de musique électronique en plein air né en 2013 au lac de Torcy (Seine-et-Marne), à une vingtaine de minutes de Paris. Il annonce pour 2027 quatre scènes (Beach Stage au bord du lac, Digital Stage, La Kasbah, La Pampa en forêt), 80 artistes et un camping d'environ 1 500 places.",
   "access": [
    "Le festival a lieu sur l'île de loisirs de Vaires-Torcy (route de Lagny, 77200 Torcy), en Seine-et-Marne.",
    "Navettes en continu depuis la gare RER A de Torcy : le bracelet navette se récupère à la gare (samedi 12 h–1 h, dimanche 4 h–6 h et 12 h–1 h, lundi 4 h–6 h).",
@@ -13584,7 +13985,8 @@
    "Arrive avant 15 h si ton billet est un tarif « avant 15 h », sinon 15 € de supplément.",
    "Paiement cashless aux bars (bracelet remis à l'entrée, 1,50 € d'activation) ; food trucks et merch par carte uniquement. Remboursement du solde du 1er au 5 juin.",
    "Sac à dos de 38 L maximum, écocup et gourde vides acceptées ; pas d'aérosols, de verre ni de nourriture extérieure.",
-   "Mineurs seulement accompagnés d'un parent ; entrée gratuite jusqu'à 12 ans inclus."
+   "Mineurs seulement accompagnés d'un parent ; entrée gratuite jusqu'à 12 ans inclus.",
+   "Horaires 2027 : de 13 h à 5 h les deux jours"
   ],
   "official": "https://marvellous-island.fr/",
   "sources": [
@@ -13603,6 +14005,10 @@
    [
     "Site officiel : billetterie 2027",
     "https://marvellous-island.fr/billetterie/"
+   ],
+   [
+    "Marvellous Island : site officiel (édition 2027)",
+    "https://marvellous-island.fr/"
    ]
   ],
   "visiteurs": null,
@@ -13628,7 +14034,8 @@
     "Cashless",
     "https://marvellous-island.fr/cashless/"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -17198,7 +17605,10 @@
   "lineup_note": "Édition 2026 (thème « Rencontre avec la Pologne »), d'après la fiche de l'office de tourisme du Pays de Sommières et le bilan d'Objectif Gard du 02/08/2026.",
   "about": "Festival de jazz créé en 1993 dans le village de Junas, dans le Gard, entre Nîmes et Montpellier, dont les concerts du soir se jouent dans le cadre minéral des anciennes carrières. Chaque édition invite un pays (la Pologne en 2026) et ajoute des concerts gratuits dans le village, des stages et une saison de concerts l'hiver.",
   "access": [
-   "Parking à proximité et dépose possible devant le site ; site accessible en fauteuil roulant, avec ou sans aide, d'après la fiche de l'office de tourisme."
+   "Parking à proximité et dépose possible devant le site ; site accessible en fauteuil roulant, avec ou sans aide, d'après la fiche de l'office de tourisme.",
+   "Pas de gare à Junas : la plus proche est Vergèze-Codognan (environ 12 km), puis Gallargues, Lunel, Baillargues",
+   "Bus liO 136 et 141 vers Sommières ; Sommières est à environ 3,7 km à pied",
+   "Covoiturage via Togetzer : une boisson offerte par passager dès 4 personnes dans la voiture"
   ],
   "tips": [
    "Les concerts gratuits du village (place de l'Avenir, temple) permettent de goûter au festival sans billet.",
@@ -17222,6 +17632,10 @@
    [
     "Gard Tourisme / office de tourisme du Pays de Sommières, édition 2026",
     "https://www.tourismegard.com/fr/fiche/fete-et-manifestation/festival-jazz-a-junas-junas_TFO7830174/"
+   ],
+   [
+    "Jazz à Junas : infos pratiques",
+    "https://www.jazzajunas.fr/infos/"
    ]
   ],
   "visiteurs": 4000,
@@ -17230,7 +17644,12 @@
   "name": "Jazz à Junas",
   "city": "Junas",
   "country": "France",
-  "liens": [],
+  "liens": [
+   [
+    "Infos pratiques et accès",
+    "https://www.jazzajunas.fr/infos/"
+   ]
+  ],
   "geo": [
    43.7589,
    4.1204

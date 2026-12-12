@@ -1247,12 +1247,20 @@
   "releve": "2026-12-11"
  },
  "jazz-a-juan": {
-  "edition": "2026",
+  "restauration": [
+   "Espace « Sous les Pins » près de la scène, restauration rapide dès 19 h.",
+   "https://jazzajuan.com/en/useful-information/eat-and-sleep/"
+  ],
   "parking": [
    "Parking payant du Palais des Congrès et autres parkings payants proches, avec quelques places PMR.",
    "https://jazzajuan.com/en/useful-information/"
   ],
-  "releve": "2026-12-04"
+  "consigne": [
+   "Pas de casiers ni de vestiaire ; seuls les casques se laissent à l'entrée.",
+   "https://jazzajuan.com/en/useful-information/a-word-about-security/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "jazz-a-junas": {
   "restauration": [
@@ -1326,7 +1334,14 @@
   ]
  },
  "jazz-in-marciac": {
-  "edition": "2027",
+  "bar": [
+   "Bar et bar à champagne à l'entracte, avec assiettes à partager.",
+   "https://jazzinmarciac.com/le-journal/la-table-de-jim"
+  ],
+  "restauration": [
+   "Restaurant La Table de JIM sur le site du chapiteau, ouvert sans billet de concert.",
+   "https://jazzinmarciac.com/le-journal/la-table-de-jim"
+  ],
   "parking": [
    "Parking PSH accessible après préinscription.",
    "https://www.jazzinmarciac.com/accessibilite"
@@ -1335,6 +1350,11 @@
    "Préinscription en ligne, puis réservation de la place de parking PSH.",
    "https://www.jazzinmarciac.com/accessibilite"
   ],
+  "cashless": [
+   "Carte cashless rechargeable sur place ; cartes bancaires acceptées ; solde remboursable en ligne.",
+   "https://jazzinmarciac.com/le-journal/cashless"
+  ],
+  "edition": "2027",
   "releve": "2026-12-04"
  },
  "jazz-middelheim": {
@@ -1629,11 +1649,18 @@
    "Bars avec gobelets réutilisables consignés.",
    "https://www.festival-les-escales.com/faq/"
   ],
+  "restauration": [
+   "Restauration tenue par des associations, cuisines du monde, produits bio ou locaux.",
+   "https://www.festival-les-escales.com/pratique/"
+  ],
   "eau": [
    "Gourde vide de moins de 75 cl acceptée.",
    "https://www.festival-les-escales.com/faq/"
   ],
-  "edition": "2027",
+  "camping": [
+   "Pas de camping du festival ; l'organisation cite quatre campings voisins.",
+   "https://www.festival-les-escales.com/pratique/"
+  ],
   "parking": [
    "Pas de parking réservé au festival, parkings payants en centre-ville.",
    "https://www.festival-les-escales.com/pratique/"
@@ -1642,11 +1669,12 @@
    "Demande écrite avant le festival ou au point info près de l'entrée.",
    "https://www.festival-les-escales.com/accessibilite/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Restauration tenue par des associations, cuisines du monde, produits bio ou locaux.",
-   "https://www.festival-les-escales.com/pratique/"
-  ]
+  "cashless": [
+   "Bracelet cashless obligatoire, rechargeable en ligne ou sur place, remboursé après le festival.",
+   "https://www.festival-les-escales.com/cashless/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-04"
  },
  "les-gens-d-ere": {
   "bar": [
@@ -1713,7 +1741,18 @@
   "releve": "2026-12-11"
  },
  "les-siestes-electroniques": {
-  "edition": "2026",
+  "bar": [
+   "Bar de produits locaux.",
+   "https://www.les-siestes.com/25-ans-de-siestes/"
+  ],
+  "restauration": [
+   "Restauration végane sur place.",
+   "https://www.les-siestes.com/25-ans-de-siestes/"
+  ],
+  "animations": [
+   "Ateliers, stands, espace d'écoute, concert pour enfants le samedi.",
+   "https://www.les-siestes.com/25-ans-de-siestes/"
+  ],
   "parking": [
    "Parkings-relais du métro B conseillés (Borderouge ou Ramonville).",
    "https://www.les-siestes.com/accessibilite/"
@@ -1722,7 +1761,8 @@
    "Jardin accessible en fauteuil avec toilettes adaptées ; demande particulière par e-mail (adresse sur la page officielle).",
    "https://www.les-siestes.com/accessibilite/"
   ],
-  "releve": "2026-12-04"
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "les-solidarites": {
   "parking": [
@@ -1745,16 +1785,36 @@
   "releve": "2026-12-04"
  },
  "les-trans-musicales": {
+  "bar": [
+   "Bars dans chaque hall ; gobelet consigné 1 €.",
+   "https://www.lestrans.com/le-festival/infos-pratiques/faq-trans-musicales-publics/"
+  ],
+  "restauration": [
+   "Stands de restauration variés dans le Hall 3 du Parc Expo.",
+   "https://www.lestrans.com/article/restauration-aux-trans-musicales-2026-au-menu-cette-annee/"
+  ],
+  "eau": [
+   "Points d'eau sur la place des fêtes, aux bars des halls et à l'entrée des toilettes.",
+   "https://www.lestrans.com/le-festival/infos-pratiques/faq-trans-musicales-publics/"
+  ],
+  "parking": [
+   "Parking public du Parc Expo, porte A.",
+   "https://www.lestrans.com/le-festival/infos-pratiques/venir-au-festival/"
+  ],
+  "pmr": [
+   "Entrée séparée, comptoirs adaptés, plateformes aux halls 4, 5 et 8, navettes Handistar depuis le centre.",
+   "https://www.lestrans.com/le-festival/infos-pratiques/accessibilite/"
+  ],
+  "consigne": [
+   "Seul l'équipement des cyclistes (casque, gilet, sacoches) se dépose en consigne.",
+   "https://www.lestrans.com/le-festival/infos-pratiques/faq-trans-musicales-publics/"
+  ],
   "cashless": [
    "Au Parc Expo, tous les achats en cashless, rechargeable en ligne ou sur place.",
    "https://www.lestrans.com/le-festival/infos-pratiques/cashless/"
   ],
   "edition": "2026",
-  "releve": "2026-12-04",
-  "restauration": [
-   "Stands de restauration variés dans le Hall 3 du Parc Expo.",
-   "https://www.lestrans.com/article/restauration-aux-trans-musicales-2026-au-menu-cette-annee/"
-  ]
+  "releve": "2026-12-12"
  },
  "lokerse-feesten": {
   "camping": [
@@ -1807,6 +1867,30 @@
   ],
   "edition": "2026",
   "releve": "2026-12-11"
+ },
+ "marsatac": {
+  "bar": [
+   "Bières de microbrasserie et vins ; gobelet réutilisable prêté, 2 € s'il est perdu.",
+   "https://marsatac.com/infos-pratiques/"
+  ],
+  "restauration": [
+   "Food-trucks avec options végétariennes ; nourriture extérieure interdite.",
+   "https://marsatac.com/infos-pratiques/"
+  ],
+  "eau": [
+   "Bars à eau gratuits en libre-service.",
+   "https://marsatac.com/infos-pratiques/"
+  ],
+  "pmr": [
+   "File dédiée, zone de repos, gradins surélevés près des scènes, gilets vibrants, accompagnateur gratuit avec la CMI.",
+   "https://marsatac.com/infos-pratiques/accessibilite"
+  ],
+  "cashless": [
+   "Carte bancaire ou cashless, rechargeable sur place, y compris en espèces.",
+   "https://marsatac.com/infos-pratiques/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "marseille-jazz-des-cinq-continents": {
   "pmr": [
@@ -1940,16 +2024,20 @@
    "Stand prévention devant le Chapiteau, avec bouchons d'oreilles gratuits.",
    "https://nancyjazzpulsations.com/prevention/"
   ],
-  "cashless": [
-   "Paiement par bracelet cashless ; le solde non utilisé se fait rembourser en ligne, sans frais, pendant quelques semaines après le festival (19 octobre – 9 novembre en 2026).",
-   "https://nancyjazzpulsations.com/cashless/"
-  ],
-  "edition": "2026",
   "pmr": [
    "Plateforme réservée sous le Chapiteau avec bracelet à retirer au point info et équipe de bénévoles dédiée ; places adaptées à réserver auprès de la salle Poirel et du théâtre de la Manufacture ; stationnement PMR gratuit sur demande et dépose-minute.",
    "https://nancyjazzpulsations.com/accessibilite/"
   ],
-  "releve": "2026-12-11"
+  "consigne": [
+   "Bagagerie pour les sacs volumineux et les casques de moto ou de vélo.",
+   "https://nancyjazzpulsations.com/securite-objets-interdits/"
+  ],
+  "cashless": [
+   "Paiement par bracelet cashless ; le solde non utilisé se fait rembourser en ligne, sans frais, pendant quelques semaines après le festival (19 octobre – 9 novembre en 2026).",
+   "https://nancyjazzpulsations.com/cashless/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "nice-jazz-festival": {
   "bar": [
