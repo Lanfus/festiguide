@@ -55,7 +55,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .c-points circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5}
 @keyframes carte{from{opacity:0}}
 @media (min-width:980px){
-.carte{right:max(0px,calc((100% - 1120px)/2));height:calc(100% - 40px);max-height:640px;opacity:1}
+.carte{--W:min(1120px,100%);--T:min(660px,calc((var(--W) - 40px)*.58));right:auto;left:calc((100% - var(--W))/2 + 60px + var(--T));width:calc(var(--W) - 20px - var(--T));height:auto;max-height:min(640px,calc(100% - 40px));opacity:1}
 .hero .wrap>*{max-width:min(660px,58%)}
 }
 .hero .wrap{position:relative;z-index:1}
