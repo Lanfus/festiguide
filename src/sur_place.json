@@ -12,11 +12,14 @@
   "releve": "2026-12-11"
  },
  "aluna-festival": {
+  "restauration": [
+   "Plus de 40 stands entre le Village Gourmand et le Village Météore : cuisine locale, végétarienne, du monde, desserts.",
+   "https://aluna-festival.fr/infos-pratiques-festival-ardeche/"
+  ],
   "camping": [
    "Une trentaine de campings partenaires à moins de 30 km.",
    "https://aluna-festival.fr/camping-partenaires-festival-ardeche/"
   ],
-  "edition": "2027",
   "parking": [
    "Parkings gratuits dans Ruoms, fléchés.",
    "https://aluna-festival.fr/venir-au-festival/"
@@ -25,7 +28,12 @@
    "Questionnaire d'inscription PMR/PSH à remplir, puis la billetterie recontacte pour finaliser la réservation.",
    "https://aluna-festival.fr/pmr-psh/"
   ],
-  "releve": "2026-12-04"
+  "cashless": [
+   "Paiement uniquement en cashless (bracelet ou carte), rechargeable en ligne.",
+   "https://aluna-festival.fr/infos-pratiques-festival-ardeche/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "antilliaanse-feesten": {
   "eau": [
@@ -417,15 +425,10 @@
    "Buvettes sur le site, paiement cashless uniquement.",
    "https://dreamnation.fr/faq-2/"
   ],
-  "cashless": [
-   "Bracelet cashless, seul moyen de paiement.",
-   "https://dreamnation.fr/cashless/"
-  ],
-  "consigne": [
-   "Casiers vestiaires en libre-service, en nombre limité.",
+  "restauration": [
+   "Stands de nourriture sur le site.",
    "https://dreamnation.fr/faq-2/"
   ],
-  "edition": "2026",
   "parking": [
    "Parking sur place.",
    "https://dreamnation.fr/faq-2/"
@@ -434,11 +437,16 @@
    "Présenter sa carte d'invalidité et sa carte de stationnement avec le billet.",
    "https://dreamnation.fr/faq-2/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Stands de nourriture sur le site.",
+  "consigne": [
+   "Casiers vestiaires en libre-service, en nombre limité.",
    "https://dreamnation.fr/faq-2/"
-  ]
+  ],
+  "cashless": [
+   "Bracelet cashless, seul moyen de paiement.",
+   "https://dreamnation.fr/cashless/"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "durbuy-rock-festival": {
   "bar": [
@@ -540,11 +548,6 @@
   ]
  },
  "europavox": {
-  "cashless": [
-   "Pas d'espèces : carte bancaire, paiement mobile, ou carte prépayée échangée à l'entrée.",
-   "https://www.europavoxfestivals.com/faq/faq-sur-place/"
-  ],
-  "edition": "2027",
   "parking": [
    "Places de stationnement PSH à réserver en contactant le festival.",
    "https://www.europavoxfestivals.com/faq/faq-accessibilite/"
@@ -553,7 +556,12 @@
    "Billet accompagnant gratuit sur demande et une personne dédiée au handicap avant et pendant le festival.",
    "https://www.europavoxfestivals.com/faq/faq-accessibilite/"
   ],
-  "releve": "2026-12-04"
+  "cashless": [
+   "Pas d'espèces : carte bancaire, paiement mobile, ou carte prépayée échangée à l'entrée.",
+   "https://www.europavoxfestivals.com/faq/faq-sur-place/"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "extrema-outdoor": {
   "camping": [
@@ -655,6 +663,14 @@
    "https://www.festivalberlioz.com/venir-au-festival/"
   ]
  },
+ "festival-d-aix-en-provence": {
+  "parking": [
+   "Parkings-relais gardés aux entrées de la ville, reliés au centre par des navettes gratuites.",
+   "https://www.festival-aix.com/en/information/your-stay-aix"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
+ },
  "festival-d-ambronay": {
   "edition": "2026",
   "parking": [
@@ -680,7 +696,14 @@
   "releve": "2026-12-11"
  },
  "festival-de-carcassonne": {
-  "edition": "2026",
+  "restauration": [
+   "Sandwich ou nourriture dans son emballage d'origine autorisés ; boissons vendues sur place.",
+   "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
+  ],
+  "eau": [
+   "Petites bouteilles d'eau de 50 cl acceptées sans bouchon ; boissons vendues sur place.",
+   "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
+  ],
   "parking": [
    "Parkings municipaux près des entrées de la Cité.",
    "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
@@ -689,11 +712,8 @@
    "Parking réservé près du Théâtre et entrée avec rampe vers les places PMR ; demande de place ou d'accueil à la billetterie officielle.",
    "https://www.festivaldecarcassonne.fr/article-page/accueil-des-personnes-mobilite-reduite"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Sandwich ou nourriture dans son emballage d'origine autorisés ; boissons vendues sur place.",
-   "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
-  ]
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "festival-de-cornouaille": {
   "bar": [
@@ -875,15 +895,22 @@
    "Bars sur le site et au camping, paiement en Gwenneg.",
    "https://www.festivalduboutdumonde.com/preparer-ma-venue/gwenneg"
   ],
+  "restauration": [
+   "23 stands de cuisines du monde, chacun avec au moins un plat végétarien.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/manger"
+  ],
+  "eau": [
+   "Points d'eau potable gratuits ; gourde acceptée vide à l'entrée.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/manger"
+  ],
+  "animations": [
+   "La Lolotte, chapiteau des enfants : arts de la rue, fabrication d'instruments, maquillage.",
+   "https://www.festivalduboutdumonde.com/sur-place"
+  ],
   "camping": [
    "Camping adapté réservé, avec sanitaires et douches accessibles.",
    "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
   ],
-  "cashless": [
-   "Monnaie du festival (Gwenneg) à charger en espèces ou par carte ; pas de distributeur sur place.",
-   "https://www.festivalduboutdumonde.com/preparer-ma-venue/gwenneg"
-  ],
-  "edition": "2027",
   "parking": [
    "Parking réservé aux personnes handicapées avec entrée dédiée.",
    "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
@@ -892,7 +919,16 @@
    "Demandes auprès du bureau du festival à partir de mai.",
    "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
   ],
-  "releve": "2026-12-04"
+  "consigne": [
+   "Consignes gratuites à l'entrée du camping et de l'espace concerts.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/entrer"
+  ],
+  "cashless": [
+   "Monnaie du festival (Gwenneg) à charger en espèces ou par carte ; pas de distributeur sur place.",
+   "https://www.festivalduboutdumonde.com/preparer-ma-venue/gwenneg"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-12"
  },
  "festival-du-chant-de-marin": {
   "bar": [
@@ -902,6 +938,10 @@
   "restauration": [
    "Des stands de restauration sont présents sur le site.",
    "https://www.paimpol-festival.bzh/infos-pratiques/benevoles/"
+  ],
+  "eau": [
+   "Eau gratuite au Bar à eau de l'espace Prévention, quai Morand.",
+   "https://www.paimpol-festival.bzh/infos-pratiques/prevention-accessibilite/"
   ],
   "animations": [
    "Environ 200 bateaux du patrimoine font escale dans le port de Paimpol.",
@@ -924,7 +964,7 @@
    "https://www.paimpol-festival.bzh/infos-pratiques/f-a-q/"
   ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "festival-du-roi-arthur": {
   "camping": [
@@ -1101,6 +1141,13 @@
    "https://freemusic-festival.com/infos-pratiques/"
   ],
   "releve": "2026-12-04"
+ },
+ "gaume-jazz-festival": {
+  "camping": [
+   "Pas de camping sur le site de Rossignol ; campings voisins à Tintigny, Marbehan, Chiny, Florenville et Neufchâteau.",
+   "https://www.gaume-jazz.com/se-loger/"
+  ],
+  "releve": "2026-12-12"
  },
  "gent-jazz": {
   "edition": "2027",
@@ -1318,20 +1365,24 @@
    "Bar du théâtre ouvert jusqu'à 1 h et bar au Magic Mirrors pendant les concerts.",
    "https://www.jazzsouslespommiers.com/infos-pratiques/"
   ],
-  "consigne": [
-   "Vestiaire gratuit square de l'Évêché, avec point de recharge pour téléphone.",
+  "restauration": [
+   "Trois espaces de restauration en ville, avec animations musicales.",
    "https://www.jazzsouslespommiers.com/infos-pratiques/"
   ],
   "eau": [
    "Deux fontaines à eau au village de Gaulle ; gourdes aussi remplies aux bars.",
    "https://www.jazzsouslespommiers.com/infos-pratiques/"
   ],
-  "edition": "2026",
-  "releve": "2026-12-04",
-  "restauration": [
-   "Trois espaces de restauration en ville, avec animations musicales.",
+  "pmr": [
+   "Salles accessibles en fauteuil sauf le concert-promenade, boucles magnétiques au théâtre, accompagnateur à demi-tarif, places réservées aux titulaires de la CMI stationnement (rue de la Mission).",
+   "https://www.jazzsouslespommiers.com/accessibilite/"
+  ],
+  "consigne": [
+   "Vestiaire gratuit square de l'Évêché, avec point de recharge pour téléphone.",
    "https://www.jazzsouslespommiers.com/infos-pratiques/"
-  ]
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "jazzdor": {
   "edition": "2026",
@@ -1390,7 +1441,10 @@
    "Buvette sur la placette du festival.",
    "https://www.festival-piano.com/fpr_editorial/votre-sejour/"
   ],
-  "edition": "2026",
+  "restauration": [
+   "Food trucks et spécialités régionales sur la placette, deux heures avant le concert du soir.",
+   "https://www.festival-piano.com/fpr_editorial/votre-sejour/"
+  ],
   "parking": [
    "Parking PMR/PSH sur réservation près de l'entrée nord-est.",
    "https://www.festival-piano.com/fpr_editorial/accessibilite/"
@@ -1399,11 +1453,8 @@
    "Demande de réservation par formulaire sur la page officielle.",
    "https://www.festival-piano.com/fpr_editorial/accessibilite/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Food trucks et spécialités régionales sur la placette, deux heures avant le concert du soir.",
-   "https://www.festival-piano.com/fpr_editorial/votre-sejour/"
-  ]
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "la-route-du-rock": {
   "consigne": [
@@ -1964,11 +2015,10 @@
    "Stands de boissons sur le site.",
    "https://www.nicejazzfest.fr/en/faq"
   ],
-  "consigne": [
-   "Casiers à l'entrée du festival.",
+  "restauration": [
+   "Chapiteaux de restauration et food trucks sur le site.",
    "https://www.nicejazzfest.fr/en/faq"
   ],
-  "edition": "2026",
   "parking": [
    "Stationnement dans la rue ou les parkings proches.",
    "https://www.nicejazzfest.fr/en/accessibilite"
@@ -1977,11 +2027,16 @@
    "Formulaire d'accueil dédié aux personnes en situation de handicap.",
    "https://www.nicejazzfest.fr/en/accessibilite"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Chapiteaux de restauration et food trucks sur le site.",
+  "consigne": [
+   "Casiers à l'entrée du festival.",
    "https://www.nicejazzfest.fr/en/faq"
-  ]
+  ],
+  "cashless": [
+   "Espèces et carte acceptées sur les stands, sans distributeur sur le site.",
+   "https://www.nicejazzfest.fr/en/faq"
+  ],
+  "edition": "2026",
+  "releve": "2026-12-12"
  },
  "no-logo-festival": {
   "animations": [
@@ -2092,7 +2147,7 @@
    "https://www.nuitsdusud.com/faq/"
   ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-12"
  },
  "nuits-sonores": {
   "edition": "2027",
