@@ -2646,20 +2646,26 @@
   "last_label": "Édition 2026 (23e)",
   "last_dates": "13 – 17 mai 2026",
   "lineup": [
-   "Carl Craig b2b Seth Troxler",
-   "Ben Klock",
-   "Four Tet",
-   "Amelie Lens",
-   "808 State",
-   "Acid Arab",
-   "HAAi",
-   "Rødhåd",
-   "James Holden",
-   "Ivan Smagghe",
-   "Roza Terenzi",
-   "rRoxymore"
+   "Moodymann",
+   "Adam Beyer",
+   "Noisia",
+   "Overmono (DJ set)",
+   "Modeselektor",
+   "KI/KI",
+   "DJ Hell b2b Marcel Dettmann",
+   "Nightmares On Wax et Adrian Sherwood",
+   "Eris Drew & Octo Octa (Alchemical Sisters)",
+   "The Bug vs Ghost Dubs",
+   "Chloé Caillet b2b Traumer",
+   "Demdike Stare b2b Zohar",
+   "Adiel b2b Garçon",
+   "The Hacker b2b Zaatar",
+   "Skee Mask b2b Zenker Brothers",
+   "Low Jack",
+   "IDIOTAPE",
+   "Deena Abdelwahed & Mala Femmina"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé à la mi-novembre 2026. Noms de l'édition 2026, qui a réuni environ 98 000 personnes, tous sites complets.",
+  "lineup_note": "Premiers noms de la 24e édition (5–9 mai 2027), annoncés le 3 décembre 2026 et relayés le même jour par Konbini et Lyon Clubbing : seuls les noms cités par les deux médias sont repris ici. D'autres noms suivront. L'édition 2026 avait réuni environ 98 000 personnes.",
   "about": "Festival et convention des cultures électroniques, réparti entre plusieurs lieux de Lyon et de La Mulatière. Il alterne Days en journée, Nuits en ville et une Closing Day.",
   "access": [
    "Les Grandes Locos, rue Gabriel Péri, 69350 La Mulatière, pour les Days et la Closing Day",
@@ -2684,6 +2690,14 @@
    [
     "JDS : programme et tarifs de référence",
     "https://www.jds.fr/lyon/manifestations/festival/nuits-sonores-a-lyon-170548_A"
+   ],
+   [
+    "Konbini : premiers noms de Nuits sonores 2027 (3 décembre 2026)",
+    "https://www.konbini.com/lifestyle/les-nuits-sonores-2027-programment-moodymann-noisia-et-merzbow-prepare-toi-a-ne-pas-dormir"
+   ],
+   [
+    "Lyon Clubbing : premiers noms de Nuits sonores 2027 (3 décembre 2026)",
+    "https://www.lyonclubbing.com/article/14252/nuits-sonores-2027-noisia-moodymann-et-ki-ki-parmi-les-premiers-noms"
    ]
   ],
   "visiteurs": 98000,
@@ -2695,7 +2709,8 @@
   "geo": [
    45.758,
    4.8351
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
