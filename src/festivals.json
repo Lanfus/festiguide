@@ -29,6 +29,10 @@
     "79 €"
    ],
    [
+    "Billet jour samedi 5 juin, via France Billet (2027)",
+    "dès 89 €"
+   ],
+   [
     "Étudiants et demandeurs d'emploi (2027)",
     "59 €"
    ],
@@ -57,11 +61,11 @@
     "149 €"
    ],
    [
-    "Pass 3 jours, tarif Early (2027)",
-    "179 €"
+    "Pass 3 jours, tarif Regular (2027)",
+    "199 €"
    ],
    [
-    "Tarifs Register (54 €/jour, 159 € les 3 jours) et Early (64 €/jour, 119 € les 2 jours) (2027)",
+    "Tarifs Early (119 € les 2 jours, 179 € les 3 jours) (2027)",
     "épuisés"
    ],
    [
@@ -69,7 +73,7 @@
     "10 € / 29 € / 49 €, en plus d'un billet jour"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 5 décembre 2026 (paiement en 4 fois sans frais). Justificatif obligatoire pour les tarifs réduits.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 14/12/2026 (paiement en 4 fois sans frais ; billet jour Regular à 79 € pour les trois jours). Justificatif obligatoire pour les tarifs réduits. Le billet du samedi 5 juin est affiché dès 89 € sur France Billet (relevé le 14/12/2026), contre 79 € vendredi et dimanche ; la billetterie du festival (AXS) affiche 79 € sans distinction de jour.",
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "5 – 7 juin 2026",
   "lineup": [
@@ -137,6 +141,10 @@
    [
     "Pixidia : guide 2026",
     "https://pixidia.com/?p=44878"
+   ],
+   [
+    "France Billet : We Love Green 2027",
+    "https://www.francebillet.com/artist/festival-we-love-green/"
    ]
   ],
   "visiteurs": 100000,
@@ -5802,8 +5810,8 @@
    ]
   ],
   "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 11 décembre 2026, billetterie ouverte. Les tarifs réduits (étudiants, demandeurs d'emploi, comités d'entreprise) se prennent uniquement au bureau du festival, sur justificatif et pour les pass 1 jour. Pass Culture accepté.",
-  "last_label": "",
-  "last_dates": "",
+  "last_label": "Édition 2026 (30e)",
+  "last_dates": "8 – 13 juillet 2026",
   "lineup": [
    "Christophe Maé",
    "Vianney",
@@ -5821,7 +5829,7 @@
    "Oscar les Vacances"
   ],
   "lineup_note": "Grande Scène de Pratgraussals, annoncée complète par le festival. Jeudi 8 juillet : Feu! Chatterton, MC Solaar & Youssoupha, IDLES. Vendredi 9 : Christophe Maé, Gaëtan Roussel, UB40. Samedi 10 : Vianney, Grand Corps Malade, Marine. Parmi les cinq derniers noms, Beatrice Deer, Caravan Palace, FOALS et Oscar les Vacances sont annoncés le jeudi 8, Naïka le vendredi 9 ; la billetterie affiche encore un artiste à venir chaque soir. Les concerts gratuits du centre-ville seront dévoilés au printemps 2027.",
-  "about": "Festival de chanson, pop et rock né en 1997 à Monestiés, dans le Tarn, et installé à Albi depuis 2006. Les têtes d'affiche jouent en plein air sur la Grande Scène de Pratgraussals, sous les pins. En parallèle, le off propose des concerts gratuits en centre-ville, dont une scène au pied de la cathédrale Sainte-Cécile. 31e édition en 2027.",
+  "about": "Festival de chanson, pop et rock né en 1997 à Monestiés, dans le Tarn, et installé à Albi depuis 2006. Les têtes d'affiche jouent en plein air sur la Grande Scène de Pratgraussals, sous les pins. En parallèle, le off propose des concerts gratuits en centre-ville, dont une scène au pied de la cathédrale Sainte-Cécile. En 2026, la 30e édition a réuni plus de 65 000 festivaliers sur 11 scènes, à Albi et dans les communes partenaires. 31e édition en 2027.",
   "access": [
    "À pied : Pratgraussals est à 10 minutes du centre-ville d'Albi par la nouvelle passerelle",
    "Train : gare d'Albi Madeleine à 15 minutes à pied de Pratgraussals ; gare d'Albi Ville à 15 minutes de la cathédrale pour les scènes gratuites",
@@ -5837,7 +5845,8 @@
    "Gourde vide et crème solaire bienvenues ; revente officielle des billets sur Reelax Tickets",
    "Dès deux soirées, le forfait revient moins cher (112 € au lieu de 128 €), mais il ne peut pas être partagé entre plusieurs personnes",
    "Pas de budget ? Les scènes du centre-ville (place Sainte-Cécile, place de la Trébaille, place du Vigan) sont gratuites",
-   "Fouille à chaque entrée ; toute sortie de Pratgraussals est définitive ; animaux interdits sauf chiens guides (édition 2026)"
+   "Fouille à chaque entrée ; toute sortie de Pratgraussals est définitive ; animaux interdits sauf chiens guides (édition 2026)",
+   "Personnes à mobilité réduite ou en situation de handicap : remplir le formulaire PMR/PSH avant d'acheter son billet. L'accès comprend un parking dédié, une navette jusqu'à l'entrée, une file réservée et une plateforme face à la scène (places limitées, un accompagnant qui achète aussi son billet)"
   ],
   "official": "https://www.pauseguitare.net/",
   "sources": [
@@ -5876,10 +5885,18 @@
    [
     "Pause Guitare : FAQ",
     "https://www.pauseguitare.net/infos-pratiques/faq/"
+   ],
+   [
+    "Pause Guitare : bilan de la 30e édition (2026)",
+    "https://www.pauseguitare.net/merci-pour-la-30e-edition-du-festival-pause-guitare/"
+   ],
+   [
+    "Pause Guitare : accessibilité et handicap",
+    "https://www.pauseguitare.net/infos-pratiques/accessibilite-handicap/"
    ]
   ],
-  "visiteurs": null,
-  "visiteurs_note": "",
+  "visiteurs": 65000,
+  "visiteurs_note": "Plus de 65 000 festivaliers sur la 30e édition, du 8 au 13 juillet 2026 (site officiel).",
   "slug": "pause-guitare",
   "name": "Pause Guitare Sud de France",
   "city": "Albi",
@@ -7368,10 +7385,13 @@
    "juillet",
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : le calendrier 2027 n'a pas été relevé. Le festival se tient en été.",
+  "dates": "9 juillet – 13 août 2027",
+  "iso": [
+   "2027-07-09",
+   "2027-08-13"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 47e édition annoncées par les comptes officiels du festival (Facebook et Instagram, campagne bons cadeaux de décembre 2026 : « tout le Festival (9 juillet – 13 août 2027) ») ; pas encore reprises sur festival-piano.com au 14/12/2026. Programme et tarifs 2027 non publiés.",
   "price_from": 5.0,
   "price_label": "de 5 à 80 € le concert (2026)",
   "prices": [
@@ -7430,6 +7450,10 @@
    [
     "Site officiel",
     "https://www.festival-piano.com/"
+   ],
+   [
+    "Page Facebook officielle du festival (dates 2027)",
+    "https://www.facebook.com/festival.piano.roquedantheron/"
    ],
    [
     "Festival de La Roque-d'Anthéron : informations billetterie (2026)",
@@ -18249,10 +18273,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non publiées au 11/12/2026 (le site officiel jazzajunas.fr présente encore l'édition 2026 et la saison d'hiver). La 32e édition (numéro de l'affiche officielle) s'est tenue du 22 au 25 juillet 2026 (Objectif Gard, bilan du 02/08/2026 ; fiche de l'office de tourisme du Pays de Sommières).",
+  "dates": "21 – 24 juillet 2027",
+  "iso": [
+   "2027-07-21",
+   "2027-07-24"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de l'édition 2027 relevées le 14/12/2026 sur la page officielle du festival (« Du 21 au 24 juillet 2027 »). Pour mémoire, l'édition 2026 s'est tenue du 22 au 25 juillet 2026. Billetterie et programmation 2027 non publiées.",
   "price_from": 35,
   "price_label": "dès 35 € la soirée (tarif 2026)",
   "prices": [
@@ -18304,6 +18331,10 @@
    [
     "Site officiel",
     "https://www.jazzajunas.fr/"
+   ],
+   [
+    "Jazz à Junas : page officielle du festival (dates 2027)",
+    "https://www.jazzajunas.fr/festival-jazz-a-junas/"
    ],
    [
     "Affiche officielle 2026 (32e édition, tarifs)",
@@ -19637,7 +19668,7 @@
    "2027-05-09"
   ],
   "status": "Dates annoncées",
-  "status_note": "Trois soirs au Stade de France, les mercredi 5, samedi 8 et dimanche 9 mai 2027, dans la tournée mondiale « The Greatest Show On Earth » : dates relevées le 11/12/2026 sur la page tournée du site officiel u2.com.",
+  "status_note": "Trois soirs au Stade de France, les mercredi 5, samedi 8 et dimanche 9 mai 2027, dans la tournée mondiale « The Greatest Show On Earth » : dates relevées le 11/12/2026 et revérifiées le 14/12/2026 sur la page tournée du site officiel u2.com.",
   "price_from": null,
   "price_label": "Complet sur le site officiel au 11/12/2026",
   "prices": [],
@@ -19649,7 +19680,7 @@
    "Wolf Alice"
   ],
   "lineup_note": "Wolf Alice assure la première partie des dates européennes, dont les trois soirs parisiens (u2.com, relevé le 11/12/2026).",
-  "about": "Le groupe irlandais revient en stade avec sa tournée « The Greatest Show On Earth », lancée en Amérique latine en février 2027 avant une étape européenne. Paris est la deuxième ville européenne de la tournée, après Stockholm.",
+  "about": "Le groupe irlandais revient en stade avec sa tournée « The Greatest Show On Earth », lancée en Amérique latine en février 2027 avant une étape européenne. Paris est la deuxième ville européenne de la tournée, après Stockholm. La tournée compte 60 concerts en trois étapes : Amérique latine de février à mars (avec Beck), Europe et Royaume-Uni d'avril à juillet (avec Wolf Alice), puis Amérique du Nord d'août à octobre. Elle accompagne « Carnaval de Luz », douze titres présentés par le groupe comme son premier album studio en neuf ans.",
   "access": [
    "RER B jusqu'à La Plaine – Stade de France (4 min de la gare du Nord) ou RER D jusqu'à Stade de France – Saint-Denis (5 min de la gare du Nord)",
    "Métro 13 (Saint-Denis – Porte de Paris), 12 (Front Populaire) ou 14 (Stade de France – Pleyel) ; tramways T1 et T8",
@@ -19659,6 +19690,7 @@
   ],
   "tips": [
    "Les trois soirs sont complets : n'achète que via la bourse d'échange officielle du Stade de France ou la revente de Ticketmaster, jamais sur un site non autorisé",
+   "Plus de place à Paris ? Au 14/12/2026, u2.com affiche encore des billets pour Stockholm (30 avril), Barcelone (17 mai), Séville (24 mai) et Milan (9 juillet)",
    "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
    "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert",
    "Règles générales du stade, à revérifier avant le concert : petit sac à dos seulement, valises refusées, bouteille plastique de 50 cl maximum sans bouchon"
@@ -19668,6 +19700,10 @@
    [
     "U2.com : dates de la tournée The Greatest Show On Earth (relevé le 11/12/2026)",
     "https://www.u2.com/pages/tours"
+   ],
+   [
+    "U2.com : nouvel album Carnaval de Luz",
+    "https://www.u2.com/"
    ],
    [
     "Stade de France : accès et transports",

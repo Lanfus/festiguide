@@ -288,6 +288,8 @@ h3.utiles{font-size:1rem;font-weight:600;margin:20px 0 6px}
 .gl{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:3px}
 .gl-name{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1;text-transform:uppercase;color:var(--ink);text-decoration:none}
 .gl-meta{font-size:.92rem;color:var(--muted)}
+.gl-desc{font-size:.98rem;line-height:1.5;max-width:68ch;margin-top:4px}
+.saison ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
 .gl .tags{margin:0}
 .gl .tag{font-size:.88rem;color:var(--muted)}
 /* pages légales */

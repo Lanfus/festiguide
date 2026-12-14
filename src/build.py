@@ -695,6 +695,37 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", norm(s)).strip("-")
 
 
+def resume(f):
+    """Deux premières phrases de la présentation de la fiche, pour les pages de région (chaque festival n'est que dans une région)."""
+    t = (f.get("about") or "").strip()
+    ph = re.findall(r".+?[.!?](?=\s+[A-ZÀ-Ý0-9«]|$)", t)
+    out = " ".join(x.strip() for x in ph[:2]) if ph else t
+    return out if len(out) <= 320 else (ph[0].strip() if ph else out[:317] + "…")
+
+
+def calendrier(lst):
+    """Saison mois par mois, tirée des dates des fiches ; les dates à confirmer sont listées à part."""
+    par = {}
+    sans = []
+    for f in lst:
+        ms = f.get("mois") or []
+        if f.get("status") != "Dates annoncées" or not ms:
+            sans.append(f)
+            continue
+        par.setdefault(ms[0], []).append(f)
+    if len(par) < 2:
+        return ""
+    lis = ""
+    for m in MOIS_ORDRE:
+        if m in par:
+            fs = sorted(par[m], key=tri_key)
+            lis += (f'<li><b>{esc(m.capitalize())}</b> : ' + " ; ".join(
+                f'<a href="{f["slug"]}.html">{esc(f["name"])}</a> ({esc(f.get("city") or "")}, {esc(f.get("dates") or "")})' for f in fs) + "</li>\n")
+    if sans:
+        lis += '<li><b>Dates à confirmer</b> : ' + " ; ".join(f'<a href="{f["slug"]}.html">{esc(f["name"])}</a>' for f in sans) + "</li>\n"
+    return f'<section class="box saison"><h2>Calendrier de la saison</h2>\n<ul>\n{lis}</ul></section>\n'
+
+
 def group_defs(fests):
     """Pages de listes (par mois, style, région, pays), uniquement quand elles ont assez de festivals pour ne pas être creuses."""
     defs = []
@@ -834,7 +865,8 @@ def group_page(d, defs, fests):
         rows += (f'<li class="gl"><a class="gl-name" href="{f["slug"]}.html">{esc(f["name"])}</a>'
                  f'<span class="gl-meta">{esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""} · {esc(f.get("dates") or "À confirmer")}{visit}</span>'
                  f'<span class="gl-meta">{esc(f.get("price_label") or "Tarifs non publiés")}</span>'
-                 f'<span class="tags">{tags}</span></li>\n')
+                 + (f'<span class="gl-desc">{esc(resume(f))}</span>' if d["kind"] == "lieu" and resume(f) else "")
+                 + f'<span class="tags">{tags}</span></li>\n')
     an = annee_cible(d["list"])
     tete = f"{n} festivals de musique {d['ou']}" + (f" ({zone})" if zone else "") + (f" {an}" if an else "")
     fin = f" Dates, prix et accès, dont {len(conf)} aux dates confirmées."
@@ -865,7 +897,7 @@ def group_page(d, defs, fests):
 {('<p>' + esc(p2) + '</p>') if p2 else ""}
 <ul class="glist">
 {rows}</ul>
-<section class="box explore"><h2>Explorer d'autres festivals</h2>
+{calendrier(lst) if d["kind"] == "lieu" else ""}<section class="box explore"><h2>Explorer d'autres festivals</h2>
 {nav_groups(defs, d["slug"])}<p><a href="index.html">Voir tous les festivals, avec filtres par budget et tri</a></p></section>
 <p class="small">Les dates marquées « à confirmer » n'ont pas encore été annoncées par une source officielle : vérifiez toujours sur le site du festival avant d'acheter un billet.</p>
 </main>
@@ -2059,6 +2091,8 @@ h3.utiles{font-size:1rem;font-weight:600;margin:20px 0 6px}
 .gl{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:3px}
 .gl-name{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1;text-transform:uppercase;color:var(--ink);text-decoration:none}
 .gl-meta{font-size:.92rem;color:var(--muted)}
+.gl-desc{font-size:.98rem;line-height:1.5;max-width:68ch;margin-top:4px}
+.saison ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
 .gl .tags{margin:0}
 .gl .tag{font-size:.88rem;color:var(--muted)}
 /* pages légales */
