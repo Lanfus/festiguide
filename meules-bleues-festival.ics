@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:meules-bleues-festival-20270910@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Meules Bleues Festival
+LOCATION:Plaine de Labéraudie\, Cahors
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/meules-bleues-festival.html
+URL:https://meulesbleues-festival.fr/
+END:VEVENT
+END:VCALENDAR

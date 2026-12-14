@@ -1,6 +1,6 @@
 # FestiGuide
 
-> Annuaire gratuit de 171 festivals de musique en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
+> Annuaire gratuit de 172 festivals de musique en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
 
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
@@ -22,12 +22,12 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en juin](https://lefestiguide.fr/festivals-musique-juin.html): 29 festivals
 - [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 73 festivals
 - [Festivals de musique en août](https://lefestiguide.fr/festivals-musique-aout.html): 43 festivals
-- [Festivals de musique en septembre](https://lefestiguide.fr/festivals-musique-septembre.html): 8 festivals
+- [Festivals de musique en septembre](https://lefestiguide.fr/festivals-musique-septembre.html): 9 festivals
 - [Festivals de musique en octobre](https://lefestiguide.fr/festivals-musique-octobre.html): 3 festivals
 - [Festivals électro](https://lefestiguide.fr/festivals-electro.html): 65 festivals
-- [Festivals pop](https://lefestiguide.fr/festivals-pop.html): 59 festivals
+- [Festivals pop](https://lefestiguide.fr/festivals-pop.html): 60 festivals
 - [Festivals rock](https://lefestiguide.fr/festivals-rock.html): 59 festivals
-- [Festivals rap](https://lefestiguide.fr/festivals-rap.html): 29 festivals
+- [Festivals rap](https://lefestiguide.fr/festivals-rap.html): 30 festivals
 - [Festivals de jazz](https://lefestiguide.fr/festivals-jazz.html): 21 festivals
 - [Festivals de musique classique](https://lefestiguide.fr/festivals-musique-classique.html): 16 festivals
 - [Festivals de musiques du monde](https://lefestiguide.fr/festivals-musiques-du-monde.html): 23 festivals
@@ -48,11 +48,11 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en Île-de-France](https://lefestiguide.fr/festivals-musique-ile-de-france.html): 18 festivals
 - [Festivals de musique en Normandie](https://lefestiguide.fr/festivals-musique-normandie.html): 6 festivals
 - [Festivals de musique en Nouvelle-Aquitaine](https://lefestiguide.fr/festivals-musique-nouvelle-aquitaine.html): 7 festivals
-- [Festivals de musique en Occitanie](https://lefestiguide.fr/festivals-musique-occitanie.html): 15 festivals
+- [Festivals de musique en Occitanie](https://lefestiguide.fr/festivals-musique-occitanie.html): 16 festivals
 - [Festivals de musique dans les Pays de la Loire](https://lefestiguide.fr/festivals-musique-pays-de-la-loire.html): 9 festivals
 - [Festivals de musique en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-musique-provence-alpes-cote-d-azur.html): 15 festivals
 - [Festivals de musique en Wallonie](https://lefestiguide.fr/festivals-musique-wallonie.html): 10 festivals
-- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 64 festivals
+- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 65 festivals
 - [Festivals de musique gratuits](https://lefestiguide.fr/festivals-gratuits.html): 4 festivals
 - [Festivals en mars en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-mars-auvergne-rhone-alpes.html): 5 festivals
 - [Festivals en juin en Île-de-France](https://lefestiguide.fr/festivals-juin-ile-de-france.html): 6 festivals
@@ -247,6 +247,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Solidarités](https://lefestiguide.fr/les-solidarites.html): Namur, 3 – 5 septembre 2027
 - [Crammerock](https://lefestiguide.fr/crammerock.html): Stekene, 3 – 4 septembre 2027
 - [Fête de l'Humanité](https://lefestiguide.fr/fete-de-l-humanite.html): Le Plessis-Pâté (Essonne), 10 – 12 septembre 2027
+- [Meules Bleues Festival](https://lefestiguide.fr/meules-bleues-festival.html): Cahors (Lot), 10 – 12 septembre 2027
 - [Festival d'Ambronay](https://lefestiguide.fr/festival-d-ambronay.html): Ambronay, À confirmer
 - [Festival van Vlaanderen Gand](https://lefestiguide.fr/festival-van-vlaanderen-gent.html): Gand, À confirmer
 - [Nancy Jazz Pulsations](https://lefestiguide.fr/nancy-jazz-pulsations.html): Nancy, 2 – 16 octobre 2027
