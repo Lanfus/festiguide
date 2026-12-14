@@ -173,6 +173,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Pete the Monkey Festival](https://lefestiguide.fr/pete-the-monkey.html): Saint-Aubin-sur-Mer (Seine-Maritime), 8 – 10 juillet 2027
 - [Les Déferlantes Sud de France](https://lefestiguide.fr/les-deferlantes.html): Le Barcarès (Pyrénées-Orientales), 9 – 11 juillet 2027
 - [Terres du Son](https://lefestiguide.fr/terres-du-son.html): Monts (Indre-et-Loire), 9 – 11 juillet 2027
+- [Festival de La Roque-d'Anthéron](https://lefestiguide.fr/la-roque-d-antheron.html): La Roque-d'Anthéron, 9 juillet – 13 août 2027
 - [Cactus Festival](https://lefestiguide.fr/cactus-festival.html): Bruges, 9 – 11 juillet 2027
 - [Rock Zottegem](https://lefestiguide.fr/rock-zottegem.html): Zottegem, 9 – 11 juillet 2027
 - [Ostend Beach Festival](https://lefestiguide.fr/ostend-beach-festival.html): Ostende, 9 – 11 juillet 2027
@@ -186,6 +187,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Harry Styles à la Plenitude Arena](https://lefestiguide.fr/harry-styles-plenitude-arena-2027.html): Nanterre, 16, 17, 23 et 24 juillet 2027
 - [Oasis au Stade de France](https://lefestiguide.fr/oasis-stade-de-france-2027.html): Saint-Denis, 20 et 23 juillet 2027
 - [Les Escales](https://lefestiguide.fr/les-escales.html): Saint-Nazaire, 21 – 25 juillet 2027
+- [Jazz à Junas](https://lefestiguide.fr/jazz-a-junas.html): Junas, 21 – 24 juillet 2027
 - [Festival de Cornouaille](https://lefestiguide.fr/festival-de-cornouaille.html): Quimper (Finistère), 22 – 25 juillet 2027
 - [Les Gens d'Ere](https://lefestiguide.fr/les-gens-d-ere.html): Tournai, 22 – 25 juillet 2027
 - [Les Nuits Secrètes](https://lefestiguide.fr/les-nuits-secretes.html): Aulnoye-Aymeries, 23 – 25 juillet 2027
@@ -205,7 +207,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Calvi on the Rocks](https://lefestiguide.fr/calvi-on-the-rocks.html): Calvi, Juillet 2027 (dates à confirmer)
 - [Nice Jazz Festival](https://lefestiguide.fr/nice-jazz-festival.html): Nice, À confirmer
 - [Chorégies d'Orange](https://lefestiguide.fr/choregies-d-orange.html): Orange, À confirmer
-- [Festival de La Roque-d'Anthéron](https://lefestiguide.fr/la-roque-d-antheron.html): La Roque-d'Anthéron, À confirmer
 - [Nuits de la Guitare de Patrimonio](https://lefestiguide.fr/nuits-de-la-guitare-de-patrimonio.html): Patrimonio, À confirmer
 - [Nuits de la Citadelle](https://lefestiguide.fr/nuits-de-la-citadelle.html): Sisteron, À confirmer
 - [Nuits du Sud](https://lefestiguide.fr/nuits-du-sud.html): Vence, À confirmer
@@ -213,7 +214,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Décibulles](https://lefestiguide.fr/decibulles.html): Neuve-Église (Bas-Rhin), À confirmer
 - [Reggae Geel](https://lefestiguide.fr/reggae-geel.html): Geel, À confirmer
 - [Chauffer dans la noirceur](https://lefestiguide.fr/chauffer-dans-la-noirceur.html): Montmartin-sur-Mer, À confirmer
-- [Jazz à Junas](https://lefestiguide.fr/jazz-a-junas.html): Junas, À confirmer
 - [Kolorz Festival](https://lefestiguide.fr/kolorz-festival.html): Carpentras, À confirmer
 - [Le Chien à Plumes](https://lefestiguide.fr/le-chien-a-plumes.html): Villegusien-le-Lac, À confirmer
 - [Clouseau au stade Roi Baudouin](https://lefestiguide.fr/clouseau-stade-roi-baudouin-2027.html): Bruxelles, 4, 6 et 7 août 2027

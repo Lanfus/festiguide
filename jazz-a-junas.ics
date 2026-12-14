@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jazz-a-junas-20270721@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270725
+SUMMARY:Jazz à Junas
+LOCATION:Carrières de Junas (Carrières du Bon Temps\, chemin du Bon Temps)
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/jazz-a-junas.html
+URL:https://www.jazzajunas.fr
+END:VEVENT
+END:VCALENDAR
