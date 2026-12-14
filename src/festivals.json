@@ -29,6 +29,10 @@
     "79 €"
    ],
    [
+    "Billet jour samedi 5 juin, via France Billet (2027)",
+    "dès 89 €"
+   ],
+   [
     "Étudiants et demandeurs d'emploi (2027)",
     "59 €"
    ],
@@ -69,7 +73,7 @@
     "10 € / 29 € / 49 €, en plus d'un billet jour"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 14/12/2026 (paiement en 4 fois sans frais ; billet jour Regular à 79 € pour les trois jours). Justificatif obligatoire pour les tarifs réduits.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 14/12/2026 (paiement en 4 fois sans frais ; billet jour Regular à 79 € pour les trois jours). Justificatif obligatoire pour les tarifs réduits. Le billet du samedi 5 juin est affiché dès 89 € sur France Billet (relevé le 14/12/2026), contre 79 € vendredi et dimanche ; la billetterie du festival (AXS) affiche 79 € sans distinction de jour.",
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "5 – 7 juin 2026",
   "lineup": [
@@ -137,6 +141,10 @@
    [
     "Pixidia : guide 2026",
     "https://pixidia.com/?p=44878"
+   ],
+   [
+    "France Billet : We Love Green 2027",
+    "https://www.francebillet.com/artist/festival-we-love-green/"
    ]
   ],
   "visiteurs": 100000,
@@ -18225,10 +18233,13 @@
   "mois": [
    "juillet"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non publiées au 11/12/2026 (le site officiel jazzajunas.fr présente encore l'édition 2026 et la saison d'hiver). La 32e édition (numéro de l'affiche officielle) s'est tenue du 22 au 25 juillet 2026 (Objectif Gard, bilan du 02/08/2026 ; fiche de l'office de tourisme du Pays de Sommières).",
+  "dates": "21 – 24 juillet 2027",
+  "iso": [
+   "2027-07-21",
+   "2027-07-24"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de l'édition 2027 relevées le 14/12/2026 sur la page officielle du festival (« Du 21 au 24 juillet 2027 »). Pour mémoire, l'édition 2026 s'est tenue du 22 au 25 juillet 2026. Billetterie et programmation 2027 non publiées.",
   "price_from": 35,
   "price_label": "dès 35 € la soirée (tarif 2026)",
   "prices": [
@@ -18280,6 +18291,10 @@
    [
     "Site officiel",
     "https://www.jazzajunas.fr/"
+   ],
+   [
+    "Jazz à Junas : page officielle du festival (dates 2027)",
+    "https://www.jazzajunas.fr/festival-jazz-a-junas/"
    ],
    [
     "Affiche officielle 2026 (32e édition, tarifs)",

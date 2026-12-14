@@ -186,6 +186,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Harry Styles à la Plenitude Arena](https://lefestiguide.fr/harry-styles-plenitude-arena-2027.html): Nanterre, 16, 17, 23 et 24 juillet 2027
 - [Oasis au Stade de France](https://lefestiguide.fr/oasis-stade-de-france-2027.html): Saint-Denis, 20 et 23 juillet 2027
 - [Les Escales](https://lefestiguide.fr/les-escales.html): Saint-Nazaire, 21 – 25 juillet 2027
+- [Jazz à Junas](https://lefestiguide.fr/jazz-a-junas.html): Junas, 21 – 24 juillet 2027
 - [Festival de Cornouaille](https://lefestiguide.fr/festival-de-cornouaille.html): Quimper (Finistère), 22 – 25 juillet 2027
 - [Les Gens d'Ere](https://lefestiguide.fr/les-gens-d-ere.html): Tournai, 22 – 25 juillet 2027
 - [Les Nuits Secrètes](https://lefestiguide.fr/les-nuits-secretes.html): Aulnoye-Aymeries, 23 – 25 juillet 2027
@@ -213,7 +214,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Décibulles](https://lefestiguide.fr/decibulles.html): Neuve-Église (Bas-Rhin), À confirmer
 - [Reggae Geel](https://lefestiguide.fr/reggae-geel.html): Geel, À confirmer
 - [Chauffer dans la noirceur](https://lefestiguide.fr/chauffer-dans-la-noirceur.html): Montmartin-sur-Mer, À confirmer
-- [Jazz à Junas](https://lefestiguide.fr/jazz-a-junas.html): Junas, À confirmer
 - [Kolorz Festival](https://lefestiguide.fr/kolorz-festival.html): Carpentras, À confirmer
 - [Le Chien à Plumes](https://lefestiguide.fr/le-chien-a-plumes.html): Villegusien-le-Lac, À confirmer
 - [Clouseau au stade Roi Baudouin](https://lefestiguide.fr/clouseau-stade-roi-baudouin-2027.html): Bruxelles, 4, 6 et 7 août 2027
