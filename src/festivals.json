@@ -19747,5 +19747,106 @@
    2.351
   ],
   "lineup_edition": "2027"
+ },
+ {
+  "short": "Meules Bleues",
+  "region": "Occitanie",
+  "venue": "Plaine de Labéraudie, Cahors",
+  "maps_q": "Plaine de Labéraudie Cahors",
+  "genres": [
+   "Chanson francophone",
+   "Pop",
+   "Rap"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "septembre"
+  ],
+  "dates": "10 – 12 septembre 2027",
+  "iso": [
+   "2027-09-10",
+   "2027-09-12"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 7e édition (vendredi 10, samedi 11 et dimanche 12 septembre 2027) publiées sur le site officiel. Premiers noms annoncés le 11 décembre 2026, billetterie officielle ouverte le même jour (relevé du 14/12/2026). Le festival passe à trois jours avec un dimanche, nouveauté de 2027.",
+  "price_from": 39,
+  "price_label": "Pass 1 jour dès 39 € (tarif 2027)",
+  "prices": [
+   [
+    "Pass 1 jour (vendredi, samedi ou dimanche)",
+    "à partir de 39 €"
+   ],
+   [
+    "Pass 2 jours au choix",
+    "à partir de 59 €"
+   ],
+   [
+    "Pass 3 jours",
+    "à partir de 75 €"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 14/12/2026 sur la page d'accueil du site officiel, qui renvoie vers la billetterie officielle. Achat possible avec le Pass Culture. D'après Medialot (11/12/2026), places debout gratuites pour les enfants de 10 ans et moins et tarifs réduits : à vérifier sur la billetterie.",
+  "last_label": "",
+  "last_dates": "",
+  "lineup": [
+   "Christophe Maé (samedi 11 septembre)",
+   "Zazie (vendredi 10 septembre)",
+   "KeBlack (vendredi 10 septembre)",
+   "Antes & Madzes (vendredi 10 septembre)",
+   "Manon Lisa (samedi 11 septembre)"
+  ],
+  "lineup_edition": "2027",
+  "lineup_note": "Premiers noms de l'édition 2027 annoncés le 11 décembre 2026, avec leur jour d'après la page Programmation du site officiel (relevé du 14/12/2026). D'autres artistes sont annoncés pour le vendredi et le samedi ; la programmation du dimanche est à venir.",
+  "about": "Festival de Cahors, dans le Lot, consacré aux grands noms de la scène francophone, sur deux scènes dans le parc de la Plaine de Labéraudie. Ambiance familiale, avec des activités pour les enfants et des stands de produits locaux.",
+  "access": [
+   "En train : gare de Cahors, puis bus mis en place chaque jour du festival jusqu'au site",
+   "Bus de ville gratuits (réseau Evidence) depuis plusieurs quartiers de Cahors",
+   "Navettes sur réservation depuis Figeac, Souillac et Montauban (réservation 2027 pas encore ouverte)",
+   "En voiture : parkings gratuits fléchés aux abords du site, parking PMR derrière le magasin Weldom ; parking vélo à côté de l'entrée"
+  ],
+  "tips": [
+   "Billetterie 2027 ouverte : pass 1, 2 ou 3 jours sur la billetterie officielle",
+   "Avec un billet de train ou de car liO, une boisson est offerte au stand Bank du festival (offre 2026, à vérifier pour 2027)",
+   "Warm-up gratuit la veille, le jeudi 9 septembre 2027, au V and B de Cahors (d'après Medialot)"
+  ],
+  "official": "https://meulesbleues-festival.fr/",
+  "sources": [
+   [
+    "Meules Bleues Festival : site officiel (dates et tarifs 2027)",
+    "https://meulesbleues-festival.fr/"
+   ],
+   [
+    "Meules Bleues Festival : programmation 2027",
+    "https://meulesbleues-festival.fr/programmation/"
+   ],
+   [
+    "Meules Bleues Festival : venir au festival",
+    "https://meulesbleues-festival.fr/me-rendre-au-festival/"
+   ],
+   [
+    "Medialot : premiers noms 2027 (11 décembre 2026)",
+    "https://medialot.fr/christophe-mae-zazie-et-keblack-le-meules-bleues-festival-devoile-les-premiers-noms-de-son-edition-2027/"
+   ],
+   [
+    "actu.fr : le Meules Bleues Festival 2027 dévoile ses premières têtes d'affiche",
+    "https://actu.fr/occitanie/cahors_46042/zazie-christophe-mae-le-meules-bleues-festival-2027-devoile-ses-premieres-tete-affiches-a-cahors_65171616.html"
+   ]
+  ],
+  "visiteurs": 14800,
+  "visiteurs_note": "Près de 14 800 festivaliers en 2026 (6e édition), chiffre donné par Medialot le 11/12/2026.",
+  "slug": "meules-bleues-festival",
+  "name": "Meules Bleues Festival",
+  "city": "Cahors (Lot)",
+  "country": "France",
+  "liens": [
+   [
+    "Venir au festival",
+    "https://meulesbleues-festival.fr/me-rendre-au-festival/"
+   ]
+  ],
+  "geo": [
+   44.4565,
+   1.439
+  ]
  }
 ]
