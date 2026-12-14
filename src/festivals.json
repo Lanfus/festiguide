@@ -7355,7 +7355,7 @@
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : le calendrier 2027 n'a pas été relevé. Le festival se tient en été.",
+  "status_note": "Dates 2027 non publiées sur le site officiel au 14/12/2026 (l'accueil ne parle que de l'édition 2026). Un extrait de la page Facebook officielle du festival, sur les bons cadeaux, cite « tout le Festival (9 juillet – 13 août 2027) » ; je n'ai pas pu relire cette page ni retrouver la date sur le site, donc `iso` reste vide en attendant une annonce du programme.",
   "price_from": 5.0,
   "price_label": "de 5 à 80 € le concert (2026)",
   "prices": [
