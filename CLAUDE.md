@@ -131,6 +131,8 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+14/12/2026 (brief) : 137 festivals sur 171 ont des dates confirmées (MaMA 13–15 octobre 2027, page Facebook officielle du festival lue via extrait de recherche ; à relire sur le site officiel). Lot vérifié sans changement : Jazz in Marciac, Carcassonne (8 concerts annoncés du 8 au 27 juillet, début/fin non publiés), Patrimonio, Dream Nation, Solidays ; Cactus, Colmar, Gaume Jazz, Printemps de Bourges, We Love Green reconfirmés. Les Déferlantes : site officiel dit Le Barcarès (fiche : Argelès-sur-Mer), à corriger par Florent. Rose Festival : 27–29 (accueil) contre 26–28 (billetterie), toujours contradictoire.
+
 12/12/2026 (fusion) : PR des concerts fusionnée avec les fiches complétées. Pour 13 fiches remplies des deux côtés, la version la plus détaillée (jours des artistes, notes par édition) a été gardée et les sources réunies. Auvers-sur-Oise : 25 mars d'après la page française du site officiel, 26 mars sur la page anglaise.
 
 12/12/2026 : 53 fiches complétées (prix, programmation, accès, conseils) à partir des sites officiels téléchargés le 11/12/2026. Méthode : pages officielles enregistrées, extraction par sous-agents avec citation, puis contrôle automatique que chaque prix, artiste et citation figure dans la page. Seuls les champs vides ont été remplis. Restent sans prix : 56, sans line-up : 47. Une programmation de l'édition 2026 a `lineup_edition: "2026"`.

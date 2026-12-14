@@ -10985,10 +10985,13 @@
   "mois": [
    "octobre"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'édition 2026 a eu lieu du 14 au 16 octobre.",
+  "dates": "13 – 15 octobre 2027",
+  "iso": [
+   "2027-10-13",
+   "2027-10-15"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates 2027 annoncées le 14/12/2026 sur la page Facebook officielle du festival (« 13-14-15 octobre 2027 #MaMA27 ») ; le site officiel ne mentionne encore que l'édition 2026 (14 au 16 octobre). Même date relevée par deux sites non officiels.",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -11032,6 +11035,10 @@
    [
     "Ville de Paris : MaMA Music 2026",
     "https://www.paris.fr/evenements/mama-music-2026-112777"
+   ],
+   [
+    "MaMA : page Facebook officielle (dates 2027)",
+    "https://www.facebook.com/mamaevent.paris/"
    ]
   ],
   "visiteurs": null,

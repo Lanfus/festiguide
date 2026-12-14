@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mama-festival-20271013@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271016
+SUMMARY:MaMA Music & Convention
+LOCATION:Pigalle\, Paris
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/mama-festival.html
+URL:https://mama-musicandconvention.com/en/
+END:VEVENT
+END:VCALENDAR
