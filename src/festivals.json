@@ -7352,10 +7352,13 @@
    "juillet",
    "août"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non publiées sur le site officiel au 14/12/2026 (l'accueil ne parle que de l'édition 2026). Un extrait de la page Facebook officielle du festival, sur les bons cadeaux, cite « tout le Festival (9 juillet – 13 août 2027) » ; je n'ai pas pu relire cette page ni retrouver la date sur le site, donc `iso` reste vide en attendant une annonce du programme.",
+  "dates": "9 juillet – 13 août 2027",
+  "iso": [
+   "2027-07-09",
+   "2027-08-13"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates de la 47e édition annoncées par les comptes officiels du festival (Facebook et Instagram, campagne bons cadeaux de décembre 2026 : « tout le Festival (9 juillet – 13 août 2027) ») ; pas encore reprises sur festival-piano.com au 14/12/2026. Programme et tarifs 2027 non publiés.",
   "price_from": 5.0,
   "price_label": "de 5 à 80 € le concert (2026)",
   "prices": [
@@ -7414,6 +7417,10 @@
    [
     "Site officiel",
     "https://www.festival-piano.com/"
+   ],
+   [
+    "Page Facebook officielle du festival (dates 2027)",
+    "https://www.facebook.com/festival.piano.roquedantheron/"
    ],
    [
     "Festival de La Roque-d'Anthéron : informations billetterie (2026)",
