@@ -10040,7 +10040,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de musique baroque dans l'abbaye d'Ambronay, dans l'Ain, étalé sur trois semaines.",
+  "about": "Festival de musique baroque dans l'abbaye bénédictine d'Ambronay, dans l'Ain, étalé sur trois semaines. Il est né en 1980, quand Alain Brunet et une équipe de bénévoles ont créé l'association Art et Musique pour faire vivre la musique dans l'abbaye. Celle-ci est labellisée Centre culturel de rencontre depuis 2003.",
   "access": [
    "Train : gare d'Ambérieu-en-Bugey, la plus proche de l'abbaye.",
    "Vélo : une piste cyclable relie Ambérieu-en-Bugey à Ambronay.",
@@ -10065,6 +10065,10 @@
    [
     "Lyon Capitale : 47e édition, 11–27 septembre 2026 (08/09/2026)",
     "https://www.lyoncapitale.fr/culture/festival-d-ambronay-le-baroque-retient-son-souffle"
+   ],
+   [
+    "Ambronay : historique",
+    "https://www.ambronay.org/historique"
    ]
   ],
   "visiteurs": null,
@@ -11048,7 +11052,7 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de découvertes et convention professionnelle dans le quartier de Pigalle, avec environ 300 concerts. En journée, la convention propose plus de 120 conférences ; le soir, une douzaine de lieux accueillent les concerts.",
+  "about": "Festival de découvertes et convention professionnelle à Pigalle et Montmartre. En 2026, le site officiel annonçait 300 rendez-vous : plus de 150 concerts le soir dans une dizaine de salles, et 120 conférences en journée pour les professionnels de la musique.",
   "access": [
    "Métro : Pigalle, Blanche et Anvers (ligne 2), Place de Clichy (lignes 2 et 13), Barbès-Rochechouart (lignes 2 et 4).",
    "Bus : arrêts Place de Clichy, Blanche et Pigalle (lignes 30, 54, 68, 74 notamment).",
@@ -11279,13 +11283,17 @@
   "last_dates": "",
   "lineup": [],
   "lineup_note": "",
-  "about": "Festival de jazz de Strasbourg, avec une édition sœur à Berlin.",
-  "access": [],
+  "about": "Festival de jazz de Strasbourg, avec une édition sœur à Berlin. Jazzdor n'a pas de salle à lui : les concerts se jouent dans plusieurs lieux de la ville.",
+  "access": [
+   "Pas de salle unique : le lieu change selon le concert, vérifie-le sur le programme",
+   "Places réservées aux personnes à mobilité réduite dans les salles ; en cas de difficulté, écrire à ensemble@jazzdor.com"
+  ],
   "tips": [
    "Achète tes billets en ligne à l'avance : certaines salles n'appliquent pas les tarifs réduits au guichet le soir même.",
    "Si tu vas à plusieurs concerts, la Carte Jazzdor (20 €) retire 5 € sur chaque billet, le tien et celui de ton accompagnant.",
    "Moins de 18 ans, demandeur d'emploi ou intermittent : demande le tarif solidaire avec un justificatif.",
-   "Personne aveugle ou malvoyante : le réseau Souffleurs d'Images propose un accompagnement gratuit, à réserver au moins 15 jours avant."
+   "Personne aveugle ou malvoyante : le réseau Souffleurs d'Images propose un accompagnement gratuit, à réserver au moins 15 jours avant.",
+   "Bouchons d'oreilles à disposition, notamment pour les personnes hypersensibles, autistes ou avec un TDAH"
   ],
   "official": "https://jazzdor.com/en/",
   "sources": [
@@ -11304,6 +11312,10 @@
    [
     "Billetterie officielle",
     "https://billetterie.jazzdor.com/"
+   ],
+   [
+    "Jazzdor : accessibilité",
+    "https://jazzdor.com/fr/accessibilite"
    ]
   ],
   "visiteurs": null,
@@ -11539,7 +11551,7 @@
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "prices_note": "Tarifs 2027 non publiés : le site officiel annonce l'ouverture de la billetterie en février (relevé du 15/12/2026).",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -12977,6 +12989,7 @@
   ],
   "tips": [
    "Camping ouvert du jeudi 5 août (9 h) au lundi 9 août (midi) ; douches et toilettes gratuites, plus de douches à partir de 2027",
+   "Ticket camping obligatoire pour chaque campeur : 25,50 € par personne (2027) ; emplacement camping-car à 109 € plus le ticket camping, déjà complet",
    "Hébergements sur place (tentes équipées, lodges) à l'Eagle Plaza, de 21,25 à 100 € par personne et par nuit, ticket camping en plus",
    "Billets journée valables seulement le jour choisi",
    "Cartes cadeaux en vente, mais non utilisables pendant le festival"
@@ -13192,12 +13205,14 @@
   "last_label": "",
   "last_dates": "",
   "lineup": [
+   "Mosimann (vendredi 6 août)",
    "Black Eyed Peas (samedi 7 août)",
    "TeddyBear (samedi 7 août)",
    "Bigflo & Oli (dimanche 8 août)",
+   "Hoshi (dimanche 8 août)",
    "Pomme (dimanche 8 août)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 publiés sur la page Artistes du site officiel (relevé du 2 décembre 2026 ; Pomme annoncée le 2 décembre). Le reste de l'affiche n'est pas encore annoncé.",
+  "lineup_note": "Premiers noms de l'édition 2027 (6 artistes) publiés sur la page Artistes du site officiel (relevé du 15 décembre 2026). Le reste de l'affiche n'est pas encore annoncé.",
   "about": "Festival en Hainaut, sur le site de Ronquières. Le site est celui du Plan incliné de Ronquières, sur la commune de Braine-le-Comte.",
   "access": [
    "Site du Plan incliné de Ronquières, commune de Braine-le-Comte (Hainaut)",
@@ -18931,11 +18946,18 @@
   ],
   "lineup_note": "Premières parties annoncées mais pas encore nommées au 11/12/2026 (Fnac Spectacles). Angèle joue le lendemain, 26 juin 2027, sur la même scène.",
   "about": "Chambord Live installe chaque été une grande scène devant le château de Chambord pour une ou deux têtes d'affiche, organisée par AZ Prod (Tours). Pour sa 7e édition, DJ Snake ouvre le week-end devant 30 000 personnes.",
-  "access": [],
+  "access": [
+   "Domaine national de Chambord (Loir-et-Cher, Centre-Val de Loire)",
+   "Packs bus + billet ou bus seul avec On Tours, au départ d'Amboise, Beaugency, Bourges, Janville, Le Mans, Meung-sur-Loire, Orléans, Paris, Romorantin, Saint-Calais, Tours, Vendôme et Vierzon",
+   "Parkings P4 et P5 ouverts dès 9 h ; parking PMR/PSH (P2) à 14 h ; places réservées aux personnes handicapées sur chaque parking public"
+  ],
   "tips": [
    "C'est complet : ne passe que par une revente officielle si elle est annoncée par Chambord Live, jamais par un vendeur sur les réseaux sociaux",
    "La soirée commence à 16h en plein air fin juin : prévois eau, casquette et crème solaire, le concert de 2026 avait été annulé pour canicule",
-   "L'application Chambord Live donne les infos pratiques de l'édition"
+   "L'application Chambord Live donne les infos pratiques de l'édition",
+   "Plateforme PMR/PSH complète pour ce concert : sans billet PMR/PSH, pas d'accès à la plateforme (contact : AZ Prod, 02 47 31 15 33)",
+   "Grossesse avancée (dès 7 mois) déconseillée par l'organisateur ; sièges pliants interdits en fosse et aux abords",
+   "Viagogo, Paris Event Ticket et Eticketsy ne sont pas autorisés à revendre les billets"
   ],
   "official": "https://www.chambordlive.com/programmation/dj-snake2027",
   "sources": [
@@ -18946,6 +18968,10 @@
    [
     "Fnac Spectacles magazine : DJ Snake revient à Chambord Live (17/11/2026)",
     "https://www.fnacspectacles.com/magazine/concerts/dj-snake-chambord-live-2027"
+   ],
+   [
+    "Chambord Live : infos pratiques",
+    "https://www.chambordlive.com/informations"
    ]
   ],
   "visiteurs": null,
