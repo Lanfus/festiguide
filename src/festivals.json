@@ -1045,10 +1045,18 @@
    "2027-07-14"
   ],
   "status": "Dates annoncées",
-  "status_note": "Le site officiel annonce le retour du festival du 10 au 14 juillet 2027, avec une programmation « à venir ». Ni billetterie ni tarifs 2027 n'y figurent.",
+  "status_note": "Le site officiel annonce le festival du 10 au 14 juillet 2027. Premiers noms dévoilés le 19 novembre 2026 ; la billetterie officielle (billetterie.francofolies.fr) vend déjà les soirées 2027 (relevé du 14/12/2026).",
   "price_from": null,
-  "price_label": "Tarifs 2027 non publiés",
+  "price_label": "Soirée du 10 juillet 2027 : 60 € en fosse (autres soirées non relevées)",
   "prices": [
+   [
+    "Soirée scène Foulquier du samedi 10 juillet 2027, fosse (tarif normal)",
+    "60 € + 0,70 € de frais"
+   ],
+   [
+    "Même soirée, fosse coupe-file",
+    "70 € + 0,70 € de frais"
+   ],
    [
     "Soirée Grande Scène (indicatif 2026)",
     "environ 60 à 80 €"
@@ -1062,24 +1070,31 @@
     "dès 150 €"
    ]
   ],
-  "prices_note": "Ces montants datent de 2026 et viennent d'un annuaire tiers, qui les présente de façon approximative. Aucun tarif 2027 publié. Des concerts sont gratuits sur plusieurs scènes extérieures.",
+  "prices_note": "Tarifs de l'édition 2027 relevés le 14/12/2026 sur la billetterie officielle pour la soirée du 10 juillet seulement ; les autres soirées n'ont pas été relevées. Les montants marqués « indicatif 2026 » viennent d'un annuaire tiers et datent de 2026. Des concerts sont gratuits sur plusieurs scènes extérieures.",
   "last_label": "Édition 2026",
   "last_dates": "10 – 14 juillet 2026",
   "lineup": [
-   "Orelsan",
-   "Aya Nakamura",
-   "Gims",
-   "Louane",
-   "Mika",
-   "Zaz",
-   "Niska",
-   "Youssou Ndour",
-   "Gaël Faye",
-   "Julien Clerc",
-   "Feu! Chatterton",
-   "Raphaël"
+   "Theodora (lundi 12 juillet)",
+   "Vianney (dimanche 11 juillet)",
+   "Soprano (mercredi 14 juillet)",
+   "Christophe Maé (samedi 10 juillet)",
+   "Tiakola (mardi 13 juillet)",
+   "Mosimann (mercredi 14 juillet)",
+   "Grand Corps Malade (dimanche 11 juillet)",
+   "Zazie (dimanche 11 juillet)",
+   "MC Solaar & Youssoupha (samedi 10 juillet)",
+   "Fatal Bazooka (samedi 10 juillet)",
+   "Rnboi (mardi 13 juillet)",
+   "TeddyBear (mercredi 14 juillet)",
+   "Adèle Castillon (mercredi 14 juillet)",
+   "Hubert-Félix Thiéfaine (mercredi 14 juillet, Grand Théâtre)",
+   "Camille (mardi 13 juillet, Grand Théâtre)",
+   "Eva (samedi 10 juillet)",
+   "Chilly Gonzales (lundi 12 juillet, Grand Théâtre)",
+   "Pierre de Maere (dimanche 11 juillet)",
+   "Juste Shani (mardi 13 juillet)"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de l'édition 2026.",
+  "lineup_note": "Premiers noms de l'édition 2027 (19 artistes), annoncés le 19 novembre 2026 et relevés le 14/12/2026 sur la page Programmation du site officiel, dans l'ordre du site, avec leur jour ; scène Jean-Louis Foulquier sauf mention du Grand Théâtre. D'autres artistes sont annoncés « à venir ». Pour mémoire, l'affiche 2026 comptait Orelsan, Aya Nakamura, Gims et Louane.",
   "about": "Grand festival de chanson francophone qui investit le centre de La Rochelle chaque été. La scène Jean-Louis Foulquier accueille les grandes soirées, complétées par plusieurs salles de la ville.",
   "access": [
    "Gare SNCF de La Rochelle à environ 10 min à pied du Vieux-Port",
@@ -1087,7 +1102,7 @@
    "Parkings à proximité du centre et navettes spéciales pendant le festival"
   ],
   "tips": [
-   "Programmation et billetterie 2027 à venir : s'inscrire aux alertes du site officiel",
+   "Billetterie 2027 ouverte sur le site officiel, soirée par soirée ; la suite de la programmation est encore à venir",
    "Les concerts se répartissent entre la scène en plein air et plusieurs salles : vérifier le lieu avant d'acheter",
    "Des concerts gratuits sont proposés sur des scènes extérieures"
   ],
@@ -1096,6 +1111,14 @@
    [
     "Francofolies : site officiel",
     "https://www.francofolies.fr"
+   ],
+   [
+    "Francofolies : programmation 2027 (site officiel)",
+    "https://www.francofolies.fr/programmation/"
+   ],
+   [
+    "Billetterie officielle : soirée du 10 juillet 2027",
+    "https://billetterie.francofolies.fr/fr/la-rochelle/tickets/christophe-mae-mc-solaar-youssoupha-fatal-bazooka-832106"
    ],
    [
     "Festival en France : édition 2026",
@@ -1125,7 +1148,8 @@
   "geo": [
    46.162,
    -1.1765
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
