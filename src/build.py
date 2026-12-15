@@ -1358,7 +1358,7 @@ def build(fests):
         plan_html = ('<p class="plan-links">' + "".join(
             f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}{esc(t)}{EXT}</a>'
             for t, u in plans) + '</p><p class="small">Plan publié par le festival, sur son site officiel : il peut changer d\'une édition à l\'autre.</p>') if plans \
-            else ('' if f.get("type") == "concert" else '<p class="small">Le festival n\'a pas encore publié de plan du site : il paraît en général quelques semaines avant l\'édition, sur le site officiel.</p>')
+            else ('' if f.get("type") == "concert" else '<p class="small">Pas de plan trouvé sur le site officiel pour l\'instant : il paraît en général quelques semaines avant l\'édition.</p>')
         utiles = ('<h3 class="utiles">Pages utiles' + ('' if f.get("type") == "concert" else ' du festival') + '</h3><ul class="src">' + "".join(
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in autres) + '</ul>') if autres else ""
         gen = "".join(f'<span class="tag">{genre_html(g)}</span>' for g in (f.get("genres") or []))
