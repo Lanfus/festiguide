@@ -191,22 +191,52 @@ VILLES_MOBILE = {"Paris", "Bruxelles", "Lyon", "Marseille", "Lille", "Toulouse",
                  "Rennes", "Montpellier", "Nice", "Liège", "Clermont-Ferrand", "Dijon", "Brest", "Limoges"}
 
 
-def _etiquettes_villes(villes, w, h):
-    """Place les noms de villes sans qu'ils se chevauchent (à droite, à gauche, au-dessus ou en dessous du point)."""
+def _etiquettes_villes(villes, cercles, cadre, corps):
+    """Place les noms de villes sans qu'ils touchent un autre nom ni un point de festival. Un nom sans place libre est omis."""
+    x0c, y0c, x1c, y1c = cadre
     prises, out = [], []
     for v in villes:
-        lw, lh = 10.6 * len(v["n"]) + 4, 22
-        for dx, dy, ancre in ((9, 7, "start"), (-9, 7, "end"), (0, -11, "middle"), (0, 25, "middle")):
-            x0 = v["x"] + dx - (lw if ancre == "end" else lw / 2 if ancre == "middle" else 0)
-            y0 = v["y"] + dy - 17
-            boite = (x0, y0, x0 + lw, y0 + lh)
-            if boite[0] < 4 or boite[2] > w - 4 or boite[1] < 4 or boite[3] > h - 4:
-                continue
-            if all(boite[2] < b[0] or boite[0] > b[2] or boite[3] < b[1] or boite[1] > b[3] for b in prises):
-                prises.append(boite)
-                out.append((v, v["x"] + dx, v["y"] + dy, ancre))
+        lw, lh = corps * .56 * len(v["n"]) + 4, corps * 1.05
+        place = None
+        for e in (corps * .5, corps * 1.1, corps * 1.8):
+            for dx, dy, ancre in ((e, corps * .35, "start"), (-e, corps * .35, "end"), (0, -e, "middle"), (0, e + corps * .75, "middle"),
+                                  (e * .8, -e * .6, "start"), (-e * .8, -e * .6, "end"), (e * .8, e * .6 + corps * .7, "start"), (-e * .8, e * .6 + corps * .7, "end")):
+                x0 = v["x"] + dx - (lw if ancre == "end" else lw / 2 if ancre == "middle" else 0)
+                y0 = v["y"] + dy - corps * .82
+                b = (x0, y0, x0 + lw, y0 + lh)
+                if b[0] < x0c or b[2] > x1c or b[1] < y0c or b[3] > y1c:
+                    continue
+                if any(b[2] > q[0] and b[0] < q[2] and b[3] > q[1] and b[1] < q[3] for q in prises):
+                    continue
+                if any((max(b[0], min(cx, b[2])) - cx) ** 2 + (max(b[1], min(cy, b[3])) - cy) ** 2 < (r + 2) ** 2 for cx, cy, r in cercles):
+                    continue
+                place = (v["n"], v["x"] + dx, v["y"] + dy, ancre)
+                prises.append(b)
                 break
+            if place:
+                break
+        if place:
+            out.append(place)
     return out
+
+
+def _groupes_points(places, r1, rn):
+    """Regroupe les festivals jusqu'à ce qu'aucun point ne touche son voisin (r1 : point seul, rn : groupe)."""
+    gr = [[x, y, [k]] for k, (x, y, _) in enumerate(places)]
+    while True:
+        pire = None
+        for a in range(len(gr)):
+            for b in range(a + 1, len(gr)):
+                d = ((gr[a][0] - gr[b][0]) ** 2 + (gr[a][1] - gr[b][1]) ** 2) ** .5
+                mini = sum(rn if len(g[2]) > 1 else r1 for g in (gr[a], gr[b])) + 3
+                if d < mini and (pire is None or d - mini < pire[0]):
+                    pire = (d - mini, a, b)
+        if pire is None:
+            return gr
+        _, a, b = pire
+        na, nb = len(gr[a][2]), len(gr[b][2])
+        gr[a] = [(gr[a][0] * na + gr[b][0] * nb) / (na + nb), (gr[a][1] * na + gr[b][1] * nb) / (na + nb), gr[a][2] + gr[b][2]]
+        del gr[b]
 
 
 def carte_html(fests):
@@ -226,37 +256,31 @@ def carte_html(fests):
         places.append(((g[1] - lon0) / (lon1 - lon0) * w, (lat1 - g[0]) / (lat1 - lat0) * h, f))
     if hors:
         print(f"Carte d'accueil : {len(hors)} sans coordonnées (pas de point) : {', '.join(hors)}")
-    groupes = []  # [x, y, [festivals]]
-    for x, y, f in places:
-        for gr in groupes:
-            if (gr[0] - x) ** 2 + (gr[1] - y) ** 2 < 15 ** 2:
-                gr[2].append(f)
-                break
-        else:
-            groupes.append([x, y, [f]])
-    groupes.sort(key=lambda gr: len(gr[2]))  # les gros groupes dessinés en dernier, au-dessus
-    pts, data = [], []
-    for k, (x, y, fs) in enumerate(groupes):
-        fs.sort(key=lambda f: norm(f["name"]))
-        data.append([round(x), round(y), [[f["name"], f.get("city") or "", f.get("dates") or "Dates à confirmer", f["slug"]] for f in fs]])
-        if len(fs) > 1:
-            pts.append(f'<g class="c-pt c-n" data-i="{k}"><circle cx="{x:.0f}" cy="{y:.0f}" r="15"/>'
-                       f'<text x="{x:.0f}" y="{y + 6:.0f}">{len(fs)}</text></g>')
-        else:
-            pts.append(f'<g class="c-pt" data-i="{k}"><circle cx="{x:.0f}" cy="{y:.0f}" r="9"/></g>')
+    # Cadre resserré sur la France et la Belgique : rien de perdu autour, la carte est plus grande
+    cadre = (40, 14, 988, 984)
+    fiches = [[f["name"], f.get("city") or "", f.get("dates") or "Dates à confirmer", f["slug"], prix_coupe(f)[0]] for _, _, f in places]
+    groupes, calques = [], ""
+    # Deux dessins : points et noms plus gros sur petit écran, plus fins sur grand écran
+    for cl, r1, rn, corps, villes in (("c-petit", 13, 24, 29, [v for v in FRONTIERES.get("villes", []) if v["n"] in VILLES_MOBILE]),
+                                      ("c-grand", 8, 15, 18, FRONTIERES.get("villes", []))):
+        gr = sorted(_groupes_points(places, r1, rn), key=lambda g: len(g[2]))
+        pts = ""
+        for x, y, ks in gr:
+            ks = sorted(ks, key=lambda k: norm(fiches[k][0]))
+            n = len(groupes)
+            groupes.append([round(x), round(y), ks])
+            pts += (f'<g class="c-pt c-n" data-i="{n}"><circle cx="{x:.0f}" cy="{y:.0f}" r="{rn}"/><text x="{x:.0f}" y="{y + rn * .4:.0f}">{len(ks)}</text></g>'
+                    if len(ks) > 1 else f'<g class="c-pt" data-i="{n}"><circle cx="{x:.0f}" cy="{y:.0f}" r="{r1}"/></g>')
+        cercles = [(x, y, rn if len(ks) > 1 else r1) for x, y, ks in gr]
+        noms = "".join(f'<text x="{x:.0f}" y="{y:.0f}" text-anchor="{a}">{esc(n)}</text>'
+                       for n, x, y, a in _etiquettes_villes(villes, cercles, (cadre[0] + 4, cadre[1] + 4, cadre[2] - 4, cadre[3] - 4), corps))
+        calques += f'<g class="{cl}"><g class="c-villes" aria-hidden="true">{noms}</g><g class="c-points">{pts}</g></g>'
     deps = "".join(f'<path d="{d["d"]}" data-n="{esc(d["n"])}{"" if d["c"] == "BE" else " (" + d["c"] + ")"}"/>'
                    for d in FRONTIERES.get("departements", []))
-    villes = "".join(
-        f'<g class="c-v{" v1" if v["n"] in VILLES_MOBILE else ""}"><circle cx="{v["x"]}" cy="{v["y"]}" r="4"/>'
-        f'<text x="{tx}" y="{ty}" text-anchor="{a}">{esc(v["n"])}</text></g>'
-        for v, tx, ty, a in _etiquettes_villes(FRONTIERES.get("villes", []), w, h))
-    donnees = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return (f'<svg class="carte" viewBox="0 0 {w} {h}" role="img" aria-label="Carte des {len(places)} festivals et concerts du guide en France et en Belgique">'
-            f'<path class="c-voisins" d="{FRONTIERES["voisins"]}"/><path class="c-pays" d="{FRONTIERES["principaux"]}"/>'
-            f'<g class="c-deps">{deps}</g><path class="c-bord" d="{FRONTIERES["principaux"]}"/>'
-            f'<g class="c-villes" aria-hidden="true">{villes}</g>'
-            f'<g class="c-points">{"".join(pts)}</g>'
-            f'<text class="c-depn" x="24" y="{h - 26}" aria-hidden="true"></text></svg>'
+    donnees = json.dumps({"f": fiches, "g": groupes}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return (f'<svg class="carte" viewBox="{cadre[0]} {cadre[1]} {cadre[2] - cadre[0]} {cadre[3] - cadre[1]}" role="img" aria-label="Carte des {len(places)} festivals et concerts du guide en France et en Belgique">'
+            f'<path class="c-pays" d="{FRONTIERES["principaux"]}"/><g class="c-deps">{deps}</g>{calques}'
+            f'<text class="c-depn" x="{cadre[0] + 10}" y="{cadre[3] - 16}" aria-hidden="true"></text></svg>'
             f'<script type="application/json" id="carte-data">{donnees}</script>')
 
 
@@ -475,6 +499,50 @@ def segment_prix(f):
             if re.search(rf"(?<![\d,]){re.escape(cible)}(?:,0+)?\s*€", sg):
                 return sg
     return segs[0]
+
+
+def prix_coupe(f):
+    """(montant à afficher en grand, précision) tirés de price_label : « dès 89 € / jour (2027) » → (« dès 89 € », « par jour (2027) »).
+    Montant vide quand la fiche ne donne aucun prix. Rien n'est calculé ni deviné."""
+    lab = (f.get("price_label") or "").strip()
+    if is_free(f):
+        return "Entrée libre", ""
+    sg = segment_prix(f)
+    m = re.search(r"(?i)(?:\bde\s+[\d.,]+(?:\s*[€£])?\s*à\s*|\bdès\s+|\bà partir de\s+)?\d[\d\u202f\u00a0.,]*\s*[€£]", sg)
+    if not m:
+        if re.search(r"(?i)^prix libre", lab):
+            return "Prix libre", lab[10:].strip()
+        if re.search(r"(?i)^complet", lab):
+            return "Complet", lab[7:].strip()
+        return "", lab
+    gros = m.group(0)
+    gros = gros[0].lower() + gros[1:]
+    avant, apres = sg[:m.start()].strip(" :,"), sg[m.end():].strip(" :,")
+    avant = re.sub(r"\s+à$", "", avant)
+    apres = re.sub(r"^/\s*", "par ", apres)
+    note = avant + ((" " if apres.startswith("(") else " : ") if avant and apres else "") + apres
+    m2 = re.fullmatch(r"\(([^()]*)\)(.*)", note)
+    if m2:  # « (2027), complet » → « tarif 2027, complet »
+        note = ("tarif " if re.fullmatch(r"20\d\d", m2.group(1)) else "") + m2.group(1) + m2.group(2)
+    # Une autre partie du libellé qui annonce « complet » ne doit jamais disparaître
+    for autre in lab.split(";"):
+        if autre.strip() != sg and re.search(r"(?i)complet|épuisé|plus de place", autre):
+            note += " ; " + autre.strip()
+    return gros, note
+
+
+def prix_phares(f, n=3):
+    """Premières lignes du tableau des prix, courtes et encore en vente, reprises en haut de la fiche."""
+    an, out = tarif_annee(f), []
+    for lab, val in f.get("prices") or []:
+        if re.search(r"epuis|complet|sold ?out", norm(lab + " " + val)) or not re.search(r"\d\s*[€£]", val) or len(val) > 16:
+            continue
+        if re.search(r"reduit|etudiant|jeune|enfant|kids|campus|voisin|\bans\b|solidaire|accompagn", norm(lab)):
+            continue  # les tarifs réduits restent dans le tableau complet, avec leurs conditions
+        court = re.sub(rf"\s*\((?:édition |tarif )?{an}\)|\s+{an}\b", "", lab) if an else lab
+        if len(court) <= 58:
+            out.append((court.strip(), val))
+    return out[:n] if len(out) > 1 else []
 
 
 def tarif_annee(f):
@@ -874,7 +942,8 @@ def group_page(d, defs, fests):
         visit = f' · environ {fmt_n(f["visiteurs"])} visiteurs' if f.get("visiteurs") else ""
         rows += (f'<li class="gl"><a class="gl-name" href="{f["slug"]}.html">{esc(f["name"])}</a>'
                  f'<span class="gl-meta">{esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""} · {esc(f.get("dates") or "À confirmer")}{visit}</span>'
-                 f'<span class="gl-meta">{esc(f.get("price_label") or "Tarifs non publiés")}</span>'
+                 + (lambda g, d: f'<span class="gl-prix"><b>{esc(g)}</b> {esc(d)}</span>' if g else f'<span class="gl-meta">{esc(d or "Tarifs non publiés")}</span>')(*prix_coupe(f))
+
                  + (f'<span class="gl-desc">{esc(resume(f))}</span>' if d["kind"] == "lieu" and resume(f) else "")
                  + f'<span class="tags">{tags}</span></li>\n')
     an = annee_cible(d["list"])
@@ -917,7 +986,7 @@ def group_page(d, defs, fests):
 
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#7b1e3a"/>
+<rect width="64" height="64" rx="14" fill="#234b57"/>
 <path d="M32 10l5.5 16.5L54 32l-16.5 5.5L32 54l-5.5-16.5L10 32l16.5-5.5z" fill="#3ee6a8"/>
 </svg>
 """
@@ -954,7 +1023,7 @@ def head(title, desc, canonical, extra=""):
 {extra}</head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Festi<span>Guide</span></a><nav><a href="index.html">Festivals</a><a href="guide-securite-festival.html">Guide sécurité</a><a class="nav-liste" href="ma-liste.html">{ic("heart")}Ma liste<span class="fav-n" hidden></span></a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Festi<span>Guide</span></a><nav><a href="index.html">Festivals</a><a href="guide-securite-festival.html">Guide<span class="lg"> sécurité</span></a><a class="nav-liste" href="ma-liste.html">{ic("heart")}Ma liste<span class="fav-n" hidden></span></a></nav></div></header>
 '''
 
 
@@ -962,7 +1031,7 @@ def foot():
     return f'''<footer><div class="wrap">
 <p>Informations rassemblées le {UPDATED} depuis des sources publiques, citées en bas de chaque fiche. Dates, prix et programmations changent souvent : vérifiez toujours sur le site officiel avant d'acheter un billet. {SITE} n'est affilié à aucun festival et ne vend aucun billet.</p>
 <nav class="foot-nav" aria-label="Informations légales">
-<a href="index.html">Accueil</a><a href="guide-securite-festival.html">Guide sécurité</a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a>
+<a href="index.html">Accueil</a><a href="guide-securite-festival.html">Guide<span class="lg"> sécurité</span></a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a>
 </nav>
 <p class="foot-copy">© 2026 {SITE} — Éditeur : {EDITEUR}</p>
 </div></footer>
@@ -1042,7 +1111,9 @@ def build(fests):
         prix = f.get("price_label") or "Tarifs non publiés"
         pn = prix_num(f)
         cd = f'<span class="cd" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else ""
-        free = '<span class="free">Entrée libre</span>' if is_free(f) and not re.search("gratuit|libre", prix, re.I) else ""
+        gros, detail = prix_coupe(f)
+        px_html = (f'<b>{esc(gros)}</b>' + (f'<i>{esc(detail)}</i>' if detail else "")) if gros else esc(prix)
+        free = ""
         visit = f'<span class="vis">≈ {fmt_n(f["visiteurs"])} visiteurs</span>' if f.get("visiteurs") else ""
         lieu = esc(f.get("city") or "") + dept_html(f)
         if f.get("region") and f.get("region") not in (f.get("city") or ""):
@@ -1056,7 +1127,7 @@ def build(fests):
   {date_block(f)}{thumb}
   <div class="what"><h3><a href="{f["slug"]}.html">{esc(f["name"])}</a></h3>
   <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}</div>
-  <div class="aside"><button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button><span class="price{"" if f.get("price_label") else " na"}">{ic("ticket")}{esc(prix)}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
+  <div class="aside"><button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button><span class="price{"" if gros else " na"}">{px_html}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
 </article>
 '''
     mcount = {m: sum(1 for f in fests if m in (f.get("mois") or [])) for m in mois_dispo}
@@ -1204,19 +1275,31 @@ def build(fests):
 <p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}"><span class="ico-swap">{ic("share")}{ic("check")}</span><span class="lbl">Partager</span></button><span class="small share-msg" aria-live="polite"></span></p>'''
         if f.get("iso"):
             (OUT / f'{f["slug"]}.ics').write_text(ics(f), encoding="utf-8", newline="")
-        if is_free(f):
-            px_big, px_note = "Entrée libre", ""
-        elif f.get("price_from") is not None:
-            px_big, px_note = "dès " + fmt_prix(f["price_from"]), segment_prix(f)
-        else:
-            px_big, px_note = "Pas encore publiés", "Le festival n'a pas encore annoncé ses tarifs."
+        px_big, px_note = prix_coupe(f)
+        if not px_big:
+            # « Non relevé » et non « à venir » : la billetterie est parfois ouverte sans que le prix ait pu être lu
+            px_big = "Voir les tarifs" if f.get("prices") else "Pas encore publié" if "non publi" in norm(px_note) else "Prix non relevé"
+            px_note = px_note or "Voir la billetterie officielle"
         passe_btn = (f'<a class="btn passe-btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="passe-{f["slug"]}">Billetterie officielle{EXT}</a>'
                      if official else "")
         dates_txt = f.get("dates") or "Dates à confirmer"
+        phares = "".join(f"<li><span>{esc(a)}</span><b>{esc(b)}</b></li>" for a, b in prix_phares(f))
+        phares = f'<ul class="passe-prix">{phares}</ul>' if phares else ""
+        tous = f'<a class="passe-lien" href="#prix">Tous les tarifs</a>' if len(prices) > 1 else ""
+        # Programmation : ce que les visiteurs cherchent juste après le prix. Jamais les artistes d'une autre édition.
+        tetes = tetes_affiche(f, 4)
+        if tetes and not (f.get("type") == "concert" and len(tetes) < 2):
+            reste = len(f["lineup"]) - len(tetes)
+            prog = f'<b>{esc(" · ".join(tetes))}</b>' + (f'<a class="passe-lien" href="#programme">et {reste} autre{"s" if reste > 1 else ""} artiste{"s" if reste > 1 else ""}</a>' if reste > 0 else "")
+        elif f.get("type") != "concert" and f.get("lineup"):
+            prog = '<span>Programmation pas encore annoncée pour la prochaine édition.</span><a class="passe-lien" href="#programme">Voir la dernière programmation connue</a>'
+        else:
+            prog = ""
+        prog = f'<div class="passe-prog"><small>{ic("micro")}À l\'affiche</small>{prog}</div>' if prog else ""
         passe = f'''<div class="passe">
+<div class="passe-billet"><small>{ic("ticket")}Prix des billets</small><b{' class="long"' if len(px_big) > 12 else ''}>{esc(px_big)}</b>{('<span>' + esc(px_note) + '</span>') if px_note else ""}{phares}<div class="passe-act">{passe_btn}{tous}</div></div>
 <div class="passe-dates"><small>{ic("cal")}{"Prochaine date" if f.get("type") == "concert" else "Prochaine édition"}</small><b{' class="long"' if len(dates_txt) > 26 else ''}>{esc(dates_txt)}</b><span>{esc(f.get("city") or "")}</span></div>
-<div class="passe-billet"><small>{ic("ticket")}Billets</small><b{' class="long"' if px_big.startswith("Pas") else ''}>{esc(px_big)}</b>{('<span>' + esc(px_note) + '</span>') if px_note and norm(px_note) != norm(px_big) else ""}{passe_btn}</div>
-</div>'''
+{prog}</div>'''
         lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
         p += f'''<main id="contenu" class="wrap fiche">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
@@ -1230,8 +1313,12 @@ def build(fests):
 {tiles}
 </div>
 </div>
-<nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#dates">Dates</a><a href="#prix">Prix</a><a href="#programme">Programme</a><a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>
+<nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#prix">Prix</a><a href="#dates">Dates</a><a href="#programme">Programme</a><a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>
 <div class="two">
+<section class="box" id="prix"><h2>{ic("ticket")}Prix des billets</h2>
+<table class="prices">{rows}</table>
+<p class="small">{esc(f.get("prices_note") or "")}</p>
+</section>
 <section class="box" id="dates"><h2>{ic("cal")}{("Dates " + f["iso"][0][:4] + " et lieu") if f.get("iso") else "Prochaine édition : dates à confirmer"}</h2>
 <ul class="facts">
 <li>{ic("cal")}<strong>Dates :</strong> <span class="c-date">{esc(f.get("dates") or "À confirmer")}</span></li>
@@ -1242,10 +1329,6 @@ def build(fests):
 </ul>
 <p class="small">{esc(f.get("status_note") or "")}</p>
 {lien_off}
-</section>
-<section class="box" id="prix"><h2>{ic("ticket")}Prix des billets</h2>
-<table class="prices">{rows}</table>
-<p class="small">{esc(f.get("prices_note") or "")}</p>
 </section>
 </div>
 <section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
@@ -1813,7 +1896,7 @@ def build_legal(nb):
 
 CSS = r'''
 @font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fbf8f4;--card:#fff;--ink:#2b2623;--muted:#675e57;--accent:#7b1e3a;--accent-d:#4a1d42;--plum:#4a1d42;--pop:#3ee6a8;--pop-d:#0a6b4a;--line:#e8e0d7;--line-d:#cfc3b8;--ok:#127a4a;--warn:#8a5200;--brand:#7b1e3a;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
+:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fbf8f4;--card:#fff;--ink:#2b2623;--muted:#675e57;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#3ee6a8;--pop-d:#0a6b4a;--line:#e8e0d7;--line-d:#cfc3b8;--ok:#127a4a;--warn:#8a5200;--brand:#234b57;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
 ::selection{background:var(--pop);color:var(--ink)}
@@ -1832,13 +1915,14 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
 .brand{font-family:var(--display);font-weight:800;font-size:1.75rem;line-height:1;text-transform:uppercase;letter-spacing:.01em;color:var(--brand);text-decoration:none}
-.top nav{display:flex;gap:20px}
+.top nav{display:flex;gap:20px;white-space:nowrap}
+@media (max-width:560px){.top .lg{display:none}.top nav{gap:14px}.brand{font-size:1.5rem}}
 .top nav a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s var(--ease),border-color .15s var(--ease)}
 /* alerte e-mail */
 .nl{margin:48px 0 0;padding:20px;border:2px solid var(--plum);border-radius:6px;background:#fff}
-.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:18px 0 4px;padding:10px 0;border-top:1px solid rgba(74,29,66,.15);border-bottom:1px solid rgba(74,29,66,.15)}
+.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:18px 0 4px;padding:10px 0;border-top:1px solid rgba(23,50,59,.15);border-bottom:1px solid rgba(23,50,59,.15)}
 .toc span{font-size:.85rem;color:var(--muted);margin-right:4px}
-.toc a{display:inline-block;padding:6px 12px;border:1px solid rgba(74,29,66,.25);border-radius:999px;color:var(--plum);text-decoration:none;font-size:.92rem;line-height:1.2;touch-action:manipulation}
+.toc a{display:inline-block;padding:6px 12px;border:1px solid rgba(23,50,59,.25);border-radius:999px;color:var(--plum);text-decoration:none;font-size:.92rem;line-height:1.2;touch-action:manipulation}
 .toc a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
 @media (hover:hover) and (pointer:fine){.toc a:hover{background:var(--plum);color:#fff}}
 .fiche .box[id]{scroll-margin-top:16px}
@@ -1852,7 +1936,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .nl .btn{border:0;cursor:pointer;font:inherit;font-weight:600;height:46px}
 .nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .fiche .nl{margin-top:28px}
-.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:1px solid rgba(255,255,255,.28);border-radius:6px;background:rgba(43,14,38,.45);color:#fff}
+.hero .nl{margin:22px 0 0;padding:14px 18px;max-width:820px;border:1px solid rgba(255,255,255,.28);border-radius:6px;background:rgba(16,38,45,.45);color:#fff}
 .hero .nl h2{font-size:1.2rem;color:#fff}
 .hero .nl .small,.hero .nl-l,.hero .nl-ok{color:#fff}
 .hero .nl-ok a{color:#fff}
@@ -1869,50 +1953,43 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .temoin p{margin:0 0 8px}
 .temoin footer{font-size:.9rem;color:var(--muted)}
 /* bandeau */
-.hero{position:relative;overflow:hidden;color:#fff;padding:40px 0 48px;background:#7b1e3a}
+.hero{position:relative;overflow:hidden;color:#fff;padding:40px 0 48px;background:#234b57}
 .hero{display:flex;flex-direction:column}
-.carte{order:2;display:block;width:calc(100% - 24px);max-width:620px;height:auto;margin:22px auto 0;overflow:visible;animation:carte .9s var(--ease) .15s both;-webkit-tap-highlight-color:transparent}
-.c-voisins{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.6;stroke-linejoin:round}
-.c-pays{fill:#8a2747}
-.c-deps path{fill:transparent;stroke:rgba(255,255,255,.17);stroke-width:1.1;stroke-linejoin:round;transition:fill .15s}
-.c-bord{fill:none;stroke:rgba(255,255,255,.55);stroke-width:2.2;stroke-linejoin:round;pointer-events:none}
+.carte{order:2;display:block;width:100%;max-width:680px;height:auto;margin:14px auto 0;overflow:visible;animation:carte .9s var(--ease) .15s both;-webkit-tap-highlight-color:transparent}
+.c-pays{fill:#356874}
+.c-deps path{fill:transparent;transition:fill .15s}
 .c-villes{pointer-events:none}
-.c-v circle{fill:#fbf8f4;opacity:.7}
-.c-v text{font-size:19px;font-weight:500;fill:rgba(255,255,255,.78);paint-order:stroke;stroke:#7b1e3a;stroke-width:5px;stroke-linejoin:round}
-.c-v:not(.v1){display:none}
-.c-v.v1 text{font-size:30px}
+.c-villes text{font-size:29px;font-weight:500;fill:#fff}
+.c-grand{display:none}
 .c-pt{cursor:pointer}
-.c-pt circle{fill:var(--pop);stroke:#7b1e3a;stroke-width:2.5;transition:r .15s var(--ease),stroke .15s}
-.c-pt text{font-size:17px;font-weight:700;fill:#2b0e26;text-anchor:middle;pointer-events:none}
+.c-pt circle{fill:var(--pop);stroke:transparent;stroke-width:3;transition:r .15s var(--ease),stroke .15s}
+.c-pt text{font-size:26px;font-weight:700;fill:#10262d;text-anchor:middle;pointer-events:none}
 .c-pt.on circle{stroke:#fff;stroke-width:4}
-.c-pt.on:not(.c-n) circle{r:13px}
 .c-depn{font-size:26px;font-weight:600;fill:#fff;pointer-events:none}
-.carte-bulle{position:absolute;z-index:5;width:min(290px,calc(100% - 24px));max-height:280px;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:10px;background:#fbf8f4;color:#2b2623;box-shadow:0 10px 30px rgba(43,14,38,.35);animation:bulle .16s var(--ease)}
+.carte-bulle{position:absolute;z-index:5;width:min(290px,calc(100% - 24px));max-height:280px;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:10px;background:#fbf8f4;color:#2b2623;box-shadow:0 10px 30px rgba(16,38,45,.35);animation:bulle .16s var(--ease)}
 .carte-bulle[hidden]{display:none}
 .carte-bulle a{display:block;padding:8px 10px;border-radius:7px;color:inherit;text-decoration:none}
 .carte-bulle a+a{border-top:1px solid rgba(43,38,35,.08)}
-.carte-bulle b{display:block;color:#7b1e3a;font-size:.98rem;line-height:1.25}
+.carte-bulle b{display:block;color:#234b57;font-size:.98rem;line-height:1.25}
 .carte-bulle span{display:block;color:#6b625b;font-size:.84rem;margin-top:2px}
-.carte-bulle a:focus-visible{outline:2px solid #7b1e3a;outline-offset:-2px}
-@media (hover:hover) and (pointer:fine){.c-deps path:hover{fill:rgba(255,255,255,.07)}.carte-bulle a:hover{background:#f1e7de}.c-pt:hover circle{stroke:#fff}}
+.carte-bulle strong{display:block;color:var(--pop-d);font-size:.95rem;margin-top:2px}
+.carte-bulle a:focus-visible{outline:2px solid #234b57;outline-offset:-2px}
+@media (hover:hover) and (pointer:fine){.c-deps path:hover{fill:rgba(255,255,255,.1)}.carte-bulle a:hover{background:#f1e7de}.c-pt:hover circle{stroke:#fff}}
 @keyframes carte{from{clip-path:circle(0% at 45% 40%)}to{clip-path:circle(75% at 45% 40%)}}
 @keyframes bulle{from{opacity:0;transform:translateY(4px)}}
 @media (min-width:980px){
-.hero{display:block}
-.c-v:not(.v1){display:inline}
-.c-v.v1 text{font-size:19px}
-.c-v:first-child text{font-weight:700}
-.carte{--C:min(1220px,calc(100% - 40px));--T:min(500px,calc((var(--C) - 48px)*.46));position:absolute;z-index:2;margin:0;max-width:none;top:50%;transform:translateY(-50%);left:calc((100% - var(--C))/2 + var(--T) + 48px);width:calc(var(--C) - var(--T) - 48px);max-height:calc(100% - 28px)}
-.hero .wrap>*{max-width:min(500px,calc((100% - 48px)*.46))}
-.hero .chiffres li{flex-basis:100px;padding-right:12px}.hero .chiffres li+li{padding-left:14px}
+.hero{flex-direction:row;align-items:center;min-height:clamp(600px,calc(100svh - 150px),760px)}
+.hero .wrap{width:100%}
+.c-petit{display:none}.c-grand{display:inline}
+.c-villes text{font-size:18px}.c-pt text{font-size:17px}
+.carte{--C:min(1220px,calc(100% - 40px));--T:min(460px,calc((var(--C) - 32px)*.4));position:absolute;z-index:2;margin:0;max-width:none;top:16px;bottom:34px;height:calc(100% - 50px);left:calc((100% - var(--C))/2 + var(--T) + 32px);width:calc(var(--C) - var(--T) - 32px)}
+.hero .wrap>*{max-width:min(460px,calc((100% - 32px)*.4))}
 }
 .hero .wrap{position:relative;z-index:1}
-.chiffres{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;max-width:820px;border-top:1px solid rgba(255,255,255,.28)}
-.chiffres li{flex:1 1 140px;display:flex;flex-direction:column;gap:4px;padding:14px 20px 4px 0}
-.chiffres li+li{padding-left:20px;border-left:1px solid rgba(255,255,255,.28)}
+.chiffres{list-style:none;display:flex;flex-wrap:wrap;gap:18px 28px;margin:0;padding:0;max-width:820px}
+.chiffres li{flex:1 1 150px;display:flex;flex-direction:column;gap:4px}
 .chiffres b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,2.8rem);line-height:.9;color:#fff;font-variant-numeric:tabular-nums}
 .chiffres span{font-size:.88rem;line-height:1.3;color:rgba(255,255,255,.88)}
-@media (max-width:640px){.chiffres li{flex:1 1 45%;padding:12px 12px 4px 0}.chiffres li+li{padding-left:0;border-left:0}.chiffres li:nth-child(2n){padding-left:12px;border-left:1px solid rgba(255,255,255,.28)}}
 .hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
 .hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:rgba(255,255,255,.45)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
@@ -1932,15 +2009,14 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .geo-btn[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
 .geo-btn[aria-pressed=true] .i{stroke:currentColor}
 .geo-btn:disabled{opacity:.6;cursor:progress}
-.geo-btn:focus-visible{outline:3px solid rgba(74,29,66,.35);outline-offset:2px}
+.geo-btn:focus-visible{outline:3px solid rgba(23,50,59,.35);outline-offset:2px}
 .geo-msg{margin-top:12px;color:var(--muted);font-size:.92rem}
 .km{color:var(--ink);font-weight:600;font-size:.84rem}
 .filters input,.filters select,.nl-l input,.nl-l select{transition:border-color .15s var(--ease)}
 .filters input:focus,.filters select:focus,.nl-l input:focus,.nl-l select:focus{border-color:var(--plum)}
 .quick{margin-top:20px}
 .months{scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;display:flex;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
-.mt{scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border:0;border-left:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
-.mt:first-child{border-left:0}
+.mt{scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .mt b{order:1;font-family:var(--display);font-size:1.6rem;font-weight:700;line-height:1;color:var(--ink)}
 .mt span{order:2;font-size:.78rem;color:var(--muted);text-transform:capitalize;margin-top:2px}
 .mt[aria-pressed=true],.mt[aria-pressed=true]:hover:not(:disabled){background:var(--plum)}
@@ -1964,10 +2040,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .card{position:relative;display:grid;grid-template-columns:112px 56px minmax(0,1fr) minmax(150px,220px);gap:20px;align-items:center;padding:20px 12px;border-bottom:1px solid var(--line);transition:background-color .15s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease)}
 .card:active{transform:scale(.99)}
 .card[hidden]{display:none}
-.when{position:relative;display:flex;flex-direction:column;line-height:1;align-self:stretch;justify-content:center;padding-right:20px;border-right:2px dashed var(--line-d)}
-.when::before,.when::after{content:"";position:absolute;right:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
-.when::before{top:-28px}
-.when::after{bottom:-28px}
+.when{position:relative;display:flex;flex-direction:column;line-height:1;align-self:stretch;justify-content:center}
 .when span,.when b{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.08;font-style:normal;white-space:nowrap;text-transform:uppercase}
 .when span{color:var(--ink)}
 .when b{color:var(--accent)}
@@ -2035,21 +2108,29 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .affiche{grid-area:affiche;margin:0;align-self:start}
 .affiche img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff}
 .affiche figcaption{margin-top:8px;font-size:.78rem;color:var(--muted);line-height:1.35}
-.aff-ph{aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;border-radius:6px;border:1px dashed var(--line-d);color:var(--muted);background:#f5efe8}
+.aff-ph{aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;border-radius:6px;border:1px dashed var(--line-d);color:var(--muted);background:#eef1ef}
 .aff-ph .i{width:34px;height:34px;opacity:.7}
 .aff-ph b{font-family:var(--display);font-size:1.35rem;font-weight:700;text-transform:uppercase;line-height:1;color:var(--ink)}
 .aff-ph span{font-size:.85rem}
-.passe{grid-area:passe;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin:24px 0 28px;background:var(--accent);color:#fbf8f4;border-radius:8px;overflow:hidden}
+.passe{grid-area:passe;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);margin:24px 0 28px;background:var(--accent);color:#fbf8f4;border-radius:8px;overflow:hidden}
 .passe>div{display:flex;flex-direction:column;gap:6px;padding:20px 24px;min-width:0}
-.passe small{font-size:.82rem;color:rgba(251,248,244,.78)}
-.passe b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.2vw,2.9rem);line-height:.95;text-transform:uppercase;letter-spacing:.01em}
-.passe b.long{font-size:clamp(1.5rem,3vw,2rem)}
-.passe-dates span,.passe-billet span{font-size:.9rem;color:rgba(251,248,244,.85);line-height:1.35}
-.passe-billet{position:relative;background:var(--plum);border-left:2px dashed rgba(251,248,244,.35)}
-.passe-billet b{color:var(--pop)}
-.passe-btn{white-space:nowrap;margin-top:8px;align-self:flex-start;background:#fbf8f4;color:var(--plum)!important}
+.passe small{font-size:.88rem;color:rgba(251,248,244,.85)}
+.passe b{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.2vw,2.5rem);line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.passe b.long{font-size:clamp(1.5rem,2.6vw,1.9rem)}
+.passe span{font-size:.95rem;color:rgba(251,248,244,.88);line-height:1.35}
+.passe-billet{background:var(--plum)}
+.passe-billet>b{color:var(--pop);font-size:clamp(3.2rem,6.4vw,4.6rem);line-height:.9;margin-top:12px}
+.passe-billet>b.long{font-size:clamp(2.2rem,4.4vw,3.1rem)}
+.passe-prix{list-style:none;margin:10px 0 0;padding:0}
+.passe-prix li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:5px 0}
+.passe-prix b{font-size:1.45rem;white-space:nowrap}
+.passe-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
+.passe-btn{white-space:nowrap;background:#fbf8f4;color:var(--plum)!important}
+.passe-lien{color:#fbf8f4;font-size:.95rem;font-weight:600;padding:6px 0}
+.passe-prog{grid-column:1/-1;background:#2c5b68}
+.passe-prog b{font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.1}
 @media (hover:hover) and (pointer:fine){.passe-btn:hover{background:#fff}}
-@media (max-width:640px){.passe{grid-template-columns:minmax(0,1fr)}.passe-billet{border-left:0;border-top:2px dashed rgba(251,248,244,.35)}.passe-btn{align-self:stretch}}
+@media (max-width:640px){.passe{grid-template-columns:minmax(0,1fr)}.passe-btn{flex:1 1 100%}}
 .fav{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-10px -10px 0 auto;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:color .15s var(--ease),transform .12s var(--ease)}
 .fav .i{width:22px;height:22px;margin:0;transition:fill .15s var(--ease)}
 .fav[aria-pressed="true"]{color:var(--accent)}
@@ -2057,7 +2138,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .fav:active{transform:scale(.9)}
 .fav.fav-btn{width:auto;height:auto;margin:0;border-radius:6px;border:1px solid var(--accent);color:var(--accent)!important;padding:12px 20px}
 .fav.fav-btn .i{width:18px;height:18px;margin-right:8px}
-.fav.fav-btn[aria-pressed="true"]{background:#f6e9ee}
+.fav.fav-btn[aria-pressed="true"]{background:#e6eff0}
 @media (hover:hover) and (pointer:fine){.fav:hover{color:var(--accent)}}
 .nav-liste .i{width:16px;height:16px;margin:0 6px -3px 0}
 .fav-n{display:inline-block;min-width:20px;margin-left:6px;padding:1px 6px;border-radius:10px;background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;line-height:1.4;text-align:center}
@@ -2135,13 +2216,12 @@ footer p{max-width:760px}
 .card:hover{background:#fff}
 .card:hover h3 a{color:var(--accent)}
 .btn:hover{background:var(--accent-d)}
-.btn.ghost:hover{background:#f4ecf1}
+.btn.ghost:hover{background:#e9f0f1}
 .chips-nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 .rel a:hover{color:var(--accent)}
 .gl-name:hover{color:var(--accent)}
 .foot-nav a:hover{text-decoration:underline}
-.card:hover{box-shadow:inset 3px 0 0 var(--accent),0 10px 22px -14px rgba(74,29,66,.45);transform:translateY(-2px)}
-.card:hover .when::before,.card:hover .when::after{background:#fff}
+.card:hover{box-shadow:inset 3px 0 0 var(--accent),0 10px 22px -14px rgba(23,50,59,.45);transform:translateY(-2px)}
 .top nav a:hover{border-bottom-color:var(--pop)}
 a:hover{text-decoration-thickness:2px}
 }
@@ -2160,23 +2240,27 @@ html.vt-retour::view-transition-new(root){animation-name:vt-entree-retour}
 @keyframes vt-entree-retour{from{transform:translateX(-30%);opacity:.4}}
 @keyframes vt-sortie-retour{to{transform:translateX(100%)}}
 html.vt-retour::view-transition-old(root){z-index:2}
-/* Code couleur : dates en bordeaux, prix et billets en vert, une pastille par famille de genre */
-.aside .price{color:var(--pop-d)}
+/* Code couleur : dates en bleu pétrole, prix et billets en vert, une pastille par famille de genre */
+.aside .price{color:var(--pop-d);font-weight:400}
+.aside .price b,.gl-prix b{font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;white-space:nowrap}
+.aside .price b{display:block}
+.aside .price i{display:block;margin-top:3px;font-style:normal;font-size:.84rem;line-height:1.3;color:var(--muted)}
+.gl-prix{font-size:.92rem;color:var(--muted)}.gl-prix b{margin-right:6px;font-size:1.5rem;color:var(--pop-d)}
 .aside .price.na{color:var(--muted);font-weight:400}
 .aside .price .i,.passe small .i{color:inherit;width:15px;height:15px;margin-right:5px;vertical-align:-2px}
-.prices td:last-child{color:var(--pop-d)}
+.prices td:last-child{color:var(--pop-d);font-size:1.08rem}
 .c-date{color:var(--accent);font-weight:600}
 .facts li>.i{color:var(--accent-d)}
 .box h2 .i{width:26px;height:26px;stroke-width:1.6;margin-right:10px;vertical-align:-3px;color:var(--accent)}
 .onsite dt .i{width:18px;height:18px;margin-right:8px;vertical-align:-2px;color:var(--accent)}
 .g{white-space:nowrap}
-.styles .g+.g{margin-left:12px}
+.styles{display:flex;flex-wrap:wrap;gap:0 12px}
 .gd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px;background:#a0958b}
-.gd-electro{background:#3d6fd9}.gd-rock{background:#d1432f}.gd-pop{background:#e27aac}.gd-rap{background:#d9a521}
+.gd-electro{background:#3d6fd9}.gd-rock{background:#d1432f}.gd-pop{background:#c98aa6}.gd-rap{background:#d9a521}
 .gd-jazz{background:#9a6332}.gd-classique{background:#4f6b73}.gd-monde{background:#e0782f}
 .gc .gd{width:8px;height:8px}
 /* Fiche : bandeau type + genres, année en couleur, trait vert sous le titre */
-.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 10px;font-size:.92rem;color:var(--ink)}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 clamp(14px,2vw,26px);font-size:.92rem;color:var(--ink)}
 .k-type{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--accent)}
 .fiche h1 .an{color:var(--accent)}
 .fiche h1::after{content:"";display:block;width:72px;height:6px;margin-top:16px;background:var(--pop)}
@@ -2187,7 +2271,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 @keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.4)}100%{transform:scale(1)}}
 /* confirmations : pulsation, icônes enchaînées avec un flou, élément qui grandit */
 .pulse{animation:pulse .6s var(--ease)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 var(--pulse,rgba(123,30,58,.45))}35%{transform:scale(1.045)}100%{box-shadow:0 0 0 14px rgba(123,30,58,0);transform:scale(1)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--pulse,rgba(35,75,87,.45))}35%{transform:scale(1.045)}100%{box-shadow:0 0 0 14px rgba(35,75,87,0);transform:scale(1)}}
 .hero .nl .btn.pulse{--pulse:rgba(62,230,168,.6)}
 .ico-swap{display:inline-grid;vertical-align:-3px;margin-right:8px}
 .ico-swap>.i{grid-area:1/1;margin:0;transition:opacity .22s var(--ease),filter .22s var(--ease),transform .22s var(--ease)}
@@ -2221,7 +2305,8 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .affiche.vide{width:min(220px,60%)}
 }
 @media (max-width:640px){
-.hero{--scene:140px;padding:28px 0 calc(var(--scene) + 8px)}
+.hero{padding:28px 0 46px}
+.chiffres{gap:14px 20px}.chiffres li{flex:1 1 40%}
 .filters input{flex:1 1 100%;min-width:0}
 .tchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin:0 -20px 14px;padding:0 20px}
 .tc{flex:0 0 auto;white-space:nowrap}
@@ -2231,12 +2316,11 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .when{padding-right:10px;grid-row:span 2}
 .thumb{grid-column:3;grid-row:1/span 2;align-self:start}
 .thumb img{width:44px;max-height:66px}
-.when::before{top:-24px}
-.when::after{bottom:-24px}
 .when span,.when b{font-size:1.15rem}
 .when span{white-space:normal}
 .card h3{font-size:1.5rem}
 .aside{grid-column:2/span 2;flex-direction:row;flex-wrap:wrap;align-items:baseline;text-align:left;gap:2px 12px;margin-top:6px}
+.aside .price{order:-2;flex:1 1 calc(100% - 60px);max-width:calc(100% - 50px)}.aside .fav{order:-1;margin:-8px -10px 0 0}.aside .km,.aside .vis,.aside .cd:not(:empty){flex:0 0 auto}
 .tiles li{flex-basis:45%;padding:12px 14px}
 .tiles li:nth-child(odd){border-left:0}
 .map-ph{padding:20px 16px}
@@ -2576,7 +2660,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
 (function () {
   var svg = document.querySelector('.carte'), src = document.getElementById('carte-data');
   if (!svg || !src) return;
-  var data = JSON.parse(src.textContent), hero = svg.parentNode, pts = svg.querySelectorAll('.c-pt');
+  var brut = JSON.parse(src.textContent), fiches = brut.f, data = brut.g, hero = svg.parentNode;
   var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
@@ -2587,9 +2671,11 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (actif) actif.classList.remove('on');
     actif = g; g.classList.add('on');
     bulle.textContent = '';
-    data[+g.getAttribute('data-i')][2].forEach(function (f) {
+    data[+g.getAttribute('data-i')][2].forEach(function (k) {
+      var f = fiches[k];
       var a = document.createElement('a'); a.href = f[3] + '.html';
       a.appendChild(el('b', f[0])); a.appendChild(el('span', f[1] + ' · ' + f[2]));
+      if (f[4]) a.appendChild(el('strong', f[4]));
       bulle.appendChild(a);
     });
     bulle.hidden = false;
@@ -2604,8 +2690,12 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
     var best = null, d = Infinity, k = 26 / m.a;
-    data.forEach(function (g, i) { var dd = Math.hypot(g[0] - pt.x, g[1] - pt.y); if (dd < d) { d = dd; best = i; } });
-    return d <= k + 15 ? svg.querySelector('.c-pt[data-i="' + best + '"]') : null;
+    svg.querySelectorAll('.c-pt').forEach(function (n) {
+      if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
+      var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
+      if (dd < d) { d = dd; best = n; }
+    });
+    return d <= k + 15 ? best : null;
   }
   svg.addEventListener('click', function (ev) {
     var g = ev.target.closest('.c-pt') || proche(ev);
@@ -2821,9 +2911,9 @@ def motif_svg():
     star = lambda cx, cy, s, c, o: (f'<path d="M{cx} {cy - s}l{s * .28:.1f} {s * .72:.1f} {s * .72:.1f} {s * .28:.1f}-{s * .72:.1f} {s * .28:.1f}-{s * .28:.1f} {s * .72:.1f}-{s * .28:.1f}-{s * .72:.1f}-{s * .72:.1f}-{s * .28:.1f} {s * .72:.1f}-{s * .28:.1f}z" fill="{c}" opacity="{o}"/>')
     note = lambda x, y, c, o: (f'<g fill="{c}" stroke="{c}" opacity="{o}"><ellipse cx="{x}" cy="{y}" rx="6" ry="4.5" stroke="none" transform="rotate(-20 {x} {y})"/><path d="M{x + 5} {y - 1}V{y - 22}l9 4" fill="none" stroke-width="2.2" stroke-linecap="round"/></g>')
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">'
-            + star(40, 44, 14, "#7b1e3a", .07) + star(190, 120, 10, "#4a1d42", .09) + star(100, 210, 12, "#0a6b4a", .16)
-            + '<circle cx="150" cy="40" r="6" fill="#4a1d42" opacity=".08"/><circle cx="30" cy="150" r="4" fill="#7b1e3a" opacity=".08"/><circle cx="225" cy="225" r="7" fill="#0a6b4a" opacity=".14"/>'
-            + note(210, 50, "#7b1e3a", .07) + note(60, 120, "#4a1d42", .08) + note(170, 200, "#7b1e3a", .06)
+            + star(40, 44, 14, "#234b57", .07) + star(190, 120, 10, "#17323b", .09) + star(100, 210, 12, "#0a6b4a", .16)
+            + '<circle cx="150" cy="40" r="6" fill="#17323b" opacity=".08"/><circle cx="30" cy="150" r="4" fill="#234b57" opacity=".08"/><circle cx="225" cy="225" r="7" fill="#0a6b4a" opacity=".14"/>'
+            + note(210, 50, "#234b57", .07) + note(60, 120, "#17323b", .08) + note(170, 200, "#234b57", .06)
             + '</svg>')
 
 
