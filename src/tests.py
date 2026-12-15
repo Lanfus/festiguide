@@ -170,8 +170,9 @@ class Admin(unittest.TestCase):
 class Video(unittest.TestCase):
     # Une conversion de fins de ligne (CRLF → LF) a déjà abîmé ce fichier : mettre à jour l'empreinte si la vidéo change
     def test_video_intacte(self):
-        for f in ("src/photos/accueil.mp4", "photos/accueil.mp4"):
-            self.assertEqual(hashlib.sha256((R / f).read_bytes()).hexdigest(), "7f35d8e1c9b9f9d5a32234f41007ed9341d01b646cad8d35b47e1cfdd8d2aa5b", f)
+        for n, h in {"accueil-av1.mp4": "a4db90ce6e9a7e73c565274f8d903b3055264391d3ad6309df03ee9b6d046326", "accueil-h264.mp4": "fb7fa1d5a55f9175eb152b959efb18453e2419d43a8ed5ff609a760cb3ab2571"}.items():
+            for d in ("src/photos", "photos"):
+                self.assertEqual(hashlib.sha256((R / d / n).read_bytes()).hexdigest(), h, n)
 
 
 if __name__ == "__main__":

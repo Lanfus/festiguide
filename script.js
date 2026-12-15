@@ -399,7 +399,11 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     function joue() { var p = v.play(); if (p) p.catch(function () { etat(true); }); }
     function etat(a) { arret = a; b.classList.toggle('arret', a); b.querySelector('.vh').textContent = a ? 'Lire la vidéo' : 'Mettre la vidéo en pause'; }
     v.addEventListener('playing', function () { v.classList.add('on'); b.hidden = false; });
-    v.src = b.dataset.video; cadre.appendChild(v); joue();
+    // AV1 (plus net, plus léger) d'abord, H.264 pour les navigateurs qui ne le lisent pas
+    [['-av1', 'av01.0.12M.10'], ['-h264', 'avc1.640028']].forEach(function (f) {
+      var s = document.createElement('source'); s.src = b.dataset.video + f[0] + '.mp4'; s.type = 'video/mp4; codecs="' + f[1] + '"'; v.appendChild(s);
+    });
+    cadre.appendChild(v); joue();
     b.addEventListener('click', function () { etat(!arret); if (arret) v.pause(); else joue(); });
     // hors de l'écran, la vidéo s'arrête : rien ne tourne pour rien
     if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (arret) return; if (e[0].isIntersecting) joue(); else v.pause(); }).observe(cadre);
