@@ -115,6 +115,29 @@ class PagesProches(unittest.TestCase):
             self.assertIn(s + ".html", P)
 
 
+class Alternatives(unittest.TestCase):
+    def test_complet(self):
+        self.assertEqual(build.complet({"price_label": "389 € le pass 4 jours (2027, épuisé)"}), "tout")
+        self.assertEqual(build.complet({"price_label": "dès 36 € ; Pass Days 2027 épuisé"}), "partie")
+        self.assertIsNone(build.complet({"price_label": "dès 79 € / jour"}))
+        self.assertIsNone(build.disponibilite({"price_label": "dès 36 € ; Pass Days 2027 épuisé"}))
+
+    def test_propositions(self):
+        vus = 0
+        for f in F:
+            pj = build.T.par_jour(build, f)
+            for g, raisons in build.P.alternatives(build, f, F):
+                vus += 1
+                self.assertNotEqual(f["slug"], g["slug"])
+                self.assertNotEqual(build.complet(g), "tout")
+                self.assertTrue(set(f["genres"]) & set(g["genres"]))
+                self.assertGreaterEqual(len(raisons), 2)
+                if not build.complet(f):
+                    self.assertLessEqual(build.T.par_jour(build, g)[0], pj[0] * .75)
+                self.assertIn(f'href="{g["slug"]}.html"', P[f["slug"] + ".html"].split('id="alternatives"')[1])
+        self.assertGreater(vus, 20)
+
+
 class Donnees(unittest.TestCase):
     def test_ancienne_programmation_jamais_annoncee(self):
         f = {"iso": ["2027-06-01", "2027-06-02"], "lineup": ["X"], "lineup_edition": "2026"}
@@ -184,7 +207,7 @@ class Pages(unittest.TestCase):
         s = (R / "sitemap.xml").read_text(encoding="utf-8")
         for n in ("explorer.html", "artistes.html", "guide-festival.html", "a-propos.html"):
             self.assertIn(f"/{n}</loc>", s)
-        for n in ("comparer.html", "ma-liste.html"):
+        for n in ("comparer.html", "ma-liste.html", "trouver-mon-festival.html"):
             self.assertNotIn(n, s)
             self.assertIn("noindex", P[n])
 

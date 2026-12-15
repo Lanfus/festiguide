@@ -1,6 +1,7 @@
 """Pages « outils » de FestiGuide : Explorer (catalogue + carte), Artistes, Comparer, Ma liste, guide pratique, méthode.
 Appelé par build.py, qui passe son propre espace de noms (`b`) : les gabarits communs (head, foot, cartes) restent là-bas.
 Données : modele.py. Comportement : explorer.js. Styles : plateforme.css (ajouté à style.css)."""
+import datetime
 import json
 import math
 import re
@@ -46,6 +47,7 @@ def index_js(b, fests):
             "l": f.get("venue"), "d": f.get("dates"), "i": f.get("iso"), "m": f.get("mois") or [], "g": f.get("genres") or [], "t": f.get("type"),
             "x": b.prix_num(f), "xl": gros, "xd": detail, "xa": b.tarif_annee(f), "xj": pj[0] if pj else None, "xc": 1 if pj and pj[1] else None, "fo": [[j, x, 1] if d else [j, x] for j, x, d in T.formules(b, f)] or None, "v": f.get("visiteurs"), "o": f.get("geo"),
             "k": M.camping(f, sp), "sp": {k: v[0] for k, v in sp.items() if k in ("camping", "parking", "pmr", "restauration", "cashless")} or None,
+            "ep": {"tout": 2, "partie": 1}.get(b.complet(f)),
             "st": M.statut_lineup(f), "la": M.annee_lineup(f), "af": 1 if b.affiche_src(f) else None, "u": f.get("official"),
         }.items() if k in ("m", "g") or v not in (None, "", [])})  # m et g : toujours des listes, les filtres y cherchent
         st = M.statut_lineup(f)
@@ -108,7 +110,7 @@ def page_explorer(b, fests):
     p = b.head(titre, f"{len(fests)} festivals et concerts en France et en Belgique à filtrer par style, date, prix, région, camping et distance. {n_conf} dates confirmées, en liste ou sur la carte.",
                f"{b.BASE_URL}/explorer.html", ld_page(b, "Explorer", "explorer.html"))
     return p + f'''<main id="contenu" class="wrap x">
-<div class="x-tete">{fil(b, "Explorer")}<h1>Explorer les festivals</h1></div>
+<div class="x-tete">{fil(b, "Explorer")}<h1>Explorer les festivals</h1><p class="x-aide"><a href="trouver-mon-festival.html">Tu hésites ? Réponds à quelques questions</a></p></div>
 <form id="x-form" class="x-form" action="explorer.html" method="get" role="search" aria-label="Rechercher et filtrer">
 <div class="x-barre"><label class="x-q">{b.ic("loupe")}<span class="vh">Festival, artiste, ville ou style</span><input id="q" name="q" type="search" placeholder="Festival, artiste, ville ou style" enterkeyhint="search" autocomplete="off"></label>
 <button type="button" class="btn ghost x-ouvre" id="x-ouvre" aria-expanded="false" aria-controls="x-filtres" hidden>{b.ic("filtre")}Filtres <span class="x-nb" hidden></span></button></div>
@@ -207,6 +209,104 @@ def page_comparer(b, fests):
 '''
 
 
+SEUIL_CHER = 60  # € par jour : au-dessus, la fiche propose moins cher
+
+
+def ecart_dates(f, g):
+    """(jours d'écart, phrase) entre deux festivals, ou None s'ils ne tombent pas dans la même période."""
+    if f.get("iso") and g.get("iso"):
+        a, z, c, y = (datetime.date.fromisoformat(x) for x in (*f["iso"], *g["iso"]))
+        if (z - a).days > 21 or (y - c).days > 21:
+            return (10, "Sur la même période") if c <= z and y >= a else None
+        if c <= z and y >= a:
+            return 0, "Aux mêmes dates"
+        n = (c - z).days if c > z else (a - y).days
+        return (n, f"{n} jour{'s' if n > 1 else ''} {'après' if c > z else 'avant'}") if n <= 45 else None
+    m = [x for x in M.MOIS if x in (f.get("mois") or []) and x in (g.get("mois") or [])]
+    return (20, f"Aussi en {m[0]}") if m else None
+
+
+def alternatives(b, f, fests, n=3):
+    """[(festival, [raisons])] quand les billets sont épuisés, ou quand la journée atteint SEUIL_CHER : même style, même période.
+    Pour un festival cher, la journée proposée coûte au moins un quart de moins. Jamais un festival complet."""
+    plein, pj = b.complet(f), T.par_jour(b, f)
+    if f.get("type") in ("saison", "classique") or not (plein or (pj and pj[0] >= SEUIL_CHER)):
+        return []
+    styles, out = set(f.get("genres") or []) - GENRES_HORS_FILTRE, []
+    for g in fests:
+        commun = [x for x in g.get("genres") or [] if x in styles]
+        if g["slug"] == f["slug"] or g.get("type") not in ("plein-air", "ville", "montagne") or b.complet(g) == "tout" or not commun:
+            continue
+        e, gj = ecart_dates(f, g), T.par_jour(b, g)
+        if not e or (not plein and (not gj or gj[0] > pj[0] * .75)):
+            continue
+        d = round(km(f["geo"], g["geo"])) if f.get("geo") and g.get("geo") else None
+        if not plein and (d or 0) > 500:  # moins cher au bout du pays ne l'est plus, une fois le trajet payé
+            continue
+        r = ["Même style : " + ", ".join(commun[:3])]
+        if gj:
+            an = b.tarif_annee(g)
+            r.append("Entrée libre" if gj[0] == 0 else f"{'≈' if gj[1] else 'Dès'} {b.fmt_n(round(gj[0]))} € par jour" + (f" (tarif {an})" if an else " (année du tarif non précisée)"))
+        r.append(e[1])
+        if d is not None:
+            r.append(f"À {b.fmt_n(d)} km" if d > 5 else "Au même endroit")
+        tous = len(set(g.get("genres") or []) | styles)
+        out.append((6 * len(commun) / tous - e[0] / 15 - (500 if d is None else d) / 250 + (1 if g.get("iso") else 0) + (.5 if gj else 0), g, r))
+    out.sort(key=lambda x: -x[0])
+    return [(g, r) for _, g, r in out[:n]]
+
+
+def bloc_alternatives(b, f, alt):
+    if not alt:
+        return ""
+    e, c, pj = b.esc, b.complet(f), T.par_jour(b, f)
+    titre = "Complet ? D'autres festivals du même style" if c else "Moins cher, dans le même style"
+    intro = ("Le billet affiché sur cette fiche est épuisé au dernier relevé." if c == "tout" else "Une partie des billets est épuisée au dernier relevé." if c else
+             f"Ici, la journée revient à {'environ ' if pj[1] else ''}{b.fmt_n(round(pj[0]))} €" + (f" (tarif {b.tarif_annee(f)})" if b.tarif_annee(f) else "") + ", sans le transport ni le logement.")
+    li = "".join(f'<li><a href="{g["slug"]}.html">{e(g["name"])}</a><span class="small">{e(g.get("city") or "")} · {e(g.get("dates") or "Dates à confirmer")}</span>'
+                 f'<ul class="pourquoi">{"".join(f"<li>{e(x)}</li>" for x in r)}</ul></li>' for g, r in alt)
+    comp = ",".join([f["slug"], *(g["slug"] for g, _ in alt)])
+    criteres = "style, dates et distance à vol d'oiseau" if c else "prix d'une journée, style, dates et distance à vol d'oiseau"
+    return (f'<section class="box" id="alternatives"><h2>{titre}</h2><p>{intro}</p><ul class="rel alt">{li}</ul>'
+            f'<p class="actions"><a class="btn ghost" rel="nofollow" href="comparer.html?f={comp}">{b.ic("comparer")}Comparer ces festivals</a></p>'
+            f'<p class="small">Choisis par calcul : {criteres}. Vérifie les places sur la billetterie officielle.</p></section>\n')
+
+
+def page_assistant(b, fests):
+    e = b.esc
+    g = Counter(x for f in fests if f.get("type") != "concert" for x in f.get("genres") or [])
+    styles = sorted((x for x in g if g[x] >= 6 and x not in GENRES_HORS_FILTRE), key=lambda x: (-g[x], M.norm(x)))
+    mois = [m for m in M.MOIS if any(m in (f.get("mois") or []) for f in fests)]
+    types = [(t, e(v[0])) for t, v in b.TYPES.items() if t != "concert" and any(f.get("type") == t for f in fests)]
+    p = b.head(f"Trouver mon festival | {b.SITE}", "Style, budget, mois, ville de départ et camping : les festivals qui te correspondent, avec la raison de chaque proposition.",
+               f"{b.BASE_URL}/trouver-mon-festival.html", '<meta name="robots" content="noindex">\n')
+    return p + f'''<main id="contenu" class="wrap x">
+<div class="x-tete">{fil(b, "Trouver mon festival")}<h1>Trouver mon festival</h1><p class="lead">Réponds à ce qui compte pour toi, laisse le reste vide. Chaque proposition dit pourquoi elle est là.</p></div>
+<noscript><p>Cette page demande JavaScript. Tu peux parcourir <a href="explorer.html">tous les festivals</a>.</p></noscript>
+<form id="as-form" class="as-form" aria-label="Mes critères">
+<fieldset class="as-styles"><legend>Quels styles ?</legend><div>{"".join(f'<label><input type="checkbox" name="style" value="{e(s)}"><span>{e(s)}</span></label>' for s in styles)}</div></fieldset>
+<div class="as-champs">
+<label>Quand ?<select name="mois">{opts([(m, m.capitalize()) for m in mois], "Peu importe")}</select></label>
+<label>Budget par jour<select name="budget">{opts([("0", "Gratuit"), ("30", "30 € ou moins"), ("50", "50 € ou moins"), ("80", "80 € ou moins"), ("120", "120 € ou moins")], "Peu importe")}</select></label>
+<label>Je pars de<select name="ville">{opts([("ici", "Ma position"), *((v, v) for v, _, _ in sorted(VILLES_PROCHES))], "Peu importe")}</select></label>
+<label>Jusqu'à<select name="rayon">{opts([("100", "100 km"), ("200", "200 km"), ("400", "400 km")], "Toutes distances")}</select></label>
+<label>Ambiance<select name="type">{opts(types, "Peu importe")}</select></label>
+<label class="as-case"><input type="checkbox" name="camping" value="1"> Avec un camping</label>
+</div>
+<div class="as-fin"><button type="submit" class="btn">Voir mes festivals</button><button type="button" class="linkbtn" id="as-vider" hidden>Tout effacer</button></div>
+</form>
+<p id="as-msg" class="small" role="status"></p>
+<section class="as-res" id="as-res" tabindex="-1" aria-label="Propositions"><div role="status"><h2 id="as-titre"></h2><p id="as-note" class="small"></p></div>
+<div id="as-assouplir" class="as-assouplir" hidden></div>
+<ol id="as-liste" class="as-liste"></ol>
+<p class="actions" id="as-suite" hidden><button type="button" class="btn ghost" id="as-plus">Voir plus de propositions</button><a class="btn ghost" id="as-comparer" href="comparer.html">Comparer les premiers</a></p></section>
+<p class="small">Prix par jour : billet 1 jour relevé, ou pass divisé par son nombre de jours, hors transport, frais et logement. Distances à vol d'oiseau. Tes réponses restent dans l'adresse de la page et ta position sur ton appareil : rien n'est envoyé à {b.SITE}.</p>
+<script type="application/json" id="as-villes">{js({v: [la, lo] for v, la, lo in VILLES_PROCHES})}</script>
+</main>
+{b.foot(b.JS_OUTILS)}</body></html>
+'''
+
+
 def page_liste(b, fests):
     p = b.head(f"Ma liste | {b.SITE}", "Les festivals que tu as gardés sur FestiGuide.", f"{b.BASE_URL}/ma-liste.html", '<meta name="robots" content="noindex">\n')
     return p + f'''<main id="contenu" class="wrap x ma-liste">
@@ -215,7 +315,7 @@ def page_liste(b, fests):
 <div class="ml-outils" hidden><a class="btn" id="ml-comparer" href="comparer.html">Comparer</a><button type="button" class="btn ghost" id="ml-ics">{b.ic("cal")}Exporter vers mon agenda</button><button type="button" class="btn ghost" id="ml-lien">{b.ic("share")}Copier le lien de ma liste</button></div>
 <p class="ml-bilan" hidden></p>
 <div class="fav-list" aria-live="polite"></div>
-<div class="x-vide fav-vide" hidden><h2>Ta liste est vide</h2><p>Touche le cœur d'un festival pour le garder ici.</p><a class="btn" href="explorer.html">Explorer les festivals</a></div>
+<div class="x-vide fav-vide" hidden><h2>Ta liste est vide</h2><p>Touche le cœur d'un festival pour le garder ici.</p><a class="btn" href="explorer.html">Explorer les festivals</a> <a class="btn ghost" href="trouver-mon-festival.html">M'aider à choisir</a></div>
 <p class="small">La liste est enregistrée seulement dans ce navigateur, sur cet appareil : rien n'est envoyé à {b.SITE}. Elle disparaît si tu effaces les données du site. Pour la passer sur un autre appareil, copie son lien.</p>
 </main>
 {b.foot(b.JS_OUTILS)}</body></html>
@@ -445,6 +545,7 @@ def ecrire(b, fests, defs):
     w("artistes.html", page_artistes(b, fests, b.ARTISTES))
     w("comparer.html", page_comparer(b, fests))
     w("ma-liste.html", page_liste(b, fests))
+    w("trouver-mon-festival.html", page_assistant(b, fests))
     w("guide-festival.html", page_guide(b, fests, defs))
     w("a-propos.html", page_methode(b, fests))
 
