@@ -1208,6 +1208,9 @@ def build(fests):
             px_big, px_note = "Entrée libre", ""
         elif f.get("price_from") is not None:
             px_big, px_note = "dès " + fmt_prix(f["price_from"]), segment_prix(f)
+        elif f.get("prices") and re.search(r"(?i)\d\s*[€£]|prix libre|gratuit", f.get("price_label") or ""):
+            # Prix connus mais sans montant de départ en euros (livres sterling, prix libre)
+            px_big, px_note = "Voir les tarifs", f["price_label"]
         else:
             px_big, px_note = "Pas encore publiés", "Le festival n'a pas encore annoncé ses tarifs."
         passe_btn = (f'<a class="btn passe-btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="passe-{f["slug"]}">Billetterie officielle{EXT}</a>'

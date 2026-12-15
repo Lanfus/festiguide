@@ -8095,7 +8095,7 @@
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
-  "prices_note": "Tarifs 2027 non publiés : la billetterie officielle n'était pas encore ouverte en novembre 2026.",
+  "prices_note": "Tarifs 2027 non publiés : la billetterie officielle est en cours de préparation (relevé du 15/12/2026).",
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
@@ -8709,10 +8709,47 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel. Premiers noms annoncés le 26 octobre 2026.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 39.0,
+  "price_label": "dès 39 € / jour (2027) ; 59 € ou plus la plupart des soirs",
+  "prices": [
+   [
+    "1er juillet 2027 (Kamasi Washington, Thundercat)",
+    "59 € debout, 69 à 79 € assis"
+   ],
+   [
+    "2 juillet 2027 (Nile Rodgers & Chic)",
+    "74 € debout, 89 à 105 € assis"
+   ],
+   [
+    "4 juillet 2027 (Belgian National Orchestra, Wim Mertens)",
+    "39 € debout, 49 à 75 € assis"
+   ],
+   [
+    "6 juillet 2027 (Gregory Porter, Trombone Shorty)",
+    "69 € debout, 89 € assis"
+   ],
+   [
+    "7 juillet 2027 (Herbie Hancock)",
+    "59 € debout, 89 à 99 € assis"
+   ],
+   [
+    "9 juillet 2027 (Melody Gardot)",
+    "59 € debout, 89 à 99 € assis"
+   ],
+   [
+    "10 juillet 2027 (Robert Plant)",
+    "69 € debout ; places assises épuisées"
+   ],
+   [
+    "14 juillet 2027 (Joe Bonamassa)",
+    "79 € debout, 110 à 125 € assis"
+   ],
+   [
+    "15 juillet 2027 (Feist)",
+    "59 € debout, 79 à 89 € assis"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026). Un billet par jour ; d'autres dates peuvent s'ajouter. Réduction UiTPAS et places en fauteuil roulant sur la même billetterie.",
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
@@ -8752,7 +8789,7 @@
    "Un billet donne accès à tous les concerts du jour, sur la grande scène couverte et la scène du jardin en plein air.",
    "Boissons, repas et liquides apportés de l'extérieur sont interdits ; les grands sacs à dos peuvent être refusés à l'entrée.",
    "Moins de 16 ans : pas d'alcool au bar ; moins de 18 ans : bière et vin seulement. Une pièce d'identité peut être demandée.",
-   "Les places sur plateforme PMR et les billets réduits UiTPAS se réservent via la billetterie officielle dès l'ouverture des ventes 2027."
+   "Les places sur plateforme PMR et les billets réduits UiTPAS se réservent via la billetterie officielle, déjà ouverte pour 2027."
   ],
   "official": "https://www.gentjazz.com/en",
   "sources": [
@@ -8779,6 +8816,10 @@
    [
     "Site officiel : règlement visiteurs",
     "https://www.gentjazz.com/en/visitor-regulations"
+   ],
+   [
+    "Gent Jazz : billetterie 2027",
+    "https://tickets.gentjazz.com/9cae72d0deb645889bb31f241c8b3ccd/tickets"
    ]
   ],
   "visiteurs": null,
@@ -8836,10 +8877,39 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le Botanique.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non publiés. Depuis 2026, un billet unique par jour donne accès à toutes les salles du jour.",
+  "price_from": 38.0,
+  "price_label": "dès 38 € / jour (2027)",
+  "prices": [
+   [
+    "Samedi 29 ou dimanche 30 mai 2027 (early bird)",
+    "38 € (34 € avec la Bota'Carte)"
+   ],
+   [
+    "Jeudi 20 mai 2027",
+    "39 € (35 € avec la Bota'Carte), 42 € le jour même"
+   ],
+   [
+    "22, 23, 26 ou 28 mai 2027",
+    "45 € (41 € avec la Bota'Carte), 48 € le jour même"
+   ],
+   [
+    "Obsidian Dust, samedi 15 mai 2027 (early bird)",
+    "40 € (36 € avec la Bota'Carte)"
+   ],
+   [
+    "Obsidian Dust, dimanche 16 mai 2027",
+    "60 € (56 € avec la Bota'Carte)"
+   ],
+   [
+    "Obsidian Dust, week-end 2027",
+    "90 € (85 € avec la Bota'Carte)"
+   ],
+   [
+    "Moins de 12 ans avec un adulte",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 affichés sur le site du Botanique, soirée par soirée (relevé du 15/12/2026). Un billet donne accès à toutes les salles du jour.",
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
@@ -8941,6 +9011,10 @@
    [
     "Les Nuits Botanique : line-up 2027",
     "https://www.lesnuits.be/line-up"
+   ],
+   [
+    "Botanique : soirées et tarifs 2027",
+    "https://botanique.be/projects/les-nuits-botanique/les-nuits-2027"
    ]
   ],
   "visiteurs": null,
@@ -10063,10 +10137,35 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Le compte officiel annonce Saint-Nolff du 9 au 11 juillet 2027 et Landerneau du 6 au 8 août 2027. Cette fiche suit l'étape de Landerneau.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs non relevés pour cette édition : se reporter à la billetterie officielle.",
+  "price_from": 59.9,
+  "price_label": "dès 59,90 € / jour (2027)",
+  "prices": [
+   [
+    "Billet 1 jour 2027 (vendredi, samedi ou dimanche)",
+    "59,90 €, puis 65 €"
+   ],
+   [
+    "Forfait 2 jours 2027 (vendredi + samedi ou samedi + dimanche)",
+    "115 €, puis 125 €"
+   ],
+   [
+    "Forfait 3 jours 2027",
+    "165 €, puis 180 €"
+   ],
+   [
+    "VIP 2027",
+    "80 € le jour, 225 € les 3 jours, puis 90 € et 255 €"
+   ],
+   [
+    "PMR et PSH, ou leur accompagnant, forfait 3 jours 2027",
+    "145 € (offre de Noël), puis 155 €"
+   ],
+   [
+    "Camping 2027, en plus du billet",
+    "5 € pour 1 jour, 10 € pour les 3 jours"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 pour Landerneau, relevés sur la billetterie officielle Weezevent (relevé du 15/12/2026). Le camping n'est pas compris dans les billets. Les prix montent par paliers.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -11130,10 +11229,35 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site et le compte Instagram officiels.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Prix 2027 non relevés. Le site officiel vend un Ticket Festival qui inclut le forfait de ski, des packages avec hébergement, avec hébergement et transport, et des formules hospitality.",
+  "price_from": 130.0,
+  "price_label": "dès 130 € / jour (2027) ; forfait de ski compris",
+  "prices": [
+   [
+    "Pass 1 jour 2027, du samedi 20 au lundi 22 mars (MainStage fermée)",
+    "130 €"
+   ],
+   [
+    "Pass 1 jour 2027, du mardi 23 au jeudi 25 mars (MainStage ouverte)",
+    "190 €"
+   ],
+   [
+    "Pass 1 jour, vendredi 26 mars 2027",
+    "190 € (épuisé)"
+   ],
+   [
+    "Pass 4 jours 2027 (23 au 26 mars)",
+    "560 €"
+   ],
+   [
+    "Pass 7 jours 2027 (20 au 26 mars)",
+    "735 €"
+   ],
+   [
+    "Formules Comfort 2027",
+    "340 € (1 jour), 950 € (4 jours), 1 125 € (7 jours) : épuisées"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la boutique officielle (relevé du 15/12/2026), forfait de remontées mécaniques compris, hors envoi du bracelet (à partir de 15 €). La MainStage ouvre du mardi au vendredi. Réservé aux 18 ans et plus. Des packages avec hébergement se vendent à part.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -11172,6 +11296,10 @@
    [
     "Tomorrowland Winter : au festival",
     "https://winter.tomorrowland.com/fr/info-pratiques/au-festival"
+   ],
+   [
+    "Boutique officielle : pass festival 2027",
+    "https://shop.paylogic.com/1ce33bde59d4424485a94e36e38e1254/tickets-festival"
    ]
   ],
   "visiteurs": null,
@@ -12271,10 +12399,39 @@
   ],
   "status": "Dates annoncées",
   "status_note": "9e édition (POSITIV Electronic Festival) les 13, 14 et 15 août 2027 au Théâtre antique d'Orange, d'après la page billetterie du site officiel (relevé du 11/12/2026). La page officielle propose un bouton de réservation (relevé du 15/12/2026).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non relevés (la page officielle n'affiche pas de prix, billetterie via Weezevent) : se reporter à la billetterie officielle.",
+  "price_from": 54.5,
+  "price_label": "dès 54,50 € le pass 1 jour (early 2027)",
+  "prices": [
+   [
+    "Pass 1 jour, vendredi 13 août 2027",
+    "54,50 € en early, puis 64,50 €"
+   ],
+   [
+    "Pass 1 jour, samedi 14 ou dimanche 15 août 2027",
+    "64,50 €"
+   ],
+   [
+    "Pass 1 jour + after 2027 (vendredi ou samedi)",
+    "71 € le vendredi (early), 86,50 € le samedi"
+   ],
+   [
+    "Pass 2 jours 2027",
+    "99 € vendredi + dimanche (early), 112,50 € pour les autres"
+   ],
+   [
+    "Pass 3 jours 2027",
+    "154 €"
+   ],
+   [
+    "Pass 3 jours + 2 afters 2027",
+    "194 €"
+   ],
+   [
+    "After seul 2027",
+    "22 € la nuit, 40 € les deux"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la billetterie officielle Weezevent (relevé du 15/12/2026). Les prix montent par paliers (early puis regular). Le POSITIV Camp se réserve à part.",
   "last_label": "Édition 2026",
   "last_dates": "14 – 16 août 2026",
   "lineup": [
@@ -12293,7 +12450,7 @@
    "Voiture : autoroute A7, sortie Orange Nord ou Orange Centre ; le festival conseille des parkings gratuits proches du théâtre (carte des parkings sur la page de l'édition 2027)."
   ],
   "tips": [
-   "Achète tes billets uniquement sur la billetterie du site officiel (positivfestival.fr) ; la vente 2027 n'était pas ouverte au 11/12/2026, inscris-toi à la newsletter pour être prévenu.",
+   "Achète tes billets uniquement sur la billetterie du site officiel (positivfestival.fr) ; la vente 2027 est ouverte (relevé du 15/12/2026).",
    "Sac à dos limité à 24 litres (24 × 45 cm) : sacs à main, tote-bags et bananes passent, valises et grands sacs non.",
    "Pas de nourriture ni de boisson apportée, pas de verre, pas de parapluie ni d'enceinte portative ; les appareils photo jetables et Polaroid sont acceptés.",
    "Casque anti-bruit et médicaments sur ordonnance sont autorisés : pense aux bouchons d'oreilles.",
@@ -13024,9 +13181,14 @@
   "status": "Dates annoncées",
   "status_note": "Du 13 au 17 mai 2027 dans le centre-ville de Laval, d'après le site officiel. Relevé le 11/12/2026.",
   "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs de l'édition 2027 non publiés au 11/12/2026. En 2026, la plupart des concerts et spectacles étaient gratuits ; seuls quelques concerts en salle (6PAR4, théâtre) étaient payants (ICI Mayenne, 26/05/2026).",
+  "price_label": "Prix libre au Square de Boston (14 au 16 mai 2027)",
+  "prices": [
+   [
+    "Square de Boston, vendredi 14, samedi 15 ou dimanche 16 mai 2027",
+    "prix libre : tu choisis le montant"
+   ]
+  ],
+  "prices_note": "Billetterie officielle 2027 (6PAR4) (relevé du 15/12/2026) : les trois soirées du Square de Boston sont en vente à prix libre. Les autres lieux ne sont pas encore en vente ; en 2026, la plupart des concerts étaient gratuits et quelques concerts en salle payants (ICI Mayenne, 26/05/2026).",
   "last_label": "Édition 2026",
   "last_dates": "21 – 25 mai 2026",
   "lineup": [],
@@ -13072,6 +13234,10 @@
    [
     "Les 3 Éléphants : historique",
     "https://www.les3elephants.com/historique/"
+   ],
+   [
+    "6PAR4 : billetterie des 3 Éléphants 2027",
+    "https://billetterie.6par4.com/#sonic-list/les3elephants2027"
    ]
   ],
   "visiteurs": 20000,
@@ -13767,10 +13933,31 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel : du 6 au 8 août.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non publiés (billetterie fermée en novembre 2026). En 2026 : pass et tickets jour, ticket camping en plus du pass (1 ticket par personne, pas par tente), tickets kids pour les moins de 10 ans, gratuit pour les moins de 2 ans, paiement possible en 3 fois.",
+  "price_from": 69.0,
+  "price_label": "dès 69 € / jour (2027)",
+  "prices": [
+   [
+    "Ticket 1 jour 2027 (vendredi, samedi ou dimanche)",
+    "69 €"
+   ],
+   [
+    "Pass 3 jours 2027 (palier « Lève-tôt »)",
+    "159 €"
+   ],
+   [
+    "Ticket enfant 1 jour 2027",
+    "10 €"
+   ],
+   [
+    "Pass enfant 3 jours 2027",
+    "25 €"
+   ],
+   [
+    "Camping 2027, en plus du billet",
+    "30 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026). Le prix du pass 3 jours monte par paliers. En 2026, le tarif enfant valait pour les moins de 10 ans et l'entrée était gratuite avant 2 ans.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -13817,6 +14004,10 @@
    [
     "Ronquières : logement et camping (2026)",
     "https://ronquieresfestival.be/infos/logement/"
+   ],
+   [
+    "Ronquières Festival : billetterie 2027",
+    "https://shop.paylogic.com/43b894795d3d41b0a9702d29c43c8709/tickets"
    ]
   ],
   "visiteurs": null,
@@ -13860,10 +14051,27 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel : du 15 au 17 mai.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non relevés. En 2026, billets vendus par vagues (Early Bird, Regular, Final Wave) de plus en plus chères ; enfants gratuits jusqu'à 3 ans, 25 € jusqu'à 12 ans ; billets aussi en vente sur place sauf journée complète.",
+  "price_from": 75.0,
+  "price_label": "dès 75 € / jour (early bird 2027)",
+  "prices": [
+   [
+    "Ticket 1 jour 2027 (early bird)",
+    "75 €"
+   ],
+   [
+    "Combi 3 jours 2027 (early bird)",
+    "159 €"
+   ],
+   [
+    "Moins de 30 ans 2027 (early bird)",
+    "52 € le jour, 109 € les 3 jours"
+   ],
+   [
+    "Ticket enfant 1 jour 2027",
+    "25 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026), hors frais de service (à partir de 0,75 € par commande). Les prix montent par vagues : early bird, regular, final wave. En 2026, entrée gratuite jusqu'à 3 ans et tarif enfant jusqu'à 12 ans.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -13904,6 +14112,10 @@
    [
     "Jazz Middelheim : programmation (site officiel)",
     "https://www.jazzmiddelheim.eu/"
+   ],
+   [
+    "Jazz Middelheim : billetterie 2027",
+    "https://tickets.jazzmiddelheim.eu/d3488e1666aa4e85b210d4dad6f411d3/"
    ]
   ],
   "visiteurs": null,
@@ -14594,9 +14806,18 @@
   "status": "Dates annoncées",
   "status_note": "Dates 2027 confirmées par l'Office de tourisme d'Avoriaz (via Haute-Savoie Mont-Blanc Tourisme) : 13 au 20 mars 2027.",
   "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Forfaits 2027 (séjour, hébergement, forfait de ski et festival) vendus sur la billetterie officielle, avec un acompte de 75 £ seulement à la réservation ; prix détaillés non relevés.",
+  "price_label": "dès 390 £ avec 3 jours de forfait de ski (2027)",
+  "prices": [
+   [
+    "Bracelet semaine + forfait de ski 3 jours 2027, sans logement",
+    "dès 390 £ par personne"
+   ],
+   [
+    "Bracelet semaine + 7 nuits en appartement 3 étoiles 2027",
+    "dès 450 £ par personne"
+   ]
+  ],
+  "prices_note": "Prix de départ 2027 affichés en livres sterling sur la billetterie officielle (relevé du 15/12/2026) ; ils varient selon la taille du groupe et le logement. Le forfait de ski n'est pas compris dans la formule avec logement (réduction proposée). Acompte de 75 £, puis paiement mensuel.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -14635,6 +14856,10 @@
    [
     "Snowboxx : FAQ (2027)",
     "https://www.snowboxx.com/faq"
+   ],
+   [
+    "Snowboxx : billetterie 2027",
+    "https://book.snowboxx.com/select-tickets"
    ]
   ],
   "visiteurs": null,
@@ -16282,10 +16507,23 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Les 14 et 15 août 2027, d'après la FAQ du site officiel. Relevé le 11/12/2026.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 non relevés (aucun prix sur les pages officielles lues). D'après la FAQ officielle, prévente le 2 décembre 2026 à 11h45 (inscrits) et vente générale le 3 décembre à 11h45 ; billets non remboursables.",
+  "price_from": 74.0,
+  "price_label": "dès 74 € / jour (vague 1, 2027)",
+  "prices": [
+   [
+    "Ticket 1 jour 2027 (samedi ou dimanche, vague 1)",
+    "74 €"
+   ],
+   [
+    "Week-end 2027 (samedi + dimanche, vague 2)",
+    "149 €"
+   ],
+   [
+    "Parking 2027",
+    "18 € le jour, 36 € le week-end"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la billetterie officielle Weeztix (relevé du 15/12/2026). Les prix montent par vagues. Billets non remboursables (FAQ officielle).",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -16313,6 +16551,10 @@
    [
     "WeCanDance : programmation (site officiel)",
     "https://www.wecandance.be/artists"
+   ],
+   [
+    "WECANDANCE : billetterie 2027",
+    "https://www.wecandance.be/tickets"
    ]
   ],
   "visiteurs": null,
@@ -17631,10 +17873,31 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates de la 4e édition affichées par l'organisateur sur le site officiel. Premiers noms 2027 annoncés le 1er décembre 2026 ; billetterie 2027 ouverte le 3 décembre 2026 à midi (tarifs « early »), d'après JDS et Le Bonbon.",
-  "price_from": null,
-  "price_label": "",
-  "prices": [],
-  "prices_note": "Tarifs 2027 affichés seulement en images sur la billetterie officielle (pass 1, 2 et 3 jours, Platinium, Pass Culture), non relevés ici. La presse locale (Dijon Actualités) annonce les premiers pass à 169 €, prix non vérifié sur la billetterie. Paiement en 3 ou 4 fois sans frais.",
+  "price_from": 89.0,
+  "price_label": "dès 89 € / jour (2027)",
+  "prices": [
+   [
+    "Pass 1 jour 2027 (vendredi, samedi ou dimanche)",
+    "89 €"
+   ],
+   [
+    "Pass 2 jours 2027, au choix",
+    "169 €"
+   ],
+   [
+    "Pass 3 jours 2027",
+    "199 €"
+   ],
+   [
+    "Pass Platinium 2027 (entrée et plateforme VIP)",
+    "dès 129 € (1 jour), 249 € (2 jours), 379 € (3 jours)"
+   ],
+   [
+    "Avec le Pass Culture",
+    "mêmes prix : 89 €, 169 € ou 199 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 affichés sur la billetterie officielle (relevé du 15/12/2026). Paiement en 3 ou 4 fois. Un camping est proposé en plus, prix non relevé.",
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "28 au 30 août 2026",
   "lineup": [
@@ -18246,10 +18509,39 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates de la prochaine édition (8, 9 et 10 juillet 2027) affichées sur la page d'accueil du site officiel, relevées le 30 novembre 2026. Programmation 2027 pas encore annoncée.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Aucun tarif 2027 publié sur le site officiel au 30 novembre 2026, et les tarifs de l'édition 2026 n'y sont plus affichés. Billets ni remboursables ni échangeables ; tarif réduit pour les personnes en situation de handicap, accompagnant gratuit (FAQ officielle).",
+  "price_from": 60.0,
+  "price_label": "dès 60 € / jour (2027)",
+  "prices": [
+   [
+    "Pass 1 jour, jeudi 8 juillet 2027",
+    "60 €"
+   ],
+   [
+    "Pass 1 jour, vendredi 9 ou samedi 10 juillet 2027",
+    "69 €"
+   ],
+   [
+    "Pass 3 jours « doux » 2027 (étudiants, demandeurs d'emploi, RSA, allocation handicapé)",
+    "148 €, sur justificatif"
+   ],
+   [
+    "Pass 3 jours « juste » 2027",
+    "168 €"
+   ],
+   [
+    "Pass 3 jours « solidaire » 2027 (soutien à l'association)",
+    "188 €"
+   ],
+   [
+    "Pass camping 2027, par personne, pour tout le séjour",
+    "33 €"
+   ],
+   [
+    "Moins de 12 ans",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026). Le pass camping ne donne pas accès au festival. Billets ni remboursables ni échangeables ; accompagnant gratuit pour les personnes en situation de handicap (FAQ officielle).",
   "last_label": "Édition 2026",
   "last_dates": "10 – 12 juillet 2026",
   "lineup": [
@@ -18296,6 +18588,10 @@
    [
     "Pete the Monkey : engagements",
     "https://petethemonkeyfestival.org/en/festival-commitments"
+   ],
+   [
+    "Pete the Monkey : billetterie 2027",
+    "https://petethemonkeyfestival.org/tickets"
    ]
   ],
   "liens": [
@@ -18469,10 +18765,15 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 (17, 18 et 19 juin 2027) annoncées sur le site officiel cabourgmonamour.fr (relevé du 11/12/2026). L'édition 2026 a eu lieu du 18 au 20 juin 2026 (Normandie Tourisme, TER Normandie).",
-  "price_from": null,
-  "price_label": "Tarifs non publiés",
-  "prices": [],
-  "prices_note": "Aucun tarif 2027 affiché sur le site officiel le 11/12/2026 ; la billetterie passe habituellement par Shotgun.",
+  "price_from": 69.0,
+  "price_label": "dès 69 € le pass 3 jours (2027)",
+  "prices": [
+   [
+    "Pass 3 jours 2027",
+    "dès 69 €"
+   ]
+  ],
+  "prices_note": "Tarif 2027 de la billetterie Shotgun, liée depuis le site officiel (relevé du 15/12/2026). Seul le pass 3 jours est en vente pour l'instant.",
   "last_label": "Édition 2026",
   "last_dates": "18 – 20 juin 2026",
   "lineup": [
@@ -18492,7 +18793,7 @@
   ],
   "tips": [
    "Le festival se tient sur le sable : prévois des chaussures adaptées et de quoi te couvrir, les soirées en bord de mer peuvent être fraîches même en juin.",
-   "Les premiers billets partent à prix réduit à l'ouverture de la billetterie (Tendance Ouest) : guette l'annonce sur le site officiel.",
+   "La billetterie 2027 est ouverte sur Shotgun : si tu changes d'avis, tu peux y revendre ton billet.",
    "Horaires de l'édition 2026 : jeudi 18 h – 1 h, vendredi et samedi 17 h – 2 h",
    "Logements rares ce week-end-là : réserve tôt (hôtels, Airbnb, campings de la côte)"
   ],
@@ -18513,6 +18814,10 @@
    [
     "Cabourg, Mon Amour : infos pratiques",
     "https://cabourgmonamour.fr/infos-pratiques"
+   ],
+   [
+    "Shotgun : billetterie 2027",
+    "https://shotgun.live/fr/festivals/cabourg-mon-amour-2027"
    ]
   ],
   "visiteurs": null,
@@ -20197,10 +20502,47 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Deux soirs au Stade de France, samedi 29 et dimanche 30 mai 2027 à 20h : dates relevées le 11/12/2026 sur Fnac Spectacles, billetterie officielle avec celle du Stade de France. Le 30 mai a été ajouté le 1er octobre 2026 après la vente express du 29.",
-  "price_from": null,
-  "price_label": "Tarifs non publiés",
-  "prices": [],
-  "prices_note": "Édition 2027 : les deux dates sont affichées « Disponible » sur Fnac Spectacles au 11/12/2026, sans prix lisible pour le Stade de France sur la page consultée (le « dès 49 € » de la page artiste concerne la tournée des Zéniths).",
+  "price_from": 42.0,
+  "price_label": "de 42 à 149 € (2027)",
+  "prices": [
+   [
+    "Pelouse",
+    "69 €"
+   ],
+   [
+    "Pelouse Early (entrée anticipée)",
+    "89 €"
+   ],
+   [
+    "Carré Diamant",
+    "149 €"
+   ],
+   [
+    "Carré Or",
+    "129 €"
+   ],
+   [
+    "Catégorie 1",
+    "94 €"
+   ],
+   [
+    "Catégorie 2",
+    "69 €"
+   ],
+   [
+    "Catégorie 3",
+    "59 €"
+   ],
+   [
+    "Catégorie 4",
+    "42 €"
+   ],
+   [
+    "Parking",
+    "dès 35 €"
+   ]
+  ],
+  "prices_note": "Grille officielle du Stade de France, la même pour les deux soirs (relevé du 15/12/2026). Le samedi 29 mai est affiché complet ; le dimanche 30 mai reste en vente, sans garantie que toutes les catégories soient disponibles.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -20242,6 +20584,10 @@
    [
     "Stade de France : accessibilité",
     "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
+   ],
+   [
+    "Stade de France : SDM, prix et réservation",
+    "https://www.stadefrance.com/en/ticket/sdm"
    ]
   ],
   "visiteurs": null,
@@ -20398,10 +20744,39 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Trois soirs au Stade de France, les mercredi 5, samedi 8 et dimanche 9 mai 2027, dans la tournée mondiale « The Greatest Show On Earth » : dates relevées le 11/12/2026 et revérifiées le 14/12/2026 sur la page tournée du site officiel u2.com.",
-  "price_from": null,
-  "price_label": "Complet sur le site officiel au 11/12/2026",
-  "prices": [],
-  "prices_note": "Les trois dates parisiennes sont affichées « Sold out » sur u2.com au 11/12/2026 (seules des formules packages restent listées) ; les tarifs ne sont pas repris sur la page officielle consultée.",
+  "price_from": 84.0,
+  "price_label": "de 84 à 249 € (2027) ; plus de place sur u2.com",
+  "prices": [
+   [
+    "Pelouse 1 ou 2",
+    "177,50 €"
+   ],
+   [
+    "Carré Or",
+    "249 €"
+   ],
+   [
+    "Catégorie 1",
+    "199,50 €"
+   ],
+   [
+    "Catégorie 2",
+    "166,50 €"
+   ],
+   [
+    "Catégorie 3",
+    "111,50 €"
+   ],
+   [
+    "Catégorie 4",
+    "84 €"
+   ],
+   [
+    "Parking",
+    "dès 35 €"
+   ]
+  ],
+  "prices_note": "Grille officielle du Stade de France, la même pour les trois soirs (relevé du 15/12/2026). Le site u2.com affiche les trois dates complètes (relevé du 11/12/2026), alors que la page du stade garde un bouton de réservation : à vérifier sur la page du stade.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -20418,7 +20793,7 @@
    "En voiture : A1 sortie « Stade de France » ou A86 ; hauteur limitée à 2,10 m aux parkings P1 et P3, 2 m au P2"
   ],
   "tips": [
-   "Les trois soirs sont complets : n'achète que via la bourse d'échange officielle du Stade de France ou la revente de Ticketmaster, jamais sur un site non autorisé",
+   "Les trois soirs sont affichés complets sur u2.com : regarde d'abord la page du Stade de France, puis n'achète que via la bourse d'échange officielle du Stade de France ou la revente de Ticketmaster, jamais sur un site non autorisé",
    "Plus de place à Paris ? Au 14/12/2026, u2.com affiche encore des billets pour Stockholm (30 avril), Barcelone (17 mai), Séville (24 mai) et Milan (9 juillet)",
    "Vérifie l'heure du dernier RER sur la fiche de l'événement du Stade de France, publiée deux jours avant",
    "Réserve ton parking à l'avance si tu viens en voiture : rien n'est vendu sur place le jour du concert",
@@ -20445,6 +20820,10 @@
    [
     "Stade de France : accessibilité",
     "https://www.stadefrance.com/en/accessible-info/how-book-your-tickets"
+   ],
+   [
+    "Stade de France : U2, prix et réservation",
+    "https://www.stadefrance.com/en/ticket/u2"
    ]
   ],
   "visiteurs": null,
