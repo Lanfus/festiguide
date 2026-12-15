@@ -475,7 +475,7 @@
   "status": "Dates annoncées",
   "status_note": "56e édition, thème « Les femmes des Pays Celtes ». Premiers noms et ouverture de la billetterie prévus le jeudi 26 novembre 2026.",
   "price_from": 5.0,
-  "price_label": "dès 5 € (tarif 2026)",
+  "price_label": "dès 5 € le spectacle (tarif 2026)",
   "prices": [
    [
     "Spectacles (selon l'événement, 2026)",
@@ -2780,8 +2780,8 @@
   ],
   "status": "Dates annoncées",
   "status_note": "51e édition, dates affichées sur le site officiel. Les concerts du W se tiennent du 21 au 25 avril. Bourges sera Capitale européenne de la Culture en 2028.",
-  "price_from": 50.0,
-  "price_label": "dès 50 € / soirée (2027)",
+  "price_from": 36.0,
+  "price_label": "dès 36 € la soirée au Palais d'Auron (2027) ; dès 50 € la soirée au W (2027)",
   "prices": [
    [
     "Soirée au W, du mercredi au samedi",
@@ -3101,7 +3101,7 @@
   "status": "Dates annoncées",
   "status_note": "104e édition annoncée du 22 au 25 juillet 2027 dans la présentation de la page Facebook officielle du festival (relevé du 1er décembre 2026). Le site officiel affiche encore les dates de l'édition 2026 (23 – 26 juillet) : à revérifier dès qu'il passe à 2027.",
   "price_from": 6.0,
-  "price_label": "dès 6 € (tarif 2026) ; beaucoup d'animations gratuites",
+  "price_label": "dès 6 € le défilé du dimanche (tarif 2026) ; beaucoup d'animations gratuites",
   "prices": [
    [
     "Concert au Théâtre de Cornouaille (2026)",
@@ -4234,7 +4234,7 @@
   "status": "Dates à confirmer",
   "status_note": "L'édition précédente a eu lieu : 48es Rencontres Trans Musicales du 2 au 6 décembre 2026 à Rennes et Bruz. Les dates de la prochaine édition ne sont pas encore annoncées (rien d'officiel trouvé le 07/12/2026) ; le festival se tient habituellement début décembre.",
   "price_from": 18.0,
-  "price_label": "dès 18 € plein tarif (édition 2026)",
+  "price_label": "dès 18 € la création à l'Aire Libre, plein tarif (édition 2026)",
   "prices": [
    [
     "Pass 3 jours, Parc Expo, 3 – 5 décembre (2026)",
@@ -5064,7 +5064,7 @@
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel : du jeudi 1er au dimanche 4 juillet. Billetterie via Ticketmaster.",
   "price_from": 143.0,
-  "price_label": "dès 143 € le billet 1 jour ; 320 € le pass 4 jours (2027)",
+  "price_label": "dès 143 € le billet 1 jour (2027) ; 320 € le pass 4 jours (2027)",
   "prices": [
    [
     "Pass 4 jours (1er au 4 juillet 2027)",

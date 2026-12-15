@@ -223,6 +223,7 @@ a:hover{text-decoration-thickness:2px}
 .budget{display:grid;grid-template-columns:1fr;gap:6px 0;max-width:420px}
 .bf{font-size:.92rem;margin-top:8px}
 .bi{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)}
+.replie{display:none!important}.voir-reste{display:block;width:100%;margin-top:12px}
 .budget-total{margin:16px 0 0;font-size:1.1rem;min-height:1.6em}
 @view-transition{navigation:auto}
 .top{view-transition-name:entete}
@@ -342,7 +343,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .aside .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-size:.9rem;color:var(--pop-d)}
 .aside .price b{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1;white-space:nowrap}
 .aside .price i{font-style:normal;font-size:.84rem;line-height:1.35;color:var(--muted)}
-.aside .price.na{color:var(--muted)}
+.aside .price.na{color:var(--muted)}.aside .price .pj{flex-basis:100%}
 .infos{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:2px;font-size:.84rem;color:var(--muted)}
 .cd:not(:empty){color:var(--accent);font-weight:600}
 .plus{margin:34px 0 0;text-align:center}.plus[hidden]{display:none}
@@ -478,7 +479,13 @@ footer .wrap{grid-template-columns:1fr 1fr}.foot-id{grid-column:1/-1}
 .aside .price b{font-size:1.45rem}
 .box,.nl{padding:20px 18px}
 .fiche:not(.guide)>.toc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.fiche:not(.guide)>.toc span{display:none}.toc a{flex:none}
-.passe{grid-template-columns:minmax(0,1fr);gap:10px}.passe-btn{flex:1 1 100%}.passe>div{padding:20px}
+.passe{grid-template-columns:minmax(0,1fr);gap:10px}.passe-btn{flex:1 1 100%}.passe>div{padding:16px 18px}
+/* Fiche sur téléphone : dates avant le prix, affiche réduite, tuiles sur deux colonnes, budget en lignes */
+.passe .passe-dates{order:-1}.passe-billet>b{margin-top:4px;font-size:3rem}.fiche .kicker>:nth-child(n+3){display:none}
+.fiche .affiche{width:auto;margin:0 0 16px}.fiche .affiche img{width:auto;max-width:100%;max-height:260px}
+.tiles{grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.tiles li{padding:12px 14px}.tiles b,.cd.big:not(:empty){font-size:1.25rem}
+.fiche:not(.guide)>.toc{margin-top:0}
+.budget{grid-template-columns:minmax(0,1fr) 112px;gap:10px 12px;align-items:center}.budget .bf{margin:0}.budget .bi{min-width:0;width:100%}.budget .small{grid-column:1/-1;margin:0}.budget select.bi{grid-column:1/-1}.budget .bf[for=b-form]{grid-column:1/-1}
 .filters .btn,.geo-btn{padding:0 6px;font-size:.95rem;white-space:nowrap}.geo-btn .i{margin-right:4px}
 .news li:nth-child(n+5){display:none}
 .actions .btn{flex:1 1 auto}
@@ -644,6 +651,7 @@ a.mt,a.tc{text-decoration:none}
 .co-table thead a{display:block;font-size:1.12rem;font-weight:700;line-height:1.2;color:var(--ink);text-decoration:none}
 .co-table .linkbtn{min-height:40px;padding:0;font-size:.88rem;font-weight:400}
 .co-table .nr{color:var(--muted)}.co-table .mieux{color:var(--pop-d);font-weight:700}
+.co-pers{display:flex;align-items:center;gap:12px;margin:14px 0 0;font-weight:600}.co-pers[hidden]{display:none}.co-pers .bi{width:84px}.bi[aria-invalid=true]{border-color:var(--pop-d);outline:2px solid var(--pop-d)}.co-table td{white-space:pre-line}#x-prix{margin:10px 0 0}
 .co-commun{padding:16px 18px;border-radius:var(--r);background:var(--panneau)}
 @media (max-width:760px){.co-table table{min-width:calc(112px + var(--n,2)*170px)}.co-table tbody th,.co-table thead th:first-child{position:sticky;left:0;z-index:1;width:112px;padding-left:0;background:var(--bg);font-size:.85rem}}
 /* ma liste */

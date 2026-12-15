@@ -7,6 +7,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 import modele as M
 import plateforme as P
+import tarifs as T
 
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -402,6 +403,9 @@ def carte_fest(f, attrs="", titre="h3", complet=False):
     `complet` (pages de listes) : dates en toutes lettres et, sur les pages de lieu, le résumé du festival."""
     gros, detail = prix_coupe(f)
     px = (f'<b>{esc(gros)}</b>' + (f'<i>{esc(detail)}</i>' if detail else "")) if gros else esc(f.get("price_label") or "Tarifs non publiés")
+    pj = T.par_jour(sys.modules[__name__], f)
+    if pj and pj[1]:
+        px += f'<i class="pj">≈ {round(pj[0])} € par jour (calculé)</i>'
     lieu = esc(f.get("city") or "") + dept_html(f)
     if f.get("region") and f.get("region") not in (f.get("city") or ""):
         lieu += f' <span class="reg">· {esc(f["region"])}</span>'
@@ -630,6 +634,8 @@ def prix_coupe(f):
     avant = re.sub(r"\s+à$", "", avant)
     apres = re.sub(r"^/\s*", "par ", apres)
     note = avant + ((" " if apres.startswith("(") else " : ") if avant and apres else "") + apres
+    if f.get("type") == "concert":  # l'unité est connue : une place pour ce concert
+        note = re.sub(r"^(?!la place)", "la place ", note).strip()
     m2 = re.fullmatch(r"\(([^()]*)\)(.*)", note)
     if m2:  # « (2027), complet » → « tarif 2027, complet »
         note = ("tarif " if re.fullmatch(r"20\d\d", m2.group(1)) else "") + m2.group(1) + m2.group(2)
@@ -644,7 +650,7 @@ def prix_phares(f, n=3):
     """Premières lignes du tableau des prix, courtes et encore en vente, reprises en haut de la fiche."""
     an, out = tarif_annee(f), []
     for lab, val in f.get("prices") or []:
-        if re.search(r"epuis|complet|sold ?out", norm(lab + " " + val)) or not re.search(r"\d\s*[€£]", val) or len(val) > 16:
+        if re.search(T.EPUISE, norm(lab + " " + val)) or not re.search(r"\d\s*[€£]", val) or len(val) > 16:
             continue
         if re.search(r"reduit|etudiant|jeune|enfant|kids|campus|voisin|\bans\b|solidaire|accompagn", norm(lab)):
             continue  # les tarifs réduits restent dans le tableau complet, avec leurs conditions
@@ -1200,13 +1206,23 @@ def budget_fields(f):
     hint = (f'<span class="small">Prix le plus bas relevé : {esc(f.get("price_label") or pn)}. À ajuster.</span>' if pn
             else '<span class="small">Tarifs détaillés dans la fiche, plus haut.</span>' if f.get("prices")
             else '<span class="small">Tarif non relevé : consulte le site officiel.</span>')
+    fo = T.formules(sys.modules[__name__], f)
+    choix = ""
+    if len(fo) > 1:
+        dj, an = duree(f), tarif_annee(f)
+        x0 = pn if any(p == pn for _, p, _ in fo) else fo[0][1]
+        opt = "".join(f'<option value="{p:g}"{" selected" if p == x0 else ""}>{"1 jour" if j == 1 else f"Pass {j} jours"} : {"dès " if d else ""}{fmt_prix(p)}</option>' for j, p, d in fo)
+        choix = (f'<label class="bf" for="b-form">Formule</label><select class="bi" id="b-form">{opt}<option value="">Autre montant</option></select>'
+                 f'<span class="small">Plein tarif le moins cher relevé pour chaque durée{f" ({an})" if an else ""}, hors billets épuisés.{" Ce sont les prix d’une édition passée." if an and an != (f.get("iso") or ["2027"])[0][:4] else ""}{f" Le festival dure {dj} jours." if dj and dj > 1 else ""}</span>')
+        pre = f' value="{x0:g}"'
+        hint = ""
     rows = [("b-pers", "Personnes", ' value="1" min="1" max="20"', ""),
             ("b-bil", "Billet (par personne, €)", pre + ' min="0"', hint),
             ("b-trans", "Transport aller-retour (par personne, €)", ' min="0"', ""),
             ("b-loge", "Camping ou hébergement (par personne, €)", ' min="0"', ""),
             ("b-vie", "Repas, boissons, sur place (par personne, €)", ' min="0"', "")]
     out = "".join(f'<label class="bf" for="{i}">{t}</label><input class="bi" id="{i}" type="number" inputmode="decimal" step="any"{a}>{h}' for i, t, a, h in rows)
-    return f'<div class="budget" data-budget>{out}</div>'
+    return f'<div class="budget" data-budget>{choix}{out}</div>'
 
 
 def build(fests):
@@ -1405,7 +1421,11 @@ def build(fests):
         # Téléphone : prix et billetterie toujours à portée, une fois le bloc prix sorti de l'écran (script.js)
         barre = (f'<div class="barre" hidden><span><b>{esc(px_big)}</b><small>{esc(px_note or "")}</small></span><a class="btn" href="{esc(official)}" target="_blank" '
                  f'rel="noopener" data-goatcounter-click="barre-{f["slug"]}">Billetterie{EXT}</a></div>\n') if official else ""
+        # Raccourcis en tête : prix, dates, programme et plan à portée dès le premier écran, puis collés sous l'en-tête
+        toc = ('<nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#prix">Prix</a><a href="#dates">Dates</a><a href="#programme">Programme</a>'
+               '<a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>')
         p += f'''<main id="contenu" class="wrap fiche">
+{toc}
 <div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="explorer.html">Festivals</a> › <span>{esc(f["name"])}</span></nav>
 <p class="kicker"><span class="k-type">{esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</span>{"".join(genre_html(g) for g in (f.get("genres") or [])[:3])}</p>
 <div class="fiche-top">
@@ -1418,7 +1438,6 @@ def build(fests):
 </div>
 </div></div>
 {tiles}
-<nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#prix">Prix</a><a href="#dates">Dates</a><a href="#programme">Programme</a><a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>
 <div class="two">
 <section class="box" id="prix"><h2>{ic("ticket")}Prix des billets</h2>
 <table class="prices">{rows}</table>
@@ -2209,6 +2228,7 @@ a:hover{text-decoration-thickness:2px}
 .budget{display:grid;grid-template-columns:1fr;gap:6px 0;max-width:420px}
 .bf{font-size:.92rem;margin-top:8px}
 .bi{padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:var(--ink)}
+.replie{display:none!important}.voir-reste{display:block;width:100%;margin-top:12px}
 .budget-total{margin:16px 0 0;font-size:1.1rem;min-height:1.6em}
 @view-transition{navigation:auto}
 .top{view-transition-name:entete}
@@ -2328,7 +2348,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .aside .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-size:.9rem;color:var(--pop-d)}
 .aside .price b{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1;white-space:nowrap}
 .aside .price i{font-style:normal;font-size:.84rem;line-height:1.35;color:var(--muted)}
-.aside .price.na{color:var(--muted)}
+.aside .price.na{color:var(--muted)}.aside .price .pj{flex-basis:100%}
 .infos{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:2px;font-size:.84rem;color:var(--muted)}
 .cd:not(:empty){color:var(--accent);font-weight:600}
 .plus{margin:34px 0 0;text-align:center}.plus[hidden]{display:none}
@@ -2464,7 +2484,13 @@ footer .wrap{grid-template-columns:1fr 1fr}.foot-id{grid-column:1/-1}
 .aside .price b{font-size:1.45rem}
 .box,.nl{padding:20px 18px}
 .fiche:not(.guide)>.toc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.fiche:not(.guide)>.toc span{display:none}.toc a{flex:none}
-.passe{grid-template-columns:minmax(0,1fr);gap:10px}.passe-btn{flex:1 1 100%}.passe>div{padding:20px}
+.passe{grid-template-columns:minmax(0,1fr);gap:10px}.passe-btn{flex:1 1 100%}.passe>div{padding:16px 18px}
+/* Fiche sur téléphone : dates avant le prix, affiche réduite, tuiles sur deux colonnes, budget en lignes */
+.passe .passe-dates{order:-1}.passe-billet>b{margin-top:4px;font-size:3rem}.fiche .kicker>:nth-child(n+3){display:none}
+.fiche .affiche{width:auto;margin:0 0 16px}.fiche .affiche img{width:auto;max-width:100%;max-height:260px}
+.tiles{grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.tiles li{padding:12px 14px}.tiles b,.cd.big:not(:empty){font-size:1.25rem}
+.fiche:not(.guide)>.toc{margin-top:0}
+.budget{grid-template-columns:minmax(0,1fr) 112px;gap:10px 12px;align-items:center}.budget .bf{margin:0}.budget .bi{min-width:0;width:100%}.budget .small{grid-column:1/-1;margin:0}.budget select.bi{grid-column:1/-1}.budget .bf[for=b-form]{grid-column:1/-1}
 .filters .btn,.geo-btn{padding:0 6px;font-size:.95rem;white-space:nowrap}.geo-btn .i{margin-right:4px}
 .news li:nth-child(n+5){display:none}
 .actions .btn{flex:1 1 auto}
@@ -2654,6 +2680,21 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   });
 })();
 
+// Fiche sur téléphone : les longues listes montrent l'essentiel, le reste s'ouvre d'un geste. Sans JavaScript, tout est affiché.
+(function () {
+  if (!document.querySelector('.fiche:not(.guide)') || !window.matchMedia('(max-width:640px)').matches) return;
+  [['#prix .prices tr', 4, 'tarifs'], ['#programme>.lineup>.act', 14, 'artistes'], ['.onsite>div', 4, 'services'], ['#y-aller>ul:not(.src)>li', 2, 'conseils'], ['#a-savoir>ul>li', 2, 'conseils'], ['.rel>li', 3, 'festivals'], ['#sources>.src>li', 3, 'sources']].forEach(function (r) {
+    var l = [].slice.call(document.querySelectorAll(r[0])), reste = l.slice(r[1]);
+    if (reste.length < 2) return; // replier une seule ligne ne ferait rien gagner
+    var b = document.createElement('button'), bloc = l[0].closest('table,ul,dl,p');
+    b.type = 'button'; b.className = 'btn ghost voir-reste'; b.textContent = 'Voir les ' + reste.length + ' autres ' + r[2];
+    reste.forEach(function (e) { e.classList.add('replie'); });
+    b.addEventListener('click', function () { reste.forEach(function (e) { e.classList.remove('replie'); }); b.remove(); reste[0].tabIndex = -1; reste[0].focus({ preventScroll: true }); });
+    bloc.parentNode.insertBefore(b, bloc.nextSibling);
+  });
+  addEventListener('beforeprint', function () { document.querySelectorAll('.replie').forEach(function (e) { e.classList.remove('replie'); }); });
+})();
+
 // Calculateur de budget : calcul local, aucune donnée enregistrée ni envoyée.
 (function () {
   var box = document.querySelector('[data-budget]');
@@ -2673,7 +2714,12 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (!each) { out.textContent = ''; return; }
     out.innerHTML = '<strong>Total : ' + fmt(each * n) + '</strong>' + (n > 1 ? ' (' + fmt(each) + ' par personne)' : '');
   }
-  box.addEventListener('input', calc);
+  var choix = document.getElementById('b-form'), billet = document.getElementById('b-bil');
+  box.addEventListener('input', function (e) {
+    if (choix && e.target === choix && choix.value) billet.value = choix.value;
+    if (choix && e.target === billet) choix.value = [].some.call(choix.options, function (o) { return o.value === billet.value; }) ? billet.value : '';
+    calc();
+  });
   calc();
 })();
 

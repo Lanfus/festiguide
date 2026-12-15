@@ -178,6 +178,21 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   });
 })();
 
+// Fiche sur téléphone : les longues listes montrent l'essentiel, le reste s'ouvre d'un geste. Sans JavaScript, tout est affiché.
+(function () {
+  if (!document.querySelector('.fiche:not(.guide)') || !window.matchMedia('(max-width:640px)').matches) return;
+  [['#prix .prices tr', 4, 'tarifs'], ['#programme>.lineup>.act', 14, 'artistes'], ['.onsite>div', 4, 'services'], ['#y-aller>ul:not(.src)>li', 2, 'conseils'], ['#a-savoir>ul>li', 2, 'conseils'], ['.rel>li', 3, 'festivals'], ['#sources>.src>li', 3, 'sources']].forEach(function (r) {
+    var l = [].slice.call(document.querySelectorAll(r[0])), reste = l.slice(r[1]);
+    if (reste.length < 2) return; // replier une seule ligne ne ferait rien gagner
+    var b = document.createElement('button'), bloc = l[0].closest('table,ul,dl,p');
+    b.type = 'button'; b.className = 'btn ghost voir-reste'; b.textContent = 'Voir les ' + reste.length + ' autres ' + r[2];
+    reste.forEach(function (e) { e.classList.add('replie'); });
+    b.addEventListener('click', function () { reste.forEach(function (e) { e.classList.remove('replie'); }); b.remove(); reste[0].tabIndex = -1; reste[0].focus({ preventScroll: true }); });
+    bloc.parentNode.insertBefore(b, bloc.nextSibling);
+  });
+  addEventListener('beforeprint', function () { document.querySelectorAll('.replie').forEach(function (e) { e.classList.remove('replie'); }); });
+})();
+
 // Calculateur de budget : calcul local, aucune donnée enregistrée ni envoyée.
 (function () {
   var box = document.querySelector('[data-budget]');
@@ -197,7 +212,12 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (!each) { out.textContent = ''; return; }
     out.innerHTML = '<strong>Total : ' + fmt(each * n) + '</strong>' + (n > 1 ? ' (' + fmt(each) + ' par personne)' : '');
   }
-  box.addEventListener('input', calc);
+  var choix = document.getElementById('b-form'), billet = document.getElementById('b-bil');
+  box.addEventListener('input', function (e) {
+    if (choix && e.target === choix && choix.value) billet.value = choix.value;
+    if (choix && e.target === billet) choix.value = [].some.call(choix.options, function (o) { return o.value === billet.value; }) ? billet.value : '';
+    calc();
+  });
   calc();
 })();
 
