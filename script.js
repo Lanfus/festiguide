@@ -331,9 +331,30 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var svg = document.querySelector('.carte'), src = document.getElementById('carte-data');
   if (!svg || !src) return;
   var brut = JSON.parse(src.textContent), fiches = brut.f, data = brut.g, hero = svg.parentNode;
-  var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var dep = null, nomDep = document.createElement('div'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
+  nomDep.className = 'carte-dep'; nomDep.hidden = true; nomDep.setAttribute('role', 'status'); hero.appendChild(nomDep);
+  // Département (ou province belge) sous la souris ou sous le doigt, même quand un point est dessus
+  function departement(ev) {
+    var d = ev && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
+    if (d !== dep) {
+      if (dep) dep.classList.remove('on');
+      dep = d;
+      if (d) {
+        d.classList.add('on');
+        var k = +d.getAttribute('data-k');
+        nomDep.textContent = '';
+        nomDep.appendChild(el('b', d.getAttribute('data-n')));
+        nomDep.appendChild(el('span', k ? k + (k > 1 ? ' évènements' : ' évènement') : 'Aucun évènement dans le guide'));
+      }
+    }
+    nomDep.hidden = !d || !bulle.hidden;
+    if (nomDep.hidden) return;
+    var h = hero.getBoundingClientRect(), x = ev.clientX - h.left, y = ev.clientY - h.top, w = nomDep.offsetWidth, t = nomDep.offsetHeight;
+    nomDep.style.left = Math.max(8, Math.min(x - w / 2, h.width - w - 8)) + 'px';
+    nomDep.style.top = (y - t - 16 < 8 ? y + 24 : y - t - 16) + 'px';
+  }
   function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
   function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
   function montre(g) {
@@ -356,39 +377,38 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     bulle.style.top = Math.max(8, Math.min(y - 24, h.height - bh - 8)) + 'px';
   }
   function proche(ev) {
-    // le point le plus proche du clic, à 26 px près : facile à viser au doigt
+    // le point le plus proche du clic : facile à viser, sans empêcher de toucher le département au doigt
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
-    var best = null, d = Infinity, k = 26 / m.a;
+    var best = null, d = Infinity, k = (fin ? 26 : 16) / m.a;
     svg.querySelectorAll('.c-pt').forEach(function (n) {
       if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
       var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
       if (dd < d) { d = dd; best = n; }
     });
-    return d <= k + 15 ? best : null;
+    return d <= k + (fin ? 15 : 0) ? best : null;
   }
   svg.addEventListener('click', function (ev) {
     var g = ev.target.closest('.c-pt') || proche(ev);
-    if (!g) { ferme(); return; }
-    if (fixe === g) { ferme(); return; }
-    montre(g); fixe = g;
+    if (!g) { ferme(); departement(ev); return; }
+    if (fixe === g) { ferme(); departement(null); return; }
+    montre(g); fixe = g; departement(ev);
     var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
   });
   if (fin) {
     svg.addEventListener('pointerover', function (ev) {
       var g = ev.target.closest('.c-pt');
       if (g && !fixe) montre(g);
-      var d = ev.target.closest('.c-deps path');
-      if (nomDep) nomDep.textContent = d ? d.getAttribute('data-n') : '';
     });
-    svg.addEventListener('pointerleave', function () { if (nomDep) nomDep.textContent = ''; });
+    svg.addEventListener('pointermove', departement);
+    svg.addEventListener('pointerleave', function () { departement(null); });
     svg.addEventListener('pointerout', function (ev) {
       if (fixe || !ev.target.closest('.c-pt')) return;
       tempo = setTimeout(function () { if (!fixe && !bulle.matches(':hover')) ferme(); }, 250);
     });
     bulle.addEventListener('pointerleave', function () { if (!fixe) ferme(); });
   }
-  document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); });
+  document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); if (dep && !svg.contains(ev.target)) departement(null); });
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !bulle.hidden) ferme(); });
   addEventListener('resize', ferme);
 })();
