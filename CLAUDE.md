@@ -66,6 +66,12 @@ Cette règle prime sur la consigne « ne modifie pas les dates, tarifs ni line-u
 
 ## Identité visuelle
 
+**Refonte « cartes » (15/12/2026, demandée par Florent : « Modernise moi le site, tu peux tout changer »)** : remplace la direction « programme imprimé » décrite plus bas, y compris sa règle « ne pas remettre de grille de cartes ». Couleurs, carte et frise des mois inchangées.
+- Blocs arrondis (`--r`, fond `--panneau`) au lieu des filets épais. Big Shoulders réservée aux H1, prix, mois et artistes ; titres de section en police système, sans capitales.
+- `carte_fest()` dessine la carte d'un festival, la même sur l'accueil et les pages de listes. Affiche entière (`object-fit: contain`) sur la couleur `fond` de `src/affiches.json` ; sans affiche, le nom sur un aplat. Après tout ajout ou remplacement d'affiche, lancer `python src/fonds_affiches.py` (Pillow) puis régénérer.
+- Accueil : recherche dans le bandeau, 24 cartes puis « Afficher plus » (`PAS` dans le JS). Sans JavaScript, toutes les cartes s'affichent.
+- Fiches, listes et guide : `.bandeau` pleine largeur. Au-delà de 6 artistes, les 4 premiers de `lineup` en grand (donc têtes d'affiche en premier), les autres en étiquettes ; `artiste_html()` met en petit le jour ou la scène entre parenthèses. Sur téléphone, `.barre` garde prix et billetterie en bas de l'écran.
+
 **Noir et blanc en plus du pétrole et du rouge (15/12/2026, demandé par Florent : « ajoute du noir et du blanc »)** : fond de page blanc `#fff` (clair) ou noir `#0b0b0b` (sombre), texte et logo noirs ou blancs, carte noire. Remplace le crème `#fbf8f4`. Le pétrole reste pour le bandeau, les boutons, les dates et les liens ; le rouge pour les prix et les points.
 
 **Carte : départements et frontière (15/12/2026, demandé par Florent)** : le département (ou la province belge) sous la souris s'éclaire et une étiquette `.carte-dep` donne son nom et le nombre de fiches ; sur téléphone, au toucher. Seul trait permanent : la frontière France / Belgique (`_frontiere_belge()`, tirée du contour des pays). Comptes : `src/departements.json` pour la France, à compléter pour chaque nouvelle fiche, position sur la carte pour la Belgique. Frise des mois : le mois en haut et en gros, le nombre dessous, jamais l'inverse (« ça porte à confusion »).
