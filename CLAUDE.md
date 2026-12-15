@@ -66,7 +66,7 @@ Cette règle prime sur la consigne « ne modifie pas les dates, tarifs ni line-u
 
 ## Identité visuelle
 
-**Palette noir et blanc (15/12/2026, demandée par Florent : « fais couleur blanc et noir »)**, remplace TOUTES les palettes ci-dessous (pétrole, vin) : mode clair blanc `#fff` et noir `#111`, mode sombre noir `#000` et blanc. Gris neutres seulement. Seules couleurs gardées : le vert des prix (`--pop-d`, `--vert` dans le bloc prix) et les pastilles de style de musique. Texte posé sur `--f-btn` ou `--f-actif` : toujours `--t-actif`, car ces fonds s'inversent en mode sombre.
+**Rouge à la place du menthe (15/12/2026, demandé par Florent : « enlève le menthe et met une couleur rouge »)** : partout où les notes plus bas parlent de menthe `#3ee6a8` ou de vert `#0a6b4a`, c'est maintenant rouge `#ff5f52` (`--pop`, sur fond foncé) et `#c4161c` (`--pop-d`, sur fond clair ; `#ff7b70` en mode sombre). Le fond de la carte `--terre` est plus foncé que le bandeau, sinon les points rouges ne se voient pas. Essayé puis annulé le même jour : tout en noir et blanc.
 
 **Palette « pétrole » (15/12/2026, demandée par Florent : « change la couleur rosé violet en quelque chose de moins flashy »)**, remplace la palette vin décrite juste après : bleu pétrole `#234b57` (accent, bandeau, liens, boutons), pétrole nuit `#17323b` (`--plum`, survol, bloc prix), carte `#356874`, menthe `#3ee6a8` sur fond foncé et vert `#0a6b4a` sur fond clair (réservés aux prix), crème `#fbf8f4`. Ne pas remettre de bordeaux ni de violet.
 
