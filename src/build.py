@@ -1358,7 +1358,7 @@ def build(fests):
         plan_html = ('<p class="plan-links">' + "".join(
             f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}{esc(t)}{EXT}</a>'
             for t, u in plans) + '</p><p class="small">Plan publié par le festival, sur son site officiel : il peut changer d\'une édition à l\'autre.</p>') if plans \
-            else ('' if f.get("type") == "concert" else '<p class="small">Le festival n\'a pas encore publié de plan du site : il paraît en général quelques semaines avant l\'édition, sur le site officiel.</p>')
+            else ('' if f.get("type") == "concert" else '<p class="small">Pas de plan trouvé sur le site officiel pour l\'instant : il paraît en général quelques semaines avant l\'édition.</p>')
         utiles = ('<h3 class="utiles">Pages utiles' + ('' if f.get("type") == "concert" else ' du festival') + '</h3><ul class="src">' + "".join(
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in autres) + '</ul>') if autres else ""
         gen = "".join(f'<span class="tag">{genre_html(g)}</span>' for g in (f.get("genres") or []))
@@ -2680,7 +2680,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var bulle = document.createElement('div'), fixe = null, actif = null;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
   nomDep.className = fin ? 'carte-dep coin' : 'carte-dep'; nomDep.hidden = true; nomDep.setAttribute('role', 'status'); hero.appendChild(nomDep);
-  // Département (ou province belge) sous la souris ou sous le doigt, même quand un point est dessus
+  // Département (ou province belge) sous la souris ou sous le doigt, sauf quand c'est un point qui est visé
   function departement(ev) {
     if (fin) { survol(ev); return; }
     var d = ev && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
@@ -2703,8 +2703,9 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   }
   // À la souris : tout s'écrit dans le coin libre en haut à gauche (la Manche), jamais sur la carte
   function survol(ev) {
-    var sur = ev && bulle.hidden, d = sur && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
-    var g = sur && cible(ev);
+    var sur = ev && bulle.hidden, g = sur && cible(ev);
+    // sur un point, seul le point réagit : le département ne s'allume que si on le vise lui
+    var d = sur && !g && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
     if (bulle.hidden && g !== actif) { if (actif) actif.classList.remove('on'); actif = g || null; if (g) g.classList.add('on'); }
     svg.style.cursor = g ? 'pointer' : '';
     if (d !== dep) { if (dep) dep.classList.remove('on'); dep = d; if (d) d.classList.add('on'); }
@@ -2755,13 +2756,13 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     // le point le plus proche du clic : facile à viser, sans empêcher de toucher le département au doigt
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
-    var best = null, d = Infinity, k = (fin ? 8 : 16) / m.a;
+    var best = null, d = Infinity, k = (fin ? 4 : 16) / m.a;
     svg.querySelectorAll('.c-pt').forEach(function (n) {
       if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
-      var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
+      var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y) - (fin ? +n.firstChild.getAttribute('r') : 0); // souris : 4 px autour du bord
       if (dd < d) { d = dd; best = n; }
     });
-    return d <= k + (fin ? 15 : 0) ? best : null;
+    return d <= k ? best : null;
   }
   svg.addEventListener('click', function (ev) {
     var g = cible(ev);
@@ -2775,7 +2776,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       }
     }
     if (fixe === g) { ferme(); departement(null); return; }
-    montre(g); fixe = g; departement(ev);
+    montre(g); fixe = g; departement(null);
     var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
   });
   if (fin) {

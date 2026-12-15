@@ -1423,6 +1423,12 @@
   "geo": [
    48.844,
    2.2032
+  ],
+  "liens": [
+   [
+    "Plan du site et accessibilité (édition 2026)",
+    "https://www.rockenseine.com/wp-content/uploads/2026/07/RES2026_PlanAccessibilite.pdf"
+   ]
   ]
  },
  {
@@ -2383,6 +2389,14 @@
    [
     "FAQ",
     "https://www.nuitsdefourviere.com/faq"
+   ],
+   [
+    "Plan du site (édition 2025)",
+    "https://media.nuitsdefourviere.com/assets/n/1ab5d26a/falc_plan_ndf25_a4.pdf"
+   ],
+   [
+    "Plan d'accès (édition 2026)",
+    "https://media.nuitsdefourviere.com/assets/n/60ac1a23/26_carte_venir_aux_nuits.jpg"
    ]
   ]
  },
@@ -2587,6 +2601,10 @@
    [
     "Accessibilité (handi-accueil)",
     "https://www.jazzavienne.com/fr/handi-accueil"
+   ],
+   [
+    "Plan du festival en ville (édition 2026)",
+    "https://www.jazzavienne.com/sites/default/files/uploads/images/2026-03/JAV26_Plan_Cyb%C3%A8le.png"
    ]
   ]
  },
@@ -2733,6 +2751,10 @@
    [
     "Accessibilité",
     "https://www.jazzinmarciac.com/accessibilite"
+   ],
+   [
+    "Plan du festival (édition 2026)",
+    "https://www.jazzinmarciac.com/sites/default/files/inline-images/JIM-2026---Plan.png"
    ]
   ]
  },
@@ -3161,6 +3183,10 @@
    [
     "Infos pratiques",
     "https://www.festival-cornouaille.bzh/infos-pratiques/"
+   ],
+   [
+    "Plan d'accessibilité (édition 2026)",
+    "https://www.festival-cornouaille.bzh/wp-content/uploads/2026/07/plan-accessibilite-PMR-JPEG.jpg"
    ]
   ]
  },
@@ -4180,6 +4206,10 @@
    [
     "Infos pratiques",
     "https://festivaldenimes.com/infos-pratiques/"
+   ],
+   [
+    "Plan des transports en commun (édition 2026)",
+    "https://festivaldenimes.com/wp-content/uploads/2026/06/plan-reseau-devie.png"
    ]
   ]
  },
@@ -4391,6 +4421,10 @@
    [
     "Accessibilité",
     "https://www.lestrans.com/le-festival/infos-pratiques/accessibilite/"
+   ],
+   [
+    "Plan du Parc Expo (édition 2026)",
+    "https://www.lestrans.com/wp-content/uploads/2026/11/trans26-plan-parc-expo.pdf"
    ]
   ]
  },
@@ -4717,6 +4751,10 @@
    [
     "Accessibilité",
     "https://artrock.org/accessibilites/"
+   ],
+   [
+    "Plan du site (édition 2026)",
+    "https://artrock.org/wp-content/uploads/2026/03/AR26-PLAN-RVB-01-1-scaled.jpg"
    ]
   ]
  },
@@ -5328,6 +5366,10 @@
    [
     "Hébergements",
     "https://www.graspop.be/fr/info/hebergements"
+   ],
+   [
+    "Plan des campings",
+    "https://www.graspop.be/gallery/overview/download/839c5a26-d6d1-11f1-a8b5-5254317ae09c"
    ]
   ],
   "geo": [
@@ -5443,6 +5485,10 @@
    [
     "Manger et dormir",
     "https://jazzajuan.com/en/useful-information/eat-and-sleep/"
+   ],
+   [
+    "Plan des places, pinède Gould (document de 2022)",
+    "https://jazzajuan.com/wp-content/uploads/2024/03/Presentation-site-2022-Billetterie-scaled.jpg"
    ]
   ]
  },
@@ -5743,12 +5789,12 @@
     "https://www.festivalduboutdumonde.com/preparer-ma-venue"
    ],
    [
-    "Sur place : plan et secours",
-    "https://www.festivalduboutdumonde.com/sur-place"
-   ],
-   [
     "Accessibilité",
     "https://www.festivalduboutdumonde.com/preparer-ma-venue/accessibilite"
+   ],
+   [
+    "Plan de la prairie, secours et services",
+    "https://www.festivalduboutdumonde.com/sur-place#plan"
    ]
   ]
  },
@@ -6570,6 +6616,10 @@
    [
     "Accessibilité (édition 2026)",
     "https://www.jazzsouslespommiers.com/accessibilite/"
+   ],
+   [
+    "Plan du festival (édition 2026)",
+    "https://www.jazzsouslespommiers.com/wp-content/uploads/2026/04/plan-du-festival-2026-2026-04-21-scaled.jpg"
    ]
   ]
  },
@@ -6958,6 +7008,14 @@
    [
     "Venir au festival",
     "https://www.nicejazzfest.fr/en/venir"
+   ],
+   [
+    "Plan du site (page « Venir »)",
+    "https://www.nicejazzfest.fr/fr/venir"
+   ],
+   [
+    "Plan d'accessibilité (édition 2026)",
+    "https://www.nicejazzfest.fr/pdf/njf26-pmr.pdf"
    ]
   ]
  },
@@ -7943,6 +8001,10 @@
    [
     "Histoire du festival",
     "https://www.festival-piano.com/fpr_editorial/histoire/"
+   ],
+   [
+    "Plan de l'auditorium du parc",
+    "https://www.festival-piano.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-05-at-14.56.16.jpeg"
    ]
   ]
  },
@@ -9266,6 +9328,10 @@
    [
     "Programme",
     "https://lefestival.eu/programmes/"
+   ],
+   [
+    "Plans des salles (édition 2026)",
+    "https://docs.lefestival.eu/index.php/s/Wgi6mP85NaEgFcr"
    ]
   ]
  },
@@ -9551,6 +9617,10 @@
    [
     "FAQ 2027",
     "https://www.follejournee.fr/fr/page/faq-1"
+   ],
+   [
+    "Plan de la Cité des congrès (édition 2027)",
+    "https://www.follejournee.fr/fr/page/plan-du-festival"
    ]
   ],
   "geo": [
@@ -9828,6 +9898,10 @@
    [
     "Accessibilité PMR/PSH",
     "https://aluna-festival.fr/pmr-psh/"
+   ],
+   [
+    "Plan des navettes (édition 2027)",
+    "https://aluna-festival.fr/wp-content/uploads/2027/Navettes-Plan-2027-Aluna.pdf"
    ]
   ]
  },
@@ -10331,6 +10405,10 @@
    [
     "Infos pratiques, accès et camping",
     "https://www.aufoindelarue.com/infos-pratiques"
+   ],
+   [
+    "Plan du site (édition 2025)",
+    "https://www.aufoindelarue.com/wp-content/uploads/2025/06/PLAN-scaled.png"
    ]
   ]
  },
@@ -10525,6 +10603,12 @@
   "geo": [
    43.61,
    3.8742
+  ],
+  "liens": [
+   [
+    "Plan d'accès au parc des expositions",
+    "https://static.wixstatic.com/media/c4cc2d_cf6cf139bbaf4a6881a32e6c968f952c~mv2.png"
+   ]
   ]
  },
  {
@@ -10976,6 +11060,10 @@
    [
     "Billetterie et tarifs 2027",
     "https://www.esperanzah.be/tickets"
+   ],
+   [
+    "Plan du site (édition 2026)",
+    "https://www.esperanzah.be/pratique/sur-place"
    ]
   ],
   "geo": [
@@ -11780,6 +11868,10 @@
    [
     "Infos pratiques (lieux, carte, accès)",
     "https://mama-musicandconvention.com/en/infos-pratiques/"
+   ],
+   [
+    "Plan des lieux (édition 2026)",
+    "https://mama-musicandconvention.com/infos-pratiques/#lieux-plan"
    ]
   ]
  },
@@ -12383,16 +12475,16 @@
   ],
   "liens": [
    [
-    "Infos pratiques",
-    "https://festivalsduparcfloral.paris/infos-pratiques/"
-   ],
-   [
     "Horaires et tarifs du Parc floral",
     "https://www.parcfloraldeparis.com/fr/horaires-et-tarifs"
    ],
    [
     "Accès au Parc floral",
     "https://www.parcfloraldeparis.com/fr/acces-et-transports"
+   ],
+   [
+    "Plan du Parc floral et infos pratiques",
+    "https://festivalsduparcfloral.paris/infos-pratiques/"
    ]
   ],
   "lineup_edition": "2026"
@@ -13279,6 +13371,10 @@
    [
     "Historique",
     "https://www.les3elephants.com/historique/"
+   ],
+   [
+    "Plan du parcours « Fait main » (édition 2026)",
+    "https://www.les3elephants.com/wp-content/uploads/2026/05/cartes.pdf"
    ]
   ]
  },
@@ -13654,6 +13750,10 @@
    [
     "Historique du festival",
     "https://www.festivaldesfiletsbleus.bzh/historique.html"
+   ],
+   [
+    "Plan du site (édition 2026)",
+    "https://www.festivaldesfiletsbleus.bzh/plan_et_navettes-2026.html"
    ]
   ]
  },
@@ -13922,6 +14022,10 @@
    [
     "Districts et plan",
     "https://extrema.be/districts"
+   ],
+   [
+    "Plan des districts",
+    "https://www.extrema.be/districts"
    ]
   ]
  },
@@ -15020,6 +15124,10 @@
    [
     "FAQ (accès, navettes, horaires)",
     "https://www.rockthepistes.com/faq/"
+   ],
+   [
+    "Plan des pistes des Portes du Soleil",
+    "https://winter.intermaps.com/portes_du_soleil_srm"
    ]
   ]
  },
@@ -16696,6 +16804,10 @@
    [
     "Billetterie officielle 2027",
     "https://tickets.rosefestival.fr/"
+   ],
+   [
+    "Plan d'accès (édition 2026)",
+    "https://rosefestival.fr/wp-content/uploads/PLAN-ACCES-2026-GP-PMR.pdf"
    ]
   ],
   "geo": [
@@ -17066,6 +17178,14 @@
    [
     "Boissons et restauration",
     "https://www.decibulles.com/boisson-et-restauration/"
+   ],
+   [
+    "Plan du site (édition 2026)",
+    "https://www.decibulles.com/wp-content/uploads/2026/06/Plan-Decibulles-2026.pdf"
+   ],
+   [
+    "Plan du camping (édition 2026)",
+    "https://www.decibulles.com/wp-content/uploads/2026/06/Plan-camping-animations.pdf"
    ]
   ],
   "visiteurs": 36000,
@@ -17162,6 +17282,10 @@
    [
     "Infos pratiques, camping et FAQ",
     "https://nologofestival.fr/infos-pratiques/"
+   ],
+   [
+    "Plan du site (édition 2026)",
+    "https://nologofestival.fr/wp-content/uploads/2026/06/NL26-Plans.png"
    ]
   ],
   "visiteurs": 9500,
@@ -17261,6 +17385,14 @@
    [
     "Accès PMR",
     "https://lessolidarites.be/pmr/"
+   ],
+   [
+    "Plan du site (édition 2026)",
+    "https://lessolidarites.be/wp-content/uploads/2026/08/FDS26-Plan3D.jpeg"
+   ],
+   [
+    "Plan de mobilité (édition 2026)",
+    "https://lessolidarites.be/wp-content/uploads/2026/08/FDS26_Plan_Mobilite.pdf"
    ]
   ],
   "geo": [
@@ -17342,6 +17474,10 @@
    [
     "Billetterie",
     "https://www.rocknpoche.com/jachete-en-ligne/"
+   ],
+   [
+    "Plan du site (édition 2024)",
+    "https://www.rocknpoche.com/wp-content/uploads/2024/07/RnP_plan_2024-1.png"
    ]
   ]
  },
@@ -18195,6 +18331,10 @@
    [
     "FAQ (néerlandais)",
     "https://antilliaansefeesten.be/nl/faq"
+   ],
+   [
+    "Plan du camping (édition 2026, en néerlandais)",
+    "https://assets.antilliaansefeesten.be/uploads/wysiwyg/pictures/162/content_plan-camping26_SQ.jpg"
    ]
   ],
   "geo": [
@@ -18836,7 +18976,7 @@
   "country": "France",
   "liens": [
    [
-    "Infos pratiques",
+    "Plan d'accès et infos pratiques",
     "https://cabourgmonamour.fr/infos-pratiques"
    ]
   ],
@@ -19270,6 +19410,10 @@
    [
     "FAQ",
     "https://www.festivaldjangoreinhardt.com/informations-pratiques/faq/"
+   ],
+   [
+    "Plan du festival Off (édition 2026)",
+    "https://www.festivaldjangoreinhardt.com/wp-content/uploads/2026/05/carte-OFF_.png"
    ]
   ],
   "geo": [
@@ -20971,6 +21115,10 @@
    [
     "Venir au festival",
     "https://meulesbleues-festival.fr/me-rendre-au-festival/"
+   ],
+   [
+    "Plan du site (édition 2027)",
+    "https://meulesbleues-festival.fr/wp-content/uploads/2026/12/MBF2027_PLAN-FESTIVAL.png"
    ]
   ],
   "geo": [

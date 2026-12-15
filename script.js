@@ -204,7 +204,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var bulle = document.createElement('div'), fixe = null, actif = null;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
   nomDep.className = fin ? 'carte-dep coin' : 'carte-dep'; nomDep.hidden = true; nomDep.setAttribute('role', 'status'); hero.appendChild(nomDep);
-  // Département (ou province belge) sous la souris ou sous le doigt, même quand un point est dessus
+  // Département (ou province belge) sous la souris ou sous le doigt, sauf quand c'est un point qui est visé
   function departement(ev) {
     if (fin) { survol(ev); return; }
     var d = ev && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
@@ -227,8 +227,9 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   }
   // À la souris : tout s'écrit dans le coin libre en haut à gauche (la Manche), jamais sur la carte
   function survol(ev) {
-    var sur = ev && bulle.hidden, d = sur && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
-    var g = sur && cible(ev);
+    var sur = ev && bulle.hidden, g = sur && cible(ev);
+    // sur un point, seul le point réagit : le département ne s'allume que si on le vise lui
+    var d = sur && !g && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
     if (bulle.hidden && g !== actif) { if (actif) actif.classList.remove('on'); actif = g || null; if (g) g.classList.add('on'); }
     svg.style.cursor = g ? 'pointer' : '';
     if (d !== dep) { if (dep) dep.classList.remove('on'); dep = d; if (d) d.classList.add('on'); }
@@ -279,13 +280,13 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     // le point le plus proche du clic : facile à viser, sans empêcher de toucher le département au doigt
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
-    var best = null, d = Infinity, k = (fin ? 8 : 16) / m.a;
+    var best = null, d = Infinity, k = (fin ? 4 : 16) / m.a;
     svg.querySelectorAll('.c-pt').forEach(function (n) {
       if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
-      var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
+      var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y) - (fin ? +n.firstChild.getAttribute('r') : 0); // souris : 4 px autour du bord
       if (dd < d) { d = dd; best = n; }
     });
-    return d <= k + (fin ? 15 : 0) ? best : null;
+    return d <= k ? best : null;
   }
   svg.addEventListener('click', function (ev) {
     var g = cible(ev);
@@ -299,7 +300,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       }
     }
     if (fixe === g) { ferme(); departement(null); return; }
-    montre(g); fixe = g; departement(ev);
+    montre(g); fixe = g; departement(null);
     var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
   });
   if (fin) {
