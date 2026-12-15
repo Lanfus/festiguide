@@ -2,14 +2,13 @@
 
 ## Fait dans cette refonte
 
-Audit, modèle de données, accueil, Explorer avec filtres et carte, artistes, comparateur, Ma liste, guide pratique, à propos, programmation par jour, pages camping et proches d'une ville, contrôle des données, administration locale, tests, documentation.
+Audit, modèle de données, accueil avec photo, Explorer avec filtres et carte, artistes, comparateur, Ma liste, guide pratique, à propos, programmation par jour, pages camping et proches d'une ville, contrôle des données, administration locale, tests, documentation.
 
 ## Demande une décision de Florent
 
 1. Mettre en ligne (fusionner la pull request).
-2. Ajouter une photo de festival sur l'accueil. Candidate : Musilac 2026, auteur Hoolen, CC BY 4.0, sur Wikimedia Commons. Rien n'est téléchargé.
-3. `la-magnifique-society.html` : vieille page encore en ligne, absente des données.
-4. `src/nouveaux.json` à `nouveaux6.json` : anciens fichiers de travail inutilisés.
+2. `la-magnifique-society.html` : vieille page encore en ligne, absente des données.
+3. `src/nouveaux.json` à `nouveaux6.json` : anciens fichiers de travail inutilisés.
 
 ## Ensuite
 

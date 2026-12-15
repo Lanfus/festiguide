@@ -298,6 +298,10 @@ def taille_dep(d):
     return (max(x for x, _ in pts) - min(x for x, _ in pts)) * (max(y for _, y in pts) - min(y for _, y in pts))
 
 
+# Photo d'accueil : Hoolen, CC BY 4.0. Auteur, licence et « recadrée » doivent rester affichés à côté.
+PHOTO_SOURCE = "https://commons.wikimedia.org/wiki/File:Festival_Musilac_-_Sc%C3%A8nes_principales_au_soleil_couchant.jpg"
+
+
 def carte_html(fests):
     """Carte interactive du bandeau d'accueil, régénérée à chaque build à partir de festivals.json :
     frontières, départements, provinces et grandes villes (Natural Earth, domaine public, voir src/frontieres.py)
@@ -1248,7 +1252,8 @@ def build(fests):
             {"@type": "WebSite", "@id": BASE_URL + "/#site", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Guide gratuit des festivals de musique en France et en Belgique.", "publisher": {"@id": BASE_URL + "/#editeur"}},
             {"@type": "Organization", "@id": BASE_URL + "/#editeur", "name": SITE, "url": BASE_URL + "/", "logo": BASE_URL + "/favicon.svg", "email": CONTACT}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
     idx += f'''<main id="contenu">
-<section class="hero">{carte_html(fests)}<div class="wrap">
+<section class="hero"><picture class="photo"><source media="(max-width:979px)" srcset="photos/accueil-mobile-800.webp" width="800" height="375"><img src="photos/accueil-2000.webp" srcset="photos/accueil-1280.webp 1280w, photos/accueil-2000.webp 2000w" sizes="100vw" width="2000" height="809" alt="Grande scène du festival Musilac au soleil couchant, devant la montagne, à Aix-les-Bains" fetchpriority="high"></picture>
+<div class="wrap"><div class="boite">
 <h1>Trouve ton prochain festival</h1>
 <p class="accroche">Dates, prix, programmation et accès des festivals de musique en France et en Belgique, avec leurs sources.</p>
 <form class="filters" id="recherche" role="search" aria-label="Trouver un festival" action="explorer.html" method="get">
@@ -1258,8 +1263,12 @@ def build(fests):
 <button type="submit" class="btn" id="voir">Rechercher</button>
 <a href="explorer.html?proche=1" id="geo" class="geo-btn" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</a>
 </form>
+</div></div>
+<p class="credit"><a href="musilac.html">Musilac</a>, juillet 2026. Photo recadrée : <a href="{PHOTO_SOURCE}" rel="noopener">Hoolen</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license noopener">CC BY 4.0</a></p></section>
+<section class="carte-s"><div class="wrap"><h2>Les festivals sur la carte</h2>
+<p>Touche un point pour voir le festival, ou un département pour savoir combien il en compte.</p>
 {chiffres}
-</div></section>
+<a class="btn" href="explorer.html?vue=carte">Ouvrir la grande carte</a></div>{carte_html(fests)}</section>
 <section class="wrap quick" aria-label="Festivals par mois"><div class="months">{months_html}</div></section>
 <section class="wrap sec"><div class="sec-t"><h2>Les prochains festivals</h2><a href="explorer.html">Tout voir</a></div>
 <div class="grid" data-prochains>{cartes(prochains)}</div></section>
@@ -1284,6 +1293,7 @@ def build(fests):
 </main>
 {foot()}</body></html>
 '''
+    shutil.copytree(Path(__file__).parent / "photos", OUT / "photos", dirs_exist_ok=True)
     (OUT / "index.html").write_text(idx, encoding="utf-8")
 
     # ---------- fiches ----------
