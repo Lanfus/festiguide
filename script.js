@@ -330,7 +330,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
 (function () {
   var svg = document.querySelector('.carte'), src = document.getElementById('carte-data');
   if (!svg || !src) return;
-  var data = JSON.parse(src.textContent), hero = svg.parentNode, pts = svg.querySelectorAll('.c-pt');
+  var brut = JSON.parse(src.textContent), fiches = brut.f, data = brut.g, hero = svg.parentNode;
   var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
@@ -341,9 +341,11 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (actif) actif.classList.remove('on');
     actif = g; g.classList.add('on');
     bulle.textContent = '';
-    data[+g.getAttribute('data-i')][2].forEach(function (f) {
+    data[+g.getAttribute('data-i')][2].forEach(function (k) {
+      var f = fiches[k];
       var a = document.createElement('a'); a.href = f[3] + '.html';
       a.appendChild(el('b', f[0])); a.appendChild(el('span', f[1] + ' · ' + f[2]));
+      if (f[4]) a.appendChild(el('strong', f[4]));
       bulle.appendChild(a);
     });
     bulle.hidden = false;
@@ -358,8 +360,12 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
     var best = null, d = Infinity, k = 26 / m.a;
-    data.forEach(function (g, i) { var dd = Math.hypot(g[0] - pt.x, g[1] - pt.y); if (dd < d) { d = dd; best = i; } });
-    return d <= k + 15 ? svg.querySelector('.c-pt[data-i="' + best + '"]') : null;
+    svg.querySelectorAll('.c-pt').forEach(function (n) {
+      if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
+      var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
+      if (dd < d) { d = dd; best = n; }
+    });
+    return d <= k + 15 ? best : null;
   }
   svg.addEventListener('click', function (ev) {
     var g = ev.target.closest('.c-pt') || proche(ev);

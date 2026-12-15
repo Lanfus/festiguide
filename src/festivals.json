@@ -10554,10 +10554,27 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Édition 2027 du vendredi 6 au dimanche 8 août 2027 au Palais des Festivals de Cannes, d'après la billetterie et l'accueil du site officiel (relevé du 11/12/2026), dates reprises par Shotgun, revendeur officiel. Programmation 2027 pas encore annoncée.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Billetterie 2027 ouverte (Blind Pass puis Early Bird et paliers suivants, d'après la FAQ du site officiel), mais les montants s'affichent seulement dans le module Weezevent et n'ont pas pu être relevés le 11/12/2026. Types de billets annoncés : Day Pass, pass 3 jours, pass groupe, VIP et tables premium (réservation des tables début 2027).",
+  "price_from": 66.0,
+  "price_label": "dès 66 € / jour (2027)",
+  "prices": [
+   [
+    "Billet 1 jour 2027",
+    "dès 66 €"
+   ],
+   [
+    "Pass 3 jours 2027",
+    "159 €"
+   ],
+   [
+    "Billet 1 jour + after 2027",
+    "dès 97 €"
+   ],
+   [
+    "Pass 3 jours + afters 2027",
+    "237 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 relevés le 15/12/2026 chez deux revendeurs : See Tickets pour les pass 3 jours (palier Regular), Carrefour Spectacles pour les billets 1 jour. Le prix change un peu d'un revendeur à l'autre (pass 3 jours à 162 € chez Carrefour Spectacles) et monte par paliers. VIP et tables premium : réservation début 2027.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -10596,6 +10613,14 @@
    [
     "Shotgun (revendeur officiel) : Les Plages Électroniques 2027",
     "https://shotgun.live/fr/festivals/les-plages-electroniques-2027"
+   ],
+   [
+    "See Tickets : pass 3 jours 2027",
+    "https://www.seetickets.com/fr/d/event/pass-3-jours-les-plages-electroniques-2027/plage-du-palais-des-festivals/12108219"
+   ],
+   [
+    "Carrefour Spectacles : billets 2027",
+    "https://www.spectacles.carrefour.fr/en/artiste/festival-les-plages-electroniques/idartiste/5878"
    ]
   ],
   "visiteurs": null,
@@ -19939,10 +19964,19 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Vendredi 25 juin 2027, DJ Snake sur scène à 22h, soirée à partir de 16h avec des premières parties : site officiel de Chambord Live et Fnac Spectacles (relevé le 11/12/2026). Report du concert de juin 2026 annulé par la préfecture pour canicule. Seule date de DJ Snake en France en 2027.",
-  "price_from": null,
-  "price_label": "Complet sur la billetterie officielle au 11/12/2026",
-  "prices": [],
-  "prices_note": "Édition 2027 : affiché « SOLD OUT » sur chambordlive.com au 11/12/2026 ; tarifs non publiés sur les pages consultées.",
+  "price_from": 73.0,
+  "price_label": "de 73 à 95 € (2027), complet",
+  "prices": [
+   [
+    "Fosse",
+    "73 €"
+   ],
+   [
+    "Fosse Or",
+    "95 €"
+   ]
+  ],
+  "prices_note": "Tarifs 2027 annoncés par le Domaine national de Chambord le 17/11/2026. Concert affiché « SOLD OUT » sur chambordlive.com au 11/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -19976,6 +20010,10 @@
    [
     "Chambord Live : infos pratiques",
     "https://www.chambordlive.com/informations"
+   ],
+   [
+    "Domaine national de Chambord : DJ Snake le 25 juin 2027, tarifs",
+    "https://www.chambord.org/actualites/dj-snake-de-retour-a-chambord-live-le-25-juin-2027-6afb060ccc81f"
    ]
   ],
   "visiteurs": null,
