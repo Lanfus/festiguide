@@ -3,6 +3,8 @@ import hashlib
 import html
 import json
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import threading
@@ -22,6 +24,38 @@ P = {p.name: p.read_text(encoding="utf-8") for p in R.glob("*.html")}
 IDX = json.loads((R / "index-festivals.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";").replace("<\\/", "</"))
 HORS = "la-magnifique-society.html"  # ancienne page, plus produite par le générateur
 sans_script = lambda t: re.sub(r"<script.*?</script>", "", t, flags=re.S)
+
+
+class Recherche(unittest.TestCase):
+    """Le moteur de script.js, exécuté par Node sur le vrai index. Ignoré si Node n'est pas installé."""
+    CAS = ["rap belgique", "jazz juillet", "festival rock bretagne", "vieille charrue", "hellfst", "angele belgique", "mars", "zzzzqq", "electro", "les ardentes 2027"]
+
+    @classmethod
+    def setUpClass(cls):
+        if not shutil.which("node"):
+            raise unittest.SkipTest("Node absent")
+        js = (R / "script.js").read_text(encoding="utf-8")
+        moteur = js[js.index("window.FG_RECH"):js.index("// Suggestions pendant la frappe")]
+        code = ("var window={};" + (R / "index-festivals.js").read_text(encoding="utf-8") + moteur
+                + "var o={};" + json.dumps(cls.CAS) + ".forEach(function(q){var r=window.FG_RECH(q);o[q]={l:r.l.map(function(f){return f.s}),corr:r.corr}});console.log(JSON.stringify(o))")
+        cls.r = json.loads(subprocess.run(["node", "-"], input=code.encode("utf-8"), capture_output=True, check=True).stdout)
+
+    def test_plusieurs_mots(self):
+        par = {f["s"]: f for f in IDX["f"]}
+        self.assertIn("les-ardentes", self.r["rap belgique"]["l"])
+        self.assertTrue(all(par[s]["p"] == "BE" for s in self.r["rap belgique"]["l"]))
+        self.assertTrue(all("juillet" in par[s]["m"] for s in self.r["jazz juillet"]["l"]) and self.r["jazz juillet"]["l"])
+        self.assertTrue(all(par[s]["r"] == "Bretagne" for s in self.r["festival rock bretagne"]["l"]) and self.r["festival rock bretagne"]["l"])
+        self.assertTrue(all(par[s]["p"] == "BE" for s in self.r["angele belgique"]["l"]))
+
+    def test_fautes(self):
+        self.assertEqual(self.r["vieille charrue"]["l"], ["vieilles-charrues"])
+        self.assertEqual((self.r["hellfst"]["l"], self.r["hellfst"]["corr"]), (["hellfest"], "hellfest"))
+        self.assertEqual(self.r["les ardentes 2027"]["l"], ["les-ardentes"])
+        self.assertEqual(self.r["zzzzqq"]["l"], [])
+
+    def test_mois_pas_marseille(self):
+        self.assertNotIn("marseille-jazz-des-cinq-continents", self.r["mars"]["l"])
 
 
 class Donnees(unittest.TestCase):

@@ -574,7 +574,7 @@ a.mt,a.tc{text-decoration:none}
 .x-puce{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border:1px solid var(--line-d);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer}
 .x-puce::after{content:"×";margin-left:8px;font-size:1.2rem;line-height:1;color:var(--muted)}
 .x-actifs .linkbtn{min-height:38px}
-#x-msg{margin:10px 0 0}#x-msg:empty{display:none}
+#x-msg,#x-corr,#x-dates{margin:10px 0 0}#x-msg:empty,#x-corr:empty,#x-dates:empty{display:none}
 .x-res .grid{grid-template-columns:repeat(auto-fill,minmax(225px,1fr));margin-top:18px}.x-res .grid[hidden]{display:none}
 .x-art{margin:6px 0 0;font-size:.88rem;font-weight:600;color:var(--pop-d)}
 .x-vide{margin-top:24px;padding:40px 24px;border-radius:var(--r);background:var(--panneau);text-align:center}.x-vide[hidden]{display:none}

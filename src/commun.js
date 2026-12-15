@@ -17,6 +17,97 @@
   g.querySelectorAll('.card').forEach(function (c) { var e = c.querySelector('.cd'); c.hidden = (e && e.dataset.end < j) || ++n > 8; });
 })();
 
+// Moteur de recherche commun (accueil, Explorer, comparateur). Chaque mot doit être trouvé dans la fiche : « rap belgique ».
+// Rien trouvé : il corrige la faute la plus proche, et la page le dit. Renvoie { l: festivals, art: {rang: artiste}, corr: texte corrigé }.
+window.FG_RECH = (function () {
+  var I, D, V;
+  var VIDES = /^(festivals?|concerts?|musiques?|de|des|du|d|la|le|les|l|en|a|au|aux|et|un|une|dans|pour|sur|20\d\d)$/;
+  function norm(s) { return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function mots(s) { return norm(s).split(/[^a-z0-9]+/).filter(Boolean); }
+  function prepare() {
+    I = window.FG_INDEX; D = []; V = {};
+    function voc(s) { mots(s).forEach(function (m) { if (m.length > 3 && !VIDES.test(m)) V[m] = (V[m] || 0) + 1; }); }
+    I.f.forEach(function (f, i) {
+      var r = norm(f.r), plus = [f.p === 'BE' ? 'belgique belge' : 'france francais', f.m.join(' ')];
+      if (/ile-de-france/.test(r)) plus.push('idf francilien');
+      if (/provence/.test(r)) plus.push('paca');
+      if (f.x === 0) plus.push('gratuit');
+      if (f.x != null && f.x <= 50) plus.push('petitprix'); // même seuil que la page « Festivals pas chers »
+      if (f.g.indexOf('Hip-hop') > -1) plus.push('hiphop');
+      if (f.k === 'oui') plus.push('camping');
+      if (f.m.some(function (m) { return /juin|juillet|ao/.test(m); })) plus.push('ete');
+      var base = [f.n, f.c, f.r, f.l, f.g.join(' ')].join(' ');
+      voc(base + ' ' + plus.join(' '));
+      D[i] = { n: ' ' + mots(f.n).join(' '), q: ' ' + mots(base).join(' '), m: mots(base + ' ' + plus.join(' ')), a: [] };
+    });
+    I.a.forEach(function (a) {
+      var vus = {}, n = norm(a[0]), m = mots(a[0]);
+      a[1].forEach(function (p) { if (p[1] && !vus[p[0]]) { vus[p[0]] = 1; D[p[0]].a.push([n, m, a[0]]); } });
+      for (var k in vus) { voc(a[0]); break; }
+    });
+  }
+  // Trois lettres ou moins : mot entier (« rap » ne trouve pas « rapide »). Au-delà : début du mot, pluriel ignoré.
+  var MOIS = /^(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)$/; // « mars » ne trouve pas Marseille
+  function dedans(m, l) {
+    var r = m.length > 3 ? m.replace(/[sx]$/, '') : m;
+    return l.some(function (x) { return m.length < 4 || MOIS.test(m) ? x === m || x === m + 's' : x.indexOf(r) === 0; });
+  }
+  function trouve(t) {
+    var p = ' ' + mots(t).join(' '), tous = mots(t.replace(/\bpas chers?\b/, 'petitprix')), l = tous.filter(function (m) { return !VIDES.test(m); });
+    // « fête de la musique » : un nom exact de trois mots ou plus passe avant les fiches qui ont un seul de ces mots
+    var exact = tous.length > 2 && D.some(function (d) { return d.n.indexOf(p) > -1; }), mois = MOIS.test(t), out = { l: [], art: {}, corr: '' };
+    I.f.forEach(function (f, i) {
+      var d = D[i], ok = exact ? d.n.indexOf(p) > -1 : (p.length > 1 && !mois && d.q.indexOf(p) > -1) || (l.length > 0 && l.every(function (m) { return dedans(m, d.m); }));
+      if (!ok && !exact && t.length > 2) {
+        // Un artiste annoncé, seul ou avec d'autres mots : « angele belgique »
+        var reste = l.filter(function (m) { return !dedans(m, d.m); });
+        var a = d.a.filter(function (a) { return a[0].indexOf(t) > -1 || (reste.length && reste.every(function (m) { return dedans(m, a[1]); })); })[0];
+        if (a) { ok = true; out.art[i] = a[2]; }
+      }
+      if (ok) out.l.push(f);
+    });
+    return out;
+  }
+  function ecart(a, b) { // nombre de lettres à changer, ajouter, retirer ou inverser
+    var p2, p = [], c, i, j;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i];
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], p2[j - 2] + 1);
+      }
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  }
+  function corrige(m) {
+    if (m.length < 4 || VIDES.test(m) || /\d/.test(m)) return m;
+    var max = m.length < 7 ? 1 : 2, best = m, note = 1e9;
+    for (var v in V) {
+      if (v.indexOf(m) === 0) return m;
+      if (Math.abs(v.length - m.length) > max || (v[0] !== m[0] && v[1] !== m[1])) continue;
+      var e = ecart(m, v), n = e * 1000 - V[v];
+      if (e <= max && n < note) { note = n; best = v; }
+    }
+    return best;
+  }
+  function cherche(q) {
+    if (!window.FG_INDEX) return null;
+    if (!D) prepare();
+    var t = norm(q).trim().replace(/\s+/g, ' ');
+    if (!t) return { l: I.f.slice(), art: {}, corr: '' };
+    var r = trouve(t);
+    if (r.l.length) return r;
+    var c = mots(t).map(corrige).join(' ');
+    if (c === mots(t).join(' ')) return r;
+    var r2 = trouve(c);
+    if (r2.l.length) r2.corr = c;
+    return r2.l.length ? r2 : r;
+  }
+  return cherche;
+})();
+
 // Suggestions pendant la frappe : festivals, artistes annoncés, villes, styles. L'index n'est chargé qu'au premier usage.
 (function () {
   var q = document.querySelector('[data-suggest]');
@@ -44,13 +135,21 @@
     var out = [];
     function ajoute(nom, type, url, poids) { var n = note(nom); if (n > -1) out.push([n * 10 + poids, nom, type, url]); }
     I.f.forEach(function (f) { ajoute(f.n, f.c || 'Festival', f.s + '.html', 1); });
-    Object.keys(styles).forEach(function (s) { ajoute(s, styles[s] + ' festivals', 'explorer.html?q=' + encodeURIComponent(s), 0); });
+    Object.keys(styles).forEach(function (s) { ajoute(s, styles[s] + (styles[s] > 1 ? ' festivals' : ' festival'), 'explorer.html?q=' + encodeURIComponent(s), 0); });
     Object.keys(villes).forEach(function (v) { if (villes[v] > 1) ajoute(v, villes[v] + ' festivals', 'explorer.html?q=' + encodeURIComponent(v), 2); });
     I.a.forEach(function (a) {
       var l = {}; a[1].forEach(function (p) { if (p[1]) l[p[0]] = 1; }); var n = Object.keys(l).length;
       if (n) ajoute(a[0], 'Artiste · ' + n + (n > 1 ? ' festivals' : ' festival'), 'artistes.html?q=' + encodeURIComponent(a[0]), n > 2 ? 3 : 4);
     });
     out.sort(function (a, b) { return a[0] - b[0] || a[1].length - b[1].length; });
+    if (!out.length) { // plusieurs mots ou faute de frappe : on propose la recherche, puis les festivals trouvés
+      var r = window.FG_RECH(q.value);
+      if (r && r.l.length) {
+        var mot = r.corr || q.value.trim();
+        if (r.l.length > 1) out.push([50, mot, r.l.length + ' festivals', 'explorer.html?q=' + encodeURIComponent(mot)]);
+        r.l.slice(0, 5).forEach(function (f) { out.push([60, f.n, f.c || 'Festival', f.s + '.html']); });
+      }
+    }
     choix = out.slice(0, 8); ul.textContent = ''; k = -1;
     choix.forEach(function (c, i) {
       var li = document.createElement('li'), b = document.createElement('b'), s = document.createElement('span');
