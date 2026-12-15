@@ -721,6 +721,15 @@ def prix_extrait(f):
     return txt + (f" ({', '.join(extra)})" if extra else "")
 
 
+def complet(f):
+    """« tout » : le billet affiché est épuisé ; « partie » : une partie seulement (des dates ou des pass) ; None sinon.
+    Lu dans price_label, écrit d'après une source officielle."""
+    n = norm(f.get("price_label") or "")
+    if not re.search(r"\bepuis|\bsold ?out|\bcomplet", n):
+        return None
+    return "partie" if ";" in n or "premieres" in n else "tout"
+
+
 def disponibilite(f):
     """« availability » de l'offre JSON-LD (demandé par Search Console, données structurées Événements),
     déduit uniquement des notes sourcées de la fiche, jamais deviné :
@@ -731,8 +740,9 @@ def disponibilite(f):
     import datetime
     if is_free(f):
         return "InStock"
-    if re.search(r"\bepuis|\bsold ?out|\bcomplet", norm(f.get("price_label") or "")):
-        return "SoldOut"
+    c = complet(f)
+    if c:
+        return "SoldOut" if c == "tout" else None
     notes = norm(" ".join([f.get("prices_note") or "", f.get("status_note") or ""]))
     if re.search(r"\bepuis|\bsold ?out|\bcomplet|pas encore en vente|pas encore ouverte", notes):
         return None
@@ -1177,7 +1187,7 @@ def foot(scripts=""):
     return f'''<footer><div class="wrap">
 <div class="foot-id"><a class="brand" href="index.html">Festi<span>Guide</span></a>
 <p>Informations rassemblées le {UPDATED} depuis des sources publiques, citées en bas de chaque fiche. Dates, prix et programmations changent souvent : vérifiez toujours sur le site officiel avant d'acheter un billet. {SITE} n'est affilié à aucun festival et ne vend aucun billet.</p></div>
-<nav class="foot-nav" aria-label="Le site"><b>Le site</b><a href="explorer.html">Explorer les festivals</a><a href="explorer.html?vue=carte">Carte</a><a href="artistes.html">Artistes</a><a href="comparer.html">Comparer</a><a href="ma-liste.html">Ma liste</a></nav>
+<nav class="foot-nav" aria-label="Le site"><b>Le site</b><a href="explorer.html">Explorer les festivals</a><a href="explorer.html?vue=carte">Carte</a><a href="trouver-mon-festival.html">Trouver mon festival</a><a href="artistes.html">Artistes</a><a href="comparer.html">Comparer</a><a href="ma-liste.html">Ma liste</a></nav>
 <nav class="foot-nav" aria-label="Préparer"><b>Préparer</b><a href="guide-festival.html">Guide pratique</a><a href="{GUIDE_SLUG}">Guide sécurité</a><a href="festivals-avec-camping.html">Avec camping</a><a href="festivals-gratuits.html">Gratuits</a><a href="festivals-pas-chers.html">Pas chers</a></nav>
 <nav class="foot-nav" aria-label="Informations"><b>Informations</b><a href="a-propos.html">À propos et sources</a><a href="mailto:{CONTACT}">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a></nav>
 <p class="foot-copy">© 2026 {SITE} — Éditeur : {EDITEUR}</p>
@@ -1322,7 +1332,8 @@ def build(fests):
 <div class="grid">{cartes(gros)}</div></section>
 <section class="wrap sec"><div class="sec-t"><h2>Programmation {an} annoncée</h2><a href="explorer.html?lineup=1">Toutes les programmations</a></div>
 <div class="grid">{cartes(lineups)}</div></section>
-<section class="wrap sec"><h2 class="vh">Outils</h2><div class="duo">
+<section class="wrap sec"><h2 class="vh">Outils</h2><div class="duo duo4">
+<a href="trouver-mon-festival.html"><b>Trouve ton festival</b><span>Donne ton style, ton budget et ton mois : chaque proposition dit pourquoi elle te correspond.</span></a>
 <a href="artistes.html"><b>Où joue ton artiste ?</b><span>Tape un nom et vois les festivals où il est annoncé, avec le jour quand il est connu.</span></a>
 <a href="comparer.html"><b>Compare avant d'acheter</b><span>Quatre festivals côte à côte : dates, prix, camping, artistes en commun.</span></a>
 <a href="guide-festival.html"><b>Prépare ton festival</b><span>Budget, camping, transport, équipement et accessibilité, plus le guide sécurité.</span></a></div></section>
@@ -1378,9 +1389,10 @@ def build(fests):
                     data["offers"]["availability"] = f"https://schema.org/{dispo}"
             ld +='<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
         p = head(make_title(f), desc, f'{BASE_URL}/{f["slug"]}.html', ld)
+        alt = P.alternatives(sys.modules[__name__], f, fests)
         voisins = "".join(
             f'<li><a href="{g["slug"]}.html">{esc(g["name"])}</a><span class="small">{esc(g.get("city") or "")} · {esc(g.get("dates") or "Dates à confirmer")}</span></li>'
-            for g in related(f, fests))
+            for g in related(f, [g for g in fests if g["slug"] not in {a["slug"] for a, _ in alt}]))
         prices = f.get("prices") or []
         rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in prices) \
             or '<tr><td colspan="2">Tarifs pas encore publiés pour la prochaine édition.</td></tr>'
@@ -1477,7 +1489,7 @@ def build(fests):
 {lien_off}
 </section>
 </div>
-<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
+{P.bloc_alternatives(sys.modules[__name__], f, alt)}<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
 {chips}
 <p class="small">{esc(f.get("lineup_note") or "")}</p>
 </section>

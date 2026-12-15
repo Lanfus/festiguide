@@ -345,6 +345,109 @@
   var KEY = 'festiguide-liste';
   function mesFavoris() { try { var l = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(l) ? l.filter(function (s) { return par[s]; }) : []; } catch (e) { return []; } }
 
+  // ---------- Assistant de choix ----------
+  (function () {
+    var form = $('as-form');
+    if (!form) return;
+    var E = form.elements, V = JSON.parse($('as-villes').textContent), ici = null, max = 6, res = [], auj = new Date().toLocaleDateString('sv'), B = [].slice.call(form.querySelectorAll('[name=style]'));
+    var NOMS = ['mois', 'budget', 'ville', 'rayon', 'type', 'camping'];
+    function lire() {
+      var v = { style: B.filter(function (x) { return x.checked; }).map(function (x) { return x.value; }) };
+      NOMS.forEach(function (n) { var x = E[n]; v[n] = x.type === 'checkbox' ? (x.checked ? '1' : '') : x.value; });
+      v.o = v.ville === 'ici' ? ici : V[v.ville] || null;
+      return v;
+    }
+    function eur(f) { return f.xj === 0 ? 'Entrée libre' : (f.xc ? '≈ ' : 'Dès ') + Math.round(f.xj) + ' € par jour'; }
+    function vieux(f) { return f.xj && (!f.xa || (f.i && f.xa !== f.i[0].slice(0, 4))); }
+    function dist(f, v) { return v.o && f.o ? Math.round(km(v.o, f.o)) : null; }
+    function criteres(v) { // [champ, nom lisible, test]
+      var c = [];
+      if (v.style.length) c.push(['style', v.style.join(', '), function (f) { return f.g.some(function (g) { return v.style.indexOf(g) > -1; }); }]);
+      if (v.mois) c.push(['mois', v.mois, function (f) { return f.m.indexOf(v.mois) > -1; }]);
+      if (v.budget) c.push(['budget', v.budget === '0' ? 'gratuit' : v.budget + ' € par jour', function (f) { return f.xj != null && f.xj <= +v.budget; }]);
+      if (v.o && v.rayon) c.push(['rayon', 'moins de ' + v.rayon + ' km', function (f) { var d = dist(f, v); return d != null && d <= +v.rayon; }]);
+      if (v.type) c.push(['type', E.type.selectedOptions[0].text, function (f) { return f.t === v.type; }]);
+      if (v.camping) c.push(['camping', 'camping', function (f) { return f.k === 'oui'; }]);
+      return c;
+    }
+    var base = F.filter(function (f) { return f.t !== 'concert' && f.ep !== 2 && !(f.i && f.i[1] < auj); }); // ni concert seul, ni complet, ni passé
+    function garde(c, sauf) { return base.filter(function (f) { return c.every(function (x) { return x[0] === sauf || x[2](f); }); }); }
+    function note(f, v) {
+      var d = dist(f, v), n = f.i ? 3 : 0;
+      if (f.st === 'annoncee') n++;
+      if (f.xj != null && !vieux(f)) n++;
+      f.g.forEach(function (g, i) { if (v.style.indexOf(g) > -1) n += i ? 1.5 : 2.5; });
+      if (d != null) n += 3 * (1 - Math.min(d, 600) / 600);
+      return n;
+    }
+    function raisons(f, v) {
+      var r = [], a = [], d = dist(f, v), s = f.g.filter(function (g) { return v.style.indexOf(g) > -1; });
+      if (s.length) r.push('Style : ' + s.join(', '));
+      if (v.mois) r.push('En ' + v.mois);
+      if (v.budget) r.push(eur(f));
+      if (d != null) r.push(d > 5 ? 'À ' + d + ' km de ' + (v.ville === 'ici' ? 'toi' : v.ville) : v.ville === 'ici' ? 'Tout près de toi' : 'À ' + v.ville);
+      if (v.type) r.push(E.type.selectedOptions[0].text);
+      if (v.camping) r.push('Camping');
+      if (!f.i) a.push('dates pas encore confirmées');
+      if (f.ep === 1) a.push('une partie des billets est épuisée');
+      if (vieux(f)) a.push(f.xa ? 'prix de ' + f.xa : 'année du prix non précisée');
+      return [r, a];
+    }
+    function carte(f, v) {
+      var li = el('li'), im, t = el('div', 'as-txt'), h = el('h3'), a = el('a', '', f.n), r = raisons(f, v), ul = el('ul', 'pourquoi'), c = el('button', 'fav fav-btn btn ghost');
+      if (f.af) { im = el('img'); im.src = 'affiches/' + f.s + '.webp'; im.alt = ''; im.loading = 'lazy'; } else { im = el('span', 'as-nom', f.n); im.setAttribute('aria-hidden', 'true'); }
+      li.appendChild(im); a.href = f.s + '.html'; h.appendChild(a); t.appendChild(h);
+      t.appendChild(el('p', 'as-quand', [f.d || 'Dates à confirmer', (f.c || '').replace(/ \(.*/, '')].filter(Boolean).join(' · ')));
+      if (!v.budget) t.appendChild(el('p', 'as-prix', f.xj != null ? eur(f) : prixTxt(f)));
+      r[0].forEach(function (x) { ul.appendChild(el('li', '', x)); }); if (r[0].length) t.appendChild(ul);
+      if (r[1].length) t.appendChild(el('p', 'as-att', 'À vérifier : ' + r[1].join(', ') + '.'));
+      c.type = 'button'; c.dataset.slug = f.s; c.setAttribute('aria-pressed', 'false'); c.appendChild(el('span', 'fav-lbl', 'Ajouter à ma liste')); c.appendChild(el('span', 'vh', ' : ' + f.n));
+      li.appendChild(t); li.appendChild(c);
+      return li;
+    }
+    function rendu(v) {
+      var ol = $('as-liste'); ol.textContent = '';
+      res.slice(0, max).forEach(function (f) { ol.appendChild(carte(f, v)); });
+      $('as-suite').hidden = res.length < 2; $('as-plus').hidden = res.length <= max;
+      $('as-comparer').href = 'comparer.html?f=' + res.slice(0, 4).map(function (f) { return f.s; }).join(',');
+      dispatchEvent(new Event('fg-liste'));
+    }
+    function retire(n) { if (n === 'style') B.forEach(function (x) { x.checked = false; }); else if (E[n].type === 'checkbox') E[n].checked = false; else E[n].value = ''; tout(); $('as-res').focus({ preventScroll: true }); }
+    function tout() {
+      E.rayon.disabled = !E.ville.value; if (!E.ville.value) E.rayon.value = '';
+      var v = lire(), c = criteres(v), p = new URLSearchParams(), choix = c.length > 0 || !!v.o, as = $('as-assouplir'); max = 6;
+      v.style.forEach(function (s) { p.append('style', s); }); NOMS.forEach(function (n) { if (v[n] && !(v.ville === 'ici' && (n === 'ville' || n === 'rayon'))) p.set(n, v[n]); }); poseUrl(p);
+      res = choix ? garde(c) : [];
+      res.forEach(function (f) { f.nt = note(f, v); }); res.sort(function (a, b) { return b.nt - a.nt || a.k0 - b.k0; });
+      $('as-titre').textContent = !choix ? 'Choisis au moins un critère' : res.length ? pl(res.length, 'festival') + (res.length > 1 ? ' te correspondent' : ' te correspond') : 'Aucun festival ne réunit tout ça';
+      var sans = v.budget ? garde(c, 'budget').filter(function (f) { return f.xj == null; }).length : 0;
+      $('as-note').textContent = sans ? (sans > 1 ? sans + ' autres festivals ne sont pas proposés : leur prix par jour n’est pas connu.' : '1 autre festival n’est pas proposé : son prix par jour n’est pas connu.') : '';
+      as.textContent = '';
+      if (choix && res.length < 3 && c.length > 1) {
+        c.map(function (x) { return [x, garde(c, x[0]).length]; }).filter(function (x) { return x[1] > res.length; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 3).forEach(function (x) {
+          var b = el('button', 'btn ghost', 'Sans « ' + x[0][1] + ' » : ' + pl(x[1], 'festival')); b.type = 'button'; b.addEventListener('click', function () { retire(x[0][0]); }); as.appendChild(b);
+        });
+        if (as.children.length) as.insertBefore(el('p', '', 'En retirant un critère :'), as.firstChild);
+      }
+      as.hidden = !as.children.length; $('as-vider').hidden = !choix;
+      rendu(v);
+    }
+    function dire(t) { $('as-msg').textContent = t; }
+    function localise() {
+      function rate() { E.ville.value = ''; dire('Position indisponible ou refusée. Choisis plutôt une ville.'); tout(); }
+      if (!navigator.geolocation) return rate();
+      dire('Localisation en cours…');
+      navigator.geolocation.getCurrentPosition(function (p) { ici = [p.coords.latitude, p.coords.longitude]; dire(''); tout(); }, rate, { timeout: 10000, maximumAge: 600000 });
+    }
+    form.addEventListener('change', function (e) { if (e.target.name === 'ville') { dire(''); if (e.target.value === 'ici' && !ici) return localise(); } tout(); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); tout(); $('as-res').focus({ preventScroll: true }); $('as-res').scrollIntoView({ block: 'start' }); });
+    $('as-vider').addEventListener('click', function () { form.reset(); dire(''); tout(); B[0].focus({ preventScroll: true }); });
+    $('as-plus').addEventListener('click', function () { var n = max; max += 6; rendu(lire()); var l = $('as-liste').children[n]; if (l) l.querySelector('a').focus({ preventScroll: true }); });
+    var p = params(), st = p.getAll('style'); form.reset(); B.forEach(function (x) { x.checked = st.indexOf(x.value) > -1; });
+    NOMS.forEach(function (n) { var x = E[n], w = p.get(n); if (!w || w === 'ici') return; if (x.type === 'checkbox') x.checked = w === '1'; else { x.value = w; if (x.value !== w) x.value = ''; } });
+    tout();
+  })();
+
   // ---------- Comparer ----------
   (function () {
     var form = $('co-form');
@@ -417,6 +520,19 @@
     var recu = (params().get('l') || '').split(',').filter(function (s) { return par[s]; }), out = document.querySelector('.ml-outils'), bil = document.querySelector('.ml-bilan');
     var ecrire = function (l) { try { localStorage.setItem(KEY, JSON.stringify(l)); } catch (e) {} dispatchEvent(new Event('fg-liste')); };
     function dire(t) { $('ml-msg').textContent = t; }
+    function nbj(f) { return Math.round((Date.parse(f.i[1]) - Date.parse(f.i[0])) / 864e5) + 1; }
+    function jours(a, z) { // « le 5 juillet », « du 3 au 5 juillet », « du 30 juin au 2 juillet »
+      function t(s, o) { return new Date(s + 'T12:00').toLocaleDateString('fr-FR', o).replace(/^1(?= |$)/, '1er'); }
+      var o = { day: 'numeric', month: 'long' };
+      return a === z ? 'le ' + t(a, o) : 'du ' + t(a, a.slice(0, 7) === z.slice(0, 7) ? { day: 'numeric' } : o) + ' au ' + t(z, o);
+    }
+    function conflit(f, g) { // jours en commun ; un festival de plusieurs semaines laisse d'autres soirs libres
+      if (!f.i || !g.i || g.i[0] > f.i[1] || g.i[1] < f.i[0]) return '';
+      var a = f.i[0] > g.i[0] ? f.i[0] : g.i[0], z = f.i[1] < g.i[1] ? f.i[1] : g.i[1];
+      if (nbj(g) > 14) return ''; // signalé une seule fois, sur le festival long
+      if (nbj(f) > 14) return 'Déjà pris ' + jours(a, z) + ' : ' + g.n;
+      return 'En même temps que ' + g.n + ' : ' + jours(a, z);
+    }
     function rendu() {
       var l = mesFavoris().map(function (s) { return par[s]; }).sort(function (a, b) { return a.k0 - b.k0; }), mois = null, ul;
       box.textContent = '';
@@ -426,8 +542,7 @@
         if (m !== mois) { mois = m; box.appendChild(el('h2', '', m.charAt(0).toUpperCase() + m.slice(1))); ul = el('ul'); box.appendChild(ul); }
         var li = el('li'), a = el('a', '', f.n), d = el('div'), b = el('button', 'fav-suppr', 'Retirer'); a.href = f.s + '.html';
         d.appendChild(a); d.appendChild(el('span', '', (f.d || '') + (f.c ? ' · ' + f.c : ''))); d.appendChild(el('strong', '', prixTxt(f)));
-        var c = f.i ? l.filter(function (g) { return g !== f && g.i && g.i[0] <= f.i[1] && g.i[1] >= f.i[0]; }) : [];
-        if (c.length) d.appendChild(el('em', '', 'Mêmes dates que ' + c.map(function (g) { return g.n; }).join(', ')));
+        l.forEach(function (g) { var t = g !== f && conflit(f, g); if (t) d.appendChild(el('em', '', t)); });
         b.type = 'button'; b.setAttribute('aria-label', 'Retirer ' + f.n + ' de ma liste');
         b.addEventListener('click', function () { ecrire(mesFavoris().filter(function (s) { return s !== f.s; })); rendu(); });
         li.appendChild(d); li.appendChild(b); ul.appendChild(li);
