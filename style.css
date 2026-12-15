@@ -22,6 +22,13 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .top nav a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s var(--ease),border-color .15s var(--ease)}
 /* alerte e-mail */
 .nl{margin:48px 0 0;padding:20px;border:2px solid var(--plum);border-radius:6px;background:#fff}
+.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:18px 0 4px;padding:10px 0;border-top:1px solid rgba(74,29,66,.15);border-bottom:1px solid rgba(74,29,66,.15)}
+.toc span{font-size:.85rem;color:var(--muted);margin-right:4px}
+.toc a{display:inline-block;padding:6px 12px;border:1px solid rgba(74,29,66,.25);border-radius:999px;color:var(--plum);text-decoration:none;font-size:.92rem;line-height:1.2;touch-action:manipulation}
+.toc a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.toc a:hover{background:var(--plum);color:#fff}}
+.fiche .box[id]{scroll-margin-top:16px}
+.affiche.ancienne figcaption{color:var(--accent);font-weight:600}
 .nl h2{margin:0 0 4px;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
 .nl form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:12px}
 .nl-l{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--muted);flex:1 1 220px}
