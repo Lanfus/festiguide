@@ -23,6 +23,8 @@ Aucune donnée n'a été importée en masse.
 
 ## Images
 
-Photo d'accueil : « Festival Musilac - Scènes principales au soleil couchant », Hoolen, [CC BY 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Festival_Musilac_-_Sc%C3%A8nes_principales_au_soleil_couchant.jpg), recadrée et réduite. Licence vérifiée le 15/12/2026.
+Vidéo d'accueil (grand écran) : [Tom Fisk, Pexels](https://www.pexels.com/video/aerial-shot-of-an-outdoor-stage-performance-2361938/), licence Pexels lue le 15/12/2026 (usage sur un site et modification autorisés, crédit non obligatoire). Extrait de 12 s, recadré, sans son. Lieu non indiqué.
+
+Photo d'accueil (téléphone et tablette) : « Festival Musilac - Scènes principales au soleil couchant », Hoolen, [CC BY 4.0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Festival_Musilac_-_Sc%C3%A8nes_principales_au_soleil_couchant.jpg), recadrée et réduite. Licence vérifiée le 15/12/2026.
 
 122 fiches ont une affiche, avec sa source dans `src/affiches.json`. Elles appartiennent aux festivals : c'est un usage d'identification, pas une licence. Le retrait est proposé sur la page À propos.

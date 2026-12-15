@@ -75,3 +75,22 @@
     if (k > -1) q.setAttribute('aria-activedescendant', 'sg-' + k); else q.removeAttribute('aria-activedescendant');
   });
 })();
+
+// Vidéo de l'accueil : grand écran seulement, après le chargement de la page. Jamais si la personne a demandé
+// moins d'animations ou l'économie de données : l'image fixe suffit.
+(function () {
+  var b = document.querySelector('.pause'), cadre = document.querySelector('.photo');
+  if (!b || !cadre || !matchMedia('(min-width:980px)').matches || matchMedia('(prefers-reduced-motion:reduce)').matches || (navigator.connection && navigator.connection.saveData)) return;
+  function lance() {
+    var v = document.createElement('video'), arret = false;
+    v.muted = v.loop = v.playsInline = true; v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1;
+    function joue() { var p = v.play(); if (p) p.catch(function () { etat(true); }); }
+    function etat(a) { arret = a; b.classList.toggle('arret', a); b.querySelector('.vh').textContent = a ? 'Lire la vidéo' : 'Mettre la vidéo en pause'; }
+    v.addEventListener('playing', function () { v.classList.add('on'); b.hidden = false; });
+    v.src = b.dataset.video; cadre.appendChild(v); joue();
+    b.addEventListener('click', function () { etat(!arret); if (arret) v.pause(); else joue(); });
+    // hors de l'écran, la vidéo s'arrête : rien ne tourne pour rien
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (arret) return; if (e[0].isIntersecting) joue(); else v.pause(); }).observe(cadre);
+  }
+  if (document.readyState === 'complete') lance(); else addEventListener('load', lance);
+})();

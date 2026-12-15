@@ -16,6 +16,8 @@ ICONS = {
     "liste": '<path d="M4 6h16M4 12h16M4 18h16"/>',
     "cadre": '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>',
     "comparer": '<rect x="3.5" y="4" width="7" height="16" rx="1.5"/><rect x="13.5" y="4" width="7" height="16" rx="1.5"/>',
+    "pause": '<path d="M9 5v14M15 5v14"/>',
+    "lecture": '<path d="M7 4.5v15l12-7.5z"/>',
     "pin": '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
     "cal": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     "ticket": '<path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/>',
@@ -298,7 +300,9 @@ def taille_dep(d):
     return (max(x for x, _ in pts) - min(x for x, _ in pts)) * (max(y for _, y in pts) - min(y for _, y in pts))
 
 
-# Photo d'accueil : Hoolen, CC BY 4.0. Auteur, licence et « recadrée » doivent rester affichés à côté.
+# Vidéo d'accueil (grand écran) : Tom Fisk, licence Pexels. Lieu inconnu, donc toujours dite « d'illustration ».
+VIDEO_SOURCE = "https://www.pexels.com/video/aerial-shot-of-an-outdoor-stage-performance-2361938/"
+# Photo d'accueil (téléphone et tablette) : Hoolen, CC BY 4.0. Auteur, licence et « recadrée » doivent rester affichés à côté.
 PHOTO_SOURCE = "https://commons.wikimedia.org/wiki/File:Festival_Musilac_-_Sc%C3%A8nes_principales_au_soleil_couchant.jpg"
 
 
@@ -1252,7 +1256,7 @@ def build(fests):
             {"@type": "WebSite", "@id": BASE_URL + "/#site", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Guide gratuit des festivals de musique en France et en Belgique.", "publisher": {"@id": BASE_URL + "/#editeur"}},
             {"@type": "Organization", "@id": BASE_URL + "/#editeur", "name": SITE, "url": BASE_URL + "/", "logo": BASE_URL + "/favicon.svg", "email": CONTACT}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
     idx += f'''<main id="contenu">
-<section class="hero"><picture class="photo"><source media="(max-width:979px)" srcset="photos/accueil-mobile-800.webp 800w, photos/accueil-mobile-1400.webp 1400w" sizes="100vw" width="800" height="500"><img src="photos/accueil-2000.webp" srcset="photos/accueil-1280.webp 1280w, photos/accueil-2000.webp 2000w" sizes="100vw" width="2000" height="980" alt="Grande scène du festival Musilac au soleil couchant, devant la montagne, à Aix-les-Bains" fetchpriority="high"></picture>
+<section class="hero"><picture class="photo"><source media="(max-width:979px)" srcset="photos/accueil-mobile-800.webp 800w, photos/accueil-mobile-1400.webp 1400w" sizes="100vw" width="800" height="500"><img src="photos/accueil-video-1600.webp" srcset="photos/accueil-video-1200.webp 1200w, photos/accueil-video-1600.webp 1600w" sizes="100vw" width="1600" height="784" alt="Grande scène d'un festival de musique en plein air" fetchpriority="high"></picture>
 <div class="wrap"><div class="boite">
 <h1>Trouve ton prochain festival</h1>
 <p class="accroche">Dates, prix, programmation et accès des festivals de musique en France et en Belgique, avec leurs sources.</p>
@@ -1264,7 +1268,9 @@ def build(fests):
 <a href="explorer.html?proche=1" id="geo" class="geo-btn" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</a>
 </form>
 </div></div>
-<p class="credit"><a href="musilac.html">Musilac</a>, juillet 2026. Photo recadrée : <a href="{PHOTO_SOURCE}" rel="noopener">Hoolen</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license noopener">CC BY 4.0</a></p></section>
+<div class="credit"><p class="c-photo"><a href="musilac.html">Musilac</a>, juillet 2026. Photo recadrée : <a href="{PHOTO_SOURCE}" rel="noopener">Hoolen</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license noopener">CC BY 4.0</a></p>
+<p class="c-video">Vidéo d'illustration : <a href="{VIDEO_SOURCE}" rel="noopener">Tom Fisk, Pexels</a></p>
+<button type="button" class="pause" data-video="photos/accueil.mp4" hidden>{ic("pause")}{ic("lecture")}<span class="vh">Mettre la vidéo en pause</span></button></div></section>
 <section class="carte-s"><div class="wrap"><h2>Les festivals sur la carte</h2>
 <p>Touche un point pour voir le festival, ou un département pour savoir combien il en compte.</p>
 {chiffres}

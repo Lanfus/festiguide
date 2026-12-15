@@ -4,7 +4,7 @@ Fait sur la branche `refonte/plateforme`, sur l'ordinateur. Rien n'a été test�
 
 | Contrôle | Résultat |
 |---|---|
-| Tests automatiques (`src/tests.py`) | 17 sur 17 |
+| Tests automatiques (`src/tests.py`) | 18 sur 18 |
 | SEO (`src/verif_seo.py`) | 258 adresses, aucune erreur. Aucune adresse disparue, 10 nouvelles |
 | Liens internes, balises, JSON-LD | Aucun défaut sur 264 pages |
 | Liens externes | 6 liens morts sur les fiches : 5 corrigés ou retirés. Reste le site de Positive Education, expiré et signalé sur sa fiche |
