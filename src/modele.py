@@ -130,7 +130,7 @@ def type_offre(label):
 # Phrases de sur_place.json dont le sens ne se lit pas dans les premiers mots. Relues une à une le 15/12/2026.
 CAMPING_CAS = {"astropolis": "non", "aluna-festival": "partenaire", "panoramas-festival": "partenaire",
                "rendez-vous-de-l-erdre": "partenaire", "decibulles": "pmr", "snowboxx": "non",
-               "festival-django-reinhardt": "partenaire", "festival-du-chant-de-marin": "non"}
+               "festival-django-reinhardt": "partenaire", "festival-du-chant-de-marin": "non", "main-square-festival": "partenaire"}
 
 
 def camping(f, sp):

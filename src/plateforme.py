@@ -3,6 +3,7 @@ Appelé par build.py, qui passe son propre espace de noms (`b`) : les gabarits c
 Données : modele.py. Comportement : explorer.js. Styles : plateforme.css (ajouté à style.css)."""
 import json
 import math
+import re
 import statistics
 from collections import Counter
 
@@ -310,9 +311,84 @@ def defs_en_plus(b, fests):
     for v, la, lo in VILLES_PROCHES:
         l = [f for f in fests if f.get("geo") and km((la, lo), f["geo"]) <= RAYON_PROCHE]
         if len(l) >= 8:
-            out.append({"slug": f"festivals-pres-de-{b.slugify(v)}", "h1": f"Festivals de musique près de {v}", "kind": "proche", "label": f"Près de {v}", "list": l,
+            out.append({"slug": f"festivals-pres-de-{b.slugify(v)}", "h1": f"Festivals de musique près de {v}", "kind": "proche", "label": f"Près de {v}", "list": l, "ville": v, "centre": (la, lo),
                         "ou": f"à moins de {RAYON_PROCHE} km de {v}"})
     return out
+
+
+TRANSPORT = re.compile(r"\b(gares?|trains?|rer|métros?|trams?|tramway|navettes?|sncb|stib|cars?|bus|shuttle|noctiliens?)\b", re.I)
+NUIT = re.compile(r"noctilien|noctis|collecto|de nuit|la nuit|dernier métro|derniers concerts|fin des concerts|après 23 h|\d h[–-]\d+ h|horaires habituels", re.I)
+PAS_ALLER = re.compile(r"^(en voiture|voiture|parking|pas de|à vélo|à moto|en taxi|fauteuil|pmr|attention|horaires|les infos|infos|le site officiel indique)|pas inclus|pas encore publié|n'inclut pas|édition 2024|en 2024", re.I)
+
+
+def trajet(f):
+    """(aller sans voiture, retour de nuit) : phrases déjà présentes et sourcées dans la fiche, None quand elle n'en dit rien."""
+    acces = [a for a in f.get("access") or [] if TRANSPORT.search(a)]
+    nuit = next((a for a in acces if NUIT.search(a) and "pas encore publié" not in a), None)
+    aller = [a for a in acces if not PAS_ALLER.search(a)]
+    return next((a for a in aller if a != nuit), aller[0] if aller else None), nuit
+
+
+def lieu_distance(b, d, f):
+    n = km(d["centre"], f["geo"])
+    return f"à {d['ville']}" if n < 2 or f["city"].split(" (")[0] == d["ville"] else f"{f['city'].split(' (')[0]}, à {round(n)} km"
+
+
+def bloc_trajets(b, d, lst):
+    """Pages « près de » : comment venir depuis la ville et comment rentrer le soir. C'est ce que la page région n'a pas."""
+    lis = ""
+    for f in lst:
+        aller, nuit = trajet(f)
+        if not aller and not nuit:
+            continue
+        lis += (f'<li><h3><a href="{f["slug"]}.html">{b.esc(f["name"])}</a> <small>{b.esc(lieu_distance(b, d, f))}</small></h3>'
+                + (f"<p><b>Aller</b> {b.esc(aller)}</p>" if aller and aller != nuit else "")
+                + (f"<p><b>{'Retour de nuit' if aller != nuit else 'Aller et retour'}</b> {b.esc(nuit)}</p>" if nuit else "") + "</li>\n")
+    return (f'<section class="box trajets" id="sans-voiture"><h2>Y aller depuis {b.esc(d["ville"])} sans voiture</h2>\n'
+            "<p class=\"small\">D'après les infos d'accès publiées par chaque festival. Les distances sont à vol d'oiseau, de centre-ville à centre-ville. "
+            "Quand une année est indiquée, l'info vient de cette édition : vérifie-la avant de partir.</p>\n"
+            f"<ul>\n{lis}</ul></section>\n") if lis else ""
+
+
+def bloc_bref(b, d, lst):
+    """Petites listes : l'essentiel de chaque festival côte à côte."""
+    t = ""
+    for f in lst:
+        aller, _ = trajet(f)
+        camp = {"oui": "Oui", "non": "Non", "partenaire": "Partenaire", "pmr": "Réservé PMR"}.get(M.camping(f, b.SUR_PLACE.get(f["slug"], {})), "Non précisé")
+        t += (f'<li><h3><a href="{f["slug"]}.html">{b.esc(f["name"])}</a> <small>{b.esc(f["city"].split(" (")[0])}</small></h3>'
+              f'<p><b>Dates</b> {b.esc(f.get("dates") or "À confirmer")}</p><p><b>Prix</b> {b.esc(f.get("price_label") or "Pas encore annoncé")}</p>'
+              + (f"<p><b>Sans voiture</b> {b.esc(aller)}</p>" if aller else "") + f"<p><b>Camping</b> {camp}</p></li>\n")
+    return f'<section class="box trajets"><h2>Dates, prix et accès en un coup d\'œil</h2>\n<ul>\n{t}</ul></section>\n'
+
+
+def bloc_voisins(b, d, lst, fests):
+    """Petites listes d'un mois : les festivals datés les plus proches avant et après, dans la même région s'il y en a une."""
+    import datetime
+    J = datetime.date.fromisoformat
+    an = b.annee_cible(lst)
+    if not an:
+        return ""
+    n = b.MOIS_ORDRE.index(d["mois"]) + 1
+    an = int(an)
+    deb = datetime.date(an, n, 1)
+    fin = datetime.date(an + n // 12, n % 12 + 1, 1) - datetime.timedelta(1)
+    av, ap = [], []
+    for f in fests:
+        if f in lst or not f.get("iso") or f.get("type") == "concert" or (d.get("region") and f.get("region") != d["region"]):
+            continue
+        a, z = J(f["iso"][0]), J(f["iso"][1])
+        if 0 < (deb - z).days <= 45:
+            av.append((z, f))
+        elif 0 < (a - fin).days <= 45:
+            ap.append((a, f))
+    av = [f for _, f in sorted(av, key=lambda x: x[0], reverse=True)[:6]][::-1]
+    ap = [f for _, f in sorted(ap, key=lambda x: x[0])[:6]]
+    if not av and not ap:
+        return ""
+    lig = lambda t, l: (f"<li><b>{t}</b> : " + " ; ".join(f'<a href="{f["slug"]}.html">{b.esc(f["name"])}</a> ({b.esc(f["city"].split(" (")[0])}, {b.esc(f["dates"])})' for f in l) + "</li>\n") if l else ""
+    return (f'<section class="box saison"><h2>Juste avant et juste après {b.esc(d["mois"])}</h2>\n<ul>\n'
+            + lig("Avant", av) + lig("Après", ap) + "</ul></section>\n")
 
 
 def lineup_html(b, f):

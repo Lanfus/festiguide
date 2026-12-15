@@ -89,6 +89,32 @@ class Tarifs(unittest.TestCase):
         self.assertEqual([v for _, v in build.prix_phares(f)], ["57 €", "157 €"])
 
 
+class PagesProches(unittest.TestCase):
+    """Pages « près de » et petites listes : classées par distance, trajets repris des fiches, jamais inventés."""
+
+    def test_trajets_repris_des_fiches(self):
+        for f in F:
+            for phrase in build.P.trajet(f):
+                if phrase:
+                    self.assertIn(phrase, f["access"])
+        self.assertEqual(build.P.trajet({"access": ["Parking public, navettes de nuit : informations pas encore publiées"]})[1], None)
+
+    def test_distance_croissante(self):
+        defs = [d for d in build.group_defs(F) if d.get("ville")]
+        self.assertGreaterEqual(len(defs), 5)
+        for d in defs:
+            page = P[d["slug"] + ".html"]
+            self.assertIn('id="sans-voiture"', page)
+            noms = re.findall(r'<li><h3><a href="([^"]+)\.html">', page)
+            dist = [round(build.P.km(d["centre"], f["geo"])) for s in noms for f in d["list"] if f["slug"] == s]
+            self.assertEqual(dist, sorted(dist), d["slug"])
+
+    def test_titres_essai(self):
+        for s, t in build.TITRES_ESSAI.items():
+            self.assertLessEqual(len(t.format(an=2027)), 60)
+            self.assertIn(s + ".html", P)
+
+
 class Donnees(unittest.TestCase):
     def test_ancienne_programmation_jamais_annoncee(self):
         f = {"iso": ["2027-06-01", "2027-06-02"], "lineup": ["X"], "lineup_edition": "2026"}
