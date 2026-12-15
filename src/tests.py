@@ -1,4 +1,5 @@
 """Tests automatiques, sans dépendance : python src/tests.py (après build.py)."""
+import hashlib
 import html
 import json
 import re
@@ -164,6 +165,13 @@ class Admin(unittest.TestCase):
         self.assertEqual(admin.importer({"csv": admin.exporter()})["plan"], [])
         self.assertEqual(len(admin.importer({"csv": f"slug;venue\n{self.f['slug']};Ailleurs"})["plan"]), 1)
         self.assertEqual(admin.lire(admin.DONNEES, []), F)  # sans accord, rien n'est écrit
+
+
+class Video(unittest.TestCase):
+    # Une conversion de fins de ligne (CRLF → LF) a déjà abîmé ce fichier : mettre à jour l'empreinte si la vidéo change
+    def test_video_intacte(self):
+        for f in ("src/photos/accueil.mp4", "photos/accueil.mp4"):
+            self.assertEqual(hashlib.sha256((R / f).read_bytes()).hexdigest(), "7f35d8e1c9b9f9d5a32234f41007ed9341d01b646cad8d35b47e1cfdd8d2aa5b", f)
 
 
 if __name__ == "__main__":
