@@ -3770,7 +3770,7 @@
    "2027-03-27"
   ],
   "status": "Dates annoncées",
-  "status_note": "L'édition prévue les 6 et 7 novembre 2026 a été reportée aux 26 et 27 mars 2027, l'organisateur invoquant des perturbations de transport. Le festival n'a donc pas eu lieu en novembre 2026. Une source évoque en plus une fin le dimanche matin, à vérifier.",
+  "status_note": "L'édition prévue les 6 et 7 novembre 2026 a été reportée aux 26 et 27 mars 2027, l'organisateur invoquant des perturbations de transport. Le festival n'a donc pas eu lieu en novembre 2026. Une source évoque en plus une fin le dimanche matin, à vérifier. Le site officiel ne répond plus (hébergement expiré, constaté le 15/12/2026) : vérifie auprès de la billetterie avant de réserver.",
   "price_from": 35.0,
   "price_label": "35 € (billet de l'édition reportée)",
   "prices": [
@@ -4569,10 +4569,6 @@
   "city": "Dour (Hainaut)",
   "country": "Belgique",
   "liens": [
-   [
-    "Plan des parkings (édition 2026)",
-    "https://www.dourfestival.eu/wp-content/uploads/2026/06/26_plans_parkings.webp"
-   ],
    [
     "FAQ",
     "https://www.dourfestival.eu/faq/"
@@ -7309,7 +7305,7 @@
    ],
    [
     "Parkings",
-    "https://www.lokersefeesten.be/en/information/tickets/parking-tickets"
+    "https://www.lokersefeesten.be/en/information/transport-parking"
    ],
    [
     "Entrée et bracelets (néerlandais)",
@@ -8849,10 +8845,6 @@
    [
     "Règlement visiteurs",
     "https://www.gentjazz.com/en/visitor-regulations"
-   ],
-   [
-    "FAQ",
-    "https://www.gentjazz.com/en/faq"
    ]
   ]
  },
@@ -12729,10 +12721,6 @@
    [
     "Comment accéder au festival",
     "https://www.festival-colmar.com/fr/le-festival/comment-acceder-au-festival"
-   ],
-   [
-    "Billetterie et programme",
-    "https://www.festival-colmar.com/fr/billetterie"
    ],
    [
     "Lieux de concert",
@@ -17983,12 +17971,7 @@
   "name": "Golden Coast",
   "city": "Dijon (Côte-d'Or)",
   "country": "France",
-  "liens": [
-   [
-    "Accessibilité (PMR / PSH)",
-    "https://goldencoastfestival.com/pmr-psh"
-   ]
-  ],
+  "liens": [],
   "geo": [
    47.3319,
    5.0322

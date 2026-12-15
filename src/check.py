@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Vérifie et nettoie les données festivals renvoyées par les recherches."""
-import json, re, sys, unicodedata
+import datetime, json, re, sys, unicodedata
 from pathlib import Path
 
 REQ = ["slug", "name", "city", "country"]
@@ -69,7 +69,7 @@ def clean(f, problems):
     if iso:
         ok = (isinstance(iso, (list, tuple)) and len(iso) == 2
               and all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d)) for d in iso)
-              and str(iso[0]) <= str(iso[1]) and str(iso[0]) >= "2026-11-13")
+              and str(iso[0]) <= str(iso[1]) and str(iso[1]) >= datetime.date.today().isoformat())
         if ok:
             out["iso"] = [str(iso[0]), str(iso[1])]
         else:
