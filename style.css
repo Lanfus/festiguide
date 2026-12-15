@@ -287,7 +287,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 /* bandeau d'accueil */
 .hero h1{margin:0 0 22px;font-family:var(--display);font-weight:800;text-transform:uppercase;text-wrap:balance;font-size:clamp(2.3rem,4.6vw,3.5rem);line-height:.95;letter-spacing:.005em}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:20px;background:var(--card);color:var(--ink)}
-.filters input,.filters select,.barre-liste select{width:100%;min-width:0;height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
+.filters input,.filters select{width:100%;min-width:0;height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
 .filters input{grid-column:1/-1;height:54px;font-size:1.08rem}
 .filters .btn,.geo-btn{height:48px;border-radius:12px;padding:0 12px}
 .filters #voir{background:var(--pop);color:#111!important}
@@ -309,7 +309,6 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .home{scroll-margin-top:8px;padding-top:40px}
 .barre-liste{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .count{flex:1 1 200px;margin:0;font-size:1.6rem;font-weight:700;line-height:1.1;letter-spacing:-.015em}
-.barre-liste select{width:auto;height:44px;max-width:210px;font-size:.95rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 22px;margin-top:22px}
 .card{position:relative;display:flex;flex-direction:column;min-width:0}
 .card .thumb{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r);background:var(--panneau);outline:1px solid var(--bord);outline-offset:-1px}
@@ -463,7 +462,6 @@ footer .wrap{grid-template-columns:1fr 1fr}.foot-id{grid-column:1/-1}
 .chiffres{justify-content:space-between;gap:10px}.chiffres b{font-size:1.6rem}.chiffres span{font-size:.78rem}
 .tchips,.gchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin-inline:-20px;padding-inline:20px}
 .tc,.gc{flex:none}
-.barre-liste .count{flex-basis:100%}.barre-liste select{flex:1 1 calc(50% - 4px);max-width:none;font-size:16px}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
 .grid.detail{grid-template-columns:minmax(0,1fr)}
 .grid:not(.detail) .styles{display:none}

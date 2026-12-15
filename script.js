@@ -92,10 +92,8 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   if (!q) return;
   var mois = document.getElementById('mois');
   var region = document.getElementById('region');
-  var genre = document.getElementById('genre');
-  var type = document.getElementById('type');
-  var budget = document.getElementById('budget');
-  var tri = document.getElementById('tri');
+  var genre = { value: '' }, type = { value: '' }; // choisis avec les boutons sous le bandeau
+  var tri = { value: 'date' }; // « proche » avec le bouton « Près de chez moi »
   var grid = document.getElementById('grid');
   var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
   var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
@@ -108,14 +106,13 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var PAS = 24, max = PAS, ordre = cards, plus = document.getElementById('plus'), voir = document.getElementById('voir');
   function apply() { max = PAS; rendu(); }
   function rendu() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, b = budget.value, n = 0;
+    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, n = 0;
     ordre.forEach(function (c) {
       var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
                (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
                (!r || c.dataset.region === r) &&
                (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
-               (!t || c.dataset.type === t) &&
-               (!b || (b === 'free' ? c.dataset.free === '1' : (c.dataset.price !== '' && parseFloat(c.dataset.price) <= parseFloat(b))));
+               (!t || c.dataset.type === t);
       c.hidden = !ok || n >= max; // les premiers seulement, la suite avec le bouton
       if (ok) n++;
     });
@@ -133,11 +130,6 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     var list = cards.slice().sort(function (a, b) {
       if (k === 'date') return a.dataset.d - b.dataset.d;
       if (k === 'proche' && here) return (a.dataset.km - b.dataset.km) || (a.dataset.d - b.dataset.d);
-      if (k === 'az') return a.querySelector('.nom').textContent.localeCompare(b.querySelector('.nom').textContent, 'fr');
-      if (k === 'prix') {
-        var pa = a.dataset.price === '' ? 1e9 : parseFloat(a.dataset.price), pb = b.dataset.price === '' ? 1e9 : parseFloat(b.dataset.price);
-        if (pa !== pb) return pa - pb;
-      }
       return a.dataset.i - b.dataset.i;
     });
     list.forEach(function (c) { grid.appendChild(c); });
@@ -187,20 +179,15 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (geoBtn.getAttribute('aria-pressed') === 'true') { geoBtn.setAttribute('aria-pressed', 'false'); tri.value = 'date'; sortCards(); say(''); return; }
     locate();
   });
-  tri.addEventListener('change', function () {
-    if (tri.value === 'proche') { locate(); return; }
-    geoBtn.setAttribute('aria-pressed', 'false'); say('');
-    sortCards();
-  });
   mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
   gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
   tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
-  [q, mois, region, type, genre, budget].forEach(function (el) {
+  [q, mois, region].forEach(function (el) {
     el.addEventListener('input', apply);
     el.addEventListener('change', apply);
   });
   if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; budget.value = ''; apply();
+    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; apply();
   });
   apply();
 })();

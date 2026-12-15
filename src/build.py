@@ -1051,7 +1051,7 @@ def group_page(d, defs, fests):
 <div class="grid{" detail" if d["kind"] == "lieu" else ""}">
 {rows}</div>
 {calendrier(lst) if d["kind"] == "lieu" else ""}<section class="box explore"><h2>Explorer d'autres festivals</h2>
-{nav_groups(defs, d["slug"])}<p><a href="index.html">Voir tous les festivals, avec filtres par budget et tri</a></p></section>
+{nav_groups(defs, d["slug"])}<p><a href="index.html">Voir tous les festivals, avec recherche par mois et région</a></p></section>
 <p class="small">Les dates marquées « à confirmer » n'ont pas encore été annoncées par une source officielle : vérifiez toujours sur le site du festival avant d'acheter un billet.</p>
 </main>
 {foot()}<script src="script.js?v={JS_V}"></script>
@@ -1183,7 +1183,6 @@ def build(fests):
 
     mois_dispo = [m for m in MOIS_ORDRE if any(m in (f.get("mois") or []) for f in fests)]
     regions = sorted({f.get("region") for f in fests if f.get("region")}, key=norm)
-    genres = sorted({g for f in fests for g in (f.get("genres") or [])}, key=norm)
 
     # ---------- page d'accueil ----------
     cards = ""
@@ -1191,10 +1190,9 @@ def build(fests):
     by_size = sorted(fests, key=lambda f: (-(f.get("visiteurs") or 0), date_pos[f["slug"]]))
     size_pos = {f["slug"]: i for i, f in enumerate(by_size)}
     for f in fests:
-        searchable = " ".join(filter(None, [f["name"], f.get("city"), f.get("region"), f.get("venue")]))
-        pn = prix_num(f)
+        searchable = " ".join(filter(None, [f["name"], f.get("city"), f.get("region"), f.get("venue"), *(f.get("genres") or [])]))
         geo_attr = f' data-lat="{f["geo"][0]}" data-lon="{f["geo"][1]}"' if f.get("geo") else ""
-        cards += carte_fest(f, f''' data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-price="{"" if pn is None else pn}" data-free="{1 if is_free(f) else 0}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}" data-type="{esc(f.get("type") or "")}"{geo_attr}''')
+        cards += carte_fest(f, f''' data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}" data-type="{esc(f.get("type") or "")}"{geo_attr}''')
     mcount = {m: sum(1 for f in fests if m in (f.get("mois") or [])) for m in mois_dispo}
     gcount = {}
     for f in fests:
@@ -1205,7 +1203,6 @@ def build(fests):
     tcount = {t: sum(1 for f in fests if f.get("type") == t) for t in TYPES}
     types_html = "".join(f'<button type="button" class="tc" data-t="{t}" title="{esc(TYPES[t][1])}">{esc(TYPES[t][0])} <b>{tcount[t]}</b></button>'
                          for t in TYPES if tcount[t])
-    types_opt = "".join(f'<option value="{t}">{esc(TYPES[t][0])}</option>' for t in TYPES if tcount[t])
     genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{genre_html(g)} <b>{gcount[g]}</b></button>' for g in top_g)
     nb_free = sum(1 for f in fests if is_free(f))
     nb_conc = sum(1 for f in fests if f.get("type") == "concert")
@@ -1225,7 +1222,7 @@ def build(fests):
 <section class="hero">{carte_html(fests)}<div class="wrap">
 <h1>Trouve ton festival de musique en France et en Belgique</h1>
 <form class="filters" id="recherche" role="search" aria-label="Trouver un festival">
-<input id="q" type="search" placeholder="Festival, ville ou région" aria-label="Rechercher" enterkeyhint="search">
+<input id="q" type="search" placeholder="Festival, ville ou style" aria-label="Rechercher un festival, une ville ou un style" enterkeyhint="search">
 <select id="mois" aria-label="Mois"><option value="">Tous les mois</option>{opt(mois_dispo)}</select>
 <select id="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
 <button type="submit" class="btn" id="voir">Voir les festivals</button>
@@ -1239,11 +1236,7 @@ def build(fests):
 <div class="tchips" role="group" aria-label="Filtrer par type d'évènement">{types_html}</div>
 <div class="gchips" role="group" aria-label="Filtrer par style">{genres_html}</div>
 </section>
-<section class="wrap home" id="liste"><div class="barre-liste"><p id="count" class="count" role="status">{len(fests)} festivals</p>
-<select id="type" aria-label="Type d'évènement"><option value="">Tous les types</option>{types_opt}</select>
-<select id="genre" aria-label="Genre"><option value="">Tous les genres</option>{opt(genres)}</select>
-<select id="budget" aria-label="Budget"><option value="">Tous les budgets</option><option value="free">Entrée libre</option><option value="30">Dès 30 € ou moins</option><option value="80">Dès 80 € ou moins</option></select>
-<select id="tri" aria-label="Trier"><option value="date">Tri : date de début</option><option value="gros">Tri : les plus gros d'abord</option><option value="prix">Tri : prix croissant</option><option value="az">Tri : A à Z</option><option value="proche">Tri : près de chez moi</option></select></div>
+<section class="wrap home" id="liste"><div class="barre-liste"><p id="count" class="count" role="status">{len(fests)} festivals</p></div>
 <div class="grid" id="grid">
 {cards}</div>
 <p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p>
@@ -1255,7 +1248,7 @@ def build(fests):
 <section class="wrap note explore"><h2>Explorer par mois, style ou lieu</h2>
 {nav_groups(defs)}</section>
 <section class="wrap note"><h2>Comment lire ces infos</h2>
-<p>Par défaut, les festivals sont classés par <strong>date de début</strong>, du plus proche au plus lointain. Ceux dont les dates ne sont pas encore annoncées sont placés à leur mois habituel. Le tri « les plus gros d'abord » les classe d'après la <strong>fréquentation publiée</strong> de leur dernière édition (chaque fiche cite le chiffre, l'édition et la source). Quand les dates ne sont pas encore officielles, la fiche affiche le mois habituel et la mention « Dates à confirmer ».</p>
+<p>Par défaut, les festivals sont classés par <strong>date de début</strong>, du plus proche au plus lointain. Ceux dont les dates ne sont pas encore annoncées sont placés à leur mois habituel. Le nombre de visiteurs est la <strong>fréquentation publiée</strong> de la dernière édition (chaque fiche cite le chiffre, l'édition et la source). Quand les dates ne sont pas encore officielles, la fiche affiche le mois habituel et la mention « Dates à confirmer ».</p>
 <p>Les prix et les affiches sont souvent ceux de la <strong>dernière édition connue</strong>, car peu de festivals publient leurs tarifs un an à l'avance. Chaque fiche précise l'édition de référence et cite ses sources.</p>
 </section>
 </main>
@@ -1484,7 +1477,7 @@ def build(fests):
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
 ## Pages principales
-- [Tous les festivals]({BASE_URL}/): liste complète, filtres par mois, région, style et budget
+- [Tous les festivals]({BASE_URL}/): liste complète, recherche par nom, ville, mois, région et style
 - [Guide sécurité festival]({BASE_URL}/{GUIDE_SLUG}): billets et revente, fouilles, bruit, chaleur, secours, avec sources officielles
 - [Plan du site (sitemap)]({BASE_URL}/sitemap.xml): une page par festival, au format {BASE_URL}/<slug>.html
 - [Conditions d'utilisation]({BASE_URL}/conditions-utilisation.html)
@@ -2256,7 +2249,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 /* bandeau d'accueil */
 .hero h1{margin:0 0 22px;font-family:var(--display);font-weight:800;text-transform:uppercase;text-wrap:balance;font-size:clamp(2.3rem,4.6vw,3.5rem);line-height:.95;letter-spacing:.005em}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:20px;background:var(--card);color:var(--ink)}
-.filters input,.filters select,.barre-liste select{width:100%;min-width:0;height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
+.filters input,.filters select{width:100%;min-width:0;height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
 .filters input{grid-column:1/-1;height:54px;font-size:1.08rem}
 .filters .btn,.geo-btn{height:48px;border-radius:12px;padding:0 12px}
 .filters #voir{background:var(--pop);color:#111!important}
@@ -2278,7 +2271,6 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .home{scroll-margin-top:8px;padding-top:40px}
 .barre-liste{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .count{flex:1 1 200px;margin:0;font-size:1.6rem;font-weight:700;line-height:1.1;letter-spacing:-.015em}
-.barre-liste select{width:auto;height:44px;max-width:210px;font-size:.95rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 22px;margin-top:22px}
 .card{position:relative;display:flex;flex-direction:column;min-width:0}
 .card .thumb{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r);background:var(--panneau);outline:1px solid var(--bord);outline-offset:-1px}
@@ -2432,7 +2424,6 @@ footer .wrap{grid-template-columns:1fr 1fr}.foot-id{grid-column:1/-1}
 .chiffres{justify-content:space-between;gap:10px}.chiffres b{font-size:1.6rem}.chiffres span{font-size:.78rem}
 .tchips,.gchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin-inline:-20px;padding-inline:20px}
 .tc,.gc{flex:none}
-.barre-liste .count{flex-basis:100%}.barre-liste select{flex:1 1 calc(50% - 4px);max-width:none;font-size:16px}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
 .grid.detail{grid-template-columns:minmax(0,1fr)}
 .grid:not(.detail) .styles{display:none}
@@ -2549,10 +2540,8 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   if (!q) return;
   var mois = document.getElementById('mois');
   var region = document.getElementById('region');
-  var genre = document.getElementById('genre');
-  var type = document.getElementById('type');
-  var budget = document.getElementById('budget');
-  var tri = document.getElementById('tri');
+  var genre = { value: '' }, type = { value: '' }; // choisis avec les boutons sous le bandeau
+  var tri = { value: 'date' }; // « proche » avec le bouton « Près de chez moi »
   var grid = document.getElementById('grid');
   var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
   var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
@@ -2565,14 +2554,13 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var PAS = 24, max = PAS, ordre = cards, plus = document.getElementById('plus'), voir = document.getElementById('voir');
   function apply() { max = PAS; rendu(); }
   function rendu() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, b = budget.value, n = 0;
+    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, n = 0;
     ordre.forEach(function (c) {
       var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
                (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
                (!r || c.dataset.region === r) &&
                (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
-               (!t || c.dataset.type === t) &&
-               (!b || (b === 'free' ? c.dataset.free === '1' : (c.dataset.price !== '' && parseFloat(c.dataset.price) <= parseFloat(b))));
+               (!t || c.dataset.type === t);
       c.hidden = !ok || n >= max; // les premiers seulement, la suite avec le bouton
       if (ok) n++;
     });
@@ -2590,11 +2578,6 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     var list = cards.slice().sort(function (a, b) {
       if (k === 'date') return a.dataset.d - b.dataset.d;
       if (k === 'proche' && here) return (a.dataset.km - b.dataset.km) || (a.dataset.d - b.dataset.d);
-      if (k === 'az') return a.querySelector('.nom').textContent.localeCompare(b.querySelector('.nom').textContent, 'fr');
-      if (k === 'prix') {
-        var pa = a.dataset.price === '' ? 1e9 : parseFloat(a.dataset.price), pb = b.dataset.price === '' ? 1e9 : parseFloat(b.dataset.price);
-        if (pa !== pb) return pa - pb;
-      }
       return a.dataset.i - b.dataset.i;
     });
     list.forEach(function (c) { grid.appendChild(c); });
@@ -2644,20 +2627,15 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (geoBtn.getAttribute('aria-pressed') === 'true') { geoBtn.setAttribute('aria-pressed', 'false'); tri.value = 'date'; sortCards(); say(''); return; }
     locate();
   });
-  tri.addEventListener('change', function () {
-    if (tri.value === 'proche') { locate(); return; }
-    geoBtn.setAttribute('aria-pressed', 'false'); say('');
-    sortCards();
-  });
   mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
   gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
   tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
-  [q, mois, region, type, genre, budget].forEach(function (el) {
+  [q, mois, region].forEach(function (el) {
     el.addEventListener('input', apply);
     el.addEventListener('change', apply);
   });
   if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; budget.value = ''; apply();
+    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; apply();
   });
   apply();
 })();
