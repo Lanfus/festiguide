@@ -66,6 +66,8 @@ Cette règle prime sur la consigne « ne modifie pas les dates, tarifs ni line-u
 
 ## Identité visuelle
 
+**Palette noir et blanc (15/12/2026, demandée par Florent : « fais couleur blanc et noir »)**, remplace TOUTES les palettes ci-dessous (pétrole, vin) : mode clair blanc `#fff` et noir `#111`, mode sombre noir `#000` et blanc. Gris neutres seulement. Seules couleurs gardées : le vert des prix (`--pop-d`, `--vert` dans le bloc prix) et les pastilles de style de musique. Texte posé sur `--f-btn` ou `--f-actif` : toujours `--t-actif`, car ces fonds s'inversent en mode sombre.
+
 **Palette « pétrole » (15/12/2026, demandée par Florent : « change la couleur rosé violet en quelque chose de moins flashy »)**, remplace la palette vin décrite juste après : bleu pétrole `#234b57` (accent, bandeau, liens, boutons), pétrole nuit `#17323b` (`--plum`, survol, bloc prix), carte `#356874`, menthe `#3ee6a8` sur fond foncé et vert `#0a6b4a` sur fond clair (réservés aux prix), crème `#fbf8f4`. Ne pas remettre de bordeaux ni de violet.
 
 **Mode clair / sombre (15/12/2026, demandé par Florent)** : `data-theme` sur `<html>`, posé par `THEME_JS` dans l'en-tête de chaque page (réglage de l'appareil par défaut, puis choix du bouton gardé dans `localStorage` « fg-theme »). Toute nouvelle couleur passe par une variable définie dans `:root` ET dans `html[data-theme=dark]`. `--accent` et `--plum` servent au texte et aux traits ; pour un fond coloré sous du texte blanc, utiliser `--f-btn`, `--f-actif`, `--f-passe`, `--f-prix`, `--f-prog`. Les affiches et logos gardent un fond blanc dans les deux modes.
