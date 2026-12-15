@@ -156,6 +156,7 @@ a.mt,a.tc{text-decoration:none}
 .co-table thead a{display:block;font-size:1.12rem;font-weight:700;line-height:1.2;color:var(--ink);text-decoration:none}
 .co-table .linkbtn{min-height:40px;padding:0;font-size:.88rem;font-weight:400}
 .co-table .nr{color:var(--muted)}.co-table .mieux{color:var(--pop-d);font-weight:700}
+.co-pers{display:flex;align-items:center;gap:12px;margin:14px 0 0;font-weight:600}.co-pers[hidden]{display:none}.co-pers .bi{width:84px}.bi[aria-invalid=true]{border-color:var(--pop-d);outline:2px solid var(--pop-d)}.co-table td{white-space:pre-line}#x-prix{margin:10px 0 0}
 .co-commun{padding:16px 18px;border-radius:var(--r);background:var(--panneau)}
 @media (max-width:760px){.co-table table{min-width:calc(112px + var(--n,2)*170px)}.co-table tbody th,.co-table thead th:first-child{position:sticky;left:0;z-index:1;width:112px;padding-left:0;background:var(--bg);font-size:.85rem}}
 /* ma liste */

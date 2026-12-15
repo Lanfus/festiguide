@@ -52,11 +52,14 @@
         return true;
       });
       var k = v.tri, inf = 1e9, cmp = {
-        prix: function (a, b) { return (a.x == null ? inf : a.x) - (b.x == null ? inf : b.x); },
+        prix: function (a, b) { // d'abord ce qui se compare à la journée, puis les places de concert et séjours, puis les prix inconnus
+          function r(f) { return f.xj != null ? 0 : f.x != null ? 1 : 2; } return r(a) - r(b) || (r(a) === 2 ? 0 : r(a) ? a.x - b.x : a.xj - b.xj);
+        },
         nom: function (a, b) { return a.n.localeCompare(b.n, 'fr'); },
         affluence: function (a, b) { return (b.v || 0) - (a.v || 0); },
         distance: function (a, b) { return (a.km == null ? inf : a.km) - (b.km == null ? inf : b.km); }
       }[k];
+      $('x-prix').hidden = k !== 'prix';
       if (cmp && (k !== 'distance' || ici)) res.sort(function (a, b) { return cmp(a, b) || a.k0 - b.k0; });
     }
     function liste() {
@@ -350,9 +353,10 @@
     function camp(f) { return f.sp && f.sp.camping ? f.sp.camping : f.k === 'oui' ? 'Oui' : NR; }
     function nights(f) { if (!f.i) return 'À confirmer'; var n = Math.round((Date.parse(f.i[1]) - Date.parse(f.i[0])) / 864e5) + 1; return n > 60 ? 'Saison de ' + Math.round(n / 30.4) + ' mois' : pl(n, 'jour'); }
     function annonces(f) { return I.a.filter(function (a) { return a[1].some(function (p) { return p[1] && p[0] === f.k0; }); }).map(function (a) { return a[0]; }); }
+    function epuise(f) { return /épuisé|complet/i.test((f.xl || '') + ' ' + (f.xd || '')); }
     function rendu() {
       var p = new URLSearchParams(), box = $('co-table'); if (sel.length) p.set('f', sel.join(',')); poseUrl(p);
-      box.textContent = ''; $('co-vide').hidden = sel.length > 0;
+      box.textContent = ''; $('co-vide').hidden = sel.length > 0; $('co-pers').hidden = !sel.length;
       if (!sel.length) return;
       var fs = sel.map(function (s) { return par[s]; }), arts = fs.map(annonces);
       var communs = fs.length > 1 ? arts[0].filter(function (a) { return arts.every(function (l) { return l.indexOf(a) > -1; }); }) : [];
@@ -364,21 +368,36 @@
         h.appendChild(a); h.appendChild(b); tr.appendChild(h);
       });
       th.appendChild(tr); t.appendChild(th);
-      var tb = el('tbody'), min = Math.min.apply(0, fs.map(function (f) { return f.x == null ? Infinity : f.x; }));
+      var tb = el('tbody'), min = Math.min.apply(0, fs.map(function (f) { return f.xj == null || epuise(f) ? Infinity : f.xj; })), np = personnes();
+      function eur(x) { return x.toLocaleString('fr-FR', { minimumFractionDigits: x % 1 ? 2 : 0, maximumFractionDigits: 2 }) + ' €'; }
+      function total(f) {
+        if (f.x === 0) return 'Entrée libre';
+        if (f.t === 'concert' && f.x != null && !epuise(f)) return 'Dès ' + eur(f.x * np);
+        if (!f.fo && epuise(f)) return 'Épuisé au dernier relevé';
+        return (f.fo || []).map(function (o) { return (o[0] === 1 ? '1 jour' : 'Pass ' + o[0] + ' jours') + ' : ' + (o[2] ? 'dès ' : '') + eur(o[1] * np); }).join('\n') || NR;
+      }
       [['Dates', function (f) { return f.d || 'À confirmer'; }], ['Statut des dates', function (f) { return f.i ? 'Confirmées' : 'À confirmer'; }], ['Durée', nights],
         ['Lieu', function (f) { var v = (f.c || '').replace(/ \(.*/, ''); return f.l && norm(f.l).indexOf(norm(v)) > -1 ? f.l : [f.l, f.c].filter(Boolean).join(', '); }], ['Région', function (f) { return f.r || NR; }],
-        ['Billet le moins cher', function (f) { return prixTxt(f) + (f.xa && f.i && f.xa !== f.i[0].slice(0, 4) && prixTxt(f).indexOf(f.xa) < 0 ? ' (tarif ' + f.xa + ')' : ''); }, 'prix'],
+        ['Billet le moins cher', function (f) { return prixTxt(f) + (f.xa && f.i && f.xa !== f.i[0].slice(0, 4) && prixTxt(f).indexOf(f.xa) < 0 ? ' (tarif ' + f.xa + ')' : ''); }],
+        ['Prix par jour', function (f) { return f.xj == null ? (f.x == null ? NR : 'Non comparable : billet pour un seul concert, séjour, ou durée non précisée') : f.xj === 0 ? 'Entrée libre' : f.xc ? '≈ ' + Math.round(f.xj) + ' € (pass divisé par ses jours)' : eur(f.xj); }, 'prix'],
+        ['Billets pour ' + pl(np, 'personne'), total],
         ['Styles', function (f) { return f.g.join(', '); }],
         ['Programmation', function (f, i) { return f.st === 'annoncee' ? pl(arts[i].length, 'artiste') + (arts[i].length > 1 ? ' annoncés' : ' annoncé') : f.st === 'passee' ? 'Pas encore annoncée (dernière connue : ' + f.la + ')' : 'Pas encore annoncée'; }],
         ['Camping', camp], ['Parking', function (f) { return f.sp && f.sp.parking || NR; }], ['Accès PMR', function (f) { return f.sp && f.sp.pmr || NR; }],
         ['Affluence', function (f) { return f.v ? '≈ ' + f.v.toLocaleString('fr-FR') + ' visiteurs' : NR; }]].forEach(function (l) {
         var r = el('tr'), h = el('th', '', l[0]); h.scope = 'row'; r.appendChild(h);
-        fs.forEach(function (f, i) { var x = l[1](f, i), d = el('td', x === NR ? 'nr' : l[2] === 'prix' && f.x === min && fs.length > 1 ? 'mieux' : '', x); r.appendChild(d); });
+        fs.forEach(function (f, i) { var x = l[1](f, i), d = el('td', x === NR ? 'nr' : l[2] === 'prix' && !epuise(f) && f.xj === min && fs.length > 1 ? 'mieux' : '', x); r.appendChild(d); });
         tb.appendChild(r);
       });
       t.appendChild(tb); t.style.setProperty('--n', fs.length); box.appendChild(t);
+      box.appendChild(el('p', 'small', 'Billets : calculé sur le plein tarif le moins cher relevé pour chaque durée, hors frais, transport, camping et hébergement. Vérifie sur la billetterie officielle.'));
       if (fs.length > 1) box.appendChild(el('p', 'co-commun', communs.length ? 'Artistes annoncés dans tous ces festivals : ' + communs.join(', ') + '.' : 'Aucun artiste annoncé en commun.'));
     }
+    function personnes() { var n = +$('co-n').value; return n >= 1 && n <= 20 && n % 1 === 0 ? n : 1; }
+    $('co-n').addEventListener('input', function () {
+      var ok = this.value === '' || String(personnes()) === String(+this.value); this.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      dire(ok ? '' : 'Indique un nombre entier de personnes, de 1 à 20.'); rendu();
+    });
     function dire(t) { $('co-msg').textContent = t; }
     function ajoute(s) { if (sel.indexOf(s) > -1) return dire('Déjà dans la comparaison.'); if (sel.length > 3) return dire('Quatre festivals au maximum : retires-en un.'); sel.push(s); dire(''); rendu(); }
     form.addEventListener('submit', function (e) {

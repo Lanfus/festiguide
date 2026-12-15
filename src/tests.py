@@ -24,6 +24,8 @@ P = {p.name: p.read_text(encoding="utf-8") for p in R.glob("*.html")}
 IDX = json.loads((R / "index-festivals.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";").replace("<\\/", "</"))
 HORS = "la-magnifique-society.html"  # ancienne page, plus produite par le générateur
 sans_script = lambda t: re.sub(r"<script.*?</script>", "", t, flags=re.S)
+sys.path.insert(0, str(Path(__file__).parent))
+import build  # noqa: E402
 
 
 class Recherche(unittest.TestCase):
@@ -56,6 +58,35 @@ class Recherche(unittest.TestCase):
 
     def test_mois_pas_marseille(self):
         self.assertNotIn("marseille-jazz-des-cinq-continents", self.r["mars"]["l"])
+
+
+class Tarifs(unittest.TestCase):
+    """Unité des prix : lue dans la fiche, jamais devinée (src/tarifs.py)."""
+
+    def fiche(self, label, x, prices=(), **k):
+        return dict({"slug": "x", "name": "X", "type": "plein-air", "price_label": label, "price_from": x, "prices": [list(p) for p in prices],
+                     "iso": ["2027-07-01", "2027-07-04"], "genres": []}, **k)
+
+    def test_unites(self):
+        T, pj = build.T, lambda f: build.T.par_jour(build, f)
+        self.assertEqual(pj(self.fiche("dès 80 € / jour (2027)", 80.0)), (80.0, False))
+        self.assertEqual(pj(self.fiche("389 € le pass 4 jours (2027)", 389.0)), (97.25, True))
+        self.assertIsNone(pj(self.fiche("de 2 à 39 € le concert (2027)", 2.0)))
+        self.assertIsNone(pj(self.fiche("dès 669 € le séjour de 7 jours (2027)", 669.0)))
+        self.assertIsNone(pj(self.fiche("dès 19,80 € (tarif 2026)", 19.8)))  # unité inconnue : pas devinée
+        self.assertIsNone(pj(self.fiche("de 42 à 149 € (2027)", 42.0, type="concert")))
+        self.assertEqual(T.unite(build, self.fiche("Gratuit", 0))[0], "libre")
+
+    def test_formules(self):
+        f = self.fiche("dès 105 € / jour (2027)", 105.0, [
+            ("Ticket 1 jour, Wave 1 (2027, épuisé)", "99 €"), ("Ticket 1 jour, Wave 2 (2027)", "105 €"), ("Pass 4 jours (2027)", "275 €"),
+            ("Pass 4 jours + camping (2027)", "335 €"), ("Pass 3 jours (2027, non disponible)", "200 €"), ("Pass 4 jours étudiant (2027)", "150 €"),
+            ("Pass 2 jours (2026)", "90 €"), ("VIP 1 jour (2027)", "245 €")])
+        self.assertEqual(build.T.formules(build, f), [(1, 105.0, False), (4, 275.0, False)])
+
+    def test_pas_de_pass_indisponible_en_haut(self):
+        f = self.fiche("dès 57 € le billet jour (2027)", 57.0, [("Billet jour (2027)", "57 €"), ("Pass 4 jours (2027, non disponible)", "209 €"), ("Pass 3 jours (2027)", "157 €")])
+        self.assertEqual([v for _, v in build.prix_phares(f)], ["57 €", "157 €"])
 
 
 class Donnees(unittest.TestCase):

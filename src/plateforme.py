@@ -7,6 +7,7 @@ import statistics
 from collections import Counter
 
 import modele as M
+import tarifs as T
 
 # Genres trop vagues ou hors musique : pas proposés en filtre (la recherche texte les trouve toujours).
 GENRES_HORS_FILTRE = {"Festival en montagne", "Écoresponsable", "Danse", "Spectacle vivant", "Musique"}
@@ -38,10 +39,11 @@ def index_js(b, fests):
     for f in fests:
         sp = b.SUR_PLACE.get(f["slug"], {})
         gros, detail = b.prix_coupe(f)
+        pj = T.par_jour(b, f)
         out.append({k: v for k, v in {
             "s": f["slug"], "n": f["name"], "c": f.get("city"), "r": f.get("region"), "z": zone(b, f), "p": "BE" if f.get("country") == "Belgique" else "FR",
             "l": f.get("venue"), "d": f.get("dates"), "i": f.get("iso"), "m": f.get("mois") or [], "g": f.get("genres") or [], "t": f.get("type"),
-            "x": b.prix_num(f), "xl": gros, "xd": detail, "xa": b.tarif_annee(f), "v": f.get("visiteurs"), "o": f.get("geo"),
+            "x": b.prix_num(f), "xl": gros, "xd": detail, "xa": b.tarif_annee(f), "xj": pj[0] if pj else None, "xc": 1 if pj and pj[1] else None, "fo": [[j, x, 1] if d else [j, x] for j, x, d in T.formules(b, f)] or None, "v": f.get("visiteurs"), "o": f.get("geo"),
             "k": M.camping(f, sp), "sp": {k: v[0] for k, v in sp.items() if k in ("camping", "parking", "pmr", "restauration", "cashless")} or None,
             "st": M.statut_lineup(f), "la": M.annee_lineup(f), "af": 1 if b.affiche_src(f) else None, "u": f.get("official"),
         }.items() if k in ("m", "g") or v not in (None, "", [])})  # m et g : toujours des listes, les filtres y cherchent
@@ -127,11 +129,12 @@ def page_explorer(b, fests):
 </div>
 <div class="x-res">
 <div class="x-outils"><p id="count" class="count" role="status">{len(fests)} festivals et concerts</p>
-<label class="x-tri"><span class="vh">Trier par</span><select name="tri">{"".join(f'<option value="{v}">{t}</option>' for v, t in [("", "Trier : date"), ("prix", "Trier : prix"), ("nom", "Trier : nom"), ("affluence", "Trier : affluence"), ("distance", "Trier : distance")])}</select></label>
+<label class="x-tri"><span class="vh">Trier par</span><select name="tri">{"".join(f'<option value="{v}">{t}</option>' for v, t in [("", "Trier : date"), ("prix", "Trier : prix par jour"), ("nom", "Trier : nom"), ("affluence", "Trier : affluence"), ("distance", "Trier : distance")])}</select></label>
 <div class="x-vues" role="group" aria-label="Affichage"><button type="button" data-vue="liste" aria-pressed="true">{b.ic("liste")}Liste</button><button type="button" data-vue="carte" aria-pressed="false">{b.ic("map")}Carte</button></div></div>
 <div class="x-actifs" id="x-actifs" hidden></div>
 <p id="x-corr" class="small" role="status"></p>
 <p id="x-dates" class="small" role="status"></p>
+<p id="x-prix" class="small" hidden>Classement au prix d'une journée. Un pass est divisé par son nombre de jours. Les billets pour un seul concert et les séjours viennent ensuite, car ils ne se comparent pas à une journée de festival.</p>
 <p id="x-msg" class="small" role="status"></p>
 <noscript><p class="small">Les filtres et la carte demandent JavaScript. La liste complète reste affichée.</p></noscript>
 <div id="x-vue-carte" class="x-vue-carte" hidden><div class="x-cadre">{carte_svg(b, fests)}
@@ -194,6 +197,7 @@ def page_comparer(b, fests):
 <div class="x-tete">{fil(b, "Comparer")}<h1>Comparer des festivals</h1><p class="lead">Jusqu'à quatre à la fois. L'adresse de la page garde ta sélection : tu peux la partager.</p></div>
 <form id="co-form" class="co-form"><label class="x-q">{b.ic("loupe")}<span class="vh">Ajouter un festival</span><input id="co-q" list="co-noms" placeholder="Ajouter un festival" autocomplete="off"></label><datalist id="co-noms">{noms}</datalist><button class="btn" type="submit">Ajouter</button><button type="button" class="btn ghost" id="co-liste">Prendre ma liste</button></form>
 <p id="co-msg" class="small" role="status"></p>
+<label class="co-pers" id="co-pers" hidden>Nombre de personnes <input class="bi" type="number" id="co-n" inputmode="numeric" min="1" max="20" step="1" value="1"></label>
 <div id="co-table" class="co-table"></div>
 <div id="co-vide" class="x-vide"><h2>Rien à comparer pour l'instant</h2><p>Ajoute deux festivals ou plus.</p><a class="btn ghost" href="explorer.html">Explorer les festivals</a></div>
 <p class="small">Une case « non relevé » veut dire que l'information n'a pas été trouvée sur une source officielle, pas que le service n'existe pas.</p>
