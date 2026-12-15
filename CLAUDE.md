@@ -68,6 +68,8 @@ Cette règle prime sur la consigne « ne modifie pas les dates, tarifs ni line-u
 
 **Palette « pétrole » (15/12/2026, demandée par Florent : « change la couleur rosé violet en quelque chose de moins flashy »)**, remplace la palette vin décrite juste après : bleu pétrole `#234b57` (accent, bandeau, liens, boutons), pétrole nuit `#17323b` (`--plum`, survol, bloc prix), carte `#356874`, menthe `#3ee6a8` sur fond foncé et vert `#0a6b4a` sur fond clair (réservés aux prix), crème `#fbf8f4`. Ne pas remettre de bordeaux ni de violet.
 
+**Mode clair / sombre (15/12/2026, demandé par Florent)** : `data-theme` sur `<html>`, posé par `THEME_JS` dans l'en-tête de chaque page (réglage de l'appareil par défaut, puis choix du bouton gardé dans `localStorage` « fg-theme »). Toute nouvelle couleur passe par une variable définie dans `:root` ET dans `html[data-theme=dark]`. `--accent` et `--plum` servent au texte et aux traits ; pour un fond coloré sous du texte blanc, utiliser `--f-btn`, `--f-actif`, `--f-passe`, `--f-prix`, `--f-prog`. Les affiches et logos gardent un fond blanc dans les deux modes.
+
 **Le prix d'abord (15/12/2026)** : 25 des 38 clics des 10 premières requêtes Search Console (relevé du 10/12/2026) viennent d'une recherche avec « prix », puis région et programmation. D'où `prix_coupe()` (montant en grand, précision à côté, tiré de `price_label` sans calcul), `prix_phares()` (3 tarifs courts en haut de fiche) et l'ordre prix, dates, à l'affiche. Garder cet ordre.
 
 **Carte d'accueil (15/12/2026)** : aucun trait (ni frontières, ni départements, ni pays voisins), cadre serré sur la France et la Belgique, deux dessins (petit et grand écran) où `_groupes_points()` et `_etiquettes_villes()` garantissent que ni points ni noms ne se touchent.
