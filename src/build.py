@@ -2032,6 +2032,10 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .c-pt.on circle{stroke:#fff;stroke-width:4}
 .carte-dep{position:absolute;z-index:6;padding:7px 12px;border-radius:6px;background:#fff;color:#111;text-align:center;white-space:nowrap;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .carte-dep[hidden]{display:none}.carte-dep b{display:block;font-size:1rem;line-height:1.25}.carte-dep span{font-size:.84rem;color:#5a5a5a}
+.carte-dep.coin{width:212px;padding:0;background:none;box-shadow:none;color:#fff;text-align:left;white-space:normal}
+.coin b{font-size:1.05rem;line-height:1.2;text-wrap:balance}.coin span,.coin em{display:block;margin-top:2px;font-size:.86rem;line-height:1.3;font-style:normal;color:#fff}
+.coin span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.coin em{text-decoration:underline;text-underline-offset:3px}
+.coin strong{display:block;margin-top:2px;font-family:var(--display);font-weight:800;font-size:1.55rem;line-height:1;color:var(--pop)}
 .carte-bulle{position:absolute;z-index:5;width:min(290px,calc(100% - 24px));max-height:280px;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:10px;background:var(--bulle);color:var(--ink);box-shadow:0 10px 30px rgba(16,38,45,.35);animation:bulle .16s var(--ease)}
 .carte-bulle[hidden]{display:none}
 .carte-bulle a{display:block;padding:8px 10px;border-radius:7px;color:inherit;text-decoration:none}
@@ -2774,11 +2778,12 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   if (!svg || !src) return;
   var brut = JSON.parse(src.textContent), fiches = brut.f, data = brut.g, hero = svg.parentNode;
   var dep = null, nomDep = document.createElement('div'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
+  var bulle = document.createElement('div'), fixe = null, actif = null;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
-  nomDep.className = 'carte-dep'; nomDep.hidden = true; nomDep.setAttribute('role', 'status'); hero.appendChild(nomDep);
+  nomDep.className = fin ? 'carte-dep coin' : 'carte-dep'; nomDep.hidden = true; nomDep.setAttribute('role', 'status'); hero.appendChild(nomDep);
   // Département (ou province belge) sous la souris ou sous le doigt, même quand un point est dessus
   function departement(ev) {
+    if (fin) { survol(ev); return; }
     var d = ev && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
     if (d !== dep) {
       if (dep) dep.classList.remove('on');
@@ -2797,10 +2802,39 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     nomDep.style.left = Math.max(8, Math.min(x - w / 2, h.width - w - 8)) + 'px';
     nomDep.style.top = (y - t - 16 < 8 ? y + 24 : y - t - 16) + 'px';
   }
+  // À la souris : tout s'écrit dans le coin libre en haut à gauche (la Manche), jamais sur la carte
+  function survol(ev) {
+    var sur = ev && bulle.hidden, d = sur && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
+    var g = sur && cible(ev);
+    if (bulle.hidden && g !== actif) { if (actif) actif.classList.remove('on'); actif = g || null; if (g) g.classList.add('on'); }
+    svg.style.cursor = g ? 'pointer' : '';
+    if (d !== dep) { if (dep) dep.classList.remove('on'); dep = d; if (d) d.classList.add('on'); }
+    nomDep.hidden = !d && !g;
+    if (nomDep.hidden) return;
+    nomDep.textContent = '';
+    if (g) {
+      var ks = data[+g.getAttribute('data-i')][2], f = fiches[ks[0]];
+      if (ks.length > 1) {
+        nomDep.appendChild(el('b', ks.length + ' évènements'));
+        nomDep.appendChild(el('span', ks.slice(0, 2).map(function (k) { return fiches[k][0]; }).join(', ') + (ks.length > 2 ? '…' : '')));
+        nomDep.appendChild(el('em', 'Clique pour la liste'));
+      } else {
+        nomDep.appendChild(el('b', f[0])); nomDep.appendChild(el('span', f[1] + ' · ' + f[2]));
+        if (f[4]) nomDep.appendChild(el('strong', f[4]));
+      }
+    } else {
+      var k = +d.getAttribute('data-k');
+      nomDep.appendChild(el('b', d.getAttribute('data-n')));
+      nomDep.appendChild(el('span', k ? k + (k > 1 ? ' évènements' : ' évènement') : 'Aucun évènement dans le guide'));
+    }
+    var h = hero.getBoundingClientRect(), r = svg.getBoundingClientRect();
+    nomDep.style.left = r.left - h.left + 'px';
+    nomDep.style.top = r.top - h.top + 'px';
+  }
+  function cible(ev) { return ev.target.closest('.c-pt') || proche(ev); }
   function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
   function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
   function montre(g) {
-    clearTimeout(tempo);
     if (actif) actif.classList.remove('on');
     actif = g; g.classList.add('on');
     bulle.textContent = '';
@@ -2822,7 +2856,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     // le point le plus proche du clic : facile à viser, sans empêcher de toucher le département au doigt
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
-    var best = null, d = Infinity, k = (fin ? 26 : 16) / m.a;
+    var best = null, d = Infinity, k = (fin ? 8 : 16) / m.a;
     svg.querySelectorAll('.c-pt').forEach(function (n) {
       if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
       var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
@@ -2831,24 +2865,23 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     return d <= k + (fin ? 15 : 0) ? best : null;
   }
   svg.addEventListener('click', function (ev) {
-    var g = ev.target.closest('.c-pt') || proche(ev);
+    var g = cible(ev);
     if (!g) { ferme(); departement(ev); return; }
+    if (fin) { // un seul évènement : sa fiche s'ouvre ; plusieurs : la liste s'affiche près du point
+      var ks = data[+g.getAttribute('data-i')][2];
+      if (ks.length === 1) {
+        var u = fiches[ks[0]][3] + '.html';
+        if (ev.ctrlKey || ev.metaKey) window.open(u); else location.href = u;
+        return;
+      }
+    }
     if (fixe === g) { ferme(); departement(null); return; }
     montre(g); fixe = g; departement(ev);
     var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
   });
   if (fin) {
-    svg.addEventListener('pointerover', function (ev) {
-      var g = ev.target.closest('.c-pt');
-      if (g && !fixe) montre(g);
-    });
     svg.addEventListener('pointermove', departement);
     svg.addEventListener('pointerleave', function () { departement(null); });
-    svg.addEventListener('pointerout', function (ev) {
-      if (fixe || !ev.target.closest('.c-pt')) return;
-      tempo = setTimeout(function () { if (!fixe && !bulle.matches(':hover')) ferme(); }, 250);
-    });
-    bulle.addEventListener('pointerleave', function () { if (!fixe) ferme(); });
   }
   document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); if (dep && !svg.contains(ev.target)) departement(null); });
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !bulle.hidden) ferme(); });
