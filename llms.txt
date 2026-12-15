@@ -5,7 +5,11 @@
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
 ## Pages principales
-- [Tous les festivals](https://lefestiguide.fr/): liste complète, recherche par nom, ville, mois, région et style
+- [Accueil](https://lefestiguide.fr/): prochains festivals, carte, styles
+- [Explorer](https://lefestiguide.fr/explorer.html): liste complète avec filtres (style, date, prix, région, camping, distance) et carte
+- [Artistes](https://lefestiguide.fr/artistes.html): dans quels festivals un artiste est annoncé
+- [Guide pratique](https://lefestiguide.fr/guide-festival.html): budget, camping, transport, équipement, accessibilité
+- [À propos et méthode](https://lefestiguide.fr/a-propos.html): sources, sens des statuts, contact
 - [Guide sécurité festival](https://lefestiguide.fr/guide-securite-festival.html): billets et revente, fouilles, bruit, chaleur, secours, avec sources officielles
 - [Plan du site (sitemap)](https://lefestiguide.fr/sitemap.xml): une page par festival, au format https://lefestiguide.fr/<slug>.html
 - [Conditions d'utilisation](https://lefestiguide.fr/conditions-utilisation.html)
@@ -84,6 +88,12 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals électro en Belgique](https://lefestiguide.fr/festivals-electro-belgique.html): 11 festivals
 - [Festivals pop en Belgique](https://lefestiguide.fr/festivals-pop-belgique.html): 15 festivals
 - [Festivals rock en Belgique](https://lefestiguide.fr/festivals-rock-belgique.html): 19 festivals
+- [Festivals avec camping](https://lefestiguide.fr/festivals-avec-camping.html): 56 festivals
+- [Festivals de musique près de Paris](https://lefestiguide.fr/festivals-pres-de-paris.html): 17 festivals
+- [Festivals de musique près de Lille](https://lefestiguide.fr/festivals-pres-de-lille.html): 20 festivals
+- [Festivals de musique près de Bruxelles](https://lefestiguide.fr/festivals-pres-de-bruxelles.html): 37 festivals
+- [Festivals de musique près de Nantes](https://lefestiguide.fr/festivals-pres-de-nantes.html): 9 festivals
+- [Festivals de musique près de Marseille](https://lefestiguide.fr/festivals-pres-de-marseille.html): 8 festivals
 
 ## Festivals
 - [Les Trans Musicales de Rennes](https://lefestiguide.fr/les-trans-musicales.html): Rennes (Ille-et-Vilaine), À confirmer

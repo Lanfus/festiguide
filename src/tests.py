@@ -1,0 +1,170 @@
+"""Tests automatiques, sans dépendance : python src/tests.py (après build.py)."""
+import html
+import json
+import re
+import sys
+import tempfile
+import threading
+import unittest
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+import admin
+import controle
+import modele as M
+
+R = Path(__file__).parent.parent
+F = json.loads((R / "src/festivals.json").read_text(encoding="utf-8"))
+P = {p.name: p.read_text(encoding="utf-8") for p in R.glob("*.html")}
+IDX = json.loads((R / "index-festivals.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";").replace("<\\/", "</"))
+HORS = "la-magnifique-society.html"  # ancienne page, plus produite par le générateur
+sans_script = lambda t: re.sub(r"<script.*?</script>", "", t, flags=re.S)
+
+
+class Donnees(unittest.TestCase):
+    def test_ancienne_programmation_jamais_annoncee(self):
+        f = {"iso": ["2027-06-01", "2027-06-02"], "lineup": ["X"], "lineup_edition": "2026"}
+        self.assertEqual(M.statut_lineup(f), "passee")
+        self.assertEqual(M.statut_lineup({**f, "lineup_edition": "2027"}), "annoncee")
+        self.assertEqual(M.statut_lineup({**f, "lineup": []}), "non_publiee")
+
+    def test_index_fidele(self):
+        self.assertEqual(len(IDX["f"]), len(F))
+        par = {f["slug"]: f for f in F}
+        for x in IDX["f"]:
+            f = par[x["s"]]
+            self.assertEqual(x.get("i"), f.get("iso"))
+            self.assertIsInstance(x["m"], list)
+            self.assertIsInstance(x["g"], list)
+            self.assertEqual(x["st"], M.statut_lineup(f))
+        for nom, l in IDX["a"]:
+            for i, conf, *_ in l:
+                self.assertEqual(bool(conf), IDX["f"][i]["st"] == "annoncee", nom)
+
+    def test_controle_voit_les_defauts(self):
+        f = {"slug": "a", "name": "A", "city": "B", "iso": ["2020-07-01", "2020-07-02"], "dates": "2021", "mois": ["mai"], "sources": []}
+        m = " ".join(x[2] for x in controle.controler([f, f], {}, {}, "2026-12-15") if x[0] == "erreur")
+        for mot in ("terminée", "contredit", "mois de début", "aucune source", "en double"):
+            self.assertIn(mot, m)
+
+
+class Pages(unittest.TestCase):
+    def test_liens_internes(self):
+        ko = set()
+        for n, t in P.items():
+            for u in re.findall(r'(?:href|src)="([^"]+)"', sans_script(t)):
+                u = html.unescape(u).split("#")[0].split("?")[0]
+                if u and not re.match(r"(https?:|mailto:|data:|//)", u) and not (R / u).exists():
+                    ko.add((n, u))
+        self.assertFalse(ko)
+
+    def test_une_fiche_par_festival(self):
+        for f in F:
+            self.assertIn(f["slug"] + ".html", P)
+            self.assertEqual((R / f"{f['slug']}.ics").exists(), bool(f.get("iso")), f["slug"])
+
+    def test_socle_de_page(self):
+        for n, t in P.items():
+            if n == HORS:
+                continue
+            with self.subTest(n):
+                self.assertEqual(len(re.findall(r"<h1[ >]", t)), 1)
+                self.assertIn('lang="fr"', t)
+                self.assertIn('id="contenu"', t)
+                ids = re.findall(r'\sid="([^"]+)"', sans_script(t))
+                self.assertEqual([i for i in set(ids) if ids.count(i) > 1], [])
+                for j in re.findall(r'<script type="application/(?:ld\+)?json"[^>]*>(.*?)</script>', t, re.S):
+                    json.loads(j)
+
+    def test_aucun_tiers_automatique(self):
+        for n, t in P.items():
+            self.assertEqual(re.findall(r'<(?:script|img|iframe|link rel="stylesheet")[^>]+(?:src|href)="(https?:[^"]+)"', t), [], n)
+
+    def test_catalogue_complet_sans_javascript(self):
+        self.assertEqual(len(re.findall(r' data-s="', P["explorer.html"])), len(F))
+
+    def test_verification_google_gardee(self):
+        self.assertEqual(P["index.html"].count("google-site-verification"), 2)
+
+    def test_sitemap(self):
+        s = (R / "sitemap.xml").read_text(encoding="utf-8")
+        for n in ("explorer.html", "artistes.html", "guide-festival.html", "a-propos.html"):
+            self.assertIn(f"/{n}</loc>", s)
+        for n in ("comparer.html", "ma-liste.html"):
+            self.assertNotIn(n, s)
+            self.assertIn("noindex", P[n])
+
+    def test_compteur_sans_recherche(self):
+        self.assertNotIn("q: location.search,", (R / "goatcounter.js").read_text(encoding="utf-8"))
+
+    def test_aucun_secret(self):
+        for p in [*R.glob("*.js"), *(R / "src").glob("*.py"), *(R / "src").glob("*.js")]:
+            self.assertIsNone(re.search(r"(xkeysib-\w|ghp_\w|github_pat_\w|sk-[A-Za-z0-9]{20}|AIza[\w-]{30})", p.read_text(encoding="utf-8")), p.name)
+
+
+class Admin(unittest.TestCase):
+    """Sur une copie temporaire : les vraies données ne sont jamais touchées."""
+    def setUp(self):
+        self.d = tempfile.TemporaryDirectory()
+        d = Path(self.d.name)
+        self.avant = (admin.DONNEES, admin.ARCHIVES, admin.HISTO, admin.SAUV)
+        admin.DONNEES, admin.ARCHIVES, admin.HISTO, admin.SAUV = d / "f.json", d / "a.json", d / "h.jsonl", d / "s"
+        self.f = next(f for f in F if f.get("iso") and f.get("sources"))
+        admin.poser(admin.DONNEES, F)
+        self.s = admin.serveur(0)
+        threading.Thread(target=self.s.serve_forever, daemon=True).start()
+
+    def tearDown(self):
+        self.s.shutdown()
+        self.s.server_close()
+        admin.DONNEES, admin.ARCHIVES, admin.HISTO, admin.SAUV = self.avant
+        self.d.cleanup()
+
+    def appel(self, u, b=None, cle=None, **h):
+        r = urllib.request.Request(f"http://127.0.0.1:{self.s.server_port}{u}", data=json.dumps(b).encode() if b else None, headers={"X-Cle": admin.CLE if cle is None else cle, **h})
+        try:
+            with urllib.request.urlopen(r) as x:
+                return x.status, x.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            with e:
+                return e.code, e.read().decode("utf-8")
+
+    def test_acces(self):
+        self.assertEqual(self.appel("/api/liste")[0], 200)
+        self.assertEqual(self.appel("/api/liste", cle="")[0], 401)
+        self.assertEqual(self.appel("/api/sauver", {"a": 1}, cle="x")[0], 401)
+        self.assertEqual(self.appel("/", Host="pirate.example")[0], 403)
+        self.assertEqual(self.appel("/../src/festivals.json")[0], 404)
+        self.assertNotIn(admin.CLE, self.appel("/")[1])
+
+    def test_enregistrement(self):
+        n = {**self.f, "about": "Texte de test"}
+        self.assertEqual(self.appel("/api/sauver", {"fiche": n, "origine": self.f, "motif": "t"})[0], 200)
+        self.assertEqual(next(f for f in admin.lire(admin.DONNEES, []) if f["slug"] == n["slug"])["about"], "Texte de test")
+        self.assertEqual(len(list(admin.SAUV.iterdir())), 1)
+        self.assertIn("Texte de test", admin.HISTO.read_text(encoding="utf-8"))
+        self.assertEqual(self.appel("/api/sauver", {"fiche": {**n, "about": "B"}, "origine": self.f})[0], 400)  # modifiée entre-temps
+
+    def test_refus(self):
+        for k, v in (("iso", ["2020-01-01", "2020-01-02"]), ("official", "javascript:alert(1)"), ("sources", []), ("type", "cinéma"), ("truc", 1)):
+            self.assertEqual(self.appel("/api/sauver", {"fiche": {**self.f, k: v}, "origine": self.f})[0], 400, k)
+        self.assertEqual(admin.lire(admin.DONNEES, []), F)
+
+    def test_archive_et_retour(self):
+        s = self.f["slug"]
+        self.assertEqual(self.appel("/api/archiver", {"slug": s})[0], 400)  # motif obligatoire
+        self.assertEqual(self.appel("/api/archiver", {"slug": s, "motif": "t"})[0], 200)
+        self.assertEqual(len(admin.lire(admin.DONNEES, [])), len(F) - 1)
+        self.assertEqual(self.appel("/api/restaurer", {"slug": s, "motif": "t"})[0], 200)
+        self.assertEqual(sorted(f["slug"] for f in admin.lire(admin.DONNEES, [])), sorted(f["slug"] for f in F))
+
+    def test_csv_aller_retour(self):
+        self.assertEqual(admin.importer({"csv": admin.exporter()})["plan"], [])
+        self.assertEqual(len(admin.importer({"csv": f"slug;venue\n{self.f['slug']};Ailleurs"})["plan"]), 1)
+        self.assertEqual(admin.lire(admin.DONNEES, []), F)  # sans accord, rien n'est écrit
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)

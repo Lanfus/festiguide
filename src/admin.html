@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>FestiGuide, administration</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,"Segoe UI",sans-serif;background:#0b0b0b;color:#f2f2f2}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 20px;border-bottom:1px solid #2b2e2f}h1{font-size:1.1rem;margin:0 auto 0 0}h2{font-size:1.4rem;margin:0 0 4px}
+button,input,select,textarea{font:inherit;color:inherit;background:#17191a;border:1px solid #3b3f41;border-radius:10px;padding:9px 12px}button{cursor:pointer;min-height:42px}button.p{background:#2c6271;border-color:#2c6271;color:#fff}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid #8fd0e0;outline-offset:2px}main{display:grid;grid-template-columns:340px minmax(0,1fr);height:calc(100vh - 67px)}
+nav{overflow:auto;border-right:1px solid #2b2e2f;padding:14px}nav input,nav select{width:100%;margin-bottom:8px}ul{list-style:none;margin:0;padding:0}
+#l button{display:flex;width:100%;justify-content:space-between;gap:10px;text-align:left;border:0;background:none;border-radius:8px;padding:8px 10px}#l button[aria-current]{background:#2c6271}#l span{color:#b5b9bb;font-size:.85rem;white-space:nowrap}#l button[aria-current] span{color:#fff}
+#d{overflow:auto;padding:20px 26px 60px}label{display:block;margin:14px 0 4px;font-weight:600;font-size:.92rem}label small{font-weight:400;color:#b5b9bb}#d input,#d textarea{width:100%;max-width:860px}textarea{min-height:90px;font-family:ui-monospace,Consolas,monospace;font-size:.88rem}
+.act{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:8px;max-width:860px;padding:14px 0;background:#0b0b0b}.pb li{padding:6px 0;border-bottom:1px solid #2b2e2f;max-width:860px}.erreur{color:#ff8a80}.alerte{color:#ffd479}.info{color:#b5b9bb}
+#m{padding:10px 20px;background:#17191a;white-space:pre-wrap}#m:empty{display:none}#m.non{background:#5c1c1c}pre{white-space:pre-wrap;max-width:860px}
+@media(max-width:800px){main{display:block;height:auto}nav{max-height:45vh;border-right:0;border-bottom:1px solid #2b2e2f}}
+</style></head>
+<body><header><h1>FestiGuide, administration</h1><button id="neuf">Nouvelle fiche</button><button id="histo">Historique</button><button id="arch">Archives</button><button id="csv">Exporter CSV</button><button id="json">Exporter JSON</button><button id="imp">Importer CSV</button><button id="gen" class="p">Régénérer le site</button></header>
+<div id="m" role="status"></div>
+<main><nav aria-label="Fiches"><input id="q" type="search" placeholder="Chercher une fiche" aria-label="Chercher une fiche"><select id="t" aria-label="Filtrer"><option value="">Toutes les fiches</option><option value="erreur">Avec une erreur</option><option value="alerte">À vérifier</option><option value="sans">Dates à confirmer</option><option value="bas">Complètes à moins de 75 %</option></select><ul id="l"></ul></nav>
+<section id="d"><p>Choisis une fiche.</p></section></main><script src="/admin.js"></script></body></html>

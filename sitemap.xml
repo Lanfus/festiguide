@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lefestiguide.fr/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/explorer.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/artistes.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/guide-festival.html</loc></url>
   <url><loc>https://lefestiguide.fr/guide-securite-festival.html</loc></url>
+  <url><loc>https://lefestiguide.fr/a-propos.html</loc></url>
   <url><loc>https://lefestiguide.fr/festivals-musique-janvier.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://lefestiguide.fr/festivals-musique-fevrier.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://lefestiguide.fr/festivals-musique-mars.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -72,6 +76,12 @@
   <url><loc>https://lefestiguide.fr/festivals-electro-belgique.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://lefestiguide.fr/festivals-pop-belgique.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://lefestiguide.fr/festivals-rock-belgique.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/festivals-avec-camping.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/festivals-pres-de-paris.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/festivals-pres-de-lille.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/festivals-pres-de-bruxelles.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/festivals-pres-de-nantes.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://lefestiguide.fr/festivals-pres-de-marseille.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://lefestiguide.fr/les-trans-musicales.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://lefestiguide.fr/sons-d-hiver.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://lefestiguide.fr/snowattack.html</loc><lastmod>2026-12-12</lastmod></url>

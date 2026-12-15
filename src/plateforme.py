@@ -1,0 +1,378 @@
+"""Pages « outils » de FestiGuide : Explorer (catalogue + carte), Artistes, Comparer, Ma liste, guide pratique, méthode.
+Appelé par build.py, qui passe son propre espace de noms (`b`) : les gabarits communs (head, foot, cartes) restent là-bas.
+Données : modele.py. Comportement : explorer.js. Styles : plateforme.css (ajouté à style.css)."""
+import json
+import math
+import statistics
+from collections import Counter
+
+import modele as M
+
+# Genres trop vagues ou hors musique : pas proposés en filtre (la recherche texte les trouve toujours).
+GENRES_HORS_FILTRE = {"Festival en montagne", "Écoresponsable", "Danse", "Spectacle vivant", "Musique"}
+VILLES_PROCHES = [("Paris", 48.8566, 2.3522), ("Lille", 50.6292, 3.0573), ("Bruxelles", 50.8466, 4.3528), ("Lyon", 45.7640, 4.8357),
+                  ("Nantes", 47.2184, -1.5536), ("Toulouse", 43.6045, 1.4440), ("Marseille", 43.2965, 5.3698), ("Bordeaux", 44.8378, -0.5792)]
+RAYON_PROCHE = 100
+
+
+def km(a, b):
+    r = math.pi / 180
+    x, y = math.sin((b[0] - a[0]) * r / 2), math.sin((b[1] - a[1]) * r / 2)
+    return 12742 * math.asin(math.sqrt(x * x + math.cos(a[0] * r) * math.cos(b[0] * r) * y * y))
+
+
+def js(o):
+    return json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+def zone(b, f):
+    """Département (numéro) en France, province en Belgique. None sans coordonnées."""
+    return b.province_de(f) if f.get("country") == "Belgique" else b.DEPTS.get(f["slug"])
+
+
+def index_js(b, fests):
+    """index-festivals.js : données communes à la recherche, au catalogue, à la carte, aux artistes et au comparateur.
+    Fichier .js et non .json : il se charge aussi quand le site est ouvert en double-cliquant."""
+    rang = {f["slug"]: i for i, f in enumerate(fests)}
+    out, artistes = [], {}
+    for f in fests:
+        sp = b.SUR_PLACE.get(f["slug"], {})
+        gros, detail = b.prix_coupe(f)
+        out.append({k: v for k, v in {
+            "s": f["slug"], "n": f["name"], "c": f.get("city"), "r": f.get("region"), "z": zone(b, f), "p": "BE" if f.get("country") == "Belgique" else "FR",
+            "l": f.get("venue"), "d": f.get("dates"), "i": f.get("iso"), "m": f.get("mois") or [], "g": f.get("genres") or [], "t": f.get("type"),
+            "x": b.prix_num(f), "xl": gros, "xd": detail, "xa": b.tarif_annee(f), "v": f.get("visiteurs"), "o": f.get("geo"),
+            "k": M.camping(f, sp), "sp": {k: v[0] for k, v in sp.items() if k in ("camping", "parking", "pmr", "restauration", "cashless")} or None,
+            "st": M.statut_lineup(f), "la": M.annee_lineup(f), "af": 1 if b.affiche_src(f) else None, "u": f.get("official"),
+        }.items() if k in ("m", "g") or v not in (None, "", [])})  # m et g : toujours des listes, les filtres y cherchent
+        st = M.statut_lineup(f)
+        for a in f.get("lineup") or []:
+            nom, det = M.decoupe_artiste(a)
+            j = M.jour_iso(det, f.get("iso")) if st == "annoncee" else None
+            cle = M.norm(nom)
+            artistes.setdefault(cle, [nom, []])[1].append([rang[f["slug"]], 1 if st == "annoncee" else 0, M.annee_lineup(f) or "", det or "", j or ""])
+    a = [artistes[k] for k in sorted(artistes)]
+    return f'window.FG_INDEX={js({"f": out, "a": a})};\n', artistes
+
+
+def opts(paires, vide):
+    return f'<option value="">{vide}</option>' + "".join(f'<option value="{v}">{lab}</option>' for v, lab in paires)
+
+
+def fil(b, titre):
+    return f'<nav class="crumb" aria-label="Fil d\'Ariane"><a href="index.html">Accueil</a> › <span>{b.esc(titre)}</span></nav>'
+
+
+def ld_page(b, titre, fichier):
+    return ('<script type="application/ld+json">' + js({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{b.BASE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": titre, "item": f"{b.BASE_URL}/{fichier}"}]}) + "</script>\n")
+
+
+def carte_svg(b, fests):
+    """Fond de carte (frontières, départements, provinces). Les points sont posés par explorer.js selon les filtres."""
+    fr = b.FRONTIERES
+    nb = Counter(zone(b, f) for f in fests)
+    deps = ""
+    for d in sorted(fr["departements"], key=b.taille_dep, reverse=True):
+        z = d["n"] if d["c"] == "BE" else d["c"]
+        deps += f'<path d="{d["d"]}" data-z="{b.esc(z)}" data-n="{b.esc(d["n"])}{"" if d["c"] == "BE" else " (" + d["c"] + ")"}" data-k="{nb.get(z, 0)}"/>'
+    ligne = "L".join(f"{x:.0f} {y:.0f}" for x, y in b._frontiere_belge())
+    return (f'<svg id="x-carte" viewBox="40 14 948 970" role="group" aria-label="Carte des festivals"><path class="c-pays" d="{fr["principaux"]}"/>'
+            f'<g class="c-deps">{deps}</g><path class="c-front" d="M{ligne}"/><g class="x-villes" aria-hidden="true"></g><g class="x-pts"></g></svg>'
+            f'<script type="application/json" id="x-cadre">{js({"c": fr["cadre"], "w": fr["largeur"], "h": fr["hauteur"], "v": fr["villes"], "g": sorted(b.VILLES_MOBILE)})}</script>')
+
+
+def page_explorer(b, fests):
+    e = b.esc
+    nz = Counter(zone(b, f) for f in fests if zone(b, f))
+    noms = {d["c"]: d["n"] for d in b.FRONTIERES["departements"] if d["c"] != "BE"}
+    zones_fr = sorted((z for z in nz if z in noms), key=lambda z: z)
+    zones_be = sorted((z for z in nz if z not in noms), key=M.norm)
+    g = Counter(x for f in fests for x in f.get("genres") or [])
+    styles = sorted((x for x in g if g[x] >= 2 and x not in GENRES_HORS_FILTRE), key=M.norm)
+    reg = {}
+    for f in fests:
+        if f.get("region"):
+            reg.setdefault(f.get("country"), set()).add(f["region"])
+    regions = "".join(f'<optgroup label="{p}">' + "".join(f'<option>{e(r)}</option>' for r in sorted(reg[p], key=M.norm)) + "</optgroup>" for p in ("France", "Belgique"))
+    mois = [m for m in M.MOIS if any(m in (f.get("mois") or []) for f in fests)]
+    an = b.annee_cible(fests)
+    n_conf = sum(1 for f in fests if f.get("iso"))
+    titre = f"Tous les festivals {an} : recherche, filtres et carte"
+    cards = "".join(b.carte_fest(f, f' data-s="{f["slug"]}"', titre="h2") for f in fests)
+    p = b.head(titre, f"{len(fests)} festivals et concerts en France et en Belgique à filtrer par style, date, prix, région, camping et distance. {n_conf} dates confirmées, en liste ou sur la carte.",
+               f"{b.BASE_URL}/explorer.html", ld_page(b, "Explorer", "explorer.html"))
+    return p + f'''<main id="contenu" class="wrap x">
+<div class="x-tete">{fil(b, "Explorer")}<h1>Explorer les festivals</h1></div>
+<form id="x-form" class="x-form" action="explorer.html" method="get" role="search" aria-label="Rechercher et filtrer">
+<div class="x-barre"><label class="x-q">{b.ic("loupe")}<span class="vh">Festival, artiste, ville ou style</span><input id="q" name="q" type="search" placeholder="Festival, artiste, ville ou style" enterkeyhint="search" autocomplete="off"></label>
+<button type="button" class="btn ghost x-ouvre" id="x-ouvre" aria-expanded="false" aria-controls="x-filtres" hidden>{b.ic("filtre")}Filtres <span class="x-nb" hidden></span></button></div>
+<div class="x-filtres" id="x-filtres">
+<label>Style<select name="style">{opts([(e(s), f"{e(s)} ({g[s]})") for s in styles], "Tous les styles")}</select></label>
+<label>Mois<select name="mois">{opts([(m, m.capitalize()) for m in mois], "Toute l'année")}</select></label>
+<fieldset class="x-duo"><legend>Entre deux dates</legend><input type="date" name="du" aria-label="À partir du"><input type="date" name="au" aria-label="Jusqu'au"></fieldset>
+<label>Pays<select name="pays">{opts([("FR", "France"), ("BE", "Belgique")], "France et Belgique")}</select></label>
+<label>Région<select name="region"><option value="">Toutes les régions</option>{regions}</select></label>
+<label>Département ou province<select name="zone"><option value="">Tous</option><optgroup label="France">{"".join(f'<option value="{z}">{z} {e(noms[z])} ({nz[z]})</option>' for z in zones_fr)}</optgroup><optgroup label="Belgique">{"".join(f'<option value="{e(z)}">{e(z)} ({nz[z]})</option>' for z in zones_be)}</optgroup></select></label>
+<label>Budget du billet<select name="budget">{opts([("0", "Gratuit"), ("30", "30 € ou moins"), ("60", "60 € ou moins"), ("100", "100 € ou moins"), ("150", "150 € ou moins"), ("250", "250 € ou moins")], "Tous les prix")}</select></label>
+<label>Format<select name="type">{opts([(t, e(v[0])) for t, v in b.TYPES.items() if any(f.get("type") == t for f in fests)], "Tous les formats")}</select></label>
+<label>Distance<select name="rayon">{opts([("50", "À moins de 50 km"), ("100", "À moins de 100 km"), ("200", "À moins de 200 km"), ("400", "À moins de 400 km")], "Peu importe")}</select></label>
+<div class="x-cases"><label><input type="checkbox" name="camping" value="1"> Avec camping</label>
+<label><input type="checkbox" name="dates" value="1"> Dates confirmées</label>
+<label><input type="checkbox" name="lineup" value="1"> Programmation annoncée</label></div>
+<p class="small x-note">Prix : le billet le moins cher relevé, parfois celui de l'édition précédente. Distance : à vol d'oiseau, depuis ta position, qui reste sur ton appareil.</p>
+<button type="submit" class="btn x-ok" hidden>Voir les résultats</button>
+</div>
+<div class="x-res">
+<div class="x-outils"><p id="count" class="count" role="status">{len(fests)} festivals et concerts</p>
+<label class="x-tri"><span class="vh">Trier par</span><select name="tri">{"".join(f'<option value="{v}">{t}</option>' for v, t in [("", "Trier : date"), ("prix", "Trier : prix"), ("nom", "Trier : nom"), ("affluence", "Trier : affluence"), ("distance", "Trier : distance")])}</select></label>
+<div class="x-vues" role="group" aria-label="Affichage"><button type="button" data-vue="liste" aria-pressed="true">{b.ic("liste")}Liste</button><button type="button" data-vue="carte" aria-pressed="false">{b.ic("map")}Carte</button></div></div>
+<div class="x-actifs" id="x-actifs" hidden></div>
+<p id="x-msg" class="small" role="status"></p>
+<noscript><p class="small">Les filtres et la carte demandent JavaScript. La liste complète reste affichée.</p></noscript>
+<div id="x-vue-carte" class="x-vue-carte" hidden><div class="x-cadre">{carte_svg(b, fests)}
+<div class="x-zoom"><button type="button" data-z="1" aria-label="Zoomer">+</button><button type="button" data-z="-1" aria-label="Dézoomer">−</button><button type="button" data-z="0" aria-label="Revoir toute la carte">{b.ic("cadre")}</button></div></div>
+<aside class="x-apercu" id="x-apercu" aria-live="polite"></aside></div>
+<div class="grid" id="grid">
+{cards}</div>
+<div id="empty" class="x-vide" hidden><h2>Aucun festival ne correspond</h2><p>Retire un filtre, élargis les dates ou la distance.</p><button type="button" class="btn" id="reset">Effacer tous les filtres</button></div>
+<p class="plus" hidden><button type="button" class="btn ghost" id="plus">Afficher plus de festivals</button></p>
+</div>
+</form>
+</main>
+{b.foot(b.JS_OUTILS)}</body></html>
+'''
+
+
+def page_artistes(b, fests, artistes):
+    e, an = b.esc, b.annee_cible(fests)
+    n_conf = sum(1 for _, l in artistes.values() if any(x[1] for x in l))
+    tops = sorted((a for a in artistes.values() if len({x[0] for x in a[1] if x[1]}) >= 3), key=lambda a: (-len({x[0] for x in a[1] if x[1]}), M.norm(a[0])))
+    reg = sorted({f["region"] for f in fests if f.get("region")}, key=M.norm)
+    g = Counter(x for f in fests for x in f.get("genres") or [])
+    styles = sorted((x for x in g if g[x] >= 2 and x not in GENRES_HORS_FILTRE), key=M.norm)
+
+    def bloc(a):
+        vus, lis = set(), ""
+        for i, conf, _, det, _ in sorted(a[1]):
+            if conf and i not in vus:
+                vus.add(i)
+                f = fests[i]
+                lis += f'<li><a href="{f["slug"]}.html">{e(f["name"])}</a><span>{e(det or f.get("dates") or "")} · {e(f.get("city") or "")}</span></li>'
+        return f'<article class="ar"><h2>{e(a[0])}</h2><p class="ar-n">{len(vus)} festivals ou concerts annoncés</p><ul>{lis}</ul></article>'
+    desc = f"Tape un artiste et vois dans quels festivals il est annoncé en {an} : dates, jour, ville. {n_conf} artistes confirmés, éditions passées signalées à part."
+    p = b.head(f"Artistes en festival {an} : qui joue où ?", desc, f"{b.BASE_URL}/artistes.html", ld_page(b, "Artistes", "artistes.html"))
+    return p + f'''<main id="contenu" class="wrap x">
+<div class="x-tete">{fil(b, "Artistes")}<h1>Où joue ton artiste&nbsp;?</h1>
+<p class="lead">{b.fmt_n(n_conf)} artistes annoncés pour la prochaine édition d'un festival du guide, d'après les programmations publiées.</p></div>
+<form id="ar-form" class="ar-form" role="search" aria-label="Rechercher un artiste" action="artistes.html" method="get">
+<label class="x-q">{b.ic("loupe")}<span class="vh">Nom de l'artiste</span><input id="ar-q" name="q" type="search" placeholder="Nom de l'artiste" autocomplete="off" enterkeyhint="search"></label>
+<div class="ar-filtres">
+<label><span class="vh">Édition</span><select name="edition"><option value="">Annoncés seulement</option><option value="toutes">Avec les éditions passées</option></select></label>
+<label><span class="vh">Mois</span><select name="mois">{opts([(m, m.capitalize()) for m in M.MOIS if any(m in (f.get("mois") or []) for f in fests)], "Tous les mois")}</select></label>
+<label><span class="vh">Pays</span><select name="pays">{opts([("FR", "France"), ("BE", "Belgique")], "France et Belgique")}</select></label>
+<label><span class="vh">Région</span><select name="region">{opts([(e(r), e(r)) for r in reg], "Toutes les régions")}</select></label>
+<label><span class="vh">Style du festival</span><select name="style">{opts([(e(s), e(s)) for s in styles], "Style du festival")}</select></label></div></form>
+<p id="ar-count" class="count" role="status">Les plus programmés</p>
+<div id="ar-liste" class="ar-liste">{"".join(bloc(a) for a in tops)}</div>
+<p class="plus" hidden><button type="button" class="btn ghost" id="ar-plus">Afficher plus d'artistes</button></p>
+<p class="small">« Annoncé » veut dire que l'artiste figure dans la programmation publiée de la prochaine édition. Les éditions passées restent signalées comme telles : elles ne disent rien de la suivante. Une programmation peut changer, vérifie sur le site du festival.</p>
+</main>
+{b.foot(b.JS_OUTILS)}</body></html>
+'''
+
+
+def page_comparer(b, fests):
+    p = b.head(f"Comparer des festivals | {b.SITE}", "Compare jusqu'à quatre festivals : dates, prix, lieu, camping, accès PMR, styles et artistes en commun.", f"{b.BASE_URL}/comparer.html",
+               '<meta name="robots" content="noindex">\n')
+    noms = "".join(f'<option value="{b.esc(f["name"])}"></option>' for f in sorted(fests, key=lambda f: M.norm(f["name"])))
+    return p + f'''<main id="contenu" class="wrap x">
+<div class="x-tete">{fil(b, "Comparer")}<h1>Comparer des festivals</h1><p class="lead">Jusqu'à quatre à la fois. L'adresse de la page garde ta sélection : tu peux la partager.</p></div>
+<form id="co-form" class="co-form"><label class="x-q">{b.ic("loupe")}<span class="vh">Ajouter un festival</span><input id="co-q" list="co-noms" placeholder="Ajouter un festival" autocomplete="off"></label><datalist id="co-noms">{noms}</datalist><button class="btn" type="submit">Ajouter</button><button type="button" class="btn ghost" id="co-liste">Prendre ma liste</button></form>
+<p id="co-msg" class="small" role="status"></p>
+<div id="co-table" class="co-table"></div>
+<div id="co-vide" class="x-vide"><h2>Rien à comparer pour l'instant</h2><p>Ajoute deux festivals ou plus.</p><a class="btn ghost" href="explorer.html">Explorer les festivals</a></div>
+<p class="small">Une case « non relevé » veut dire que l'information n'a pas été trouvée sur une source officielle, pas que le service n'existe pas.</p>
+</main>
+{b.foot(b.JS_OUTILS)}</body></html>
+'''
+
+
+def page_liste(b, fests):
+    p = b.head(f"Ma liste | {b.SITE}", "Les festivals que tu as gardés sur FestiGuide.", f"{b.BASE_URL}/ma-liste.html", '<meta name="robots" content="noindex">\n')
+    return p + f'''<main id="contenu" class="wrap x ma-liste">
+<div class="x-tete"><h1>Ma liste</h1><p class="lead">Les festivals que tu as gardés, dans l'ordre du calendrier.</p></div>
+<p id="ml-msg" role="status" class="small"></p>
+<div class="ml-outils" hidden><a class="btn" id="ml-comparer" href="comparer.html">Comparer</a><button type="button" class="btn ghost" id="ml-ics">{b.ic("cal")}Exporter vers mon agenda</button><button type="button" class="btn ghost" id="ml-lien">{b.ic("share")}Copier le lien de ma liste</button></div>
+<p class="ml-bilan" hidden></p>
+<div class="fav-list" aria-live="polite"></div>
+<div class="x-vide fav-vide" hidden><h2>Ta liste est vide</h2><p>Touche le cœur d'un festival pour le garder ici.</p><a class="btn" href="explorer.html">Explorer les festivals</a></div>
+<p class="small">La liste est enregistrée seulement dans ce navigateur, sur cet appareil : rien n'est envoyé à {b.SITE}. Elle disparaît si tu effaces les données du site. Pour la passer sur un autre appareil, copie son lien.</p>
+</main>
+{b.foot(b.JS_OUTILS)}</body></html>
+'''
+
+
+def page_guide(b, fests, defs):
+    """Guide pratique : conseils généraux et chiffres calculés sur les fiches. Les règles de sécurité restent dans le guide sécurité, sourcé."""
+    e = b.esc
+    vrais = [f for f in fests if f.get("type") != "concert"]
+    prix = sorted(b.prix_num(f) for f in vrais if b.prix_num(f))
+    sp = b.SUR_PLACE
+    camp = {k: [f for f in vrais if M.camping(f, sp.get(f["slug"], {})) == k] for k in ("oui", "non", "partenaire")}
+    gratuit = [f for f in camp["oui"] if "camping gratuit" in M.norm((sp.get(f["slug"], {}).get("camping") or [""])[0]) or "offert" in M.norm((sp.get(f["slug"], {}).get("camping") or [""])[0])]
+    cash = sum(1 for f in vrais if sp.get(f["slug"], {}).get("cashless"))
+    pmr = [f for f in vrais if sp.get(f["slug"], {}).get("pmr")]
+    ville = sum(1 for f in vrais if f.get("type") == "ville")
+    plein = sum(1 for f in vrais if f.get("type") == "plein-air")
+    slugs = {d["slug"] for d in defs}
+    lien = lambda s, t: f'<a href="{s}.html">{t}</a>' if s in slugs else t
+    liste = lambda fs: ", ".join(f'<a href="{f["slug"]}.html">{e(f["name"])}</a>' for f in fs)
+    S = [
+        ("premier", "Ton premier festival", "etoile", f'''<p>Commence près de chez toi, sur une journée : un billet 1 jour coûte moins cher qu'un pass et tu rentres dormir. <a href="explorer.html?proche=1">Cherche les festivals autour de toi</a>.</p>
+<ul><li>Vérifie d'abord la <strong>date</strong> et l'<strong>édition</strong> : sur chaque fiche, une date n'est confirmée que si une source officielle la donne.</li>
+<li>Regarde l'âge minimum et les objets interdits sur le site du festival : ils changent d'un lieu à l'autre.</li>
+<li>Garde ton billet et une pièce d'identité à part du reste.</li></ul>'''),
+        ("budget", "Budget", "euro", f'''<p>Sur {len(prix)} festivals payants du guide au prix connu, le billet le moins cher est à <strong>{b.fmt_prix(statistics.median(prix))}</strong> en valeur médiane : la moitié est en dessous, la moitié au-dessus. Certains tarifs datent de l'édition précédente.</p>
+<ul><li>Compte le transport, l'hébergement et les repas en plus du billet. Chaque fiche a un calculateur.</li>
+<li>Les premiers tarifs sont souvent les plus bas et partent vite.</li>
+<li>Vois aussi {lien("festivals-pas-chers", "les festivals pas chers")} et {lien("festivals-gratuits", "les festivals gratuits")}.</li>
+<li>{cash} fiches précisent le mode de paiement sur place : certains festivals n'acceptent que leur bracelet, d'autres demandent des espèces.</li></ul>'''),
+        ("camping", "Camping", "tente", f'''<p>{len(camp["oui"])} festivals du guide ont leur propre camping, {len(camp["non"])} disent ne pas en avoir. Pour les autres, l'information n'est pas publiée ou pas trouvée. {lien("festivals-avec-camping", "Voir les festivals avec camping")}.</p>
+<p>Camping gratuit ou compris avec le billet, d'après le site officiel : {liste(gratuit)}.</p>
+<ul><li>Lis les conditions : certains campings demandent un billet à part, une réservation ou interdisent les vans.</li>
+<li>Monte la tente avant la nuit et repère les points d'eau et les secours.</li>
+<li>Bouchons d'oreilles et lampe frontale servent plus que tout le reste.</li></ul>'''),
+        ("transport", "Transport", "train", '''<p>Regarde le retour avant l'aller : après le dernier concert, les trains sont souvent finis. La rubrique « Y aller » de chaque fiche donne les gares, navettes et parkings publiés par le festival.</p>
+<ul><li>Navette ou train festival : réserve tôt, les places sont limitées.</li><li>En voiture : fixe le conducteur qui ne boit pas avant de partir.</li><li>Note l'adresse du parking ou prends-le en photo.</li></ul>'''),
+        ("hebergement", "Hébergement", "ville", '''<p>Hors camping, réserve dès que les dates sont confirmées, pas avant : une date encore annoncée « à confirmer » peut bouger. Choisis une annulation gratuite, et regarde les communes voisines desservies par la navette.</p>'''),
+        ("equipement", "Équipement", "cadenas", '''<ul class="g-check"><li>Billet chargé hors ligne et pièce d'identité</li><li>Chaussures fermées déjà portées</li><li>Veste de pluie légère</li><li>Batterie externe</li><li>Protection auditive</li><li>Crème solaire et casquette</li><li>Gourde souple si le festival l'accepte</li><li>Médicaments avec leur ordonnance</li></ul>
+<p>Vérifie la liste des objets refusés : une bouteille en verre, un grand sac ou un parapluie peuvent rester à l'entrée.</p>'''),
+        ("sante", "Santé, prévention et sécurité", "alert", f'''<p>Chaleur, bruit, secours, fouilles, faux billets : les règles officielles et leurs sources sont dans le <a href="{b.GUIDE_SLUG}">guide sécurité festival</a>.</p>
+<ul><li>Numéro d'urgence européen, en France comme en Belgique : <strong>112</strong>.</li><li>Fixe un point de rendez-vous avec ton groupe dès l'arrivée : le réseau téléphonique sature.</li><li>Un malaise ou une agression : va vers le poste de secours ou un agent de sécurité, tout de suite.</li></ul>'''),
+        ("accessibilite", "Accessibilité", "pmr", f'''<p>{len(pmr)} fiches décrivent l'accès prévu pour les personnes handicapées (plateforme, parking, entrée dédiée, accompagnant), avec la page officielle à l'appui. Les demandes se font presque toujours avant le festival : contacte l'organisateur dès l'achat.</p>'''),
+        ("plein-air", "En plein air", "soleil", f'''<p>{plein} festivals du guide se tiennent en plein air. Il n'y a pas toujours d'ombre ni d'abri : prévois le soleil et la pluie le même jour. En cas d'orage ou de canicule, l'organisateur ou la préfecture peut interrompre ou annuler : suis les comptes officiels du festival.</p>'''),
+        ("en-ville", "En ville", "type", f'''<p>{ville} festivals se jouent en ville et en salles. Les concerts sont répartis sur plusieurs lieux : regarde la distance entre deux salles et arrive en avance pour les plus petites. Un hébergement au centre évite le dernier métro.</p>'''),
+        ("organiser", "Organiser ton voyage", "check", '''<ol><li><a href="explorer.html">Choisis</a> deux ou trois festivals et garde-les avec le cœur.</li><li><a href="comparer.html">Compare</a> les dates, les prix et le camping.</li><li>Achète sur la billetterie officielle, liée depuis chaque fiche.</li><li>Exporte les dates vers ton agenda depuis <a href="ma-liste.html">Ma liste</a>.</li><li>Réserve transport et logement.</li></ol>'''),
+    ]
+    titre = "Guide pratique des festivals : budget, camping, transport"
+    p = b.head(titre, "Préparer un festival : premier festival, budget, camping, transport, équipement, accessibilité et sécurité, avec les chiffres tirés des fiches du guide.",
+               f"{b.BASE_URL}/guide-festival.html", ld_page(b, "Guide pratique", "guide-festival.html"))
+    return p + f'''<main id="contenu" class="wrap fiche guide">
+<div class="bandeau">{fil(b, "Guide pratique")}<h1>Guide pratique des festivals</h1><p class="lead">Du choix du festival au retour chez toi. Les chiffres viennent des fiches du guide, mises à jour le {b.UPDATED}.</p></div>
+<nav class="toc" aria-label="Sommaire"><ol>{"".join(f'<li><a href="#{i}">{t}</a></li>' for i, t, _, _ in S)}</ol></nav>
+{"".join(f'<section class="box" id="{i}"><h2>{b.ic(ico)}{t}</h2>{h}</section>' for i, t, ico, h in S)}
+</main>
+{b.foot()}</body></html>
+'''
+
+
+def page_methode(b, fests):
+    n = len(fests)
+    conf = sum(1 for f in fests if f.get("iso"))
+    lu = Counter(M.statut_lineup(f) for f in fests)
+    ns = sum(len(f.get("sources") or []) for f in fests)
+    ts = Counter(M.type_source(u, f.get("official")) for f in fests for _, u in f.get("sources") or [])
+    p = b.head("À propos, sources et méthode | FestiGuide", "Qui fait FestiGuide, d'où viennent les dates, prix et programmations, ce que veut dire chaque statut et comment signaler une erreur.",
+               f"{b.BASE_URL}/a-propos.html", ld_page(b, "À propos", "a-propos.html"))
+    return p + f'''<main id="contenu" class="wrap fiche guide">
+<div class="bandeau">{fil(b, "À propos")}<h1>À propos et méthode</h1><p class="lead">FestiGuide est un guide indépendant et gratuit, édité par {b.EDITEUR} Il n'est affilié à aucun festival et ne vend aucun billet.</p></div>
+<section class="box"><h2>Ce que contient le guide</h2><p>{n} fiches, {conf} avec des dates confirmées, {lu["annoncee"]} avec la programmation de la prochaine édition. {b.fmt_n(ns)} sources citées, dont {b.fmt_n(ts["officiel"])} sur le site officiel des festivals.</p></section>
+<section class="box"><h2>Ce que veulent dire les statuts</h2><dl class="statuts">
+<div><dt>Date confirmée</dt><dd>Publiée par le festival, sa billetterie, sa ville ou son office de tourisme.</dd></div>
+<div><dt>Date à confirmer</dt><dd>Rien d'officiel. La fiche donne le mois habituel, jamais un jour supposé.</dd></div>
+<div><dt>Programmation annoncée</dt><dd>Les artistes publiés pour l'édition affichée.</dd></div>
+<div><dt>Édition passée</dt><dd>La dernière programmation connue. Elle ne dit rien de la prochaine.</dd></div>
+<div><dt>Tarif d'une autre année</dt><dd>L'année est écrite à côté du prix tant que les nouveaux tarifs ne sont pas publiés.</dd></div>
+<div><dt>Non relevé</dt><dd>L'information n'a pas été trouvée. Cela ne veut pas dire qu'elle n'existe pas.</dd></div></dl></section>
+<section class="box"><h2>Ordre des sources</h2><ol><li>Site officiel du festival</li><li>Organisateur et billetterie officielle</li><li>Communiqué ou compte officiel</li><li>Ville, région, office de tourisme</li><li>Médias reconnus, quand deux concordent</li></ol><p>Un site qui recopie des listes ne suffit jamais à confirmer une date. Chaque fiche cite ses sources et sa date de mise à jour.</p></section>
+<section class="box"><h2>Images et carte</h2><p>Les affiches appartiennent aux festivals et servent à les identifier. Un festival peut en demander le retrait à l'adresse ci-dessous. Le fond de carte vient de Natural Earth (domaine public). Les points sont placés au centre de la commune, pas à l'entrée du site.</p></section>
+<section class="box"><h2>Signaler une erreur</h2><p>Écris à <a href="mailto:{b.CONTACT}">{b.CONTACT}</a> avec le nom du festival et, si possible, le lien officiel.</p></section>
+</main>
+{b.foot()}</body></html>
+'''
+
+
+def defs_en_plus(b, fests):
+    """Pages de listes répondant à une vraie recherche : camping, proximité d'une grande ville. Jamais de page creuse (8 festivals au moins)."""
+    out = []
+    l = [f for f in fests if M.camping(f, b.SUR_PLACE.get(f["slug"], {})) == "oui"]
+    if len(l) >= 8:
+        out.append({"slug": "festivals-avec-camping", "h1": "Festivals avec camping", "kind": "proche", "label": "Avec camping", "list": l, "ou": "avec leur propre camping"})
+    for v, la, lo in VILLES_PROCHES:
+        l = [f for f in fests if f.get("geo") and km((la, lo), f["geo"]) <= RAYON_PROCHE]
+        if len(l) >= 8:
+            out.append({"slug": f"festivals-pres-de-{b.slugify(v)}", "h1": f"Festivals de musique près de {v}", "kind": "proche", "label": f"Près de {v}", "list": l,
+                        "ou": f"à moins de {RAYON_PROCHE} km de {v}"})
+    return out
+
+
+def lineup_html(b, f):
+    """Programmation : par jour quand les dates de passage sont connues pour presque tous, sinon une seule liste.
+    Au-delà de 6 noms sans jours, les 4 premiers en grand (ordre du line-up)."""
+    noms = f.get("lineup") or []
+    if not noms:
+        return '<p class="small">Programmation pas encore annoncée.</p>'
+    if M.statut_lineup(f) == "annoncee":
+        par = {}
+        for a in noms:
+            n, det = M.decoupe_artiste(a)
+            j = M.jour_iso(det, f.get("iso"))
+            par.setdefault(j, []).append((n, det))
+        if len(par) - (None in par) >= 2 and len(par.get(None, [])) <= .15 * len(noms):
+            out = ""
+            for j in sorted(k for k in par if k):
+                import datetime
+                d = datetime.date.fromisoformat(j)
+                lab = f"{M.JOURS[d.weekday()]} {b.date_fr(j)[:-5]}"
+                gens = "".join(f'<span class="act">{b.esc(n)}{scene(b, det)}</span> ' for n, det in par[j])
+                out += f'<section class="jour"><h3>{b.esc(lab.capitalize())}</h3><p class="lineup">{gens}</p></section>'
+            if par.get(None):
+                out += '<section class="jour"><h3>Jour non précisé</h3><p class="lineup">' + "".join(f'<span class="act">{b.esc(n)}{scene(b, d)}</span> ' for n, d in par[None]) + "</p></section>"
+            return f'<div class="jours">{out}</div>'
+    if len(noms) > 6:
+        acts = (" ".join(f'<span class="act tete">{b.artiste_html(a)}</span>' for a in noms[:4]) + ' <span class="saut"></span>'
+                + " ".join(f'<span class="act">{b.artiste_html(a)}</span>' for a in noms[4:]))
+        return f'<p class="lineup">{acts}</p>'
+    return '<p class="lineup court">' + " ".join(f'<span class="act">{b.artiste_html(a)}</span>' for a in noms) + "</p>"
+
+
+def scene(b, det):
+    """Ce qui reste de la précision une fois la date retirée : scène, « DJ set », « nuit »…"""
+    import re
+    t = re.sub(rf"^(?:(?:{'|'.join(M.JOURS)})\s*)?(?:\d{{1,2}}(?:er)?(?:/\d{{1,2}})?\s*)?(?:(?:{'|'.join(M.MOIS)})\s*)?(?:20\d\d)?\s*[,:–-]?\s*", "", det or "", flags=re.I).strip()
+    return f" <small>{b.esc(t)}</small>" if t else ""
+
+
+def fiabilite_html(b, f, maj):
+    """Tableau « État des informations » : dit pour chaque bloc de quelle édition il parle."""
+    ed, al, ta, st = M.annee_edition(f), M.annee_lineup(f), b.tarif_annee(f), M.statut_lineup(f)
+    prix = ("Non relevés" if not f.get("prices") and f.get("price_from") is None and not b.is_free(f) else
+            "Entrée libre" if b.is_free(f) else f"Tarifs {ta}" + ("" if ta == ed else ", édition précédente") if ta else "Relevés, année non précisée")
+    prog = {"annoncee": f"Annoncée pour {al}", "passee": f"Édition {al}, passée", "a_verifier": "Année à vérifier", "non_publiee": "Non publiée"}[st]
+    lignes = [("Dates", "Confirmées" if f.get("iso") else "À confirmer"), ("Billets", prix), ("Programmation", prog), ("Dernière mise à jour", b.date_fr(maj))]
+    return '<dl class="statuts">' + "".join(f"<div><dt>{a}</dt><dd>{b.esc(v)}</dd></div>" for a, v in lignes) + "</dl>"
+
+
+def ecrire(b, fests, defs):
+    w = lambda n, t: (b.OUT / n).write_text(t, encoding="utf-8")
+    w("explorer.html", page_explorer(b, fests))
+    w("artistes.html", page_artistes(b, fests, b.ARTISTES))
+    w("comparer.html", page_comparer(b, fests))
+    w("ma-liste.html", page_liste(b, fests))
+    w("guide-festival.html", page_guide(b, fests, defs))
+    w("a-propos.html", page_methode(b, fests))
+
+
+def preparer(b, fests):
+    """Écrit l'index et le script des outils d'abord : leurs empreintes servent dans les liens de toutes les pages."""
+    import hashlib
+    from pathlib import Path
+    h = lambda t: hashlib.md5(t.encode("utf-8")).hexdigest()[:8]
+    idx, b.ARTISTES = index_js(b, fests)
+    outil = (Path(__file__).parent / "explorer.js").read_text(encoding="utf-8")
+    (b.OUT / "index-festivals.js").write_text(idx, encoding="utf-8")
+    (b.OUT / "explorer.js").write_text(outil, encoding="utf-8")
+    b.IDX_V = h(idx)
+    b.JS_OUTILS = f'<script src="index-festivals.js?v={b.IDX_V}"></script><script src="explorer.js?v={h(outil)}"></script>'

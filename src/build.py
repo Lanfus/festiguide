@@ -4,13 +4,21 @@ import hashlib, html, json, re, shutil, sys, unicodedata
 from collections import Counter
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+import modele as M
+import plateforme as P
+
 esc = lambda s: html.escape(str(s), quote=True)
 
 ICONS = {
+    "loupe": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>',
+    "filtre": '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
+    "liste": '<path d="M4 6h16M4 12h16M4 18h16"/>',
+    "cadre": '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>',
+    "comparer": '<rect x="3.5" y="4" width="7" height="16" rx="1.5"/><rect x="13.5" y="4" width="7" height="16" rx="1.5"/>',
     "pin": '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
     "cal": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     "ticket": '<path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/>',
-    "users": '<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 6 5"/>',
     "map": '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
     "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     "alert": '<path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.01"/>',
@@ -176,9 +184,9 @@ def date_block(f):
         a, b = f["iso"]
         ma, mb = MOIS_ORDRE[int(a[5:7]) - 1], MOIS_ORDRE[int(b[5:7]) - 1]
         d1, d2 = int(a[8:10]), int(b[8:10])
-        top = MOIS_COURT[ma] if ma == mb else f"{MOIS_COURT[ma]}–{MOIS_COURT[mb]}"
-        big = str(d1) if a == b else f"{d1}–{d2}"
-        return f'<div class="when" title="{esc(f.get("dates") or "")}"><span>{esc(top)}</span><b>{big}</b></div>'
+        big = str(d1) if a == b or ma != mb else f"{d1}–{d2}"
+        fin = f'<i>au {d2} {esc(MOIS_COURT[mb])}</i>' if ma != mb else ""  # « 25 mars / au 23 sept. », jamais « 25–23 »
+        return f'<div class="when" title="{esc(f.get("dates") or "")}"><span>{esc(MOIS_COURT[ma])}</span><b>{big}</b>{fin}</div>'
     m = f.get("mois") or []
     top = MOIS_COURT.get(m[0], m[0]) if m else "—"
     return (f'<div class="when tbc" title="Dates à confirmer"><span>{esc(top)}</span><b aria-hidden="true">—</b>'
@@ -264,6 +272,32 @@ def _dans(x, y, polys):
     return dedans
 
 
+_PROV = []
+
+
+def province_de(f):
+    """Province belge d'après la position ; None sans coordonnées ou hors Belgique."""
+    g = f.get("geo")
+    if f.get("country") != "Belgique" or not g or not FRONTIERES:
+        return None
+    if f.get("region") == "Bruxelles-Capitale":  # trop petite sur la carte simplifiée pour s'y fier
+        return next((d["n"] for d in FRONTIERES["departements"] if d["c"] == "BE" and "Bruxelles" in d["n"]), None)
+    lon0, lon1, lat0, lat1 = FRONTIERES["cadre"]
+    x, y = (g[1] - lon0) / (lon1 - lon0) * FRONTIERES["largeur"], (lat1 - g[0]) / (lat1 - lat0) * FRONTIERES["hauteur"]
+    if not _PROV:
+        _PROV.extend((d["n"], _polygones(d["d"])) for d in FRONTIERES["departements"] if d["c"] == "BE" and "Bruxelles" not in d["n"])
+    for n, polys in _PROV:
+        if _dans(x, y, polys):
+            return n
+    # bord de mer ou frontière simplifiée : la province au sommet le plus proche
+    return min(_PROV, key=lambda p: min((a - x) ** 2 + (b - y) ** 2 for r in p[1] for a, b in r))[0]
+
+
+def taille_dep(d):
+    pts = [p for r in _polygones(d["d"]) for p in r]
+    return (max(x for x, _ in pts) - min(x for x, _ in pts)) * (max(y for _, y in pts) - min(y for _, y in pts))
+
+
 def carte_html(fests):
     """Carte interactive du bandeau d'accueil, régénérée à chaque build à partir de festivals.json :
     frontières, départements, provinces et grandes villes (Natural Earth, domaine public, voir src/frontieres.py)
@@ -303,27 +337,11 @@ def carte_html(fests):
         noms = "".join(f'<text x="{x:.0f}" y="{y:.0f}" text-anchor="{a}">{esc(n)}</text>'
                        for n, x, y, a in _etiquettes_villes(villes, cercles + obstacles, (cadre[0] + 4, cadre[1] + 4, cadre[2] - 4, cadre[3] - 4), corps))
         calques += f'<g class="{cl}"><g class="c-villes" aria-hidden="true">{noms}</g><g class="c-points">{pts}</g></g>'
-    provinces = [(d["n"], _polygones(d["d"])) for d in FRONTIERES.get("departements", []) if d["c"] == "BE"]
-
-    def province(x, y, f):
-        if f.get("country") != "Belgique":
-            return None
-        if f.get("region") == "Bruxelles-Capitale":  # trop petite sur la carte simplifiée pour s'y fier
-            return "Région de Bruxelles-Capitale"
-        for n, polys in provinces:
-            if "Bruxelles" not in n and _dans(x, y, polys):
-                return n
-        # bord de mer ou frontière simplifiée : la province au sommet le plus proche
-        return min(provinces, key=lambda p: min((a - x) ** 2 + (b - y) ** 2 for r in p[1] for a, b in r))[0]
-
     # Nombre de fiches par département (numéro de src/departements.json) ou province belge (position sur la carte)
     deps = ""
     # Les plus petits en dernier (au-dessus) : sinon Bruxelles ou Paris sont couverts par leurs voisins
-    def taille(d):
-        pts = [p for r in _polygones(d["d"]) for p in r]
-        return (max(x for x, _ in pts) - min(x for x, _ in pts)) * (max(y for _, y in pts) - min(y for _, y in pts))
-    for d in sorted(FRONTIERES.get("departements", []), key=taille, reverse=True):
-        nb = sum(1 for x, y, f in places if (province(x, y, f) == d["n"] if d["c"] == "BE" else DEPTS.get(f["slug"]) == d["c"]))
+    for d in sorted(FRONTIERES.get("departements", []), key=taille_dep, reverse=True):
+        nb = sum(1 for x, y, f in places if (province_de(f) == d["n"] if d["c"] == "BE" else DEPTS.get(f["slug"]) == d["c"]))
         deps += f'<path d="{d["d"]}" data-n="{esc(d["n"])}{"" if d["c"] == "BE" else " (" + d["c"] + ")"}" data-k="{nb}"/>'
     donnees = json.dumps({"f": fiches, "g": groupes}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return (f'<svg class="carte" viewBox="{cadre[0]} {cadre[1]} {cadre[2] - cadre[0]} {cadre[3] - cadre[1]}" role="img" aria-label="Carte des {len(places)} festivals et concerts du guide en France et en Belgique">'
@@ -392,7 +410,7 @@ def carte_fest(f, attrs="", titre="h3", complet=False):
     visit = f'<span class="vis">≈ {fmt_n(f["visiteurs"])} visiteurs</span>' if f.get("visiteurs") else ""
     dates = f'<p class="meta quand">{esc(f.get("dates") or "Dates à confirmer")}</p>' if complet else ""
     return f'''<article class="card"{attrs}>
-  {thumb}{date_block(f)}<button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button>
+  {thumb}{date_block(f)}<button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Garder {esc(f["name"])} dans ma liste" title="Garder dans ma liste">{ic("heart")}</button>
   <div class="what"><{titre} class="nom"><a href="{f["slug"]}.html">{esc(f["name"])}</a></{titre}>{dates}
   <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}{('<p class="gl-desc">' + esc(resume(f)) + '</p>') if complet == "lieu" and resume(f) else ""}</div>
   <div class="aside"><span class="price{"" if gros else " na"}">{px}</span><span class="infos">{cd}{visit}<span class="km" hidden></span></span></div>
@@ -492,7 +510,7 @@ def ics(f):
              f"DTSTART;VALUE=DATE:{a:%Y%m%d}", f"DTEND;VALUE=DATE:{(b + timedelta(days=1)):%Y%m%d}",
              f"SUMMARY:{e(f['name'])}", f"LOCATION:{e(f.get('venue') or f.get('city') or '')}",
              f"DESCRIPTION:{e('Fiche FestiGuide : ' + BASE_URL + '/' + f['slug'] + '.html')}",
-             f"URL:{f.get('official') or BASE_URL + '/' + f['slug'] + '.html'}", "END:VEVENT", "END:VCALENDAR"]
+             f"URL:{str(f.get('official') or '').split(' ')[0] or BASE_URL + '/' + f['slug'] + '.html'}", "END:VEVENT", "END:VCALENDAR"]
     return "\r\n".join(lines) + "\r\n"
 
 
@@ -948,7 +966,7 @@ def group_defs(fests):
             defs.append({"slug": f"{slug}-belgique", "h1": f"{h1} en Belgique", "kind": "combo",
                          "label": f"{h1.replace('Festivals de ', '').replace('Festivals ', '').capitalize()} · Belgique",
                          "list": lst, "ou": f"dans le style « {g} » en Belgique"})
-    return defs
+    return defs + P.defs_en_plus(sys.modules[__name__], fests)
 
 
 def group_title(h1, an=None, geo=""):
@@ -962,7 +980,7 @@ def group_title(h1, an=None, geo=""):
 
 
 def nav_groups(defs, current=None):
-    blocs = [("mois", "Par mois"), ("style", "Par style"), ("lieu", "Par lieu"), ("budget", "Par budget"), ("combo", "Par mois et région ou style")]
+    blocs = [("mois", "Par mois"), ("style", "Par style"), ("lieu", "Par lieu"), ("budget", "Par budget"), ("proche", "Près d'une grande ville, avec camping"), ("combo", "Par mois et région ou style")]
     out = ""
     for kind, titre in blocs:
         items = [d for d in defs if d["kind"] == kind]
@@ -1010,7 +1028,7 @@ def group_page(d, defs, fests):
         bits.append(f"Le ticket d'entrée le plus bas relevé : {fm['name']}, {fm.get('price_label') or str(pm) + ' €'}, d'après la dernière grille tarifaire publiée.")
     if free:
         bits.append(f"{len(free)} festival{'s' if len(free) > 1 else ''} à entrée libre.")
-    if d["kind"] in ("style", "lieu", "budget"):
+    if d["kind"] in ("style", "lieu", "budget", "proche"):
         cnt = {}
         for f in lst:
             for m in (f.get("mois") or []):
@@ -1039,9 +1057,9 @@ def group_page(d, defs, fests):
     url = f"{BASE_URL}/{d['slug']}.html"
     ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{BASE_URL}/"},
-        {"@type": "ListItem", "position": 2, "name": d["h1"], "item": url}]}, ensure_ascii=False) + "</script>\n"
+        {"@type": "ListItem", "position": 2, "name": d["h1"], "item": url}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": d["h1"],
-        "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{BASE_URL}/{f["slug"]}.html'} for i, f in enumerate(lst)]}, ensure_ascii=False) + "</script>\n"
+        "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{BASE_URL}/{f["slug"]}.html'} for i, f in enumerate(lst)]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     page = head(group_title(d["h1"], annee_cible(d["list"]), " en France et Belgique" if d["kind"] in ("mois", "style") else (f" ({zone})" if zone else "")), desc, url, ld)
     page += f'''<main id="contenu" class="wrap fiche groupe">
 <div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(d["h1"])}</span></nav>
@@ -1051,10 +1069,10 @@ def group_page(d, defs, fests):
 <div class="grid{" detail" if d["kind"] == "lieu" else ""}">
 {rows}</div>
 {calendrier(lst) if d["kind"] == "lieu" else ""}<section class="box explore"><h2>Explorer d'autres festivals</h2>
-{nav_groups(defs, d["slug"])}<p><a href="index.html">Voir tous les festivals, avec recherche par mois et région</a></p></section>
+{nav_groups(defs, d["slug"])}<p><a href="explorer.html">Voir tous les festivals, avec filtres et carte</a></p></section>
 <p class="small">Les dates marquées « à confirmer » n'ont pas encore été annoncées par une source officielle : vérifiez toujours sur le site du festival avant d'acheter un billet.</p>
 </main>
-{foot()}<script src="script.js?v={JS_V}"></script>
+{foot()}
 </body></html>
 '''
     return page
@@ -1072,7 +1090,15 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 # doit être posée avant l'affichage. Sans JavaScript : mode clair, pas de bouton.
 THEME_BTN = ('<button class="theme" type="button" aria-label="Passer en mode sombre" title="Passer en mode sombre">'
              + ic("lune").replace('class="i"', 'class="i i-lune"') + ic("soleil").replace('class="i"', 'class="i i-soleil"') + "</button>")
-THEME_JS = '''<script>(function(){var h=document.documentElement,K="fg-theme",q=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");function lu(){try{var v=localStorage.getItem(K);return v==="dark"||v==="light"?v:""}catch(e){return ""}}function pose(t){h.setAttribute("data-theme",t);var m=document.querySelector("meta[name=theme-color]");if(m)m.content=t==="dark"?"#0b0b0b":"#ffffff";var b=document.querySelector(".theme"),l=t==="dark"?"Passer en mode clair":"Passer en mode sombre";if(b){b.setAttribute("aria-label",l);b.title=l}}function maj(){pose(lu()||(q&&q.matches?"dark":"light"))}maj();document.addEventListener("DOMContentLoaded",maj);addEventListener("pageshow",maj);addEventListener("storage",maj);if(q&&q.addEventListener)q.addEventListener("change",maj);document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".theme"))return;var t=h.getAttribute("data-theme")==="dark"?"light":"dark";try{localStorage.setItem(K,t)}catch(x){}pose(t)})})();</script>'''
+THEME_JS = '''<script>(function(){var h=document.documentElement,K="fg-theme",q=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");function lu(){try{var v=localStorage.getItem(K);return v==="dark"||v==="light"?v:""}catch(e){return ""}}function pose(t){h.setAttribute("data-theme",t);var m=document.querySelector("meta[name=theme-color]");if(m)m.content=t==="dark"?"#0b0b0b":"#ffffff";var b=document.querySelector(".theme"),l=t==="dark"?"Passer en mode clair":"Passer en mode sombre";if(b){b.setAttribute("aria-label",l);b.title=l}}function maj(){pose(lu()||"dark")}maj();document.addEventListener("DOMContentLoaded",maj);addEventListener("pageshow",maj);addEventListener("storage",maj);if(q&&q.addEventListener)q.addEventListener("change",maj);document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".theme"))return;var t=h.getAttribute("data-theme")==="dark"?"light":"dark";try{localStorage.setItem(K,t)}catch(x){}pose(t)})})();</script>'''
+
+
+MENU = [("explorer.html", "Explorer"), ("explorer.html?vue=carte", "Carte"), ("artistes.html", "Artistes"), ("guide-festival.html", "Guide pratique")]
+
+
+def menu(canonical):
+    ici = canonical.rsplit("/", 1)[-1]
+    return "".join(f'<a href="{u}"{" aria-current=" + chr(34) + "page" + chr(34) if u == ici else ""}>{n}</a>' for u, n in MENU)
 
 
 def head(title, desc, canonical, extra=""):
@@ -1080,7 +1106,7 @@ def head(title, desc, canonical, extra=""):
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>try{{if(sessionStorage.getItem("fg-vu"))document.documentElement.classList.add("vu");sessionStorage.setItem("fg-vu","1")}}catch(e){{}}</script>
+<script>try{{document.documentElement.classList.add("js");if(sessionStorage.getItem("fg-vu"))document.documentElement.classList.add("vu");sessionStorage.setItem("fg-vu","1")}}catch(e){{}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 {THEME_JS}
@@ -1107,18 +1133,21 @@ def head(title, desc, canonical, extra=""):
 {extra}</head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">Festi<span>Guide</span></a><nav><a href="index.html">Festivals</a><a href="guide-securite-festival.html">Guide<span class="lg"> sécurité</span></a><a class="nav-liste" href="ma-liste.html">{ic("heart")}<span class="nl-t">Ma liste</span><span class="fav-n" hidden></span></a>{THEME_BTN}</nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Festi<span>Guide</span></a><nav id="menu" aria-label="Principal">{menu(canonical)}</nav>
+<div class="outils"><a class="ico" href="explorer.html#q" aria-label="Rechercher">{ic("loupe")}</a><a class="ico nav-liste" href="ma-liste.html">{ic("heart")}<span class="nl-t">Ma liste</span><span class="fav-n" hidden></span></a>{THEME_BTN}<button type="button" class="ico burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">{ic("liste")}</button></div></div></header>
 '''
 
 
-def foot():
+def foot(scripts=""):
     return f'''<footer><div class="wrap">
 <div class="foot-id"><a class="brand" href="index.html">Festi<span>Guide</span></a>
 <p>Informations rassemblées le {UPDATED} depuis des sources publiques, citées en bas de chaque fiche. Dates, prix et programmations changent souvent : vérifiez toujours sur le site officiel avant d'acheter un billet. {SITE} n'est affilié à aucun festival et ne vend aucun billet.</p></div>
-<nav class="foot-nav" aria-label="Le site"><b>Le site</b><a href="index.html">Accueil</a><a href="guide-securite-festival.html">Guide sécurité</a><a href="ma-liste.html">Ma liste</a></nav>
-<nav class="foot-nav" aria-label="Informations légales"><b>Informations</b><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a></nav>
+<nav class="foot-nav" aria-label="Le site"><b>Le site</b><a href="explorer.html">Explorer les festivals</a><a href="explorer.html?vue=carte">Carte</a><a href="artistes.html">Artistes</a><a href="comparer.html">Comparer</a><a href="ma-liste.html">Ma liste</a></nav>
+<nav class="foot-nav" aria-label="Préparer"><b>Préparer</b><a href="guide-festival.html">Guide pratique</a><a href="{GUIDE_SLUG}">Guide sécurité</a><a href="festivals-avec-camping.html">Avec camping</a><a href="festivals-gratuits.html">Gratuits</a><a href="festivals-pas-chers.html">Pas chers</a></nav>
+<nav class="foot-nav" aria-label="Informations"><b>Informations</b><a href="a-propos.html">À propos et sources</a><a href="mailto:{CONTACT}">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a></nav>
 <p class="foot-copy">© 2026 {SITE} — Éditeur : {EDITEUR}</p>
 </div></footer>
+<script src="script.js?v={JS_V}" data-index="index-festivals.js?v={IDX_V}"></script>{scripts}
 ''' + (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="goatcounter.js"></script>\n' if GOATCOUNTER else "")
 
 
@@ -1180,80 +1209,80 @@ def build(fests):
     UPDATED = date_fr(max(LASTMOD.values()))
     fests = sorted(fests, key=tri_key)
     defs = group_defs(fests)
+    P.preparer(sys.modules[__name__], fests)
 
     mois_dispo = [m for m in MOIS_ORDRE if any(m in (f.get("mois") or []) for f in fests)]
     regions = sorted({f.get("region") for f in fests if f.get("region")}, key=norm)
 
     # ---------- page d'accueil ----------
-    cards = ""
-    date_pos = {f["slug"]: i for i, f in enumerate(fests)}
-    by_size = sorted(fests, key=lambda f: (-(f.get("visiteurs") or 0), date_pos[f["slug"]]))
-    size_pos = {f["slug"]: i for i, f in enumerate(by_size)}
-    for f in fests:
-        searchable = " ".join(filter(None, [f["name"], f.get("city"), f.get("region"), f.get("venue"), *(f.get("genres") or [])]))
-        geo_attr = f' data-lat="{f["geo"][0]}" data-lon="{f["geo"][1]}"' if f.get("geo") else ""
-        cards += carte_fest(f, f''' data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}" data-type="{esc(f.get("type") or "")}"{geo_attr}''')
+    import datetime
+    jour = datetime.date.today().isoformat()
+    dispo = {d["slug"] for d in defs}
+    vrais = [f for f in fests if f.get("type") != "concert"]
     mcount = {m: sum(1 for f in fests if m in (f.get("mois") or [])) for m in mois_dispo}
-    gcount = {}
-    for f in fests:
-        for g in (f.get("genres") or []):
-            gcount[g] = gcount.get(g, 0) + 1
-    top_g = sorted(gcount, key=lambda g: (-gcount[g], norm(g)))[:8]
-    months_html = "".join(f'<button type="button" class="mt" data-m="{m}"><span>{ABBR.get(m, m)}</span><b>{mcount[m]}<i> festival{"s" if mcount[m] > 1 else ""}</i></b></button>' for m in mois_dispo)
-    tcount = {t: sum(1 for f in fests if f.get("type") == t) for t in TYPES}
-    types_html = "".join(f'<button type="button" class="tc" data-t="{t}" title="{esc(TYPES[t][1])}">{esc(TYPES[t][0])} <b>{tcount[t]}</b></button>'
-                         for t in TYPES if tcount[t])
-    genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{genre_html(g)} <b>{gcount[g]}</b></button>' for g in top_g)
-    nb_free = sum(1 for f in fests if is_free(f))
-    nb_conc = sum(1 for f in fests if f.get("type") == "concert")
-    nb_dates = sum(1 for f in fests if f.get("iso"))
+
+    def lien_mois(m):
+        s = f"festivals-musique-{slugify(m)}"
+        return f"{s}.html" if s in dispo else f"explorer.html?mois={m}"
+    months_html = "".join(f'<a class="mt" href="{lien_mois(m)}"><span>{ABBR.get(m, m)}</span><b>{mcount[m]}<i> festival{"s" if mcount[m] > 1 else ""}</i></b></a>' for m in mois_dispo)
+    styles_html = "".join(f'<li><a href="{d["slug"]}.html">{esc(d["label"])} <b>{len(d["list"])}</b></a></li>'
+                          for d in sorted((d for d in defs if d["kind"] == "style"), key=lambda d: -len(d["list"])))
+    villes = {re.sub(r"\s*\(.*?\)", "", f["city"]) for f in fests if f.get("city")}
+    nb_art = len({M.norm(M.decoupe_artiste(a)[0]) for f in fests if M.statut_lineup(f) == "annoncee" for a in f["lineup"]})
     chiffres = '<ul class="chiffres">' + "".join(
         f'<li><b>{n}</b><span>{esc(t)}</span></li>' for n, t in [
-            (len(fests) - nb_conc, "festivals"), (nb_conc, "grands concerts"),
-            (nb_dates, "dates annoncées"), (len(regions), "régions")] if n) + '</ul>'
+            (len(vrais), "festivals"), (sum(1 for f in fests if f.get("iso")), "dates confirmées"), (len(villes), "villes"), (nb_art, "artistes annoncés")]) + '</ul>'
     opt = lambda vals: "".join(f"<option>{esc(v)}</option>" for v in vals)
-    nb_annonces = sum(1 for f in fests if f.get("status") == "Dates annoncées")
+    cartes = lambda l: "".join(carte_fest(f) for f in l)
+    prochains = [f for f in vrais if f.get("iso") and f["iso"][1] >= jour][:14]
+    gros = sorted((f for f in vrais if f.get("visiteurs") and f.get("iso")), key=lambda f: -f["visiteurs"])[:8]
+    pris = {f["slug"] for f in gros + prochains[:8]}
+    lineups = sorted((f for f in vrais if M.statut_lineup(f) == "annoncee" and f["slug"] not in pris and affiche_src(f)),
+                     key=lambda f: (LASTMOD[f["slug"]], len(f["lineup"])), reverse=True)[:8]
+    an = annee_cible(fests)
     idx = head(
-        f"Festivals de musique {annee_cible(fests)} : dates et prix | {SITE}" if annee_cible(fests) else f"{len(fests)} festivals de musique : dates, prix | {SITE}",
+        f"Festivals de musique {an} : dates et prix | {SITE}" if an else f"{len(fests)} festivals de musique : dates, prix | {SITE}",
         f"{len(fests)} festivals de musique en France et en Belgique classés par date : dates 2027, lieu, prix, line-up, accès et site officiel. Rock, électro, rap, jazz.",
         f"{BASE_URL}/",
-        extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Annuaire gratuit de festivals de musique en France et en Belgique."}, ensure_ascii=False) + "</script>\n")
+        extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
+            {"@type": "WebSite", "@id": BASE_URL + "/#site", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Guide gratuit des festivals de musique en France et en Belgique.", "publisher": {"@id": BASE_URL + "/#editeur"}},
+            {"@type": "Organization", "@id": BASE_URL + "/#editeur", "name": SITE, "url": BASE_URL + "/", "logo": BASE_URL + "/favicon.svg", "email": CONTACT}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
     idx += f'''<main id="contenu">
 <section class="hero">{carte_html(fests)}<div class="wrap">
-<h1>Trouve ton festival de musique en France et en Belgique</h1>
-<form class="filters" id="recherche" role="search" aria-label="Trouver un festival">
-<input id="q" type="search" placeholder="Festival, ville ou style" aria-label="Rechercher un festival, une ville ou un style" enterkeyhint="search">
-<select id="mois" aria-label="Mois"><option value="">Tous les mois</option>{opt(mois_dispo)}</select>
-<select id="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
-<button type="submit" class="btn" id="voir">Voir les festivals</button>
-<button type="button" id="geo" class="geo-btn" aria-pressed="false" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</button>
+<h1>Trouve ton prochain festival</h1>
+<p class="accroche">Dates, prix, programmation et accès des festivals de musique en France et en Belgique, avec leurs sources.</p>
+<form class="filters" id="recherche" role="search" aria-label="Trouver un festival" action="explorer.html" method="get">
+<div><input id="q" name="q" type="search" placeholder="Festival, artiste, ville ou style" aria-label="Rechercher un festival, un artiste, une ville ou un style" enterkeyhint="search" data-suggest></div>
+<select id="mois" name="mois" aria-label="Mois"><option value="">Tous les mois</option>{"".join(f'<option value="{m}">{m.capitalize()}</option>' for m in mois_dispo)}</select>
+<select id="region" name="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
+<button type="submit" class="btn" id="voir">Rechercher</button>
+<a href="explorer.html?proche=1" id="geo" class="geo-btn" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</a>
 </form>
-<p id="geo-msg" class="geo-msg" role="status" data-def="Ta position reste sur ton appareil.">Ta position reste sur ton appareil.</p>
 {chiffres}
 </div></section>
-<section class="wrap quick" aria-label="Raccourcis">
-<div class="months" role="group" aria-label="Filtrer par mois">{months_html}</div>
-<div class="tchips" role="group" aria-label="Filtrer par type d'évènement">{types_html}</div>
-<div class="gchips" role="group" aria-label="Filtrer par style">{genres_html}</div>
-</section>
-<section class="wrap home" id="liste"><div class="barre-liste"><p id="count" class="count" role="status">{len(fests)} festivals</p></div>
-<div class="grid" id="grid">
-{cards}</div>
-<p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p>
-<p class="plus" hidden><button type="button" class="btn ghost" id="plus">Afficher plus de festivals</button></p></section>
+<section class="wrap quick" aria-label="Festivals par mois"><div class="months">{months_html}</div></section>
+<section class="wrap sec"><div class="sec-t"><h2>Les prochains festivals</h2><a href="explorer.html">Tout voir</a></div>
+<div class="grid" data-prochains>{cartes(prochains)}</div></section>
+<section class="wrap sec"><div class="sec-t"><h2>Choisis ton style</h2><a href="explorer.html">Tous les filtres</a></div>
+<ul class="styles-t">{styles_html}</ul></section>
+<section class="wrap sec"><div class="sec-t"><h2>Les plus fréquentés</h2><a href="explorer.html?tri=affluence">Le classement</a></div>
+<p>D'après la fréquentation publiée de leur dernière édition, citée sur chaque fiche.</p>
+<div class="grid">{cartes(gros)}</div></section>
+<section class="wrap sec"><div class="sec-t"><h2>Programmation {an} annoncée</h2><a href="explorer.html?lineup=1">Toutes les programmations</a></div>
+<div class="grid">{cartes(lineups)}</div></section>
+<section class="wrap sec"><h2 class="vh">Outils</h2><div class="duo">
+<a href="artistes.html"><b>Où joue ton artiste ?</b><span>Tape un nom et vois les festivals où il est annoncé, avec le jour quand il est connu.</span></a>
+<a href="comparer.html"><b>Compare avant d'acheter</b><span>Quatre festivals côte à côte : dates, prix, camping, artistes en commun.</span></a>
+<a href="guide-festival.html"><b>Prépare ton festival</b><span>Budget, camping, transport, équipement et accessibilité, plus le guide sécurité.</span></a></div></section>
 <div class="wrap">{actus_html(fests, LASTMOD)}</div>
-<div class="wrap">{newsletter_form(None, top_g)}</div>
-<section class="wrap note guide-teaser"><h2>Avant d'y aller</h2>
-<p>Faux billets en revente, chaleur, bruit, fouilles à l'entrée : le <a href="guide-securite-festival.html">guide sécurité festival</a> rassemble les règles officielles et les bons réflexes, sources à l'appui.</p></section>
+<div class="wrap">{newsletter_form(None, sorted(Counter(g for f in fests for g in (f.get("genres") or [])), key=lambda g: (-sum(g in (f.get("genres") or []) for f in fests), norm(g)))[:8])}</div>
 <section class="wrap note explore"><h2>Explorer par mois, style ou lieu</h2>
 {nav_groups(defs)}</section>
 <section class="wrap note"><h2>Comment lire ces infos</h2>
-<p>Par défaut, les festivals sont classés par <strong>date de début</strong>, du plus proche au plus lointain. Ceux dont les dates ne sont pas encore annoncées sont placés à leur mois habituel. Le nombre de visiteurs est la <strong>fréquentation publiée</strong> de la dernière édition (chaque fiche cite le chiffre, l'édition et la source). Quand les dates ne sont pas encore officielles, la fiche affiche le mois habituel et la mention « Dates à confirmer ».</p>
-<p>Les prix et les affiches sont souvent ceux de la <strong>dernière édition connue</strong>, car peu de festivals publient leurs tarifs un an à l'avance. Chaque fiche précise l'édition de référence et cite ses sources.</p>
+<p>Une date est <strong>confirmée</strong> seulement si une source officielle la publie. Sinon la fiche donne le mois habituel et dit « Dates à confirmer ». Les prix et les affiches sont parfois ceux de l'édition précédente : l'année est alors écrite. <a href="a-propos.html">Sources et méthode</a></p>
 </section>
 </main>
-{foot()}<script src="script.js?v={JS_V}"></script>
-</body></html>
+{foot()}</body></html>
 '''
     (OUT / "index.html").write_text(idx, encoding="utf-8")
 
@@ -1262,7 +1291,7 @@ def build(fests):
         crumb_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{BASE_URL}/"},
             {"@type": "ListItem", "position": 2, "name": f["name"], "item": f'{BASE_URL}/{f["slug"]}.html'}]}
-        ld = '<script type="application/ld+json">' + json.dumps(crumb_ld, ensure_ascii=False) + "</script>\n"
+        ld = '<script type="application/ld+json">' + json.dumps(crumb_ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
         desc = make_desc(f)
         if f.get("iso"):
             data = {"@context": "https://schema.org", "@type": "MusicEvent" if f.get("type") == "concert" else "Festival", "name": f["name"], "description": desc,
@@ -1294,7 +1323,7 @@ def build(fests):
                 dispo = disponibilite(f)
                 if dispo:
                     data["offers"]["availability"] = f"https://schema.org/{dispo}"
-            ld +='<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>\n"
+            ld +='<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
         p = head(make_title(f), desc, f'{BASE_URL}/{f["slug"]}.html', ld)
         voisins = "".join(
             f'<li><a href="{g["slug"]}.html">{esc(g["name"])}</a><span class="small">{esc(g.get("city") or "")} · {esc(g.get("dates") or "Dates à confirmer")}</span></li>'
@@ -1302,11 +1331,7 @@ def build(fests):
         prices = f.get("prices") or []
         rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in prices) \
             or '<tr><td colspan="2">Tarifs pas encore publiés pour la prochaine édition.</td></tr>'
-        acts = " ".join(f'<span class="act">{artiste_html(a)}</span>' for a in (f.get("lineup") or []))
-        if len(f.get("lineup") or []) > 6:  # têtes d'affiche en grand (4 premiers noms, ordre du line-up), puis les autres
-            acts = (" ".join(f'<span class="act tete">{artiste_html(a)}</span>' for a in f["lineup"][:4]) + ' <span class="saut"></span>'
-                    + " ".join(f'<span class="act">{artiste_html(a)}</span>' for a in f["lineup"][4:]))
-        chips = f'<p class="lineup{"" if len(f.get("lineup") or []) > 6 else " court"}">{acts}</p>' if acts else '<p class="small">Programmation pas encore annoncée.</p>'
+        chips = P.lineup_html(sys.modules[__name__], f)
         acc = "".join(f"<li>{esc(a)}</li>" for a in (f.get("access") or [])) or "<li>Voir le site officiel.</li>"
         tips = "".join(f"<li>{esc(a)}</li>" for a in (f.get("tips") or [])) or "<li>Rien de particulier à signaler.</li>"
         src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in (f.get("sources") or []))
@@ -1332,7 +1357,7 @@ def build(fests):
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}
 </ul>
 {('<p class="small">Fréquentation : ' + esc(f.get("visiteurs_note") or "") + '</p>') if f.get("visiteurs") else ""}'''
-        actions = f'''<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}"><span class="ico-swap">{ic("share")}{ic("check")}</span><span class="lbl">Partager</span></button><span class="small share-msg" aria-live="polite"></span></p>'''
+        actions = f'''<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><a class="btn ghost" href="comparer.html?f={f["slug"]}" rel="nofollow">{ic("comparer")}Comparer</a><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}"><span class="ico-swap">{ic("share")}{ic("check")}</span><span class="lbl">Partager</span></button><span class="small share-msg" aria-live="polite"></span></p>'''
         if f.get("iso"):
             (OUT / f'{f["slug"]}.ics').write_text(ics(f), encoding="utf-8", newline="")
         px_big, px_note = prix_coupe(f)
@@ -1365,7 +1390,7 @@ def build(fests):
         barre = (f'<div class="barre" hidden><span><b>{esc(px_big)}</b><small>{esc(px_note or "")}</small></span><a class="btn" href="{esc(official)}" target="_blank" '
                  f'rel="noopener" data-goatcounter-click="barre-{f["slug"]}">Billetterie{EXT}</a></div>\n') if official else ""
         p += f'''<main id="contenu" class="wrap fiche">
-<div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
+<div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="explorer.html">Festivals</a> › <span>{esc(f["name"])}</span></nav>
 <p class="kicker"><span class="k-type">{esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</span>{"".join(genre_html(g) for g in (f.get("genres") or [])[:3])}</p>
 <div class="fiche-top">
 <h1>{esc(f.get("nom_seo") or f["name"])}{(' <span class="an">' + f["iso"][0][:4] + '</span>') if f.get("iso") and f["iso"][0][:4] not in (f.get("nom_seo") or f["name"]) else ""}</h1>
@@ -1423,12 +1448,16 @@ def build(fests):
 <p class="budget-total" aria-live="polite"></p></section>
 <section class="box"><h2>Autres festivals à découvrir</h2><ul class="rel">{voisins}</ul>
 {voir_aussi(f, defs)}</section>
-<section class="box"><h2>Sources</h2><ul class="src">{src}</ul><p class="small">Mis à jour le {date_fr(LASTMOD[f["slug"]])}.</p></section>
+<section class="box" id="sources"><h2>Fiabilité et sources</h2>{P.fiabilite_html(sys.modules[__name__], f, LASTMOD[f["slug"]])}<ul class="src">{src}</ul><p class="small">Mis à jour le {date_fr(LASTMOD[f["slug"]])}. <a href="a-propos.html">Comment lire ces statuts</a></p></section>
 </main>
-{barre}{foot()}<script src="script.js?v={JS_V}"></script>
+{barre}{foot()}
 </body></html>
 '''
         (OUT / f'{f["slug"]}.html').write_text(p, encoding="utf-8")
+
+    for f in fests:
+        if not f.get("iso"):
+            (OUT / f'{f["slug"]}.ics').unlink(missing_ok=True)
 
     for d in defs:
         (OUT / f'{d["slug"]}.html').write_text(group_page(d, defs, fests), encoding="utf-8")
@@ -1437,7 +1466,7 @@ def build(fests):
     build_guide(fests)
     if NEWSLETTER_ACTION:
         build_inscription()
-        build_ma_liste(fests)
+    P.ecrire(sys.modules[__name__], fests, defs)
     build_404(fests)
     # Fichiers propres à GitHub Pages : pas de traitement Jekyll, et le domaine personnel s'il est choisi.
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
@@ -1461,7 +1490,7 @@ def build(fests):
     def lm(d):
         return f"<lastmod>{d}</lastmod>" if d else ""
     plus_recent = max(LASTMOD.values())
-    pages = [("", plus_recent), (GUIDE_SLUG, None)]
+    pages = [("", plus_recent), ("explorer.html", plus_recent), ("artistes.html", plus_recent), ("guide-festival.html", None), (GUIDE_SLUG, None), ("a-propos.html", None)]
     pages += [(f'{d["slug"]}.html', max(LASTMOD[x["slug"]] for x in d["list"])) for d in defs]
     pages += [(f'{f["slug"]}.html', LASTMOD[f["slug"]]) for f in fests]
     pages += [(x, None) for x in LEGAL_PAGES]
@@ -1477,7 +1506,11 @@ def build(fests):
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
 ## Pages principales
-- [Tous les festivals]({BASE_URL}/): liste complète, recherche par nom, ville, mois, région et style
+- [Accueil]({BASE_URL}/): prochains festivals, carte, styles
+- [Explorer]({BASE_URL}/explorer.html): liste complète avec filtres (style, date, prix, région, camping, distance) et carte
+- [Artistes]({BASE_URL}/artistes.html): dans quels festivals un artiste est annoncé
+- [Guide pratique]({BASE_URL}/guide-festival.html): budget, camping, transport, équipement, accessibilité
+- [À propos et méthode]({BASE_URL}/a-propos.html): sources, sens des statuts, contact
 - [Guide sécurité festival]({BASE_URL}/{GUIDE_SLUG}): billets et revente, fouilles, bruit, chaleur, secours, avec sources officielles
 - [Plan du site (sitemap)]({BASE_URL}/sitemap.xml): une page par festival, au format {BASE_URL}/<slug>.html
 - [Conditions d'utilisation]({BASE_URL}/conditions-utilisation.html)
@@ -1491,9 +1524,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 """ + "".join(f"- [{f['name']}]({BASE_URL}/{f['slug']}.html): {f.get('city','')}, {f.get('dates') or 'Dates à confirmer'}\n" for f in fests)
     (OUT / "llms.txt").write_text(llms, encoding="utf-8")
     (OUT / "favicon.svg").write_text(FAVICON, encoding="utf-8")
-    (OUT / "fond-hero.svg").write_text(scene_svg(), encoding="utf-8")
-    (OUT / "motif.svg").write_text(motif_svg(), encoding="utf-8")
-    (OUT / "trame.svg").write_text(trame_svg(), encoding="utf-8")
     og = Path(__file__).parent / "og-image.png"  # image de partage : source dans og-image.html
     if og.exists() and og.resolve() != (OUT / "og-image.png").resolve():
         shutil.copy(og, OUT / "og-image.png")
@@ -1527,10 +1557,10 @@ def build_guide(fests):
     desc = "Éviter les faux billets, passer les fouilles, protéger ses oreilles, tenir sous la chaleur : les règles officielles et les bons réflexes avant un festival."
     ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{BASE_URL}/"},
-        {"@type": "ListItem", "position": 2, "name": "Guide sécurité festival", "item": url}]}, ensure_ascii=False) + "</script>\n"
+        {"@type": "ListItem", "position": 2, "name": "Guide sécurité festival", "item": url}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": "Guide sécurité festival",
         "description": desc, "inLanguage": "fr-FR", "author": {"@type": "Person", "name": EDITEUR}, "publisher": {"@type": "Organization", "name": SITE},
-        "mainEntityOfPage": url}, ensure_ascii=False) + "</script>\n"
+        "mainEntityOfPage": url}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     p = head(title, desc, url, ld)
     p += f'''<main id="contenu" class="wrap fiche guide">
 <div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>Guide sécurité festival</span></nav>
@@ -1608,28 +1638,6 @@ def build_guide(fests):
 {foot()}</body></html>
 '''
     (OUT / GUIDE_SLUG).write_text(p, encoding="utf-8")
-
-
-def build_ma_liste(fests):
-    """Page « Ma liste » : festivals gardés avec le cœur. La liste ne quitte jamais le navigateur (localStorage),
-    aucun compte, aucun envoi. Hors sitemap et en noindex : son contenu dépend de chaque visiteur."""
-    data = [{"s": f["slug"], "n": f["name"], "d": f.get("dates") or "Dates à confirmer", "c": f.get("city") or "",
-             "i": (f.get("iso") or [""])[0]} for f in fests]
-    p = head(f"Ma liste | {SITE}", "Les festivals que tu as gardés sur FestiGuide.", f"{BASE_URL}/ma-liste.html",
-             '<meta name="robots" content="noindex">\n')
-    p += f'''<main id="contenu" class="wrap legal ma-liste">
-<h1>Ma liste</h1>
-<p class="lead">Les festivals que tu as gardés avec le cœur, du plus proche au plus lointain.</p>
-<ul class="fav-list" aria-live="polite"></ul>
-<div class="fav-vide" hidden><p>Ta liste est vide. Sur l'accueil ou sur une fiche, touche le cœur d'un festival pour le garder ici.</p>
-<p><a class="btn" href="index.html">Voir les festivals</a></p></div>
-<p class="small">La liste est enregistrée seulement dans ce navigateur, sur cet appareil : rien n'est envoyé à {SITE}. Elle disparaît si tu effaces les données du site.</p>
-</main>
-<script type="application/json" id="fav-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
-{foot()}<script src="script.js?v={JS_V}"></script>
-</body></html>
-'''
-    (OUT / "ma-liste.html").write_text(p, encoding="utf-8")
 
 
 def build_inscription():
@@ -2495,7 +2503,6 @@ var FG = (function () {
   return { morph: morph, pulse: pulse, elastique: elastique };
 })();
 FG.elastique(document.querySelector('.months'), 'x');
-FG.elastique(document.querySelector('.fav-list'), 'y');
 
 // Inscription à l'alerte : réponse immédiate (moins de 400 ms) pendant que la page de Brevo charge.
 document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
@@ -2539,111 +2546,6 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   });
 })();
 
-(function () {
-  var q = document.getElementById('q');
-  if (!q) return;
-  var mois = document.getElementById('mois');
-  var region = document.getElementById('region');
-  var genre = { value: '' }, type = { value: '' }; // choisis avec les boutons sous le bandeau
-  var tri = { value: 'date' }; // « proche » avec le bouton « Près de chez moi »
-  var grid = document.getElementById('grid');
-  var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
-  var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
-  var tcs = Array.prototype.slice.call(document.querySelectorAll('.tc'));
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  var count = document.getElementById('count');
-  var empty = document.getElementById('empty');
-  var reset = document.getElementById('reset');
-  function norm(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
-  var PAS = 24, max = PAS, ordre = cards, plus = document.getElementById('plus'), voir = document.getElementById('voir');
-  function apply() { max = PAS; rendu(); }
-  function rendu() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, n = 0;
-    ordre.forEach(function (c) {
-      var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
-               (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
-               (!r || c.dataset.region === r) &&
-               (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
-               (!t || c.dataset.type === t);
-      c.hidden = !ok || n >= max; // les premiers seulement, la suite avec le bouton
-      if (ok) n++;
-    });
-    mts.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.m === m ? 'true' : 'false'); });
-    gcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.g === g ? 'true' : 'false'); });
-    tcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.t === t ? 'true' : 'false'); });
-    count.textContent = n + (n > 1 ? ' festivals' : ' festival');
-    empty.hidden = n !== 0;
-    plus.parentNode.hidden = n <= max;
-    plus.textContent = 'Afficher plus de festivals (' + Math.max(0, n - max) + ' restants)';
-    voir.textContent = n ? 'Voir ' + n + (n > 1 ? ' festivals' : ' festival') : 'Aucun résultat';
-  }
-  function sortCards() {
-    var k = tri.value;
-    var list = cards.slice().sort(function (a, b) {
-      if (k === 'date') return a.dataset.d - b.dataset.d;
-      if (k === 'proche' && here) return (a.dataset.km - b.dataset.km) || (a.dataset.d - b.dataset.d);
-      return a.dataset.i - b.dataset.i;
-    });
-    list.forEach(function (c) { grid.appendChild(c); });
-    ordre = list; apply();
-  }
-  var geoBtn = document.getElementById('geo'), geoMsg = document.getElementById('geo-msg'), here = null;
-  function say(t) { geoMsg.textContent = t || geoMsg.dataset.def; }
-  function dist(a, b, c, d) {
-    var r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2);
-    return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y));
-  }
-  function locate() {
-    if (here) { tri.value = 'proche'; geoBtn.setAttribute('aria-pressed', 'true'); sortCards(); return; }
-    if (!navigator.geolocation) { tri.value = 'date'; sortCards(); say('Ton navigateur ne permet pas la localisation. Tu peux filtrer par région à la place.'); return; }
-    geoBtn.disabled = true; say('Localisation en cours…');
-    navigator.geolocation.getCurrentPosition(function (p) {
-      here = [p.coords.latitude, p.coords.longitude];
-      cards.forEach(function (c) {
-        var s = c.querySelector('.km');
-        if (!c.dataset.lat) { c.dataset.km = 1e9; return; }
-        var d = dist(here[0], here[1], +c.dataset.lat, +c.dataset.lon);
-        c.dataset.km = d;
-        s.textContent = 'à ' + (d < 10 ? Math.max(1, Math.round(d)) : Math.round(d / 5) * 5) + ' km';
-        s.hidden = false;
-      });
-      geoBtn.disabled = false; geoBtn.setAttribute('aria-pressed', 'true');
-      tri.value = 'proche'; sortCards();
-      say('Classés du plus proche au plus loin de toi, à vol d\'oiseau. Ta position reste sur ton appareil : elle n\'est ni envoyée ni enregistrée.');
-    }, function () {
-      geoBtn.disabled = false;
-      if (tri.value === 'proche') tri.value = 'date';
-      sortCards();
-      say('Localisation refusée ou indisponible. Tu peux filtrer par région à la place.');
-    }, { timeout: 10000, maximumAge: 600000 });
-  }
-  plus.addEventListener('click', function () {
-    var avant = cards.filter(function (c) { return !c.hidden; }).length;
-    max += PAS; rendu();
-    var suite = ordre.filter(function (c) { return !c.hidden; })[avant];
-    if (suite) suite.querySelector('a').focus({ preventScroll: true });
-  });
-  document.getElementById('recherche').addEventListener('submit', function (e) {
-    e.preventDefault(); if (document.activeElement) document.activeElement.blur();
-    document.getElementById('liste').scrollIntoView();
-  });
-  geoBtn.addEventListener('click', function () {
-    if (geoBtn.getAttribute('aria-pressed') === 'true') { geoBtn.setAttribute('aria-pressed', 'false'); tri.value = 'date'; sortCards(); say(''); return; }
-    locate();
-  });
-  mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
-  gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
-  tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
-  [q, mois, region].forEach(function (el) {
-    el.addEventListener('input', apply);
-    el.addEventListener('change', apply);
-  });
-  if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; apply();
-  });
-  apply();
-})();
-
 // Fiche sur téléphone : la barre du bas apparaît quand le bloc prix n'est plus à l'écran.
 (function () {
   var b = document.querySelector('.barre'), p = document.querySelector('.passe-billet');
@@ -2673,33 +2575,13 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       var on = l.indexOf(b.dataset.slug) > -1;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       var t = b.querySelector('.fav-lbl');
-      if (t && t.textContent !== (on ? 'Dans ma liste' : 'Ajouter à ma liste')) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
-      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('.nom').textContent : ''));
+      if (t) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste'; // sur une carte, le nom fixe du bouton + aria-pressed suffisent
     });
     document.querySelectorAll('.fav-n').forEach(function (n) {
       var avant = n.textContent;
       n.textContent = l.length; n.hidden = !l.length;
       if (avant !== '' && avant !== String(l.length)) { n.classList.remove('bump'); void n.offsetWidth; n.classList.add('bump'); }
     });
-    rendre(l);
-  }
-  function rendre(l) {
-    var ul = document.querySelector('.fav-list'), src = document.getElementById('fav-data');
-    if (!ul || !src) return;
-    var data = JSON.parse(src.textContent), par = {};
-    data.forEach(function (f) { par[f.s] = f; });
-    var items = l.map(function (s) { return par[s]; }).filter(Boolean)
-      .sort(function (a, b) { return (a.i || '9999') < (b.i || '9999') ? -1 : 1; });
-    ul.innerHTML = '';
-    items.forEach(function (f) {
-      var li = document.createElement('li'), a = document.createElement('a'), m = document.createElement('span'), x = document.createElement('button');
-      a.href = f.s + '.html'; a.textContent = f.n;
-      m.className = 'small'; m.textContent = f.d + (f.c ? ' · ' + f.c : '');
-      x.type = 'button'; x.className = 'fav-suppr'; x.textContent = 'Retirer'; x.setAttribute('aria-label', 'Retirer ' + f.n + ' de ma liste');
-      x.addEventListener('click', function () { ecrire(lire().filter(function (s) { return s !== f.s; })); maj(); });
-      li.appendChild(a); li.appendChild(m); li.appendChild(x); ul.appendChild(li);
-    });
-    document.querySelector('.fav-vide').hidden = items.length > 0;
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('.fav');
@@ -2713,6 +2595,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     if (i < 0) FG.pulse(b);
   });
   addEventListener('storage', function (e) { if (e.key === KEY) maj(); });
+  addEventListener('fg-liste', maj);
   addEventListener('pageshow', maj);
   maj();
 })();
@@ -2889,202 +2772,10 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
 })();
 '''
 
-def scene_svg():
-    """Décor du bandeau : site de festival à la tombée de la nuit (dessin original, déterministe, sans personnage).
-    Pensé pour être recadré par le centre (background-size: cover dans une bande en bas du bandeau) :
-    la grande scène est au milieu et reste visible sur téléphone ; grande roue et chapiteau l'encadrent,
-    les tours, arbres et fanions des bords n'apparaissent que sur les écrans larges."""
-    import math, random
-    r = random.Random(11)
-    W, H = 2000, 260
-    C = W // 2
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice">']
-
-    def hill(base, a1, w1, p1, a2, w2, p2):
-        return lambda x: base + a1 * math.sin(x / w1 + p1) + a2 * math.sin(x / w2 + p2)
-
-    def fill_hill(f, color, op):
-        pts = "L".join(f"{x} {f(x):.1f}" for x in range(0, W + 1, 20))
-        return f'<path d="M0 {H}L{pts}L{W} {H}Z" fill="{color}" opacity="{op}"/>'
-
-    def truss(x0, y0, x1, y1, w, col, op, sw=1.3):
-        """Poutre en treillis entre deux points (deux membrures + croisillons)."""
-        L = math.hypot(x1 - x0, y1 - y0)
-        ux, uy = (x1 - x0) / L, (y1 - y0) / L
-        nx, ny = -uy * w / 2, ux * w / 2
-        a = (x0 + nx, y0 + ny, x1 + nx, y1 + ny)
-        b = (x0 - nx, y0 - ny, x1 - nx, y1 - ny)
-        d = f"M{a[0]:.1f} {a[1]:.1f}L{a[2]:.1f} {a[3]:.1f}M{b[0]:.1f} {b[1]:.1f}L{b[2]:.1f} {b[3]:.1f}"
-        n = max(2, int(L / w))
-        for k in range(n):
-            t0, t1 = k / n, (k + 1) / n
-            p = (a, b) if k % 2 == 0 else (b, a)
-            d += (f"M{p[0][0] + (p[0][2] - p[0][0]) * t0:.1f} {p[0][1] + (p[0][3] - p[0][1]) * t0:.1f}"
-                  f"L{p[1][0] + (p[1][2] - p[1][0]) * t1:.1f} {p[1][1] + (p[1][3] - p[1][1]) * t1:.1f}")
-        return f'<path d="{d}" stroke="{col}" stroke-width="{sw}" fill="none" opacity="{op}"/>'
-
-    far = hill(176, 12, 170, 0.4, 6, 63, 1.7)
-    mid = hill(206, 7, 210, 2.6, 4, 77, 0.3)
-    near = hill(238, 5, 260, 1.1, 3, 95, 2.2)
-    ink = "#3a1234"
-
-    # étoiles discrètes dans le haut du ciel (hors du soleil)
-    stars = ['<g fill="#ffe9f1">']
-    for _ in range(70):
-        x, y = r.uniform(0, W), r.uniform(8, 120)
-        if abs(x - C) < 330 and y > 40:
-            continue
-        stars.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(.7, 1.6):.1f}" opacity="{r.uniform(.25, .7):.2f}"/>')
-    stars.append('</g>')
-    out.append("".join(stars))
-
-    sx, sy = C, 96  # axe et toit de la grande scène
-    # soleil couchant en aplat derrière la grande scène (ni dégradé ni halo, demandé le 11/12/2026)
-    out.append(f'<circle cx="{C}" cy="{H * .74:.0f}" r="165" fill="#a13a5f"/>')
-
-    out.append(fill_hill(far, "#8a2e5e", .55))
-
-    # arbres sur la colline du milieu, hors du centre (scène, roue, chapiteau)
-    trees = ['<g fill="#4a1640" opacity=".9">']
-    for x in range(20, W, 1):
-        if r.random() > .016 or 560 < x < 1480:
-            continue
-        y = mid(x) + 3
-        h = r.randint(22, 40)
-        trees.append(f'<path d="M{x - 1.6:.1f} {y:.0f}V{y - h * .45:.0f}h3.2V{y:.0f}Z"/>')
-        for _ in range(3):
-            cx = x + r.uniform(-h * .22, h * .22)
-            cy = y - h * .55 - r.uniform(0, h * .35)
-            trees.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{h * r.uniform(.24, .34):.1f}"/>')
-    trees.append('</g>')
-    out.append("".join(trees))
-
-    out.append(fill_hill(mid, "#561a49", .95))
-
-    # tours de régie (écrans larges seulement)
-    for tx in (430, 1570):
-        ty = mid(tx) + 3
-        out.append(truss(tx, ty, tx, ty - 92, 8, ink, .85))
-        out.append(f'<rect x="{tx - 11}" y="{ty - 104:.0f}" width="22" height="12" fill="{ink}" opacity=".9"/>')
-        out.append(f'<circle cx="{tx - 5}" cy="{ty - 98:.0f}" r="2.4" fill="#fff4f8"/><circle cx="{tx + 5}" cy="{ty - 98:.0f}" r="2.4" fill="#fff4f8"/>')
-
-    # fanions sur mâts aux deux extrémités
-    for fx in (150, 1850):
-        fy = mid(fx) + 3
-        out.append(f'<path d="M{fx} {fy:.0f}V{fy - 70:.0f}" stroke="{ink}" stroke-width="2.4" opacity=".85"/>'
-                   f'<path d="M{fx} {fy - 70:.0f}l22 6l-22 6Z" fill="#f3a0b8" opacity=".8"/>')
-
-    # chapiteau à droite de la scène
-    cx0, base = 1300, mid(1300) + 4
-    tw, th = 170, 58
-    left, right = cx0 - tw / 2, cx0 + tw / 2
-    eave = base - th * .42
-    out.append(f'<g fill="{ink}" opacity=".95">'
-               f'<path d="M{left:.0f} {base:.0f}V{eave:.0f}Q{cx0 - 50:.0f} {eave - 6:.0f} {cx0 - 26:.0f} {base - th:.0f}'
-               f'L{cx0 + 26:.0f} {base - th:.0f}Q{cx0 + 50:.0f} {eave - 6:.0f} {right:.0f} {eave:.0f}V{base:.0f}Z"/>'
-               f'<path d="M{cx0 - 26} {base - th:.0f}V{base - th - 20:.0f}M{cx0 + 26} {base - th:.0f}V{base - th - 20:.0f}" stroke="{ink}" stroke-width="2.4"/>'
-               f'</g><path d="M{cx0 - 26} {base - th - 20:.0f}l13 4l-13 4ZM{cx0 + 26} {base - th - 20:.0f}l13 4l-13 4Z" fill="#ff5f52" opacity=".75"/>')
-    out.append("".join(f'<path d="M{left + i * tw / 6:.0f} {eave:.0f}q{tw / 12:.1f} 9 {tw / 6:.1f} 0" stroke="#f3a0b8" stroke-width="1.6" fill="none" opacity=".6"/>' for i in range(6)))
-    out.append(f'<rect x="{cx0 - 16}" y="{base - 26:.0f}" width="32" height="26" fill="#ffcf8a" opacity=".55"/>')
-
-    # grande roue à gauche de la scène, nacelles éclairées
-    cx, cy, rad = 714, 122, 62
-    wheel = [f'<g stroke="{ink}" fill="none" opacity=".95" stroke-width="2.6">',
-             f'<circle cx="{cx}" cy="{cy}" r="{rad}"/><circle cx="{cx}" cy="{cy}" r="{rad * .5:.0f}" stroke-width="1.4"/>']
-    for k in range(16):
-        a = math.radians(k * 22.5)
-        wheel.append(f'<path d="M{cx} {cy}L{cx + rad * math.cos(a):.1f} {cy + rad * math.sin(a):.1f}" stroke-width="1.2"/>')
-    wheel.append(f'<path d="M{cx} {cy}L{cx - 36} {mid(cx - 36) + 4:.0f}M{cx} {cy}L{cx + 36} {mid(cx + 36) + 4:.0f}" stroke-width="4"/>')
-    wheel.append('</g><g>')
-    for k in range(16):
-        a = math.radians(k * 22.5 + 11)
-        x, y = cx + rad * math.cos(a), cy + rad * math.sin(a)
-        wheel.append(f'<rect x="{x - 4:.1f}" y="{y:.1f}" width="8" height="7.5" rx="2" fill="{ink}"/>'
-                     f'<circle cx="{x:.1f}" cy="{y + 3.5:.1f}" r="1.6" fill="#ffd98f" opacity=".9"/>')
-    wheel.append('</g>')
-    out.append("".join(wheel))
-
-    # grande scène au centre : plancher, tours en treillis, toit, enceintes suspendues, écran
-    deck = mid(sx) + 3
-    L, R, top = sx - 190, sx + 190, sy
-    out.append(f'<g fill="{ink}"><path d="M{L - 14} {deck:.0f}V{deck - 20:.0f}H{R + 14}V{deck:.0f}Z"/>'
-               f'<path d="M{L - 24} {top + 8}L{sx} {top - 16}L{R + 24} {top + 8}V{top + 18}H{L - 24}Z"/></g>')
-    out.append(f'<rect x="{sx - 96}" y="{top + 38}" width="192" height="{deck - top - 64:.0f}" fill="#c2507f" opacity=".75"/>')
-    out.append(f'<rect x="{sx - 96}" y="{top + 38}" width="192" height="{deck - top - 64:.0f}" fill="none" stroke="#ffd0df" stroke-width="1.2" opacity=".5"/>')
-    out.append(truss(L, deck - 20, L, top + 18, 11, ink, 1, 1.6))
-    out.append(truss(R, deck - 20, R, top + 18, 11, ink, 1, 1.6))
-    out.append(truss(L, top + 23, R, top + 23, 9, ink, .9, 1.4))
-    for ax in (L + 28, R - 28):
-        arr = [f'<g fill="{ink}">']
-        for k in range(8):
-            w = 19 - k * .5
-            arr.append(f'<rect x="{ax - w / 2 + (k * k * .14) * (1 if ax < sx else -1):.1f}" y="{top + 30 + k * 7.2:.1f}" width="{w:.1f}" height="6.4" rx="1"/>')
-        arr.append('</g>')
-        out.append("".join(arr))
-    out.append("".join(f'<circle cx="{L + 22 + i * 24.4:.1f}" cy="{top + 28}" r="2.3" fill="#fff4f8"/>' for i in range(15)))
-
-    out.append(fill_hill(near, "#33102e", .96))
-
-    # guirlande d'ampoules au premier plan
-    poles = [0, 340, 760, 1240, 1660, 2000]
-    g = ['<g>']
-    for x in poles:
-        g.append(f'<path d="M{x} {near(x) + 6:.0f}V{near(x) - 54:.0f}" stroke="#2a0b26" stroke-width="3.4"/>')
-    for i in range(len(poles) - 1):
-        x0, x1 = poles[i], poles[i + 1]
-        y0, y1 = near(x0) - 54, near(x1) - 54
-        mx, my = (x0 + x1) / 2, max(y0, y1) + 30
-        g.append(f'<path d="M{x0} {y0:.0f}Q{mx:.0f} {my:.0f} {x1} {y1:.0f}" stroke="#2a0b26" stroke-width="1.4" fill="none"/>')
-        n = int((x1 - x0) / 34)
-        for k in range(1, n):
-            u = k / n
-            x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u ** 2 * x1
-            y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u ** 2 * y1
-            g.append(f'<circle cx="{x:.1f}" cy="{y + 5:.1f}" r="2.6" fill="#fff1c9"/>')
-    g.append('</g>')
-    out.append("".join(g))
-    out.append('</svg>')
-    return "".join(out)
-
-
-def trame_svg():
-    """Soleil en trame de points (halftone) du bandeau, comme une affiche sérigraphiée.
-    Grille décalée ; le rayon de chaque point suit la lumière, forte au centre, nulle au bord."""
-    import math
-    S, cell = 640, 14
-    c = S / 2
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {S} {S}"><g fill="#f3a0b8">']
-    for j in range(S // cell + 1):
-        y = j * cell
-        off = cell / 2 if j % 2 else 0
-        for i in range(S // cell + 1):
-            x = i * cell + off
-            d = math.hypot(x - c, y - c) / c
-            if d >= 1:
-                continue
-            light = (1 - d) ** 0.85
-            rad = light * cell * 0.5
-            if rad < 0.7:
-                continue
-            out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rad:.1f}"/>')
-    out.append("</g></svg>")
-    return "".join(out)
-
-
-def motif_svg():
-    """Motif discret (étoiles, ronds, notes) répété en fond de page."""
-    star = lambda cx, cy, s, c, o: (f'<path d="M{cx} {cy - s}l{s * .28:.1f} {s * .72:.1f} {s * .72:.1f} {s * .28:.1f}-{s * .72:.1f} {s * .28:.1f}-{s * .28:.1f} {s * .72:.1f}-{s * .28:.1f}-{s * .72:.1f}-{s * .72:.1f}-{s * .28:.1f} {s * .72:.1f}-{s * .28:.1f}z" fill="{c}" opacity="{o}"/>')
-    note = lambda x, y, c, o: (f'<g fill="{c}" stroke="{c}" opacity="{o}"><ellipse cx="{x}" cy="{y}" rx="6" ry="4.5" stroke="none" transform="rotate(-20 {x} {y})"/><path d="M{x + 5} {y - 1}V{y - 22}l9 4" fill="none" stroke-width="2.2" stroke-linecap="round"/></g>')
-    return ('<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">'
-            + star(40, 44, 14, "#234b57", .07) + star(190, 120, 10, "#17323b", .09) + star(100, 210, 12, "#c4161c", .16)
-            + '<circle cx="150" cy="40" r="6" fill="#17323b" opacity=".08"/><circle cx="30" cy="150" r="4" fill="#234b57" opacity=".08"/><circle cx="225" cy="225" r="7" fill="#c4161c" opacity=".14"/>'
-            + note(210, 50, "#234b57", .07) + note(60, 120, "#17323b", .08) + note(170, 200, "#234b57", .06)
-            + '</svg>')
-
-
 # Empreintes ajoutées aux liens : le navigateur recharge le fichier dès qu'il change.
-FOND_V = hashlib.md5((scene_svg() + motif_svg() + trame_svg()).encode("utf-8")).hexdigest()[:8]
-CSS = CSS.replace("@@FOND@@", FOND_V)
+_ici = Path(__file__).parent
+CSS = CSS.strip() + "\n" + (_ici / "plateforme.css").read_text(encoding="utf-8")
+JS = JS.strip() + "\n" + (_ici / "commun.js").read_text(encoding="utf-8")
 CSS_V = hashlib.md5(CSS.strip().encode("utf-8")).hexdigest()[:8]
 JS_V = hashlib.md5(JS.strip().encode("utf-8")).hexdigest()[:8]
 
@@ -3094,4 +2785,9 @@ if __name__ == "__main__":
     fests = build(data)
     (OUT / "style.css").write_text(CSS.strip() + "\n", encoding="utf-8")
     (OUT / "script.js").write_text(JS.strip() + "\n", encoding="utf-8")
+    # Fins de ligne identiques sous Windows et Linux (les .ics restent en CRLF, c'est leur norme)
+    for f in [*OUT.glob("*.html"), *OUT.glob("*.js"), *OUT.glob("*.css"), *OUT.glob("*.svg"), *OUT.glob("*.txt"), OUT / "sitemap.xml", OUT / "CNAME", Path(__file__).parent / "lastmod.json"]:
+        o = f.read_bytes() if f.exists() else b""
+        if b"\r\n" in o:
+            f.write_bytes(o.replace(b"\r\n", b"\n"))
     print(f"{len(fests)} fiches générées dans {OUT}")
