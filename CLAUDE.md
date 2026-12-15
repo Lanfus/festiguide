@@ -66,6 +66,8 @@ Cette règle prime sur la consigne « ne modifie pas les dates, tarifs ni line-u
 
 ## Identité visuelle
 
+**Rouge à la place du menthe (15/12/2026, demandé par Florent : « enlève le menthe et met une couleur rouge »)** : partout où les notes plus bas parlent de menthe `#3ee6a8` ou de vert `#0a6b4a`, c'est maintenant rouge `#ff5f52` (`--pop`, sur fond foncé) et `#c4161c` (`--pop-d`, sur fond clair ; `#ff7b70` en mode sombre). Le fond de la carte `--terre` est plus foncé que le bandeau, sinon les points rouges ne se voient pas. Essayé puis annulé le même jour : tout en noir et blanc.
+
 **Palette « pétrole » (15/12/2026, demandée par Florent : « change la couleur rosé violet en quelque chose de moins flashy »)**, remplace la palette vin décrite juste après : bleu pétrole `#234b57` (accent, bandeau, liens, boutons), pétrole nuit `#17323b` (`--plum`, survol, bloc prix), carte `#356874`, menthe `#3ee6a8` sur fond foncé et vert `#0a6b4a` sur fond clair (réservés aux prix), crème `#fbf8f4`. Ne pas remettre de bordeaux ni de violet.
 
 **Mode clair / sombre (15/12/2026, demandé par Florent)** : `data-theme` sur `<html>`, posé par `THEME_JS` dans l'en-tête de chaque page (réglage de l'appareil par défaut, puis choix du bouton gardé dans `localStorage` « fg-theme »). Toute nouvelle couleur passe par une variable définie dans `:root` ET dans `html[data-theme=dark]`. `--accent` et `--plum` servent au texte et aux traits ; pour un fond coloré sous du texte blanc, utiliser `--f-btn`, `--f-actif`, `--f-passe`, `--f-prix`, `--f-prog`. Les affiches et logos gardent un fond blanc dans les deux modes.

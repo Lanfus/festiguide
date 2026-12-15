@@ -989,7 +989,7 @@ def group_page(d, defs, fests):
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 <rect width="64" height="64" rx="14" fill="#234b57"/>
-<path d="M32 10l5.5 16.5L54 32l-16.5 5.5L32 54l-5.5-16.5L10 32l16.5-5.5z" fill="#3ee6a8"/>
+<path d="M32 10l5.5 16.5L54 32l-16.5 5.5L32 54l-5.5-16.5L10 32l16.5-5.5z" fill="#ff5f52"/>
 </svg>
 """
 
@@ -1908,8 +1908,8 @@ def build_legal(nb):
 
 CSS = r'''
 @font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fbf8f4;--card:#fff;--ink:#2b2623;--muted:#675e57;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#3ee6a8;--pop-d:#0a6b4a;--line:#e8e0d7;--line-d:#cfc3b8;--ok:#127a4a;--warn:#8a5200;--brand:#234b57;--ink2:#4a423c;--doux:#eef1ef;--bulle:#fbf8f4;--focus:rgba(23,50,59,.35);--hero:#234b57;--terre:#356874;--f-btn:#234b57;--f-btn-h:#17323b;--f-actif:#17323b;--f-passe:#234b57;--f-prix:#17323b;--f-prog:#2c5b68;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
-html[data-theme=dark]{color-scheme:dark;--bg:#15252c;--card:#1d323b;--ink:#eef3f2;--ink2:#d3dddd;--muted:#a9babd;--accent:#93c9d6;--accent-d:#b5dde6;--plum:#b5dde6;--pop-d:#3ee6a8;--line:#2d444e;--line-d:#456069;--ok:#6fd9a4;--warn:#f2bd68;--brand:#eef3f2;--doux:#26404a;--bulle:#1d323b;--focus:rgba(147,201,214,.55);--hero:#1c3d48;--terre:#2f606e;--f-btn:#2f6675;--f-btn-h:#3a7788;--f-actif:#3a7585;--f-passe:#285461;--f-prix:#1e424e;--f-prog:#2f616f}
+:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fbf8f4;--card:#fff;--ink:#2b2623;--muted:#675e57;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#ff5f52;--pop-d:#c4161c;--line:#e8e0d7;--line-d:#cfc3b8;--ok:#234b57;--warn:#8a5200;--brand:#234b57;--ink2:#4a423c;--doux:#eef1ef;--bulle:#fbf8f4;--focus:rgba(23,50,59,.35);--hero:#234b57;--terre:#17323b;--f-btn:#234b57;--f-btn-h:#17323b;--f-actif:#17323b;--f-passe:#234b57;--f-prix:#17323b;--f-prog:#2c5b68;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
+html[data-theme=dark]{color-scheme:dark;--bg:#15252c;--card:#1d323b;--ink:#eef3f2;--ink2:#d3dddd;--muted:#a9babd;--accent:#93c9d6;--accent-d:#b5dde6;--plum:#b5dde6;--pop-d:#ff7b70;--line:#2d444e;--line-d:#456069;--ok:#93c9d6;--warn:#f2bd68;--brand:#eef3f2;--doux:#26404a;--bulle:#1d323b;--focus:rgba(147,201,214,.55);--hero:#234b57;--terre:#152a32;--f-btn:#2f6675;--f-btn-h:#3a7788;--f-actif:#3a7585;--f-passe:#285461;--f-prix:#1e424e;--f-prog:#2f616f}
 html[data-theme=dark] .gd-classique{background:#8fb0ba}html[data-theme=dark] .gd-electro{background:#6f97ee}html[data-theme=dark] .gd-jazz{background:#c38f5c}html[data-theme=dark] .gd-rock{background:#e8604d}
 ::placeholder{color:var(--muted);opacity:1}.theme{display:none;width:40px;height:44px;margin:0 -10px 0 -8px;padding:0;border:0;background:none;color:var(--muted);cursor:pointer;border-radius:6px;touch-action:manipulation;transition:transform .12s var(--ease),color .15s var(--ease)}
 html[data-theme] .theme{display:inline-flex;align-items:center;justify-content:center}
@@ -2040,14 +2040,14 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .mt b{order:1;font-family:var(--display);font-size:1.6rem;font-weight:700;line-height:1;color:var(--ink)}
 .mt span{order:2;font-size:.78rem;color:var(--muted);text-transform:capitalize;margin-top:2px}
 .mt[aria-pressed=true],.mt[aria-pressed=true]:hover:not(:disabled){background:var(--f-actif)}
-.mt[aria-pressed=true] b{color:var(--pop)}
+.mt[aria-pressed=true] b{color:#fff}
 .mt[aria-pressed=true] span{color:#fff}
 .mt:disabled{opacity:.4;cursor:default}
 .tchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .tc{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease),transform .12s var(--ease)}
 .tc b{color:var(--muted);font-weight:400;font-size:.82em;margin-left:3px}
 .tc[aria-pressed=true]{background:var(--f-actif);border-color:var(--f-actif);color:#fff}
-.tc[aria-pressed=true] b{color:var(--pop)}
+.tc[aria-pressed=true] b{color:#fff}
 .tc:active{transform:scale(.97)}
 .gchips{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px}
 .gc{transition:color .15s var(--ease),border-color .15s var(--ease),transform .12s var(--ease);background:none;border:0;border-bottom:2px solid transparent;padding:8px 0 6px;color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer}
@@ -2228,7 +2228,7 @@ footer p{max-width:760px}
 .foot-nav a{color:var(--accent);text-decoration:none}
 .foot-copy{margin:0;font-size:.85rem}
 @media (hover:hover) and (pointer:fine){
-.hero .nl .btn:hover{background:#7af0c4}
+.hero .nl .btn:hover{background:#ff8379}
 .toc a:hover{color:var(--accent)}
 .top nav a:hover{color:var(--accent)}
 .mt:hover:not(:disabled){background:var(--doux)}
@@ -2292,7 +2292,7 @@ html.vt-retour::view-transition-old(root){z-index:2}
 /* confirmations : pulsation, icônes enchaînées avec un flou, élément qui grandit */
 .pulse{animation:pulse .6s var(--ease)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--pulse,rgba(35,75,87,.45))}35%{transform:scale(1.045)}100%{box-shadow:0 0 0 14px rgba(35,75,87,0);transform:scale(1)}}
-.hero .nl .btn.pulse{--pulse:rgba(62,230,168,.6)}
+.hero .nl .btn.pulse{--pulse:rgba(255,95,82,.6)}
 .ico-swap{display:inline-grid;vertical-align:-3px;margin-right:8px}
 .ico-swap>.i{grid-area:1/1;margin:0;transition:opacity .22s var(--ease),filter .22s var(--ease),transform .22s var(--ease)}
 .ico-swap>.i+.i,.ok .ico-swap>.i:first-child{opacity:0;filter:blur(4px);transform:scale(.6)}
@@ -2838,7 +2838,7 @@ def scene_svg():
                f'<path d="M{left:.0f} {base:.0f}V{eave:.0f}Q{cx0 - 50:.0f} {eave - 6:.0f} {cx0 - 26:.0f} {base - th:.0f}'
                f'L{cx0 + 26:.0f} {base - th:.0f}Q{cx0 + 50:.0f} {eave - 6:.0f} {right:.0f} {eave:.0f}V{base:.0f}Z"/>'
                f'<path d="M{cx0 - 26} {base - th:.0f}V{base - th - 20:.0f}M{cx0 + 26} {base - th:.0f}V{base - th - 20:.0f}" stroke="{ink}" stroke-width="2.4"/>'
-               f'</g><path d="M{cx0 - 26} {base - th - 20:.0f}l13 4l-13 4ZM{cx0 + 26} {base - th - 20:.0f}l13 4l-13 4Z" fill="#3ee6a8" opacity=".75"/>')
+               f'</g><path d="M{cx0 - 26} {base - th - 20:.0f}l13 4l-13 4ZM{cx0 + 26} {base - th - 20:.0f}l13 4l-13 4Z" fill="#ff5f52" opacity=".75"/>')
     out.append("".join(f'<path d="M{left + i * tw / 6:.0f} {eave:.0f}q{tw / 12:.1f} 9 {tw / 6:.1f} 0" stroke="#f3a0b8" stroke-width="1.6" fill="none" opacity=".6"/>' for i in range(6)))
     out.append(f'<rect x="{cx0 - 16}" y="{base - 26:.0f}" width="32" height="26" fill="#ffcf8a" opacity=".55"/>')
 
@@ -2931,8 +2931,8 @@ def motif_svg():
     star = lambda cx, cy, s, c, o: (f'<path d="M{cx} {cy - s}l{s * .28:.1f} {s * .72:.1f} {s * .72:.1f} {s * .28:.1f}-{s * .72:.1f} {s * .28:.1f}-{s * .28:.1f} {s * .72:.1f}-{s * .28:.1f}-{s * .72:.1f}-{s * .72:.1f}-{s * .28:.1f} {s * .72:.1f}-{s * .28:.1f}z" fill="{c}" opacity="{o}"/>')
     note = lambda x, y, c, o: (f'<g fill="{c}" stroke="{c}" opacity="{o}"><ellipse cx="{x}" cy="{y}" rx="6" ry="4.5" stroke="none" transform="rotate(-20 {x} {y})"/><path d="M{x + 5} {y - 1}V{y - 22}l9 4" fill="none" stroke-width="2.2" stroke-linecap="round"/></g>')
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">'
-            + star(40, 44, 14, "#234b57", .07) + star(190, 120, 10, "#17323b", .09) + star(100, 210, 12, "#0a6b4a", .16)
-            + '<circle cx="150" cy="40" r="6" fill="#17323b" opacity=".08"/><circle cx="30" cy="150" r="4" fill="#234b57" opacity=".08"/><circle cx="225" cy="225" r="7" fill="#0a6b4a" opacity=".14"/>'
+            + star(40, 44, 14, "#234b57", .07) + star(190, 120, 10, "#17323b", .09) + star(100, 210, 12, "#c4161c", .16)
+            + '<circle cx="150" cy="40" r="6" fill="#17323b" opacity=".08"/><circle cx="30" cy="150" r="4" fill="#234b57" opacity=".08"/><circle cx="225" cy="225" r="7" fill="#c4161c" opacity=".14"/>'
             + note(210, 50, "#234b57", .07) + note(60, 120, "#17323b", .08) + note(170, 200, "#234b57", .06)
             + '</svg>')
 
