@@ -241,6 +241,29 @@ def _groupes_points(places, r1, rn):
         del gr[b]
 
 
+def _polygones(d):
+    return [[tuple(map(float, p)) for p in re.findall(r"(-?[\d.]+) (-?[\d.]+)", m)] for m in d.split("M")[1:]]
+
+
+def _frontiere_belge():
+    """Points de la frontière France / Belgique : la partie du contour belge partagée avec le contour français
+    (tracé des pays, une seule ligne continue ; les provinces et départements, simplifiés à part, laissent des trous)."""
+    pays = _polygones(FRONTIERES["principaux"])
+    france = max(pays, key=len)
+    belgique = max((r for r in pays if r is not france), key=lambda r: -min(y for _, y in r))
+    commun = [k for k, p in enumerate(belgique) if p in set(france)]
+    return belgique[commun[0]:commun[-1] + 1] if commun else []
+
+
+def _dans(x, y, polys):
+    dedans = False
+    for r in polys:
+        for (x1, y1), (x2, y2) in zip(r, r[1:] + r[:1]):
+            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+                dedans = not dedans
+    return dedans
+
+
 def carte_html(fests):
     """Carte interactive du bandeau d'accueil, régénérée à chaque build à partir de festivals.json :
     frontières, départements, provinces et grandes villes (Natural Earth, domaine public, voir src/frontieres.py)
@@ -262,6 +285,9 @@ def carte_html(fests):
     cadre = (40, 14, 988, 984)
     fiches = [[f["name"], f.get("city") or "", f.get("dates") or "Dates à confirmer", f["slug"], prix_coupe(f)[0]] for _, _, f in places]
     groupes, calques = [], ""
+    ligne = _frontiere_belge()
+    # La frontière compte comme un obstacle : aucun nom de ville ne passe dessus
+    obstacles = [(x1 + (x2 - x1) * t / 4, y1 + (y2 - y1) * t / 4, 3) for (x1, y1), (x2, y2) in zip(ligne, ligne[1:]) for t in range(4)]
     # Deux dessins : points et noms plus gros sur petit écran, plus fins sur grand écran
     for cl, r1, rn, corps, villes in (("c-petit", 13, 24, 29, [v for v in FRONTIERES.get("villes", []) if v["n"] in VILLES_MOBILE]),
                                       ("c-grand", 8, 15, 18, FRONTIERES.get("villes", []))):
@@ -275,14 +301,33 @@ def carte_html(fests):
                     if len(ks) > 1 else f'<g class="c-pt" data-i="{n}"><circle cx="{x:.0f}" cy="{y:.0f}" r="{r1}"/></g>')
         cercles = [(x, y, rn if len(ks) > 1 else r1) for x, y, ks in gr]
         noms = "".join(f'<text x="{x:.0f}" y="{y:.0f}" text-anchor="{a}">{esc(n)}</text>'
-                       for n, x, y, a in _etiquettes_villes(villes, cercles, (cadre[0] + 4, cadre[1] + 4, cadre[2] - 4, cadre[3] - 4), corps))
+                       for n, x, y, a in _etiquettes_villes(villes, cercles + obstacles, (cadre[0] + 4, cadre[1] + 4, cadre[2] - 4, cadre[3] - 4), corps))
         calques += f'<g class="{cl}"><g class="c-villes" aria-hidden="true">{noms}</g><g class="c-points">{pts}</g></g>'
-    deps = "".join(f'<path d="{d["d"]}" data-n="{esc(d["n"])}{"" if d["c"] == "BE" else " (" + d["c"] + ")"}"/>'
-                   for d in FRONTIERES.get("departements", []))
+    provinces = [(d["n"], _polygones(d["d"])) for d in FRONTIERES.get("departements", []) if d["c"] == "BE"]
+
+    def province(x, y, f):
+        if f.get("country") != "Belgique":
+            return None
+        if f.get("region") == "Bruxelles-Capitale":  # trop petite sur la carte simplifiée pour s'y fier
+            return "Région de Bruxelles-Capitale"
+        for n, polys in provinces:
+            if "Bruxelles" not in n and _dans(x, y, polys):
+                return n
+        # bord de mer ou frontière simplifiée : la province au sommet le plus proche
+        return min(provinces, key=lambda p: min((a - x) ** 2 + (b - y) ** 2 for r in p[1] for a, b in r))[0]
+
+    # Nombre de fiches par département (numéro de src/departements.json) ou province belge (position sur la carte)
+    deps = ""
+    # Les plus petits en dernier (au-dessus) : sinon Bruxelles ou Paris sont couverts par leurs voisins
+    def taille(d):
+        pts = [p for r in _polygones(d["d"]) for p in r]
+        return (max(x for x, _ in pts) - min(x for x, _ in pts)) * (max(y for _, y in pts) - min(y for _, y in pts))
+    for d in sorted(FRONTIERES.get("departements", []), key=taille, reverse=True):
+        nb = sum(1 for x, y, f in places if (province(x, y, f) == d["n"] if d["c"] == "BE" else DEPTS.get(f["slug"]) == d["c"]))
+        deps += f'<path d="{d["d"]}" data-n="{esc(d["n"])}{"" if d["c"] == "BE" else " (" + d["c"] + ")"}" data-k="{nb}"/>'
     donnees = json.dumps({"f": fiches, "g": groupes}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return (f'<svg class="carte" viewBox="{cadre[0]} {cadre[1]} {cadre[2] - cadre[0]} {cadre[3] - cadre[1]}" role="img" aria-label="Carte des {len(places)} festivals et concerts du guide en France et en Belgique">'
-            f'<path class="c-pays" d="{FRONTIERES["principaux"]}"/><g class="c-deps">{deps}</g>{calques}'
-            f'<text class="c-depn" x="{cadre[0] + 10}" y="{cadre[3] - 16}" aria-hidden="true"></text></svg>'
+            f'<path class="c-pays" d="{FRONTIERES["principaux"]}"/><g class="c-deps">{deps}</g><path class="c-front" d="M{"L".join(f"{x:.0f} {y:.0f}" for x, y in ligne)}"/>{calques}</svg>'
             f'<script type="application/json" id="carte-data">{donnees}</script>')
 
 
@@ -999,7 +1044,7 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 # doit être posée avant l'affichage. Sans JavaScript : mode clair, pas de bouton.
 THEME_BTN = ('<button class="theme" type="button" aria-label="Passer en mode sombre" title="Passer en mode sombre">'
              + ic("lune").replace('class="i"', 'class="i i-lune"') + ic("soleil").replace('class="i"', 'class="i i-soleil"') + "</button>")
-THEME_JS = '''<script>(function(){var h=document.documentElement,K="fg-theme",q=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");function lu(){try{var v=localStorage.getItem(K);return v==="dark"||v==="light"?v:""}catch(e){return ""}}function pose(t){h.setAttribute("data-theme",t);var m=document.querySelector("meta[name=theme-color]");if(m)m.content=t==="dark"?"#15252c":"#fbf8f4";var b=document.querySelector(".theme"),l=t==="dark"?"Passer en mode clair":"Passer en mode sombre";if(b){b.setAttribute("aria-label",l);b.title=l}}function maj(){pose(lu()||(q&&q.matches?"dark":"light"))}maj();document.addEventListener("DOMContentLoaded",maj);addEventListener("pageshow",maj);addEventListener("storage",maj);if(q&&q.addEventListener)q.addEventListener("change",maj);document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".theme"))return;var t=h.getAttribute("data-theme")==="dark"?"light":"dark";try{localStorage.setItem(K,t)}catch(x){}pose(t)})})();</script>'''
+THEME_JS = '''<script>(function(){var h=document.documentElement,K="fg-theme",q=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");function lu(){try{var v=localStorage.getItem(K);return v==="dark"||v==="light"?v:""}catch(e){return ""}}function pose(t){h.setAttribute("data-theme",t);var m=document.querySelector("meta[name=theme-color]");if(m)m.content=t==="dark"?"#0b0b0b":"#ffffff";var b=document.querySelector(".theme"),l=t==="dark"?"Passer en mode clair":"Passer en mode sombre";if(b){b.setAttribute("aria-label",l);b.title=l}}function maj(){pose(lu()||(q&&q.matches?"dark":"light"))}maj();document.addEventListener("DOMContentLoaded",maj);addEventListener("pageshow",maj);addEventListener("storage",maj);if(q&&q.addEventListener)q.addEventListener("change",maj);document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".theme"))return;var t=h.getAttribute("data-theme")==="dark"?"light":"dark";try{localStorage.setItem(K,t)}catch(x){}pose(t)})})();</script>'''
 
 
 def head(title, desc, canonical, extra=""):
@@ -1009,7 +1054,7 @@ def head(title, desc, canonical, extra=""):
 <meta charset="utf-8">
 <script>try{{if(sessionStorage.getItem("fg-vu"))document.documentElement.classList.add("vu");sessionStorage.setItem("fg-vu","1")}}catch(e){{}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fbf8f4">
+<meta name="theme-color" content="#ffffff">
 {THEME_JS}
 <meta name="google-site-verification" content="-dZV6mVuMr0xR11z0I5KrbklOmMtcFE7X_o8ikekrAo" />
 <meta name="google-site-verification" content="5xCTOPiFWbg2MLwQC0pUDpysYnz3dnjGqJgbENc3qoE" />
@@ -1147,7 +1192,7 @@ def build(fests):
         for g in (f.get("genres") or []):
             gcount[g] = gcount.get(g, 0) + 1
     top_g = sorted(gcount, key=lambda g: (-gcount[g], norm(g)))[:8]
-    months_html = "".join(f'<button type="button" class="mt" data-m="{m}"><span>{ABBR.get(m, m)}</span><b>{mcount[m]}</b></button>' for m in mois_dispo)
+    months_html = "".join(f'<button type="button" class="mt" data-m="{m}"><span>{ABBR.get(m, m)}</span><b>{mcount[m]}<i> festival{"s" if mcount[m] > 1 else ""}</i></b></button>' for m in mois_dispo)
     tcount = {t: sum(1 for f in fests if f.get("type") == t) for t in TYPES}
     types_html = "".join(f'<button type="button" class="tc" data-t="{t}" title="{esc(TYPES[t][1])}">{esc(TYPES[t][0])} <b>{tcount[t]}</b></button>'
                          for t in TYPES if tcount[t])
@@ -1908,8 +1953,8 @@ def build_legal(nb):
 
 CSS = r'''
 @font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fbf8f4;--card:#fff;--ink:#2b2623;--muted:#675e57;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#ff5f52;--pop-d:#c4161c;--line:#e8e0d7;--line-d:#cfc3b8;--ok:#234b57;--warn:#8a5200;--brand:#234b57;--ink2:#4a423c;--doux:#eef1ef;--bulle:#fbf8f4;--focus:rgba(23,50,59,.35);--hero:#234b57;--terre:#17323b;--f-btn:#234b57;--f-btn-h:#17323b;--f-actif:#17323b;--f-passe:#234b57;--f-prix:#17323b;--f-prog:#2c5b68;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
-html[data-theme=dark]{color-scheme:dark;--bg:#15252c;--card:#1d323b;--ink:#eef3f2;--ink2:#d3dddd;--muted:#a9babd;--accent:#93c9d6;--accent-d:#b5dde6;--plum:#b5dde6;--pop-d:#ff7b70;--line:#2d444e;--line-d:#456069;--ok:#93c9d6;--warn:#f2bd68;--brand:#eef3f2;--doux:#26404a;--bulle:#1d323b;--focus:rgba(147,201,214,.55);--hero:#234b57;--terre:#152a32;--f-btn:#2f6675;--f-btn-h:#3a7788;--f-actif:#3a7585;--f-passe:#285461;--f-prix:#1e424e;--f-prog:#2f616f}
+:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fff;--card:#fff;--ink:#111;--muted:#5a5a5a;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#ff5f52;--pop-d:#c4161c;--line:#e2e2e2;--line-d:#c2c2c2;--ok:#234b57;--warn:#8a5200;--brand:#111;--ink2:#333;--doux:#f1f2f2;--bulle:#fff;--focus:rgba(23,50,59,.35);--hero:#234b57;--dep:rgba(255,255,255,.24);--terre:#0b0b0b;--f-btn:#234b57;--f-btn-h:#17323b;--f-actif:#111;--f-passe:#234b57;--f-prix:#0b0b0b;--f-prog:#2c5b68;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
+html[data-theme=dark]{color-scheme:dark;--bg:#0b0b0b;--card:#191b1c;--ink:#fff;--ink2:#dcdcdc;--muted:#b2b6b7;--accent:#93c9d6;--accent-d:#b5dde6;--plum:#b5dde6;--pop-d:#ff7b70;--line:#2b2e2f;--line-d:#4c5152;--ok:#93c9d6;--warn:#f2bd68;--brand:#fff;--doux:#272a2b;--bulle:#191b1c;--focus:rgba(147,201,214,.55);--hero:#234b57;--terre:#0b0b0b;--f-btn:#2f6675;--f-btn-h:#3a7788;--f-actif:#3a7585;--f-passe:#234b57;--f-prix:#191b1c;--f-prog:#2c5b68}
 html[data-theme=dark] .gd-classique{background:#8fb0ba}html[data-theme=dark] .gd-electro{background:#6f97ee}html[data-theme=dark] .gd-jazz{background:#c38f5c}html[data-theme=dark] .gd-rock{background:#e8604d}
 ::placeholder{color:var(--muted);opacity:1}.theme{display:none;width:40px;height:44px;margin:0 -10px 0 -8px;padding:0;border:0;background:none;color:var(--muted);cursor:pointer;border-radius:6px;touch-action:manipulation;transition:transform .12s var(--ease),color .15s var(--ease)}
 html[data-theme] .theme{display:inline-flex;align-items:center;justify-content:center}
@@ -1977,7 +2022,9 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .hero{display:flex;flex-direction:column}
 .carte{order:2;display:block;width:100%;max-width:680px;height:auto;margin:14px auto 0;overflow:visible;animation:carte .9s var(--ease) .15s both;-webkit-tap-highlight-color:transparent}
 .c-pays{fill:var(--terre)}
-.c-deps path{fill:transparent;transition:fill .15s}
+.c-deps path{fill:transparent;stroke:transparent;stroke-width:3;stroke-linejoin:round}
+.c-deps path.on{fill:var(--dep);stroke:#fff}
+.c-front{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
 .c-villes{pointer-events:none}
 .c-villes text{font-size:29px;font-weight:500;fill:#fff}
 .c-grand{display:none}
@@ -1985,7 +2032,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .c-pt circle{fill:var(--pop);stroke:transparent;stroke-width:3;transition:r .15s var(--ease),stroke .15s}
 .c-pt text{font-size:26px;font-weight:700;fill:#10262d;text-anchor:middle;pointer-events:none}
 .c-pt.on circle{stroke:#fff;stroke-width:4}
-.c-depn{font-size:26px;font-weight:600;fill:#fff;pointer-events:none}
+.carte-dep{position:absolute;z-index:6;padding:7px 12px;border-radius:6px;background:#fff;color:#111;text-align:center;white-space:nowrap;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.carte-dep[hidden]{display:none}.carte-dep b{display:block;font-size:1rem;line-height:1.25}.carte-dep span{font-size:.84rem;color:#5a5a5a}
 .carte-bulle{position:absolute;z-index:5;width:min(290px,calc(100% - 24px));max-height:280px;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:10px;background:var(--bulle);color:var(--ink);box-shadow:0 10px 30px rgba(16,38,45,.35);animation:bulle .16s var(--ease)}
 .carte-bulle[hidden]{display:none}
 .carte-bulle a{display:block;padding:8px 10px;border-radius:7px;color:inherit;text-decoration:none}
@@ -1994,7 +2042,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .carte-bulle span{display:block;color:var(--muted);font-size:.84rem;margin-top:2px}
 .carte-bulle strong{display:block;color:var(--pop-d);font-size:.95rem;margin-top:2px}
 .carte-bulle a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-@media (hover:hover) and (pointer:fine){.c-deps path:hover{fill:rgba(255,255,255,.1)}.carte-bulle a:hover{background:var(--doux)}.c-pt:hover circle{stroke:#fff}}
+@media (hover:hover) and (pointer:fine){.carte-bulle a:hover{background:var(--doux)}.c-pt:hover circle{stroke:#fff}}
 @keyframes carte{from{clip-path:circle(0% at 45% 40%)}to{clip-path:circle(75% at 45% 40%)}}
 @keyframes bulle{from{opacity:0;transform:translateY(4px)}}
 @media (min-width:980px){
@@ -2036,9 +2084,9 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .filters input:focus,.filters select:focus,.nl-l input:focus,.nl-l select:focus{border-color:var(--plum)}
 .quick{margin-top:20px}
 .months{scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;display:flex;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
-.mt{scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
-.mt b{order:1;font-family:var(--display);font-size:1.6rem;font-weight:700;line-height:1;color:var(--ink)}
-.mt span{order:2;font-size:.78rem;color:var(--muted);text-transform:capitalize;margin-top:2px}
+.mt{position:relative;scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.mt b{font-size:.84rem;font-weight:400;line-height:1.2;color:var(--muted);margin-top:4px}.mt i{font-style:normal}@media (max-width:980px){.mt{flex-basis:68px}.months .mt span{font-size:1.5rem}.mt b{font-size:.95rem}.mt i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.mt span{font-family:var(--display);font-size:1.7rem;font-weight:800;line-height:1;color:var(--ink);text-transform:uppercase}
 .mt[aria-pressed=true],.mt[aria-pressed=true]:hover:not(:disabled){background:var(--f-actif)}
 .mt[aria-pressed=true] b{color:#fff}
 .mt[aria-pressed=true] span{color:#fff}
@@ -2145,7 +2193,7 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .passe-prix li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:5px 0}
 .passe-prix b{font-size:1.45rem;white-space:nowrap}
 .passe-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
-.passe-btn{white-space:nowrap;background:#fbf8f4;color:#17323b!important}
+.passe-btn{white-space:nowrap;background:#fff;color:#111!important}
 .passe-lien{color:#fbf8f4;font-size:.95rem;font-weight:600;padding:6px 0}
 .passe-prog{grid-column:1/-1;background:var(--f-prog)}
 .passe-prog b{font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.1}
@@ -2681,9 +2729,30 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var svg = document.querySelector('.carte'), src = document.getElementById('carte-data');
   if (!svg || !src) return;
   var brut = JSON.parse(src.textContent), fiches = brut.f, data = brut.g, hero = svg.parentNode;
-  var nomDep = svg.querySelector('.c-depn'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var dep = null, nomDep = document.createElement('div'), fin = matchMedia('(hover: hover) and (pointer: fine)').matches;
   var bulle = document.createElement('div'), fixe = null, actif = null, tempo = 0;
   bulle.className = 'carte-bulle'; bulle.hidden = true; hero.appendChild(bulle); FG.elastique(bulle, 'y');
+  nomDep.className = 'carte-dep'; nomDep.hidden = true; nomDep.setAttribute('role', 'status'); hero.appendChild(nomDep);
+  // Département (ou province belge) sous la souris ou sous le doigt, même quand un point est dessus
+  function departement(ev) {
+    var d = ev && document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (n) { return n.matches('.c-deps path'); })[0] || null;
+    if (d !== dep) {
+      if (dep) dep.classList.remove('on');
+      dep = d;
+      if (d) {
+        d.classList.add('on');
+        var k = +d.getAttribute('data-k');
+        nomDep.textContent = '';
+        nomDep.appendChild(el('b', d.getAttribute('data-n')));
+        nomDep.appendChild(el('span', k ? k + (k > 1 ? ' évènements' : ' évènement') : 'Aucun évènement dans le guide'));
+      }
+    }
+    nomDep.hidden = !d || !bulle.hidden;
+    if (nomDep.hidden) return;
+    var h = hero.getBoundingClientRect(), x = ev.clientX - h.left, y = ev.clientY - h.top, w = nomDep.offsetWidth, t = nomDep.offsetHeight;
+    nomDep.style.left = Math.max(8, Math.min(x - w / 2, h.width - w - 8)) + 'px';
+    nomDep.style.top = (y - t - 16 < 8 ? y + 24 : y - t - 16) + 'px';
+  }
   function el(t, txt) { var e = document.createElement(t); e.textContent = txt; return e; }
   function ferme() { bulle.hidden = true; fixe = null; if (actif) actif.classList.remove('on'); actif = null; }
   function montre(g) {
@@ -2706,39 +2775,38 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     bulle.style.top = Math.max(8, Math.min(y - 24, h.height - bh - 8)) + 'px';
   }
   function proche(ev) {
-    // le point le plus proche du clic, à 26 px près : facile à viser au doigt
+    // le point le plus proche du clic : facile à viser, sans empêcher de toucher le département au doigt
     var m = svg.getScreenCTM(); if (!m) return null;
     var pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; pt = pt.matrixTransform(m.inverse());
-    var best = null, d = Infinity, k = 26 / m.a;
+    var best = null, d = Infinity, k = (fin ? 26 : 16) / m.a;
     svg.querySelectorAll('.c-pt').forEach(function (n) {
       if (!n.getClientRects().length) return; // dessin de l'autre taille d'écran, masqué
       var g = data[+n.getAttribute('data-i')], dd = Math.hypot(g[0] - pt.x, g[1] - pt.y);
       if (dd < d) { d = dd; best = n; }
     });
-    return d <= k + 15 ? best : null;
+    return d <= k + (fin ? 15 : 0) ? best : null;
   }
   svg.addEventListener('click', function (ev) {
     var g = ev.target.closest('.c-pt') || proche(ev);
-    if (!g) { ferme(); return; }
-    if (fixe === g) { ferme(); return; }
-    montre(g); fixe = g;
+    if (!g) { ferme(); departement(ev); return; }
+    if (fixe === g) { ferme(); departement(null); return; }
+    montre(g); fixe = g; departement(ev);
     var l = bulle.querySelector('a'); if (l && ev.detail === 0) l.focus();
   });
   if (fin) {
     svg.addEventListener('pointerover', function (ev) {
       var g = ev.target.closest('.c-pt');
       if (g && !fixe) montre(g);
-      var d = ev.target.closest('.c-deps path');
-      if (nomDep) nomDep.textContent = d ? d.getAttribute('data-n') : '';
     });
-    svg.addEventListener('pointerleave', function () { if (nomDep) nomDep.textContent = ''; });
+    svg.addEventListener('pointermove', departement);
+    svg.addEventListener('pointerleave', function () { departement(null); });
     svg.addEventListener('pointerout', function (ev) {
       if (fixe || !ev.target.closest('.c-pt')) return;
       tempo = setTimeout(function () { if (!fixe && !bulle.matches(':hover')) ferme(); }, 250);
     });
     bulle.addEventListener('pointerleave', function () { if (!fixe) ferme(); });
   }
-  document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); });
+  document.addEventListener('click', function (ev) { if (!bulle.hidden && !svg.contains(ev.target) && !bulle.contains(ev.target)) ferme(); if (dep && !svg.contains(ev.target)) departement(null); });
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !bulle.hidden) ferme(); });
   addEventListener('resize', ferme);
 })();
