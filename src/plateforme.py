@@ -101,6 +101,7 @@ def page_explorer(b, fests):
     n_conf = sum(1 for f in fests if f.get("iso"))
     titre = f"Tous les festivals {an} : recherche, filtres et carte"
     cards = "".join(b.carte_fest(f, f' data-s="{f["slug"]}"', titre="h2") for f in fests)
+    cards = cards.replace('loading="lazy"', 'fetchpriority="high"', 1).replace('loading="lazy" ', "", 3)  # les premières affiches sont visibles d'emblée
     p = b.head(titre, f"{len(fests)} festivals et concerts en France et en Belgique à filtrer par style, date, prix, région, camping et distance. {n_conf} dates confirmées, en liste ou sur la carte.",
                f"{b.BASE_URL}/explorer.html", ld_page(b, "Explorer", "explorer.html"))
     return p + f'''<main id="contenu" class="wrap x">
@@ -325,11 +326,12 @@ def lineup_html(b, f):
             for j in sorted(k for k in par if k):
                 import datetime
                 d = datetime.date.fromisoformat(j)
-                lab = f"{M.JOURS[d.weekday()]} {b.date_fr(j)[:-5]}"
+                lab = f"{M.JOURS[d.weekday()]} {d.day if d.day > 1 else '1er'} {M.MOIS[d.month - 1]}"
                 gens = "".join(f'<span class="act">{b.esc(n)}{scene(b, det)}</span> ' for n, det in par[j])
                 out += f'<section class="jour"><h3>{b.esc(lab.capitalize())}</h3><p class="lineup">{gens}</p></section>'
             if par.get(None):
-                out += '<section class="jour"><h3>Jour non précisé</h3><p class="lineup">' + "".join(f'<span class="act">{b.esc(n)}{scene(b, d)}</span> ' for n, d in par[None]) + "</p></section>"
+                # précision gardée entière : elle peut porter une date hors festival (Sting à Europavox)
+                out += '<section class="jour"><h3>Autres artistes</h3><p class="lineup">' + "".join(f'<span class="act">{b.esc(n)}{f" <small>{b.esc(d)}</small>" if d else ""}</span> ' for n, d in par[None]) + "</p></section>"
             return f'<div class="jours">{out}</div>'
     if len(noms) > 6:
         acts = (" ".join(f'<span class="act tete">{b.artiste_html(a)}</span>' for a in noms[:4]) + ' <span class="saut"></span>'
@@ -375,4 +377,4 @@ def preparer(b, fests):
     (b.OUT / "index-festivals.js").write_text(idx, encoding="utf-8")
     (b.OUT / "explorer.js").write_text(outil, encoding="utf-8")
     b.IDX_V = h(idx)
-    b.JS_OUTILS = f'<script src="index-festivals.js?v={b.IDX_V}"></script><script src="explorer.js?v={h(outil)}"></script>'
+    b.JS_OUTILS = f'<script defer src="index-festivals.js?v={b.IDX_V}"></script><script defer src="explorer.js?v={h(outil)}"></script>'

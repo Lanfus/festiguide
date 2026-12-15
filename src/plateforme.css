@@ -120,12 +120,12 @@ a.mt,a.tc{text-decoration:none}
 @media (max-width:1060px){.x-vue-carte{grid-template-columns:minmax(0,1fr)}.x-apercu{max-height:none}.x-apercu ul{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
 @media (max-width:860px){
 .x-form{grid-template-columns:minmax(0,1fr);gap:16px}
-.x-ouvre:not([hidden]){display:inline-flex;min-height:54px;padding:0 16px;border-radius:14px}
-.x-form.js .x-filtres{display:none}
-.x-form.js.ouvert .x-filtres{display:grid}
+.js .x-ouvre{display:inline-flex;min-height:54px;padding:0 16px;border-radius:14px}
+.js .x-form .x-filtres{display:none}
+.js .x-form.ouvert .x-filtres{display:grid}
 .x-filtres{position:static;max-height:none;grid-template-columns:1fr 1fr}
 .x-duo,.x-cases,.x-note,.x-ok{grid-column:1/-1}.x-duo{grid-template-columns:1fr 1fr}.x-duo legend{grid-column:1/-1}
-.x-ok:not([hidden]){position:sticky;bottom:10px;display:inline-flex}
+.js .x-ok{position:sticky;bottom:10px;display:inline-flex}
 .x-res .grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 #x-carte,.x-cadre{max-height:none}#x-carte{height:min(64vh,520px)}
 }
@@ -179,3 +179,6 @@ a.mt,a.tc{text-decoration:none}
 @media (prefers-reduced-motion:reduce){.styles-t a,.duo a{transition:none}}
 @media (min-width:861px){.foot .wrap,.foot-g{grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){.co-form .x-q{flex:1 0 100%}.co-form .btn{flex:1 1 auto}}
+/* avant que le script ne pagine, les cartes au-delà des 24 premières ne sont pas dessinées */
+.js .x-form:not(.js) .card:nth-child(n+25){display:none}
+.x{min-height:100vh}

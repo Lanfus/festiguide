@@ -2,16 +2,11 @@
 
 Écrit par `python src/controle.py` le 15/12/2026. Ne pas modifier à la main.
 
-172 fiches. Erreurs : 6. Alertes : 19. À suivre : 86.
+172 fiches. Erreurs : 1. Alertes : 19. À suivre : 86.
 
 ## Erreurs à corriger
 
 - **Positive Education Festival** (`positive-education-festival`) : site officiel introuvable (404) : https://positiveeducation.fr
-- **Dour Festival** (`dour-festival`) : lien « Plan des parkings (édition 2026) » introuvable (404) : https://www.dourfestival.eu/wp-content/uploads/2026/06/26_plans_parkings.webp
-- **Lokerse Feesten** (`lokerse-feesten`) : lien « Parkings » introuvable (404) : https://www.lokersefeesten.be/en/information/tickets/parking-tickets
-- **Gent Jazz** (`gent-jazz`) : lien « FAQ » introuvable (404) : https://www.gentjazz.com/en/faq
-- **Festival international de Colmar** (`festival-international-de-colmar`) : lien « Billetterie et programme » introuvable (404) : https://www.festival-colmar.com/fr/billetterie
-- **Golden Coast** (`golden-coast`) : lien « Accessibilité (PMR / PSH) » introuvable (404) : https://goldencoastfestival.com/pmr-psh
 
 ## À vérifier
 

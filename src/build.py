@@ -1147,7 +1147,7 @@ def foot(scripts=""):
 <nav class="foot-nav" aria-label="Informations"><b>Informations</b><a href="a-propos.html">À propos et sources</a><a href="mailto:{CONTACT}">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a></nav>
 <p class="foot-copy">© 2026 {SITE} — Éditeur : {EDITEUR}</p>
 </div></footer>
-<script src="script.js?v={JS_V}" data-index="index-festivals.js?v={IDX_V}"></script>{scripts}
+<script defer src="script.js?v={JS_V}" data-index="index-festivals.js?v={IDX_V}"></script>{scripts}
 ''' + (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="goatcounter.js"></script>\n' if GOATCOUNTER else "")
 
 
@@ -1188,7 +1188,7 @@ def budget_fields(f):
     """Champs du calculateur de budget : le visiteur saisit ses montants, le site n'estime rien.
     Le billet n'est prérempli que si un tarif a été relevé (prix le plus bas, à ajuster)."""
     pn = prix_num(f)
-    pre = f' value="{pn}"' if pn else ""
+    pre = f' value="{pn:g}"' if pn else ""
     hint = (f'<span class="small">Prix le plus bas relevé : {esc(f.get("price_label") or pn)}. À ajuster.</span>' if pn
             else '<span class="small">Tarifs détaillés dans la fiche, plus haut.</span>' if f.get("prices")
             else '<span class="small">Tarif non relevé : consulte le site officiel.</span>')

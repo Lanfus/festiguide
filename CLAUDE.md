@@ -4,6 +4,18 @@ Annuaire de 134 festivals de musique (France, plus une quarantaine en Belgique :
 
 Projet personnel de Florent H. (GitHub : Lanfus). Objectif : servir de preuve de compétences SEO / CRM pour sa recherche d'alternance en e-commerce. Donc le référencement et la qualité des données comptent plus que la sophistication technique.
 
+## Refonte « plateforme » (15/12/2026) : prime sur les notes plus anciennes
+
+Demandée par Florent (« refonte intégrale »). Détails dans `docs/` (commencer par `ARCHITECTURE.md`).
+- Le catalogue, les filtres et la carte zoomable sont sur `explorer.html`. L'accueil garde **une seule** barre de recherche, qui mène à Explorer, et des rubriques. Ne pas remettre la grille complète sur l'accueil.
+- Nouvelles pages générées par `src/plateforme.py` : Explorer, Artistes, Comparer, Ma liste, guide pratique, à propos. JS dans `src/explorer.js` et `src/commun.js`, CSS dans `src/plateforme.css` (ajoutés à `script.js` et `style.css`).
+- `src/modele.py` décide des statuts. Une ancienne programmation n'est jamais « annoncée », ni trouvée par défaut dans une recherche d'artiste.
+- Thème **sombre par défaut** (avant : réglage de l'appareil). Bouton clair/sombre gardé.
+- `goatcounter.js` est modifié : il n'envoie ni recherche ni liste partagée. Ne pas le remplacer par la version d'origine.
+- `fond-hero.svg`, `motif.svg`, `trame.svg` et leurs fonctions sont supprimés.
+- Après chaque modification : `build.py`, `verif_seo.py`, `tests.py`, `controle.py`. Une erreur de `controle.py` se corrige ou s'explique dans la PR.
+- Administration locale : `python src/admin.py`. Ne jamais la publier ni la faire écouter ailleurs que sur 127.0.0.1.
+
 ## Règle la plus importante
 
 **Les fichiers `.html` à la racine sont générés. Ne les modifie jamais à la main.**

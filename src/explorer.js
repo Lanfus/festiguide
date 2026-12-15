@@ -22,7 +22,7 @@
   (function () {
     var form = $('x-form');
     if (!form) return;
-    var E = form.elements, grid = $('grid'), cartes = {}, PAS = 24, max = PAS, ici = null, vue = 'liste', res = [];
+    var E = form.elements, grid = $('grid'), cartes = {}, PAS = 24, max = PAS, ici = null, vue = 'liste', res = [], trie = false;
     grid.querySelectorAll('.card').forEach(function (c) { cartes[c.dataset.s] = c; });
     var NOMS = ['q', 'style', 'mois', 'du', 'au', 'pays', 'region', 'zone', 'budget', 'type', 'rayon', 'camping', 'dates', 'lineup', 'tri'];
     var LAB = { camping: 'Avec camping', dates: 'Dates confirmées', lineup: 'Programmation annoncée' };
@@ -67,9 +67,10 @@
     }
     function liste() {
       var vus = {};
+      trie = trie || !!val('tri'); // sans tri, les cartes sont déjà dans l'ordre : ne pas les déplacer garde l'affichage rapide
       res.slice(0, max).forEach(function (f) {
         var c = cartes[f.s], o = c.querySelector('.x-art');
-        vus[f.s] = 1; c.hidden = false; grid.appendChild(c);
+        vus[f.s] = 1; c.hidden = false; if (trie) grid.appendChild(c);
         if (f.art && !o) { o = el('p', 'x-art'); c.querySelector('.what').appendChild(o); }
         if (o) { o.hidden = !f.art; o.textContent = f.art ? 'À l’affiche : ' + f.art : ''; }
         var s = c.querySelector('.km');

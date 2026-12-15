@@ -4,6 +4,10 @@ Annuaire des grands festivals de France (et quelques voisins) : dates, lieu, pri
 
 👉 **[Voir le site](https://lefestiguide.fr/)**
 
+## Documentation
+
+[Architecture](docs/ARCHITECTURE.md) · [Données](docs/DATABASE_SCHEMA.md) · [Design](docs/DESIGN_SYSTEM.md) · [Sources](docs/SOURCES_ET_DONNEES.md) · [Administration](docs/GUIDE_ADMINISTRATION.md) · [Déploiement](docs/GUIDE_DEPLOIEMENT.md) · [Tests](docs/RAPPORT_TESTS.md) · [Suite](docs/ROADMAP.md)
+
 ## Contenu
 
 Une fiche par festival, avec :
