@@ -130,6 +130,8 @@ def page_explorer(b, fests):
 <label class="x-tri"><span class="vh">Trier par</span><select name="tri">{"".join(f'<option value="{v}">{t}</option>' for v, t in [("", "Trier : date"), ("prix", "Trier : prix"), ("nom", "Trier : nom"), ("affluence", "Trier : affluence"), ("distance", "Trier : distance")])}</select></label>
 <div class="x-vues" role="group" aria-label="Affichage"><button type="button" data-vue="liste" aria-pressed="true">{b.ic("liste")}Liste</button><button type="button" data-vue="carte" aria-pressed="false">{b.ic("map")}Carte</button></div></div>
 <div class="x-actifs" id="x-actifs" hidden></div>
+<p id="x-corr" class="small" role="status"></p>
+<p id="x-dates" class="small" role="status"></p>
 <p id="x-msg" class="small" role="status"></p>
 <noscript><p class="small">Les filtres et la carte demandent JavaScript. La liste complète reste affichée.</p></noscript>
 <div id="x-vue-carte" class="x-vue-carte" hidden><div class="x-cadre">{carte_svg(b, fests)}

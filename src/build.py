@@ -1250,7 +1250,7 @@ def build(fests):
     an = annee_cible(fests)
     idx = head(
         f"Festivals de musique {an} : dates et prix | {SITE}" if an else f"{len(fests)} festivals de musique : dates, prix | {SITE}",
-        f"{len(fests)} festivals de musique en France et en Belgique classés par date : dates 2027, lieu, prix, line-up, accès et site officiel. Rock, électro, rap, jazz.",
+        f"{len(fests)} festivals et concerts en France et en Belgique classés par date : dates 2027, lieu, prix, line-up, accès et site officiel. Rock, électro, rap, jazz.",
         f"{BASE_URL}/",
         extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
             {"@type": "WebSite", "@id": BASE_URL + "/#site", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Guide gratuit des festivals de musique en France et en Belgique.", "publisher": {"@id": BASE_URL + "/#editeur"}},
@@ -1517,7 +1517,7 @@ def build(fests):
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8")
     llms = f"""# {SITE}
 
-> Annuaire gratuit de {len(fests)} festivals de musique en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
+> Annuaire gratuit de {len(fests)} festivals et concerts en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
 
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
@@ -2665,6 +2665,11 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   function calc() {
     var n = Math.max(1, Math.min(20, parseInt(document.getElementById('b-pers').value, 10) || 1));
     var each = 0; ids.forEach(function (i) { each += val(i); });
+    var pers = document.getElementById('b-pers'), np = parseFloat(pers.value), faux = [];
+    if (pers.value !== '' && !(np >= 1 && np <= 20 && np % 1 === 0)) faux.push(pers);
+    ids.forEach(function (i) { var e = document.getElementById(i); if (parseFloat(e.value) < 0) faux.push(e); });
+    [pers].concat(ids.map(function (i) { return document.getElementById(i); })).forEach(function (e) { if (faux.indexOf(e) > -1) e.setAttribute('aria-invalid', 'true'); else e.removeAttribute('aria-invalid'); });
+    if (faux.length) { out.textContent = faux[0] === pers ? 'Indique un nombre entier de personnes, de 1 à 20.' : 'Un montant ne peut pas être négatif.'; return; }
     if (!each) { out.textContent = ''; return; }
     out.innerHTML = '<strong>Total : ' + fmt(each * n) + '</strong>' + (n > 1 ? ' (' + fmt(each) + ' par personne)' : '');
   }

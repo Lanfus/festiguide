@@ -5063,12 +5063,16 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par le site officiel : du jeudi 1er au dimanche 4 juillet. Billetterie via Ticketmaster.",
-  "price_from": null,
-  "price_label": "320 € le pass 4 jours ; 259 € le billet 2 jours (2027)",
+  "price_from": 143.0,
+  "price_label": "dès 143 € le billet 1 jour ; 320 € le pass 4 jours (2027)",
   "prices": [
    [
     "Pass 4 jours (1er au 4 juillet 2027)",
     "320 €"
+   ],
+   [
+    "Billet 1 jour (2027)",
+    "143 €"
    ],
    [
     "Billet 2 jours, deux jours au choix (quantité limitée)",
@@ -5083,7 +5087,7 @@
     "49 €"
    ]
   ],
-  "prices_note": "Édition 2027, tarifs relevés le 18/11/2026 sur la billetterie officielle. Prix TTC avec frais de service, contribution mobilité et éco-contribution. Les billets 1 jour et les parkings sont vendus séparément : voir la billetterie.",
+  "prices_note": "Édition 2027, tarifs relevés le 15/12/2026 sur la billetterie officielle. Prix TTC avec frais de service, contribution mobilité et éco-contribution. Une partie des billets 2 jours est déjà épuisée (liste d'attente). Les parkings sont vendus séparément : voir la billetterie.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -11209,8 +11213,8 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par la billetterie et la page Facebook officielles. Concerts de la Vieille Charité les 1er et 2 juillet : 40 € plein tarif, 35 € tarif réduit, 15 € tarif jeune (billetterie officielle).",
-  "price_from": null,
-  "price_label": "De 15 € à 40 € la soirée à la Vieille Charité",
+  "price_from": 15.0,
+  "price_label": "De 15 à 40 € la soirée à la Vieille Charité",
   "prices": [
    [
     "PASS 3 jours",
@@ -19324,7 +19328,6 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 (du 24 au 27 juin 2027, parc du château de Fontainebleau) annoncées sur la bannière du pass de Noël du site officiel (relevé du 11/12/2026). L'édition 2026 (46e) s'est tenue du 25 au 28 juin 2026.",
-  "price_from": null,
   "price_label": "Pass de Noël 4 jours à 120 € (tarif 2027)",
   "prices": [
    [
