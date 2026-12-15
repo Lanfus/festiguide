@@ -1252,7 +1252,7 @@ def build(fests):
             {"@type": "WebSite", "@id": BASE_URL + "/#site", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Guide gratuit des festivals de musique en France et en Belgique.", "publisher": {"@id": BASE_URL + "/#editeur"}},
             {"@type": "Organization", "@id": BASE_URL + "/#editeur", "name": SITE, "url": BASE_URL + "/", "logo": BASE_URL + "/favicon.svg", "email": CONTACT}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
     idx += f'''<main id="contenu">
-<section class="hero"><picture class="photo"><source media="(max-width:979px)" srcset="photos/accueil-mobile-800.webp" width="800" height="375"><img src="photos/accueil-2000.webp" srcset="photos/accueil-1280.webp 1280w, photos/accueil-2000.webp 2000w" sizes="100vw" width="2000" height="809" alt="Grande scène du festival Musilac au soleil couchant, devant la montagne, à Aix-les-Bains" fetchpriority="high"></picture>
+<section class="hero"><picture class="photo"><source media="(max-width:979px)" srcset="photos/accueil-mobile-800.webp 800w, photos/accueil-mobile-1400.webp 1400w" sizes="100vw" width="800" height="500"><img src="photos/accueil-2000.webp" srcset="photos/accueil-1280.webp 1280w, photos/accueil-2000.webp 2000w" sizes="100vw" width="2000" height="980" alt="Grande scène du festival Musilac au soleil couchant, devant la montagne, à Aix-les-Bains" fetchpriority="high"></picture>
 <div class="wrap"><div class="boite">
 <h1>Trouve ton prochain festival</h1>
 <p class="accroche">Dates, prix, programmation et accès des festivals de musique en France et en Belgique, avec leurs sources.</p>
