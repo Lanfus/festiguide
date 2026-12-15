@@ -364,6 +364,42 @@ def affiche_src(f):
     return f'affiches/{f["slug"]}.webp?v={hashlib.md5(fp.read_bytes()).hexdigest()[:6]}', a["w"], a["h"]
 
 
+def artiste_html(a):
+    """Nom d'artiste ; la précision finale entre parenthèses (jour, scène) est affichée en petit."""
+    m = re.match(r"^(.+?) (\([^()]+\))$", a)
+    return f'{esc(m[1])} <small>{esc(m[2])}</small>' if m else esc(a)
+
+
+def carte_fest(f, attrs="", titre="h3", complet=False):
+    """Carte d'un festival, la même sur l'accueil et sur les pages de listes : affiche entière sur la couleur de ses
+    bords (src/fonds_affiches.py), dates, cœur, nom, lieu, styles et prix. Sans visuel : le nom sur un aplat.
+    `complet` (pages de listes) : dates en toutes lettres et, sur les pages de lieu, le résumé du festival."""
+    gros, detail = prix_coupe(f)
+    px = (f'<b>{esc(gros)}</b>' + (f'<i>{esc(detail)}</i>' if detail else "")) if gros else esc(f.get("price_label") or "Tarifs non publiés")
+    lieu = esc(f.get("city") or "") + dept_html(f)
+    if f.get("region") and f.get("region") not in (f.get("city") or ""):
+        lieu += f' <span class="reg">· {esc(f["region"])}</span>'
+    styles = "".join(genre_html(g) for g in (f.get("genres") or [])[:3])
+    af = affiche_src(f)
+    if af:
+        fond = AFFICHES[f["slug"]].get("fond")
+        thumb = (f'<span class="thumb"{f" style=" + chr(34) + "background:" + fond + chr(34) if fond else ""}><img src="{af[0]}" width="{af[1]}" height="{af[2]}" alt="" '
+                 f'loading="lazy" decoding="async"></span>')
+    else:
+        teinte = int(hashlib.md5(f["slug"].encode()).hexdigest(), 16) % 3
+        thumb = f'<span class="thumb nom-seul t{teinte}" aria-hidden="true"><span>{esc(f.get("short") or f["name"])}</span></span>'
+    cd = f'<span class="cd" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else ""
+    visit = f'<span class="vis">≈ {fmt_n(f["visiteurs"])} visiteurs</span>' if f.get("visiteurs") else ""
+    dates = f'<p class="meta quand">{esc(f.get("dates") or "Dates à confirmer")}</p>' if complet else ""
+    return f'''<article class="card"{attrs}>
+  {thumb}{date_block(f)}<button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button>
+  <div class="what"><{titre} class="nom"><a href="{f["slug"]}.html">{esc(f["name"])}</a></{titre}>{dates}
+  <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}{('<p class="gl-desc">' + esc(resume(f)) + '</p>') if complet == "lieu" and resume(f) else ""}</div>
+  <div class="aside"><span class="price{"" if gros else " na"}">{px}</span><span class="infos">{cd}{visit}<span class="km" hidden></span></span></div>
+</article>
+'''
+
+
 def actus_html(fests, LASTMOD):
     """« Dernières actualités » : les fiches dont les données ont changé le plus récemment (src/lastmod.json),
     avec la note de programmation ou de dates déjà écrite dans la fiche. Rien d'autre."""
@@ -983,16 +1019,7 @@ def group_page(d, defs, fests):
             top = max(MOIS_ORDRE, key=lambda m: cnt.get(m, 0))
             bits.append(f"Le mois le plus chargé est {top} ({cnt[top]} festivals).")
     p2 = " ".join(bits)
-    rows = ""
-    for f in lst:
-        tags = "".join(f'<span class="tag">{genre_html(g)}</span>' for g in (f.get("genres") or [])[:3])
-        visit = f' · environ {fmt_n(f["visiteurs"])} visiteurs' if f.get("visiteurs") else ""
-        rows += (f'<li class="gl"><a class="gl-name" href="{f["slug"]}.html">{esc(f["name"])}</a>'
-                 f'<span class="gl-meta">{esc(f.get("city") or "")}{(", " + esc(f["region"])) if f.get("region") else ""} · {esc(f.get("dates") or "À confirmer")}{visit}</span>'
-                 + (lambda g, d: f'<span class="gl-prix"><b>{esc(g)}</b> {esc(d)}</span>' if g else f'<span class="gl-meta">{esc(d or "Tarifs non publiés")}</span>')(*prix_coupe(f))
-
-                 + (f'<span class="gl-desc">{esc(resume(f))}</span>' if d["kind"] == "lieu" and resume(f) else "")
-                 + f'<span class="tags">{tags}</span></li>\n')
+    rows = "".join(carte_fest(f, titre="h2", complet="lieu" if d["kind"] == "lieu" else True) for f in lst)
     an = annee_cible(d["list"])
     tete = f"{n} festivals de musique {d['ou']}" + (f" ({zone})" if zone else "") + (f" {an}" if an else "")
     fin = f" Dates, prix et accès, dont {len(conf)} aux dates confirmées."
@@ -1017,17 +1044,18 @@ def group_page(d, defs, fests):
         "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{BASE_URL}/{f["slug"]}.html'} for i, f in enumerate(lst)]}, ensure_ascii=False) + "</script>\n"
     page = head(group_title(d["h1"], annee_cible(d["list"]), " en France et Belgique" if d["kind"] in ("mois", "style") else (f" ({zone})" if zone else "")), desc, url, ld)
     page += f'''<main id="contenu" class="wrap fiche groupe">
-<nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(d["h1"])}</span></nav>
+<div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(d["h1"])}</span></nav>
 <h1>{esc(d["h1"])}</h1>
 <p class="lead">{esc(p1)}</p>
-{('<p>' + esc(p2) + '</p>') if p2 else ""}
-<ul class="glist">
-{rows}</ul>
+{('<p>' + esc(p2) + '</p>') if p2 else ""}</div>
+<div class="grid{" detail" if d["kind"] == "lieu" else ""}">
+{rows}</div>
 {calendrier(lst) if d["kind"] == "lieu" else ""}<section class="box explore"><h2>Explorer d'autres festivals</h2>
-{nav_groups(defs, d["slug"])}<p><a href="index.html">Voir tous les festivals, avec filtres par budget et tri</a></p></section>
+{nav_groups(defs, d["slug"])}<p><a href="index.html">Voir tous les festivals, avec recherche par mois et région</a></p></section>
 <p class="small">Les dates marquées « à confirmer » n'ont pas encore été annoncées par une source officielle : vérifiez toujours sur le site du festival avant d'acheter un billet.</p>
 </main>
-{foot()}</body></html>
+{foot()}<script src="script.js?v={JS_V}"></script>
+</body></html>
 '''
     return page
 
@@ -1085,10 +1113,10 @@ def head(title, desc, canonical, extra=""):
 
 def foot():
     return f'''<footer><div class="wrap">
-<p>Informations rassemblées le {UPDATED} depuis des sources publiques, citées en bas de chaque fiche. Dates, prix et programmations changent souvent : vérifiez toujours sur le site officiel avant d'acheter un billet. {SITE} n'est affilié à aucun festival et ne vend aucun billet.</p>
-<nav class="foot-nav" aria-label="Informations légales">
-<a href="index.html">Accueil</a><a href="guide-securite-festival.html">Guide<span class="lg"> sécurité</span></a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a>
-</nav>
+<div class="foot-id"><a class="brand" href="index.html">Festi<span>Guide</span></a>
+<p>Informations rassemblées le {UPDATED} depuis des sources publiques, citées en bas de chaque fiche. Dates, prix et programmations changent souvent : vérifiez toujours sur le site officiel avant d'acheter un billet. {SITE} n'est affilié à aucun festival et ne vend aucun billet.</p></div>
+<nav class="foot-nav" aria-label="Le site"><b>Le site</b><a href="index.html">Accueil</a><a href="guide-securite-festival.html">Guide sécurité</a><a href="ma-liste.html">Ma liste</a></nav>
+<nav class="foot-nav" aria-label="Informations légales"><b>Informations</b><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Cookies</a></nav>
 <p class="foot-copy">© 2026 {SITE} — Éditeur : {EDITEUR}</p>
 </div></footer>
 ''' + (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="goatcounter.js"></script>\n' if GOATCOUNTER else "")
@@ -1155,7 +1183,6 @@ def build(fests):
 
     mois_dispo = [m for m in MOIS_ORDRE if any(m in (f.get("mois") or []) for f in fests)]
     regions = sorted({f.get("region") for f in fests if f.get("region")}, key=norm)
-    genres = sorted({g for f in fests for g in (f.get("genres") or [])}, key=norm)
 
     # ---------- page d'accueil ----------
     cards = ""
@@ -1163,29 +1190,9 @@ def build(fests):
     by_size = sorted(fests, key=lambda f: (-(f.get("visiteurs") or 0), date_pos[f["slug"]]))
     size_pos = {f["slug"]: i for i, f in enumerate(by_size)}
     for f in fests:
-        searchable = " ".join(filter(None, [f["name"], f.get("city"), f.get("region"), f.get("venue")]))
-        prix = f.get("price_label") or "Tarifs non publiés"
-        pn = prix_num(f)
-        cd = f'<span class="cd" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else ""
-        gros, detail = prix_coupe(f)
-        px_html = (f'<b>{esc(gros)}</b>' + (f'<i>{esc(detail)}</i>' if detail else "")) if gros else esc(prix)
-        free = ""
-        visit = f'<span class="vis">≈ {fmt_n(f["visiteurs"])} visiteurs</span>' if f.get("visiteurs") else ""
-        lieu = esc(f.get("city") or "") + dept_html(f)
-        if f.get("region") and f.get("region") not in (f.get("city") or ""):
-            lieu += f' <span class="reg">· {esc(f["region"])}</span>'
-        styles = "".join(genre_html(g) for g in (f.get("genres") or [])[:3])
-        af = affiche_src(f)
-        thumb = (f'<span class="thumb"><img src="{af[0]}" width="{af[1]}" height="{af[2]}" alt="" loading="lazy" decoding="async"></span>'
-                 if af else '<span class="thumb"></span>')
+        searchable = " ".join(filter(None, [f["name"], f.get("city"), f.get("region"), f.get("venue"), *(f.get("genres") or [])]))
         geo_attr = f' data-lat="{f["geo"][0]}" data-lon="{f["geo"][1]}"' if f.get("geo") else ""
-        cards += f'''<article class="card" data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-visit="{f.get("visiteurs") or ""}" data-price="{"" if pn is None else pn}" data-free="{1 if is_free(f) else 0}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}" data-type="{esc(f.get("type") or "")}"{geo_attr}>
-  {date_block(f)}{thumb}
-  <div class="what"><h3><a href="{f["slug"]}.html">{esc(f["name"])}</a></h3>
-  <p class="meta">{lieu}</p>{('<p class="styles">' + styles + '</p>') if styles else ""}</div>
-  <div class="aside"><button type="button" class="fav" data-slug="{f["slug"]}" aria-pressed="false" aria-label="Ajouter {esc(f["name"])} à ma liste" title="Ajouter à ma liste">{ic("heart")}</button><span class="price{"" if gros else " na"}">{px_html}</span>{free}{visit}{cd}<span class="km" hidden></span></div>
-</article>
-'''
+        cards += carte_fest(f, f''' data-i="{size_pos[f["slug"]]}" data-d="{date_pos[f["slug"]]}" data-name="{esc(norm(searchable))}" data-mois="{esc(" ".join(f.get("mois") or []))}" data-region="{esc(f.get("region") or "")}" data-genres="{esc("|".join(f.get("genres") or []))}" data-type="{esc(f.get("type") or "")}"{geo_attr}''')
     mcount = {m: sum(1 for f in fests if m in (f.get("mois") or [])) for m in mois_dispo}
     gcount = {}
     for f in fests:
@@ -1196,7 +1203,6 @@ def build(fests):
     tcount = {t: sum(1 for f in fests if f.get("type") == t) for t in TYPES}
     types_html = "".join(f'<button type="button" class="tc" data-t="{t}" title="{esc(TYPES[t][1])}">{esc(TYPES[t][0])} <b>{tcount[t]}</b></button>'
                          for t in TYPES if tcount[t])
-    types_opt = "".join(f'<option value="{t}">{esc(TYPES[t][0])}</option>' for t in TYPES if tcount[t])
     genres_html = "".join(f'<button type="button" class="gc" data-g="{esc(g)}">{genre_html(g)} <b>{gcount[g]}</b></button>' for g in top_g)
     nb_free = sum(1 for f in fests if is_free(f))
     nb_conc = sum(1 for f in fests if f.get("type") == "concert")
@@ -1204,7 +1210,7 @@ def build(fests):
     chiffres = '<ul class="chiffres">' + "".join(
         f'<li><b>{n}</b><span>{esc(t)}</span></li>' for n, t in [
             (len(fests) - nb_conc, "festivals"), (nb_conc, "grands concerts"),
-            (nb_dates, "dates déjà annoncées"), (len(regions), "régions en France et en Belgique")] if n) + '</ul>'
+            (nb_dates, "dates annoncées"), (len(regions), "régions")] if n) + '</ul>'
     opt = lambda vals: "".join(f"<option>{esc(v)}</option>" for v in vals)
     nb_annonces = sum(1 for f in fests if f.get("status") == "Dates annoncées")
     idx = head(
@@ -1215,39 +1221,34 @@ def build(fests):
     idx += f'''<main id="contenu">
 <section class="hero">{carte_html(fests)}<div class="wrap">
 <h1>Trouve ton festival de musique en France et en Belgique</h1>
-{chiffres}
-</div></section>
-<section class="wrap filters" aria-label="Filtres">
-<input id="q" type="search" placeholder="Festival, ville ou région" aria-label="Rechercher">
+<form class="filters" id="recherche" role="search" aria-label="Trouver un festival">
+<input id="q" type="search" placeholder="Festival, ville ou style" aria-label="Rechercher un festival, une ville ou un style" enterkeyhint="search">
 <select id="mois" aria-label="Mois"><option value="">Tous les mois</option>{opt(mois_dispo)}</select>
 <select id="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
-<select id="type" aria-label="Type d'évènement"><option value="">Tous les types</option>{types_opt}</select>
-<button type="button" class="f-plus-btn" aria-expanded="false" aria-controls="f-plus">Plus de filtres<span class="f-plus-n" hidden></span></button>
-<div class="f-plus" id="f-plus" hidden>
-<select id="genre" aria-label="Genre"><option value="">Tous les genres</option>{opt(genres)}</select>
-<select id="budget" aria-label="Budget"><option value="">Tous les budgets</option><option value="free">Entrée libre</option><option value="30">Dès 30 € ou moins</option><option value="80">Dès 80 € ou moins</option></select>
-<select id="tri" aria-label="Trier"><option value="date">Tri : date de début</option><option value="gros">Tri : les plus gros d'abord</option><option value="prix">Tri : prix croissant</option><option value="az">Tri : A à Z</option><option value="proche">Tri : près de chez moi</option></select>
-</div>
+<button type="submit" class="btn" id="voir">Voir les festivals</button>
 <button type="button" id="geo" class="geo-btn" aria-pressed="false" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</button>
-</section>
-<p id="geo-msg" class="wrap geo-msg" role="status" data-def="« Près de chez moi » classe les festivals par distance. Ta position reste sur ton appareil.">« Près de chez moi » classe les festivals par distance. Ta position reste sur ton appareil.</p>
+</form>
+<p id="geo-msg" class="geo-msg" role="status" data-def="Ta position reste sur ton appareil.">Ta position reste sur ton appareil.</p>
+{chiffres}
+</div></section>
 <section class="wrap quick" aria-label="Raccourcis">
-<div class="tchips" role="group" aria-label="Filtrer par type d'évènement">{types_html}</div>
 <div class="months" role="group" aria-label="Filtrer par mois">{months_html}</div>
+<div class="tchips" role="group" aria-label="Filtrer par type d'évènement">{types_html}</div>
 <div class="gchips" role="group" aria-label="Filtrer par style">{genres_html}</div>
 </section>
-<section class="wrap home"><div class="liste"><p id="count" class="count"></p>
+<section class="wrap home" id="liste"><div class="barre-liste"><p id="count" class="count" role="status">{len(fests)} festivals</p></div>
 <div class="grid" id="grid">
 {cards}</div>
-<p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p></div>
-{actus_html(fests, LASTMOD)}</section>
+<p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p>
+<p class="plus" hidden><button type="button" class="btn ghost" id="plus">Afficher plus de festivals</button></p></section>
+<div class="wrap">{actus_html(fests, LASTMOD)}</div>
 <div class="wrap">{newsletter_form(None, top_g)}</div>
 <section class="wrap note guide-teaser"><h2>Avant d'y aller</h2>
 <p>Faux billets en revente, chaleur, bruit, fouilles à l'entrée : le <a href="guide-securite-festival.html">guide sécurité festival</a> rassemble les règles officielles et les bons réflexes, sources à l'appui.</p></section>
 <section class="wrap note explore"><h2>Explorer par mois, style ou lieu</h2>
 {nav_groups(defs)}</section>
 <section class="wrap note"><h2>Comment lire ces infos</h2>
-<p>Par défaut, les festivals sont classés par <strong>date de début</strong>, du plus proche au plus lointain. Ceux dont les dates ne sont pas encore annoncées sont placés à leur mois habituel. Le tri « les plus gros d'abord » les classe d'après la <strong>fréquentation publiée</strong> de leur dernière édition (chaque fiche cite le chiffre, l'édition et la source). Quand les dates ne sont pas encore officielles, la fiche affiche le mois habituel et la mention « Dates à confirmer ».</p>
+<p>Par défaut, les festivals sont classés par <strong>date de début</strong>, du plus proche au plus lointain. Ceux dont les dates ne sont pas encore annoncées sont placés à leur mois habituel. Le nombre de visiteurs est la <strong>fréquentation publiée</strong> de la dernière édition (chaque fiche cite le chiffre, l'édition et la source). Quand les dates ne sont pas encore officielles, la fiche affiche le mois habituel et la mention « Dates à confirmer ».</p>
 <p>Les prix et les affiches sont souvent ceux de la <strong>dernière édition connue</strong>, car peu de festivals publient leurs tarifs un an à l'avance. Chaque fiche précise l'édition de référence et cite ses sources.</p>
 </section>
 </main>
@@ -1301,8 +1302,11 @@ def build(fests):
         prices = f.get("prices") or []
         rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in prices) \
             or '<tr><td colspan="2">Tarifs pas encore publiés pour la prochaine édition.</td></tr>'
-        acts = " ".join(f'<span class="act">{esc(a)}</span>' for a in (f.get("lineup") or []))
-        chips = f'<p class="lineup">{acts}</p>' if acts else '<p class="small">Programmation pas encore annoncée.</p>'
+        acts = " ".join(f'<span class="act">{artiste_html(a)}</span>' for a in (f.get("lineup") or []))
+        if len(f.get("lineup") or []) > 6:  # têtes d'affiche en grand (4 premiers noms, ordre du line-up), puis les autres
+            acts = (" ".join(f'<span class="act tete">{artiste_html(a)}</span>' for a in f["lineup"][:4]) + ' <span class="saut"></span>'
+                    + " ".join(f'<span class="act">{artiste_html(a)}</span>' for a in f["lineup"][4:]))
+        chips = f'<p class="lineup{"" if len(f.get("lineup") or []) > 6 else " court"}">{acts}</p>' if acts else '<p class="small">Programmation pas encore annoncée.</p>'
         acc = "".join(f"<li>{esc(a)}</li>" for a in (f.get("access") or [])) or "<li>Voir le site officiel.</li>"
         tips = "".join(f"<li>{esc(a)}</li>" for a in (f.get("tips") or [])) or "<li>Rien de particulier à signaler.</li>"
         src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in (f.get("sources") or []))
@@ -1327,8 +1331,8 @@ def build(fests):
 <li><small>Où</small><b>{esc(f.get("city") or "")}</b></li>
 {('<li><small>Fréquentation</small><b>≈ ' + fmt_n(f["visiteurs"]) + '</b></li>') if f.get("visiteurs") else ""}
 </ul>
-{('<p class="small">Fréquentation : ' + esc(f.get("visiteurs_note") or "") + '</p>') if f.get("visiteurs") else ""}
-<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}"><span class="ico-swap">{ic("share")}{ic("check")}</span><span class="lbl">Partager</span></button><span class="small share-msg" aria-live="polite"></span></p>'''
+{('<p class="small">Fréquentation : ' + esc(f.get("visiteurs_note") or "") + '</p>') if f.get("visiteurs") else ""}'''
+        actions = f'''<p class="actions">{('<a class="btn ghost" href="' + f["slug"] + '.ics" download rel="nofollow" data-goatcounter-click="agenda-' + f["slug"] + '">' + ic("cal") + 'Ajouter à mon agenda</a>') if f.get("iso") else ""}<button type="button" class="btn ghost fav fav-btn" data-slug="{f["slug"]}" aria-pressed="false" data-goatcounter-click="liste-{f["slug"]}">{ic("heart")}<span class="fav-lbl">Ajouter à ma liste</span></button><button type="button" class="btn ghost share-btn" data-title="{esc(f["name"])}" data-goatcounter-click="partage-{f["slug"]}"><span class="ico-swap">{ic("share")}{ic("check")}</span><span class="lbl">Partager</span></button><span class="small share-msg" aria-live="polite"></span></p>'''
         if f.get("iso"):
             (OUT / f'{f["slug"]}.ics').write_text(ics(f), encoding="utf-8", newline="")
         px_big, px_note = prix_coupe(f)
@@ -1357,8 +1361,11 @@ def build(fests):
 <div class="passe-dates"><small>{ic("cal")}{"Prochaine date" if f.get("type") == "concert" else "Prochaine édition"}</small><b{' class="long"' if len(dates_txt) > 26 else ''}>{esc(dates_txt)}</b><span>{esc(f.get("city") or "")}</span></div>
 {prog}</div>'''
         lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
+        # Téléphone : prix et billetterie toujours à portée, une fois le bloc prix sorti de l'écran (script.js)
+        barre = (f'<div class="barre" hidden><span><b>{esc(px_big)}</b><small>{esc(px_note or "")}</small></span><a class="btn" href="{esc(official)}" target="_blank" '
+                 f'rel="noopener" data-goatcounter-click="barre-{f["slug"]}">Billetterie{EXT}</a></div>\n') if official else ""
         p += f'''<main id="contenu" class="wrap fiche">
-<nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
+<div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(f["name"])}</span></nav>
 <p class="kicker"><span class="k-type">{esc(TYPES[f["type"]][0]) if f.get("type") in TYPES else "Festival"}</span>{"".join(genre_html(g) for g in (f.get("genres") or [])[:3])}</p>
 <div class="fiche-top">
 <h1>{esc(f.get("nom_seo") or f["name"])}{(' <span class="an">' + f["iso"][0][:4] + '</span>') if f.get("iso") and f["iso"][0][:4] not in (f.get("nom_seo") or f["name"]) else ""}</h1>
@@ -1366,9 +1373,10 @@ def build(fests):
 {passe}
 <div class="fiche-intro">
 <p class="lead">{esc(f.get("about") or "")}</p>
+{actions}
+</div>
+</div></div>
 {tiles}
-</div>
-</div>
 <nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#prix">Prix</a><a href="#dates">Dates</a><a href="#programme">Programme</a><a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>
 <div class="two">
 <section class="box" id="prix"><h2>{ic("ticket")}Prix des billets</h2>
@@ -1417,7 +1425,7 @@ def build(fests):
 {voir_aussi(f, defs)}</section>
 <section class="box"><h2>Sources</h2><ul class="src">{src}</ul><p class="small">Mis à jour le {date_fr(LASTMOD[f["slug"]])}.</p></section>
 </main>
-{foot()}<script src="script.js?v={JS_V}"></script>
+{barre}{foot()}<script src="script.js?v={JS_V}"></script>
 </body></html>
 '''
         (OUT / f'{f["slug"]}.html').write_text(p, encoding="utf-8")
@@ -1469,7 +1477,7 @@ def build(fests):
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
 ## Pages principales
-- [Tous les festivals]({BASE_URL}/): liste complète, filtres par mois, région, style et budget
+- [Tous les festivals]({BASE_URL}/): liste complète, recherche par nom, ville, mois, région et style
 - [Guide sécurité festival]({BASE_URL}/{GUIDE_SLUG}): billets et revente, fouilles, bruit, chaleur, secours, avec sources officielles
 - [Plan du site (sitemap)]({BASE_URL}/sitemap.xml): une page par festival, au format {BASE_URL}/<slug>.html
 - [Conditions d'utilisation]({BASE_URL}/conditions-utilisation.html)
@@ -1525,9 +1533,9 @@ def build_guide(fests):
         "mainEntityOfPage": url}, ensure_ascii=False) + "</script>\n"
     p = head(title, desc, url, ld)
     p += f'''<main id="contenu" class="wrap fiche guide">
-<nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>Guide sécurité festival</span></nav>
+<div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>Guide sécurité festival</span></nav>
 <h1>Guide sécurité festival</h1>
-<p class="lead">Acheter un billet sans se faire avoir, passer l'entrée sans perdre une heure, tenir plusieurs jours au soleil et devant les enceintes. Chaque règle citée renvoie à sa source officielle, en bas de page.</p>
+<p class="lead">Acheter un billet sans se faire avoir, passer l'entrée sans perdre une heure, tenir plusieurs jours au soleil et devant les enceintes. Chaque règle citée renvoie à sa source officielle, en bas de page.</p></div>
 {temoin}
 <nav class="toc" aria-label="Sommaire"><ol>
 <li><a href="#billets">Billets</a></li><li><a href="#entree">Entrée et fouilles</a></li><li><a href="#bruit">Bruit</a></li>
@@ -1953,8 +1961,8 @@ def build_legal(nb):
 
 CSS = r'''
 @font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--ease:cubic-bezier(.23,1,.32,1);--bg:#fff;--card:#fff;--ink:#111;--muted:#5a5a5a;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#ff5f52;--pop-d:#c4161c;--line:#e2e2e2;--line-d:#c2c2c2;--ok:#234b57;--warn:#8a5200;--brand:#111;--ink2:#333;--doux:#f1f2f2;--bulle:#fff;--focus:rgba(23,50,59,.35);--hero:#234b57;--dep:rgba(255,255,255,.24);--terre:#0b0b0b;--f-btn:#234b57;--f-btn-h:#17323b;--f-actif:#111;--f-passe:#234b57;--f-prix:#0b0b0b;--f-prog:#2c5b68;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
-html[data-theme=dark]{color-scheme:dark;--bg:#0b0b0b;--card:#191b1c;--ink:#fff;--ink2:#dcdcdc;--muted:#b2b6b7;--accent:#93c9d6;--accent-d:#b5dde6;--plum:#b5dde6;--pop-d:#ff7b70;--line:#2b2e2f;--line-d:#4c5152;--ok:#93c9d6;--warn:#f2bd68;--brand:#fff;--doux:#272a2b;--bulle:#191b1c;--focus:rgba(147,201,214,.55);--hero:#234b57;--terre:#0b0b0b;--f-btn:#2f6675;--f-btn-h:#3a7788;--f-actif:#3a7585;--f-passe:#234b57;--f-prix:#191b1c;--f-prog:#2c5b68}
+:root{--panneau:#f4f5f5;--bord:rgba(0,0,0,.08);--r:16px;--ease:cubic-bezier(.23,1,.32,1);--bg:#fff;--card:#fff;--ink:#111;--muted:#5a5a5a;--accent:#234b57;--accent-d:#17323b;--plum:#17323b;--pop:#ff5f52;--pop-d:#c4161c;--line:#e2e2e2;--line-d:#c2c2c2;--ok:#234b57;--warn:#8a5200;--brand:#111;--ink2:#333;--doux:#f1f2f2;--bulle:#fff;--focus:rgba(23,50,59,.35);--hero:#234b57;--dep:rgba(255,255,255,.24);--terre:#14323c;--f-btn:#234b57;--f-btn-h:#17323b;--f-actif:#111;--f-passe:#234b57;--f-prix:#0b0b0b;--f-prog:#2c5b68;--display:"Big Shoulders","Arial Narrow",Impact,sans-serif}
+html[data-theme=dark]{color-scheme:dark;--panneau:#191b1c;--bord:rgba(255,255,255,.1);--bg:#0b0b0b;--card:#191b1c;--ink:#fff;--ink2:#dcdcdc;--muted:#b2b6b7;--accent:#93c9d6;--accent-d:#b5dde6;--plum:#b5dde6;--pop-d:#ff7b70;--line:#2b2e2f;--line-d:#4c5152;--ok:#93c9d6;--warn:#f2bd68;--brand:#fff;--doux:#272a2b;--bulle:#191b1c;--focus:rgba(147,201,214,.55);--hero:#234b57;--terre:#14323c;--f-btn:#2f6675;--f-btn-h:#3a7788;--f-actif:#3a7585;--f-passe:#234b57;--f-prix:#191b1c;--f-prog:#2c5b68}
 html[data-theme=dark] .gd-classique{background:#8fb0ba}html[data-theme=dark] .gd-electro{background:#6f97ee}html[data-theme=dark] .gd-jazz{background:#c38f5c}html[data-theme=dark] .gd-rock{background:#e8604d}
 ::placeholder{color:var(--muted);opacity:1}.theme{display:none;width:40px;height:44px;margin:0 -10px 0 -8px;padding:0;border:0;background:none;color:var(--muted);cursor:pointer;border-radius:6px;touch-action:manipulation;transition:transform .12s var(--ease),color .15s var(--ease)}
 html[data-theme] .theme{display:inline-flex;align-items:center;justify-content:center}
@@ -1984,15 +1992,6 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 @media (max-width:560px){.top .lg{display:none}.nl-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.nav-liste{position:relative}.nav-liste .fav-n{position:absolute;top:0;left:12px;min-width:16px;margin:0;padding:0 4px;font-size:.66rem;line-height:16px}.nav-liste .i{width:20px!important;height:20px!important;margin:0!important}.top nav{gap:14px}.brand{font-size:1.5rem}}
 .top nav a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s var(--ease),border-color .15s var(--ease)}
 /* alerte e-mail */
-.nl{margin:48px 0 0;padding:20px;border:2px solid var(--plum);border-radius:6px;background:var(--card)}
-.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:18px 0 4px;padding:10px 0;border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d)}
-.toc span{font-size:.85rem;color:var(--muted);margin-right:4px}
-.toc a{display:inline-block;padding:6px 12px;border:1px solid var(--line-d);border-radius:999px;color:var(--plum);text-decoration:none;font-size:.92rem;line-height:1.2;touch-action:manipulation}
-.toc a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
-@media (hover:hover) and (pointer:fine){.toc a:hover{background:var(--f-actif);color:#fff}}
-.fiche .box[id]{scroll-margin-top:16px}
-.affiche.ancienne figcaption{color:var(--accent);font-weight:600}
-.nl h2{margin:0 0 4px;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
 .nl form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:12px}
 .nl-l{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--muted);flex:1 1 220px}
 .nl-l input,.nl-l select{height:46px;padding:0 12px;border:1px solid var(--line-d);border-radius:6px;font:inherit;font-size:1rem;color:var(--ink);background:var(--card)}
@@ -2011,7 +2010,6 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .toc ol{display:flex;flex-wrap:wrap;gap:4px 22px;margin:24px 0 0;padding:12px 0;list-style:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);counter-reset:t}
 .toc li{counter-increment:t}
 .toc li::before{content:counter(t) ". ";color:var(--plum);font-family:var(--display);font-weight:800}
-.toc a{color:var(--ink);text-decoration:none}
 .guide .box p,.guide .facts{max-width:760px}
 .guide .box{scroll-margin-top:16px}
 .temoin{margin:24px 0 0;padding:4px 0 4px 20px;border-left:4px solid var(--accent);font-size:1.1rem;max-width:760px}
@@ -2054,12 +2052,6 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .hero .wrap>*{max-width:min(460px,calc((100% - 32px)*.4))}
 }
 .hero .wrap{position:relative;z-index:1}
-.chiffres{list-style:none;display:flex;flex-wrap:wrap;gap:18px 28px;margin:0;padding:0;max-width:820px}
-.chiffres li{flex:1 1 150px;display:flex;flex-direction:column;gap:4px}
-.chiffres b{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,2.8rem);line-height:.9;color:#fff;font-variant-numeric:tabular-nums}
-.chiffres span{font-size:.88rem;line-height:1.3;color:rgba(255,255,255,.88)}
-.hero h1{text-wrap:balance;margin:0 0 18px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;letter-spacing:.005em;max-width:860px}
-.hero h1::after{content:"";display:block;width:64px;height:5px;margin-top:14px;background:rgba(255,255,255,.45)}
 .hero p{margin:0;color:#fff;font-size:1.08rem;max-width:580px;text-wrap:pretty}
 .hero .wrap>*{animation:rise .5s var(--ease) both}
 .hero h1,.fiche h1{animation:balayage .7s var(--ease) both}
@@ -2069,119 +2061,54 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .hero .wrap>:nth-child(3){animation-delay:120ms}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
 /* filtres */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:-26px;position:relative}
-.filters input,.filters select{height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:6px;font-size:1rem;background:var(--card);color:var(--ink);max-width:100%;font-family:inherit}
-.filters input{flex:1;min-width:180px}
-.geo-btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 16px;border:1px solid var(--line-d);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;touch-action:manipulation;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .geo-btn:active{transform:scale(.97)}
 .geo-btn[aria-pressed=true]{background:var(--f-actif);border-color:var(--f-actif);color:#fff}
 .geo-btn[aria-pressed=true] .i{stroke:currentColor}
 .geo-btn:disabled{opacity:.6;cursor:progress}
 .geo-btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.geo-msg{margin-top:12px;color:var(--muted);font-size:.92rem}
 .km{color:var(--ink);font-weight:600;font-size:.84rem}
-.filters input,.filters select,.nl-l input,.nl-l select{transition:border-color .15s var(--ease)}
-.filters input:focus,.filters select:focus,.nl-l input:focus,.nl-l select:focus{border-color:var(--plum)}
 .quick{margin-top:20px}
-.months{scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;display:flex;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
-.mt{position:relative;scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .mt b{font-size:.84rem;font-weight:400;line-height:1.2;color:var(--muted);margin-top:4px}.mt i{font-style:normal}@media (max-width:980px){.mt{flex-basis:68px}.months .mt span{font-size:1.5rem}.mt b{font-size:.95rem}.mt i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 .mt span{font-family:var(--display);font-size:1.7rem;font-weight:800;line-height:1;color:var(--ink);text-transform:uppercase}
 .mt[aria-pressed=true],.mt[aria-pressed=true]:hover:not(:disabled){background:var(--f-actif)}
 .mt[aria-pressed=true] b{color:#fff}
 .mt[aria-pressed=true] span{color:#fff}
 .mt:disabled{opacity:.4;cursor:default}
-.tchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.tc{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease),transform .12s var(--ease)}
 .tc b{color:var(--muted);font-weight:400;font-size:.82em;margin-left:3px}
-.tc[aria-pressed=true]{background:var(--f-actif);border-color:var(--f-actif);color:#fff}
-.tc[aria-pressed=true] b{color:#fff}
 .tc:active{transform:scale(.97)}
-.gchips{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px}
-.gc{transition:color .15s var(--ease),border-color .15s var(--ease),transform .12s var(--ease);background:none;border:0;border-bottom:2px solid transparent;padding:8px 0 6px;color:var(--ink);font:inherit;font-size:.95rem;cursor:pointer}
 .gc b{color:var(--muted);font-weight:400;font-size:.82em;margin-left:3px}
-.gc[aria-pressed=true]{color:var(--plum);border-bottom-color:var(--pop)}
-.gc[aria-pressed=true] b{color:var(--plum)}
 /* liste façon programme */
-.count{position:relative;margin:40px 0 0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase;letter-spacing:.01em}
-.grid{display:block}
-.card{position:relative;display:grid;grid-template-columns:112px 56px minmax(0,1fr) minmax(150px,220px);gap:20px;align-items:center;padding:20px 12px;border-bottom:1px solid var(--line);transition:background-color .15s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease)}
-.card:active{transform:scale(.99)}
 .card[hidden]{display:none}
-.when{position:relative;display:flex;flex-direction:column;line-height:1;align-self:stretch;justify-content:center}
-.when span,.when b{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.08;font-style:normal;white-space:nowrap;text-transform:uppercase}
-.when span{color:var(--ink)}
-.when b{color:var(--accent)}
 .meta .dp{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
-.when.tbc b{color:var(--muted)}
-.when .sr,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.thumb{align-self:center}
-.thumb img{display:block;width:56px;height:auto;max-height:84px;object-fit:cover;border-radius:3px;border:1px solid var(--line);background:#fff}
-.rv .thumb img{opacity:0;transform:translateY(8px) scale(.96);transition:opacity .45s var(--ease),transform .45s var(--ease)}
-.rv .thumb img.in{opacity:1;transform:none}
 .onsite{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 28px}
 .onsite div{padding:10px 0;border-bottom:1px solid var(--line)}
 .onsite dt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.05rem;letter-spacing:.01em}
 .onsite dd{margin:2px 0 0;font-size:.92rem;line-height:1.45}
 .onsite dd a{font-size:.8rem;color:var(--muted)}
-.home{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
-.news{position:sticky;top:20px;margin-top:40px}
-.news h2{margin:0;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;text-transform:uppercase}
-.news ol{list-style:none;margin:0;padding:0}
-.news li{padding:14px 0;border-bottom:1px solid var(--line)}
-.news time{display:block;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-.news a{font-family:var(--display);font-weight:800;font-size:1.2rem;line-height:1.05;text-transform:uppercase;color:var(--ink);text-decoration:none}
-.news li p{margin:4px 0 0;font-size:.85rem;line-height:1.4;color:var(--muted)}
-.news .small{margin-top:10px}
-@media (max-width:900px){.home{grid-template-columns:minmax(0,1fr);gap:0}.news{position:static;order:-1}.news li:nth-child(n+4){display:none}}
-.card h3{margin:0;font-family:var(--display);font-weight:800;font-size:1.85rem;line-height:1;text-transform:uppercase;letter-spacing:.01em}
-.card h3 a{color:var(--ink);text-decoration:none}
-.card h3 a::after{content:"";position:absolute;inset:0}
-.card .meta{margin:6px 0 0;font-size:.95rem;color:var(--ink)}
 .reg{color:var(--muted)}
 .styles{margin:2px 0 0;font-size:.88rem;color:var(--muted)}
-.aside{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:2px;font-size:.9rem}
-.aside .price{font-weight:600;line-height:1.35}
 .vis{color:var(--muted);font-size:.84rem}
 .free{color:var(--ok);font-weight:600;font-size:.84rem}
-.cd:not(:empty){color:var(--accent);font-weight:600;font-size:.84rem}
 .meta{margin:0;color:var(--muted);font-size:.94rem}
 .price{margin:0}
 .tags{margin:4px 0}
 .tag{display:inline;font-size:.92rem;color:var(--ink)}
 .tag+.tag{margin-left:12px}
-.btn{display:inline-block;background:var(--f-btn);color:#fff!important;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:600;text-align:center;transition:background-color .15s var(--ease),transform .12s var(--ease)}
 .btn:active,.mt:active:not(:disabled),.gc:active{transform:scale(.97)}
-.btn.ghost{background:transparent;color:var(--accent)!important;border:1px solid var(--accent);cursor:pointer;font:inherit;font-weight:600}
 .linkbtn{background:none;border:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline}
 .empty{color:var(--muted);text-align:center;padding:40px}
 /* titres de section */
-.note{margin:64px auto 0}
-.note h2,.box h2{margin:0 0 16px;font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1;text-transform:uppercase;letter-spacing:.01em}
-.note h2{position:relative;padding-top:16px;border-top:2px solid var(--ink)}
 .note p{max-width:760px}
 .explore h3{margin:20px 0 4px;font-size:.92rem;font-weight:600;color:var(--muted)}
-.chips-nav{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:0 22px}
-.chips-nav a,.chips-nav .cur{display:inline-block;padding:7px 0 5px;color:var(--ink);text-decoration:none;font-size:.95rem;border-bottom:1px solid var(--line-d)}
-.chips-nav .cur{color:var(--plum);border-bottom:2px solid var(--pop)}
-.chips-nav b{font-weight:400;color:var(--muted);font-size:.85em;margin-left:3px}
 /* fiches */
-.fiche{padding-top:28px;padding-bottom:32px}
-.crumb{margin:0 0 12px;font-size:.92rem;color:var(--muted)}
-.fiche h1{text-wrap:balance;margin:0 0 22px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(3rem,9vw,6.2rem);line-height:.9;letter-spacing:.005em;color:var(--ink);max-width:900px}
-.lead{color:var(--ink2);font-size:1.1rem;max-width:720px;margin:0 0 8px}
 .fiche-top{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px);grid-template-areas:"titre affiche" "passe affiche" "intro affiche";grid-template-rows:auto auto 1fr;column-gap:40px;align-items:start}
 .fiche-top h1{grid-area:titre}
 .fiche-intro{grid-area:intro;min-width:0}
 .affiche{grid-area:affiche;margin:0;align-self:start}
-.affiche img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff}
 .affiche figcaption{margin-top:8px;font-size:.78rem;color:var(--muted);line-height:1.35}
-.aff-ph{aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;border-radius:6px;border:1px dashed var(--line-d);color:var(--muted);background:var(--doux)}
 .aff-ph .i{width:34px;height:34px;opacity:.7}
 .aff-ph b{font-family:var(--display);font-size:1.35rem;font-weight:700;text-transform:uppercase;line-height:1;color:var(--ink)}
 .aff-ph span{font-size:.85rem}
-.passe{grid-area:passe;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);margin:24px 0 28px;background:var(--f-passe);color:#fbf8f4;border-radius:8px;overflow:hidden}
-.passe>div{display:flex;flex-direction:column;gap:6px;padding:20px 24px;min-width:0}
 .passe small{font-size:.88rem;color:rgba(251,248,244,.85)}
 .passe b{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.2vw,2.5rem);line-height:1;text-transform:uppercase;letter-spacing:.01em}
 .passe b.long{font-size:clamp(1.5rem,2.6vw,1.9rem)}
@@ -2199,12 +2126,10 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .passe-prog b{font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.1}
 @media (hover:hover) and (pointer:fine){.passe-btn:hover{background:#fff}}
 @media (max-width:640px){.passe{grid-template-columns:minmax(0,1fr)}.passe-btn{flex:1 1 100%}}
-.fav{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-10px -10px 0 auto;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:color .15s var(--ease),transform .12s var(--ease)}
 .fav .i{width:22px;height:22px;margin:0;transition:fill .15s var(--ease)}
 .fav[aria-pressed="true"]{color:var(--accent)}
 .fav[aria-pressed="true"] .i{fill:currentColor}
 .fav:active{transform:scale(.9)}
-.fav.fav-btn{width:auto;height:auto;margin:0;border-radius:6px;border:1px solid var(--accent);color:var(--accent)!important;padding:12px 20px}
 .fav.fav-btn .i{width:18px;height:18px;margin-right:8px}
 .fav.fav-btn[aria-pressed="true"]{background:var(--doux)}
 @media (hover:hover) and (pointer:fine){.fav:hover{color:var(--accent)}}
@@ -2216,18 +2141,6 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .fav-list a{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.05;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .fav-list .small{grid-column:1}
 .fav-suppr{grid-column:2;grid-row:1/3;padding:10px 14px;border:1px solid var(--line-d);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer}
-.tiles{position:relative;list-style:none;display:flex;flex-wrap:wrap;padding:0 8px;margin:32px 0 10px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:6px}
-.tiles::before,.tiles::after{content:"";position:absolute;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
-.tiles::before{left:-10px}
-.tiles::after{right:-10px}
-.tiles li{flex:1 1 150px;padding:16px 20px;display:flex;flex-direction:column;gap:4px}
-.tiles li+li{border-left:2px dashed var(--line)}
-.tiles small{color:var(--muted);font-size:.82rem}
-.tiles b,.cd.big:not(:empty){font-family:var(--display);font-size:1.45rem;font-weight:700;line-height:1.05;color:var(--ink)}
-.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 0}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 48px;margin:0}
-.box{position:relative;margin:48px 0 0;padding:16px 0 0;border-top:2px solid var(--ink)}
-.box::before,.note h2::before{content:"";position:absolute;left:0;top:-4px;width:48px;height:6px;background:var(--accent)}
 .facts{list-style:none;padding:0;margin:0 0 12px}
 .facts li{padding:9px 0;border-bottom:1px solid var(--line)}
 .small{font-size:.88rem;color:var(--muted)}
@@ -2235,33 +2148,19 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .prices td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .prices td:last-child{text-align:right;font-weight:600;padding-left:12px}
 .prices td[colspan]{text-align:left;font-weight:400;color:var(--muted)}
-.lineup{text-wrap:balance;margin:4px 0 14px;font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.15;text-transform:uppercase;letter-spacing:.01em;color:var(--ink)}
-.act+.act::before{content:"·";margin:0 .35em;color:var(--pop-d);font-weight:400}
 .map{width:100%;height:340px;border:0;border-radius:6px;background:var(--doux);display:block}
 .map-wrap{width:100%}
 .plan-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
 h3.utiles{font-size:1rem;font-weight:600;margin:20px 0 6px}
-.map-ph{background:var(--card);border:1px dashed var(--line-d);border-radius:6px;padding:28px 20px;text-align:center}
 .map-ph-title{margin:0 0 8px;font-weight:600;font-size:1rem}
 .map-ph .small{max-width:560px;margin:0 auto 16px}
 .map-ph .btn{margin:0 auto 16px;display:inline-block;cursor:pointer;border:0;font-size:1rem;font-family:inherit}
 .map-ph .small:last-child{margin-bottom:0}
 .src a{word-break:break-word}
-.rel{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 32px}
-.rel li{padding:12px 0;border-bottom:1px solid var(--line)}
-.rel a{font-family:var(--display);font-weight:800;font-size:1.4rem;line-height:1.05;text-transform:uppercase;text-decoration:none;color:var(--ink)}
-.rel .small{display:block;margin-top:2px}
 .see{margin-top:16px}
 /* pages de listes */
-.glist{list-style:none;padding:0;margin:32px 0 0;border-top:2px solid var(--ink);position:relative}
-.glist::before{content:"";position:absolute;left:0;top:-4px;width:48px;height:6px;background:var(--accent)}
-.gl{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:3px}
-.gl-name{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1;text-transform:uppercase;color:var(--ink);text-decoration:none}
-.gl-meta{font-size:.92rem;color:var(--muted)}
 .gl-desc{font-size:.98rem;line-height:1.5;max-width:68ch;margin-top:4px}
 .saison ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
-.gl .tags{margin:0}
-.gl .tag{font-size:.88rem;color:var(--muted)}
 /* pages légales */
 .legal{padding-top:28px;padding-bottom:12px;max-width:820px}
 .legal h1{margin:0 0 8px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,6vw,3.6rem);line-height:.95}
@@ -2270,26 +2169,12 @@ h3.utiles{font-size:1rem;font-weight:600;margin:20px 0 6px}
 .legal code{background:var(--doux);padding:1px 6px;border-radius:4px;font-size:.9em}
 .legal .upd{margin:20px 0 0;text-align:center}
 /* pied de page */
-footer{background:var(--bg);color:var(--muted);padding:28px 0;margin-top:64px;font-size:.88rem;border-top:2px solid var(--ink)}
-footer p{max-width:760px}
-.foot-nav{margin:16px 0 8px;display:flex;flex-wrap:wrap;gap:8px 20px}
-.foot-nav a{color:var(--accent);text-decoration:none}
-.foot-copy{margin:0;font-size:.85rem}
 @media (hover:hover) and (pointer:fine){
 .hero .nl .btn:hover{background:#ff8379}
 .toc a:hover{color:var(--accent)}
 .top nav a:hover{color:var(--accent)}
 .mt:hover:not(:disabled){background:var(--doux)}
-.gc:hover{border-bottom-color:var(--line-d)}
-.card:hover{background:var(--card)}
-.card:hover h3 a{color:var(--accent)}
 .btn:hover{background:var(--f-btn-h)}
-.btn.ghost:hover{background:var(--doux)}
-.chips-nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-.rel a:hover{color:var(--accent)}
-.gl-name:hover{color:var(--accent)}
-.foot-nav a:hover{text-decoration:underline}
-.card:hover{box-shadow:inset 3px 0 0 var(--accent),0 10px 22px -14px rgba(23,50,59,.45);transform:translateY(-2px)}
 .top nav a:hover{border-bottom-color:var(--pop)}
 a:hover{text-decoration-thickness:2px}
 }
@@ -2309,13 +2194,6 @@ html.vt-retour::view-transition-new(root){animation-name:vt-entree-retour}
 @keyframes vt-sortie-retour{to{transform:translateX(100%)}}
 html.vt-retour::view-transition-old(root){z-index:2}
 /* Code couleur : dates en bleu pétrole, prix et billets en vert, une pastille par famille de genre */
-.aside .price{color:var(--pop-d);font-weight:400}
-.aside .price b,.gl-prix b{font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;white-space:nowrap}
-.aside .price b{display:block}
-.aside .price i{display:block;margin-top:3px;font-style:normal;font-size:.84rem;line-height:1.3;color:var(--muted)}
-.gl-prix{font-size:.92rem;color:var(--muted)}.gl-prix b{margin-right:6px;font-size:1.5rem;color:var(--pop-d)}
-.aside .price.na{color:var(--muted);font-weight:400}
-.aside .price .i,.passe small .i{color:inherit;width:15px;height:15px;margin-right:5px;vertical-align:-2px}
 .prices td:last-child{color:var(--pop-d);font-size:1.08rem}
 .c-date{color:var(--accent);font-weight:600}
 .facts li>.i{color:var(--accent-d)}
@@ -2328,10 +2206,6 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .gd-jazz{background:#9a6332}.gd-classique{background:#4f6b73}.gd-monde{background:#e0782f}
 .gc .gd{width:8px;height:8px}
 /* Fiche : bandeau type + genres, année en couleur, trait vert sous le titre */
-.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 clamp(14px,2vw,26px);font-size:.92rem;color:var(--ink)}
-.k-type{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--accent)}
-.fiche h1 .an{color:var(--accent)}
-.fiche h1::after{content:"";display:block;width:72px;height:6px;margin-top:16px;background:var(--pop)}
 /* Petits détails : le cœur rebondit, le compteur de Ma liste saute */
 .fav.pop .i{animation:coeur .45s var(--ease)}
 @keyframes coeur{0%{transform:scale(1)}35%{transform:scale(1.35)}100%{transform:scale(1)}}
@@ -2353,13 +2227,6 @@ html.vt-retour::view-transition-old(root){z-index:2}
 .elastique>*{translate:var(--el-x,0) var(--el-y,0)}
 .elastique.retour>*{transition:translate .55s cubic-bezier(.34,1.56,.64,1)}
 /* moins de choix affichés d'un coup */
-.f-plus{display:contents}
-.f-plus[hidden]{display:none}
-.f-plus-btn{display:inline-flex;align-items:center;gap:6px;height:48px;padding:0 16px;border:1px solid var(--line-d);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;touch-action:manipulation;transition:transform .12s var(--ease)}
-.f-plus-btn:active{transform:scale(.97)}
-.f-plus-btn[aria-expanded=true]{border-color:var(--plum)}
-.f-plus-n{min-width:20px;padding:1px 6px;border-radius:10px;background:var(--f-actif);color:#fff;font-size:.75rem;line-height:1.4;text-align:center}
-.f-plus-n[hidden]{display:none}
 /* cibles assez grandes au doigt (loi de Fitts) */
 @media (pointer:coarse){.tc,.gc,.top nav a,.fav-suppr,.carte-bulle a{min-height:44px}.tc,.gc{display:inline-flex;align-items:center}.top nav a{display:inline-flex;align-items:center}}
 @media (prefers-reduced-motion:reduce){.pulse,.hero h1,.fiche h1{animation:none}.ico-swap>.i,.lbl,.elastique.retour>*{transition:none}}
@@ -2374,26 +2241,209 @@ html.vt-retour::view-transition-old(root){z-index:2}
 }
 @media (max-width:640px){
 .hero{padding:28px 0 46px}
-.chiffres{gap:14px 20px}.chiffres li{flex:1 1 40%}
-.filters input{flex:1 1 100%;min-width:0}
-.tchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin:0 -20px 14px;padding:0 20px}
-.tc{flex:0 0 auto;white-space:nowrap}
-.filters select{flex:1 1 calc(50% - 4px);min-width:0;height:44px;padding:0 10px;font-size:16px}
-.geo-btn{flex:1 1 100%;justify-content:center;height:44px}
-.card{grid-template-columns:64px minmax(0,1fr) 44px;gap:4px 14px;align-items:start;padding:16px 0}
-.when{padding-right:10px;grid-row:span 2}
-.thumb{grid-column:3;grid-row:1/span 2;align-self:start}
-.thumb img{width:44px;max-height:66px}
-.when span,.when b{font-size:1.15rem}
-.when span{white-space:normal}
-.card h3{font-size:1.5rem}
-.aside{grid-column:2/span 2;flex-direction:row;flex-wrap:wrap;align-items:baseline;text-align:left;gap:2px 12px;margin-top:6px}
-.aside .price{order:-2;flex:1 1 calc(100% - 60px);max-width:calc(100% - 50px)}.aside .fav{order:-1;margin:-8px -10px 0 0}.aside .km,.aside .vis,.aside .cd:not(:empty){flex:0 0 auto}
-.tiles li{flex-basis:45%;padding:12px 14px}
-.tiles li:nth-child(odd){border-left:0}
-.map-ph{padding:20px 16px}
 }
 @media (pointer:coarse){input,select,textarea{font-size:16px}}
+/* ===== Refonte du 15/12/2026 : blocs arrondis, cartes à affiches, police d'affiche réservée aux H1, prix, mois et artistes ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:0;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--f-btn);color:#fff!important;font:inherit;font-weight:600;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn.ghost{background:var(--card);color:var(--ink)!important;border:1px solid var(--line-d)}
+/* bandeau d'accueil */
+.hero h1{margin:0 0 22px;font-family:var(--display);font-weight:800;text-transform:uppercase;text-wrap:balance;font-size:clamp(2.3rem,4.6vw,3.5rem);line-height:.95;letter-spacing:.005em}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:20px;background:var(--card);color:var(--ink)}
+.filters input,.filters select{width:100%;min-width:0;height:48px;padding:0 14px;border:1px solid var(--line-d);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
+.filters input{grid-column:1/-1;height:54px;font-size:1.08rem}
+.filters .btn,.geo-btn{height:48px;border-radius:12px;padding:0 12px}
+.filters #voir{background:var(--pop);color:#111!important}
+.geo-btn{display:inline-flex;align-items:center;justify-content:center;gap:2px;border:1px solid var(--line-d);background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;touch-action:manipulation;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.hero .geo-msg{margin:10px 2px 0;font-size:.86rem;color:rgba(255,255,255,.88)}
+.chiffres{list-style:none;display:flex;gap:10px 26px;margin:24px 0 0;padding:0}
+.chiffres li{display:flex;flex-direction:column;gap:3px}
+.chiffres b{font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;color:#fff}
+.chiffres span{font-size:.84rem;line-height:1.25;color:rgba(255,255,255,.88)}
+/* raccourcis */
+.months{scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;display:flex;gap:4px;overflow-x:auto;padding:6px;border-radius:var(--r);background:var(--panneau)}
+.mt{position:relative;scroll-snap-align:start;flex:1 0 58px;display:flex;flex-direction:column;align-items:center;padding:12px 4px 10px;border:0;border-radius:11px;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.quick{margin-top:28px}
+.tchips,.gchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.tc,.gc{display:inline-flex;align-items:center;gap:3px;min-height:40px;padding:0 15px;border:1px solid var(--line-d);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:.93rem;white-space:nowrap;cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.tc[aria-pressed=true],.gc[aria-pressed=true]{background:var(--f-actif);border-color:var(--f-actif);color:#fff}
+.tc[aria-pressed=true] b,.gc[aria-pressed=true] b{color:#fff}
+/* liste en cartes */
+.home{scroll-margin-top:8px;padding-top:40px}
+.barre-liste{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.count{flex:1 1 200px;margin:0;font-size:1.6rem;font-weight:700;line-height:1.1;letter-spacing:-.015em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 22px;margin-top:22px}
+.card{position:relative;display:flex;flex-direction:column;min-width:0}
+.card .thumb{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r);background:var(--panneau);outline:1px solid var(--bord);outline-offset:-1px}
+.thumb img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s var(--ease)}
+.rv .thumb img{opacity:0;transition:opacity .4s var(--ease),transform .35s var(--ease)}
+.rv .thumb img.in{opacity:1}
+.nom-seul{padding:56px 18px 18px;text-align:center;font-family:var(--display);font-weight:800;font-size:1.75rem;line-height:1;text-transform:uppercase;text-wrap:balance;color:#fff}
+.card .t0{background:#234b57}.card .t1{background:#111}.card .t2{background:#ff5f52;color:#111}
+.when{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;align-items:center;min-width:52px;padding:7px 10px 6px;border-radius:11px;background:#fff;color:#111;line-height:1;pointer-events:none;box-shadow:0 1px 4px rgba(0,0,0,.22)}
+.when span{font-family:var(--display);font-weight:800;font-size:1.02rem;text-transform:uppercase;color:#c4161c}
+.when b{margin-top:2px;font-family:var(--display);font-weight:800;font-size:1.45rem;white-space:nowrap}
+.when.tbc b{display:none}
+.when.tbc .sr{position:static;width:auto;height:auto;clip:auto;margin-top:3px;font-family:inherit;font-weight:500;font-size:.72rem;text-transform:none;color:#444}
+.fav{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#fff;color:#111;cursor:pointer;touch-action:manipulation;transition:color .15s var(--ease),transform .12s var(--ease)}
+.card .fav{position:absolute;top:8px;right:8px;box-shadow:0 1px 4px rgba(0,0,0,.22)}
+.card .fav[aria-pressed=true]{color:#c4161c}
+.fav.fav-btn{width:auto;height:auto;min-height:48px;padding:0 20px;border-radius:999px}
+.what{padding-top:12px}
+.nom{margin:0;font-size:1.14rem;font-weight:700;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.nom a{color:var(--ink);text-decoration:none}
+.nom a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card .meta{margin:3px 0 0;font-size:.92rem;color:var(--ink2)}
+.card .quand{color:var(--accent);font-weight:600}
+.card .styles{margin:5px 0 0;font-size:.85rem}
+.card .gl-desc{margin:8px 0 0;font-size:.9rem;line-height:1.45;color:var(--ink2)}
+.aside{padding-top:8px}
+.aside .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-size:.9rem;color:var(--pop-d)}
+.aside .price b{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1;white-space:nowrap}
+.aside .price i{font-style:normal;font-size:.84rem;line-height:1.35;color:var(--muted)}
+.aside .price.na{color:var(--muted)}
+.infos{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:2px;font-size:.84rem;color:var(--muted)}
+.cd:not(:empty){color:var(--accent);font-weight:600}
+.plus{margin:34px 0 0;text-align:center}.plus[hidden]{display:none}
+/* titres et blocs */
+.box h2,.note h2,.nl h2,.news h2{margin:0 0 14px;font-family:inherit;font-size:1.4rem;font-weight:700;line-height:1.2;letter-spacing:-.015em;text-transform:none}
+.note{margin:56px auto 0}
+.fiche{padding-bottom:32px}
+.box{position:relative;margin:20px 0 0;padding:24px;border-radius:var(--r);background:var(--panneau)}
+.legal .box{padding:0;margin-top:36px;background:none}
+.guide .box{margin-top:16px;max-width:860px}
+.fav-list a{font-family:inherit;font-size:1.12rem;font-weight:700;line-height:1.25;text-transform:none}
+.fiche .box[id]{scroll-margin-top:56px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;margin:20px 0 0}
+.two .box{margin:0}
+.box h2 .i{width:22px;height:22px;vertical-align:-3px}
+.box ul:not([class]){margin:0;padding-left:1.15em}
+.box li+li{margin-top:6px}.facts li+li,.rel li+li,.onsite li+li{margin-top:0}
+.box>:last-child,.box>:last-child>:last-child{margin-bottom:0}
+.box .src{margin:0;padding-left:1.15em}
+.onsite dt{font-family:inherit;font-size:1rem;font-weight:600;text-transform:none;letter-spacing:0}
+.facts li:last-child,.prices tr:last-child td,.onsite div:last-child{border-bottom:0}
+.prices td:last-child{font-family:var(--display);font-weight:800;font-size:1.25rem;line-height:1.2}
+.nl{margin:48px 0 0;padding:28px;border-radius:var(--r);background:var(--f-prog);color:#fff}
+.nl .small,.nl-l,.nl-ok,.nl-ok a{color:#fff}
+.nl .btn{background:#fff;color:#111!important}
+.news{margin:56px 0 0}
+.news ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:12px;margin:0;padding:0}
+.news li{position:relative;padding:16px 18px;border-radius:var(--r);background:var(--panneau)}
+.news time{display:block;font-size:.82rem;color:var(--muted)}
+.news a{display:block;margin-top:2px;font-size:1.05rem;font-weight:700;line-height:1.25;color:var(--ink);text-decoration:none}
+.news a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.news li p{margin:5px 0 0;font-size:.9rem;line-height:1.45;color:var(--muted)}
+.news .small{margin-top:10px}
+.chips-nav{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
+.chips-nav li{margin:0!important}
+.chips-nav a,.chips-nav .cur{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--line-d);border-radius:999px;background:var(--card);color:var(--ink);font-size:.93rem;text-decoration:none}
+.chips-nav b{margin-left:6px;font-weight:400;font-size:.88em;color:var(--muted)}
+.chips-nav .cur{background:var(--f-actif);border-color:var(--f-actif);color:#fff}.chips-nav .cur b{color:#fff}
+/* bandeau des fiches, pages de listes et guide : toute la largeur, sans défilement horizontal */
+.bandeau{padding:24px 0 44px;background:var(--hero);box-shadow:0 0 0 100vmax var(--hero);clip-path:inset(0 -100vmax);color:#fff}
+.bandeau a:not(.btn){color:#fff}
+.crumb{margin:0 0 18px;font-size:.92rem;color:rgba(255,255,255,.88)}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px;font-size:.9rem}
+.k-type,.kicker .g{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:rgba(0,0,0,.28)}
+.kicker .k-type{background:#fff;color:#111;font-weight:600}
+.kicker .gd{outline:1px solid rgba(255,255,255,.7)}
+.fiche h1{margin:0 0 10px;font-family:var(--display);font-weight:800;text-transform:uppercase;text-wrap:balance;font-size:clamp(2.8rem,7.4vw,5.4rem);line-height:.9;letter-spacing:.005em;color:#fff}
+.fiche h1 .an{color:var(--pop)}
+.lead{max-width:720px;margin:0 0 8px;font-size:1.08rem;color:inherit}
+.bandeau>p:not(.lead):not(.kicker){max-width:760px;margin:12px 0 0;color:rgba(255,255,255,.9)}
+.affiche img{display:block;width:100%;height:auto;border-radius:var(--r);background:#fff}
+.bandeau .affiche figcaption{color:rgba(255,255,255,.88);font-size:.82rem}
+.aff-ph{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;border-radius:var(--r);background:rgba(0,0,0,.22);text-align:center}
+.aff-ph,.aff-ph b,.aff-ph .i{color:#fff}
+.passe{grid-area:passe;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:12px;margin:18px 0 24px;color:#fff}
+.passe>div{display:flex;flex-direction:column;gap:6px;min-width:0;padding:22px 24px;border-radius:var(--r);background:var(--f-prog)}
+.passe>.passe-billet{background:#0b0b0b}
+.passe small .i{width:15px;height:15px;margin-right:6px;vertical-align:-2px;color:inherit}
+.passe-btn{background:#fff;color:#111!important}
+.passe-prog{grid-column:1/-1}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 0}
+.bandeau .btn.ghost,.bandeau .fav.fav-btn,.bandeau .fav.fav-btn[aria-pressed=true]{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff!important}
+.tiles{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0 10px;padding:0}
+.tiles li{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:var(--r);background:var(--panneau)}
+.tiles small{font-size:.86rem;color:var(--muted)}
+.tiles b,.cd.big:not(:empty){font-family:var(--display);font-size:1.5rem;font-weight:700;line-height:1.05;color:var(--ink)}
+.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 0}
+.toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border:1px solid var(--line-d);border-radius:999px;background:var(--card);color:var(--ink);font-size:.93rem;text-decoration:none}
+.toc a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fiche:not(.guide)>.toc{position:sticky;top:60px;z-index:10;margin-inline:-20px;padding:10px 20px;background:var(--bg)}
+.fiche:not(.guide)>.toc span{margin-right:6px;font-size:.88rem;color:var(--muted)}
+.toc ol{margin:0;padding:0;gap:8px;border:0}.toc li{display:flex;align-items:center}.toc li::before{content:none}
+.lineup{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 14px}
+.act{padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:.98rem;font-weight:500;line-height:1.3}
+.act.tete,.court .act{padding:0;margin-right:22px;border:0;background:none;font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.6vw,3.1rem);line-height:1;text-transform:uppercase;color:var(--ink)}
+.act small{font-size:.86em;font-weight:400;color:var(--muted)}
+.act.tete small,.court .act small{display:block;margin-top:2px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.92rem;line-height:1.3;letter-spacing:0;text-transform:none}
+.saut{flex-basis:100%;height:4px}
+.rel{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:0;padding:0}
+.rel li{position:relative;padding:15px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.rel a{font-size:1.04rem;font-weight:700;line-height:1.25;color:var(--ink);text-decoration:none}
+.rel a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.rel .small{display:block;margin-top:3px}
+.map-ph{padding:28px 20px;border-radius:12px;background:var(--card);text-align:center}
+.map,.bi,.nl-l input,.nl-l select,.fav-suppr{border-radius:12px}
+/* barre prix + billetterie, téléphone seulement */
+.barre{display:none}
+/* pied de page */
+footer{margin-top:72px;padding:48px 0 36px;background:#0b0b0b;color:#c9cdce;font-size:.9rem;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) 1fr 1fr;gap:28px 56px}
+footer .brand{color:#fff}footer p{max-width:520px;margin:14px 0 0}
+.foot-nav{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.foot-nav b{margin-bottom:6px;color:#fff;font-weight:600}
+.foot-nav a{padding:5px 0;color:#c9cdce;text-decoration:none}
+footer .foot-copy{grid-column:1/-1;max-width:none;margin:0;padding-top:20px;border-top:1px solid #2b2e2f;font-size:.85rem}
+@media (hover:hover) and (pointer:fine){
+.card:hover .thumb img{transform:scale(1.03)}
+.card:hover .nom a,.news li:hover a,.rel li:hover a{color:var(--accent)}
+.tc:hover:not([aria-pressed=true]),.gc:hover:not([aria-pressed=true]),.chips-nav a:hover,.toc a:hover,.btn.ghost:hover{background:var(--doux);color:var(--ink)}
+.mt:hover:not(:disabled):not([aria-pressed=true]){background:var(--card)}
+.filters #voir:hover{background:#ff7a6f}.passe-btn:hover,.nl .btn:hover{background:#e9ecec}
+.bandeau .btn.ghost:hover,.bandeau .fav.fav-btn:hover{background:rgba(255,255,255,.14)}
+.foot-nav a:hover{color:#fff;text-decoration:underline}
+}
+@media (pointer:coarse){.chips-nav a,.toc a,.foot-nav a{min-height:44px}.foot-nav a{display:inline-flex;align-items:center}}
+@media (min-width:980px){
+.carte{--T:min(470px,calc((var(--C) - 32px)*.42))}
+.hero .wrap>*{max-width:min(470px,calc((100% - 32px)*.42))}
+}
+@media (max-width:820px){
+.affiche{width:min(340px,100%);margin:0 0 22px}
+.barre:not([hidden]){position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#0b0b0b;color:#fff;border-top:1px solid #2b2e2f}
+.barre span{min-width:0}.barre b{display:block;font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1;color:var(--pop)}
+.barre small{display:block;margin-top:3px;font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#d6dadb}
+.barre .btn{flex:none;min-height:46px;background:#fff;color:#111!important}
+.a-barre footer{padding-bottom:110px}
+footer .wrap{grid-template-columns:1fr 1fr}.foot-id{grid-column:1/-1}
+}
+@media (max-width:640px){
+.hero{padding:28px 0 30px}
+.chiffres{justify-content:space-between;gap:10px}.chiffres b{font-size:1.6rem}.chiffres span{font-size:.78rem}
+.tchips,.gchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;margin-inline:-20px;padding-inline:20px}
+.tc,.gc{flex:none}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+.grid.detail{grid-template-columns:minmax(0,1fr)}
+.grid:not(.detail) .styles{display:none}
+.grid:not(.detail) .nom{font-size:1rem}.grid:not(.detail) .meta{font-size:.85rem}
+.grid:not(.detail) .when{top:6px;left:6px;min-width:44px;padding:5px 7px}.grid:not(.detail) .when span{font-size:.86rem}.grid:not(.detail) .when b{font-size:1.15rem}.grid:not(.detail) .when.tbc .sr{font-size:.66rem}
+.grid:not(.detail) .card .fav{top:2px;right:2px;width:44px;height:44px;box-shadow:none;background:none}
+.grid:not(.detail) .card .fav::before{content:"";position:absolute;inset:5px;z-index:-1;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.22)}
+.grid:not(.detail) .fav .i{width:18px;height:18px}
+.grid:not(.detail) .nom-seul{padding:44px 8px 8px;font-size:1.15rem}
+.aside .price b{font-size:1.45rem}
+.box,.nl{padding:20px 18px}
+.fiche:not(.guide)>.toc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.fiche:not(.guide)>.toc span{display:none}.toc a{flex:none}
+.passe{grid-template-columns:minmax(0,1fr);gap:10px}.passe-btn{flex:1 1 100%}.passe>div{padding:20px}
+.filters .btn,.geo-btn{padding:0 6px;font-size:.95rem;white-space:nowrap}.geo-btn .i{margin-right:4px}
+.news li:nth-child(n+5){display:none}
+.actions .btn{flex:1 1 auto}
+.act{font-size:.92rem;padding:6px 12px}.act.tete,.court .act{margin-right:14px}
+}
+@media (max-width:340px){.grid{grid-template-columns:minmax(0,1fr)}.chiffres{flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){.thumb img,.tc,.gc{transition:none}.card:hover .thumb img{transform:none}}
 '''
 
 JS = r'''// Outils d'animation communs : l'élément grandit au lieu d'être remplacé, le texte s'enchaîne avec un léger flou, pulsation de confirmation.
@@ -2443,23 +2493,6 @@ var FG = (function () {
 FG.elastique(document.querySelector('.months'), 'x');
 FG.elastique(document.querySelector('.fav-list'), 'y');
 
-// Filtres secondaires repliés : moins de choix d'un coup, ouverts d'office si l'un d'eux sert déjà.
-(function () {
-  var b = document.querySelector('.f-plus-btn'), box = document.getElementById('f-plus');
-  if (!b || !box) return;
-  var sel = box.querySelectorAll('select'), n = b.querySelector('.f-plus-n');
-  function actifs() { var k = 0; sel.forEach(function (s) { if (s.value && !(s.id === 'tri' && s.value === 'date')) k++; }); return k; }
-  function maj() { var k = actifs(); n.textContent = k; n.hidden = !k || !box.hidden; }
-  b.addEventListener('click', function () {
-    box.hidden = !box.hidden; b.setAttribute('aria-expanded', box.hidden ? 'false' : 'true'); maj();
-    if (!box.hidden) sel[0].focus({ preventScroll: true });
-  });
-  sel.forEach(function (s) { s.addEventListener('change', maj); });
-  document.addEventListener('click', function (e) { if (e.target.closest('.gc')) setTimeout(maj, 0); });
-  if (actifs()) { box.hidden = false; b.setAttribute('aria-expanded', 'true'); }
-  maj();
-})();
-
 // Inscription à l'alerte : réponse immédiate (moins de 400 ms) pendant que la page de Brevo charge.
 document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   f.addEventListener('submit', function () {
@@ -2507,10 +2540,8 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   if (!q) return;
   var mois = document.getElementById('mois');
   var region = document.getElementById('region');
-  var genre = document.getElementById('genre');
-  var type = document.getElementById('type');
-  var budget = document.getElementById('budget');
-  var tri = document.getElementById('tri');
+  var genre = { value: '' }, type = { value: '' }; // choisis avec les boutons sous le bandeau
+  var tri = { value: 'date' }; // « proche » avec le bouton « Près de chez moi »
   var grid = document.getElementById('grid');
   var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
   var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
@@ -2520,16 +2551,17 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var empty = document.getElementById('empty');
   var reset = document.getElementById('reset');
   function norm(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
-  function apply() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, b = budget.value, n = 0;
-    cards.forEach(function (c) {
+  var PAS = 24, max = PAS, ordre = cards, plus = document.getElementById('plus'), voir = document.getElementById('voir');
+  function apply() { max = PAS; rendu(); }
+  function rendu() {
+    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, n = 0;
+    ordre.forEach(function (c) {
       var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
                (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
                (!r || c.dataset.region === r) &&
                (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
-               (!t || c.dataset.type === t) &&
-               (!b || (b === 'free' ? c.dataset.free === '1' : (c.dataset.price !== '' && parseFloat(c.dataset.price) <= parseFloat(b))));
-      c.hidden = !ok;
+               (!t || c.dataset.type === t);
+      c.hidden = !ok || n >= max; // les premiers seulement, la suite avec le bouton
       if (ok) n++;
     });
     mts.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.m === m ? 'true' : 'false'); });
@@ -2537,20 +2569,19 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     tcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.t === t ? 'true' : 'false'); });
     count.textContent = n + (n > 1 ? ' festivals' : ' festival');
     empty.hidden = n !== 0;
+    plus.parentNode.hidden = n <= max;
+    plus.textContent = 'Afficher plus de festivals (' + Math.max(0, n - max) + ' restants)';
+    voir.textContent = n ? 'Voir ' + n + (n > 1 ? ' festivals' : ' festival') : 'Aucun résultat';
   }
   function sortCards() {
     var k = tri.value;
     var list = cards.slice().sort(function (a, b) {
       if (k === 'date') return a.dataset.d - b.dataset.d;
       if (k === 'proche' && here) return (a.dataset.km - b.dataset.km) || (a.dataset.d - b.dataset.d);
-      if (k === 'az') return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent, 'fr');
-      if (k === 'prix') {
-        var pa = a.dataset.price === '' ? 1e9 : parseFloat(a.dataset.price), pb = b.dataset.price === '' ? 1e9 : parseFloat(b.dataset.price);
-        if (pa !== pb) return pa - pb;
-      }
       return a.dataset.i - b.dataset.i;
     });
     list.forEach(function (c) { grid.appendChild(c); });
+    ordre = list; apply();
   }
   var geoBtn = document.getElementById('geo'), geoMsg = document.getElementById('geo-msg'), here = null;
   function say(t) { geoMsg.textContent = t || geoMsg.dataset.def; }
@@ -2582,26 +2613,39 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       say('Localisation refusée ou indisponible. Tu peux filtrer par région à la place.');
     }, { timeout: 10000, maximumAge: 600000 });
   }
+  plus.addEventListener('click', function () {
+    var avant = cards.filter(function (c) { return !c.hidden; }).length;
+    max += PAS; rendu();
+    var suite = ordre.filter(function (c) { return !c.hidden; })[avant];
+    if (suite) suite.querySelector('a').focus({ preventScroll: true });
+  });
+  document.getElementById('recherche').addEventListener('submit', function (e) {
+    e.preventDefault(); if (document.activeElement) document.activeElement.blur();
+    document.getElementById('liste').scrollIntoView();
+  });
   geoBtn.addEventListener('click', function () {
     if (geoBtn.getAttribute('aria-pressed') === 'true') { geoBtn.setAttribute('aria-pressed', 'false'); tri.value = 'date'; sortCards(); say(''); return; }
     locate();
   });
-  tri.addEventListener('change', function () {
-    if (tri.value === 'proche') { locate(); return; }
-    geoBtn.setAttribute('aria-pressed', 'false'); say('');
-    sortCards();
-  });
   mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
   gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
   tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
-  [q, mois, region, type, genre, budget].forEach(function (el) {
+  [q, mois, region].forEach(function (el) {
     el.addEventListener('input', apply);
     el.addEventListener('change', apply);
   });
   if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; budget.value = ''; apply();
+    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; apply();
   });
   apply();
+})();
+
+// Fiche sur téléphone : la barre du bas apparaît quand le bloc prix n'est plus à l'écran.
+(function () {
+  var b = document.querySelector('.barre'), p = document.querySelector('.passe-billet');
+  if (!b || !p || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) { b.hidden = e[0].isIntersecting; }).observe(p);
+  document.body.classList.add('a-barre');
 })();
 
 // Compte à rebours (calculé dans le navigateur, aucune donnée envoyée).
@@ -2626,7 +2670,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       var t = b.querySelector('.fav-lbl');
       if (t && t.textContent !== (on ? 'Dans ma liste' : 'Ajouter à ma liste')) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
-      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
+      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('.nom').textContent : ''));
     });
     document.querySelectorAll('.fav-n').forEach(function (n) {
       var avant = n.textContent;

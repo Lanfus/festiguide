@@ -45,23 +45,6 @@ var FG = (function () {
 FG.elastique(document.querySelector('.months'), 'x');
 FG.elastique(document.querySelector('.fav-list'), 'y');
 
-// Filtres secondaires repliés : moins de choix d'un coup, ouverts d'office si l'un d'eux sert déjà.
-(function () {
-  var b = document.querySelector('.f-plus-btn'), box = document.getElementById('f-plus');
-  if (!b || !box) return;
-  var sel = box.querySelectorAll('select'), n = b.querySelector('.f-plus-n');
-  function actifs() { var k = 0; sel.forEach(function (s) { if (s.value && !(s.id === 'tri' && s.value === 'date')) k++; }); return k; }
-  function maj() { var k = actifs(); n.textContent = k; n.hidden = !k || !box.hidden; }
-  b.addEventListener('click', function () {
-    box.hidden = !box.hidden; b.setAttribute('aria-expanded', box.hidden ? 'false' : 'true'); maj();
-    if (!box.hidden) sel[0].focus({ preventScroll: true });
-  });
-  sel.forEach(function (s) { s.addEventListener('change', maj); });
-  document.addEventListener('click', function (e) { if (e.target.closest('.gc')) setTimeout(maj, 0); });
-  if (actifs()) { box.hidden = false; b.setAttribute('aria-expanded', 'true'); }
-  maj();
-})();
-
 // Inscription à l'alerte : réponse immédiate (moins de 400 ms) pendant que la page de Brevo charge.
 document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   f.addEventListener('submit', function () {
@@ -109,10 +92,8 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   if (!q) return;
   var mois = document.getElementById('mois');
   var region = document.getElementById('region');
-  var genre = document.getElementById('genre');
-  var type = document.getElementById('type');
-  var budget = document.getElementById('budget');
-  var tri = document.getElementById('tri');
+  var genre = { value: '' }, type = { value: '' }; // choisis avec les boutons sous le bandeau
+  var tri = { value: 'date' }; // « proche » avec le bouton « Près de chez moi »
   var grid = document.getElementById('grid');
   var mts = Array.prototype.slice.call(document.querySelectorAll('.mt'));
   var gcs = Array.prototype.slice.call(document.querySelectorAll('.gc'));
@@ -122,16 +103,17 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
   var empty = document.getElementById('empty');
   var reset = document.getElementById('reset');
   function norm(s) { return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
-  function apply() {
-    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, b = budget.value, n = 0;
-    cards.forEach(function (c) {
+  var PAS = 24, max = PAS, ordre = cards, plus = document.getElementById('plus'), voir = document.getElementById('voir');
+  function apply() { max = PAS; rendu(); }
+  function rendu() {
+    var text = norm(q.value).trim(), m = mois.value, r = region.value, g = genre.value, t = type.value, n = 0;
+    ordre.forEach(function (c) {
       var ok = (!text || c.dataset.name.indexOf(text) !== -1) &&
                (!m || c.dataset.mois.split(' ').indexOf(m) !== -1) &&
                (!r || c.dataset.region === r) &&
                (!g || c.dataset.genres.split('|').indexOf(g) !== -1) &&
-               (!t || c.dataset.type === t) &&
-               (!b || (b === 'free' ? c.dataset.free === '1' : (c.dataset.price !== '' && parseFloat(c.dataset.price) <= parseFloat(b))));
-      c.hidden = !ok;
+               (!t || c.dataset.type === t);
+      c.hidden = !ok || n >= max; // les premiers seulement, la suite avec le bouton
       if (ok) n++;
     });
     mts.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.m === m ? 'true' : 'false'); });
@@ -139,20 +121,19 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
     tcs.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.t === t ? 'true' : 'false'); });
     count.textContent = n + (n > 1 ? ' festivals' : ' festival');
     empty.hidden = n !== 0;
+    plus.parentNode.hidden = n <= max;
+    plus.textContent = 'Afficher plus de festivals (' + Math.max(0, n - max) + ' restants)';
+    voir.textContent = n ? 'Voir ' + n + (n > 1 ? ' festivals' : ' festival') : 'Aucun résultat';
   }
   function sortCards() {
     var k = tri.value;
     var list = cards.slice().sort(function (a, b) {
       if (k === 'date') return a.dataset.d - b.dataset.d;
       if (k === 'proche' && here) return (a.dataset.km - b.dataset.km) || (a.dataset.d - b.dataset.d);
-      if (k === 'az') return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent, 'fr');
-      if (k === 'prix') {
-        var pa = a.dataset.price === '' ? 1e9 : parseFloat(a.dataset.price), pb = b.dataset.price === '' ? 1e9 : parseFloat(b.dataset.price);
-        if (pa !== pb) return pa - pb;
-      }
       return a.dataset.i - b.dataset.i;
     });
     list.forEach(function (c) { grid.appendChild(c); });
+    ordre = list; apply();
   }
   var geoBtn = document.getElementById('geo'), geoMsg = document.getElementById('geo-msg'), here = null;
   function say(t) { geoMsg.textContent = t || geoMsg.dataset.def; }
@@ -184,26 +165,39 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       say('Localisation refusée ou indisponible. Tu peux filtrer par région à la place.');
     }, { timeout: 10000, maximumAge: 600000 });
   }
+  plus.addEventListener('click', function () {
+    var avant = cards.filter(function (c) { return !c.hidden; }).length;
+    max += PAS; rendu();
+    var suite = ordre.filter(function (c) { return !c.hidden; })[avant];
+    if (suite) suite.querySelector('a').focus({ preventScroll: true });
+  });
+  document.getElementById('recherche').addEventListener('submit', function (e) {
+    e.preventDefault(); if (document.activeElement) document.activeElement.blur();
+    document.getElementById('liste').scrollIntoView();
+  });
   geoBtn.addEventListener('click', function () {
     if (geoBtn.getAttribute('aria-pressed') === 'true') { geoBtn.setAttribute('aria-pressed', 'false'); tri.value = 'date'; sortCards(); say(''); return; }
     locate();
   });
-  tri.addEventListener('change', function () {
-    if (tri.value === 'proche') { locate(); return; }
-    geoBtn.setAttribute('aria-pressed', 'false'); say('');
-    sortCards();
-  });
   mts.forEach(function (x) { x.addEventListener('click', function () { mois.value = mois.value === x.dataset.m ? '' : x.dataset.m; apply(); }); });
   gcs.forEach(function (x) { x.addEventListener('click', function () { genre.value = genre.value === x.dataset.g ? '' : x.dataset.g; apply(); }); });
   tcs.forEach(function (x) { x.addEventListener('click', function () { type.value = type.value === x.dataset.t ? '' : x.dataset.t; apply(); }); });
-  [q, mois, region, type, genre, budget].forEach(function (el) {
+  [q, mois, region].forEach(function (el) {
     el.addEventListener('input', apply);
     el.addEventListener('change', apply);
   });
   if (reset) reset.addEventListener('click', function () {
-    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; budget.value = ''; apply();
+    q.value = ''; mois.value = ''; region.value = ''; type.value = ''; genre.value = ''; apply();
   });
   apply();
+})();
+
+// Fiche sur téléphone : la barre du bas apparaît quand le bloc prix n'est plus à l'écran.
+(function () {
+  var b = document.querySelector('.barre'), p = document.querySelector('.passe-billet');
+  if (!b || !p || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) { b.hidden = e[0].isIntersecting; }).observe(p);
+  document.body.classList.add('a-barre');
 })();
 
 // Compte à rebours (calculé dans le navigateur, aucune donnée envoyée).
@@ -228,7 +222,7 @@ document.querySelectorAll('form[action*="sibforms"]').forEach(function (f) {
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       var t = b.querySelector('.fav-lbl');
       if (t && t.textContent !== (on ? 'Dans ma liste' : 'Ajouter à ma liste')) t.textContent = on ? 'Dans ma liste' : 'Ajouter à ma liste';
-      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('h3').textContent : ''));
+      else b.setAttribute('aria-label', (on ? 'Retirer de ma liste : ' : 'Ajouter à ma liste : ') + (b.closest('.card') ? b.closest('.card').querySelector('.nom').textContent : ''));
     });
     document.querySelectorAll('.fav-n').forEach(function (n) {
       var avant = n.textContent;
