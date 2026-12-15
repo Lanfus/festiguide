@@ -1344,7 +1344,11 @@
    "https://hellfest.fr/accessibilite"
   ],
   "edition": "2027",
-  "releve": "2026-12-04"
+  "releve": "2026-12-04",
+  "camping": [
+   "Le pass 4 jours Extreme Zone donne accès au camping ; les détenteurs d'un pass 4 jours Absolute Edition ont déjà cet accès.",
+   "https://hellfest.fr/infos-pratiques/questions-frequentes-faq-billetterie"
+  ]
  },
  "horst-music-festival": {
   "animations": [
@@ -1612,13 +1616,17 @@
  "la-route-du-rock": {
   "consigne": [
    "L'Antipode (Rennes) ouvre un vestiaire certains soirs, annoncé sur la page de la soirée ; La Nouvelle Vague n'en a pas (Collection Hiver).",
-   "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
+   "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
   ],
   "edition": "2027",
   "releve": "2026-12-11",
   "restauration": [
    "À La Nouvelle Vague (Saint-Malo), on peut manger sur place le vendredi et le samedi dès l'ouverture des portes (Collection Hiver).",
-   "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
+   "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
+  ],
+  "camping": [
+   "Camping du festival à l'entrée du Fort de Saint-Père pour la Collection Été, avec un parking gratuit à côté pour les vans et camping-cars.",
+   "https://www.saint-malo-tourisme.com/vivre-comme-chez-nous/grands-evenements/la-route-du-rock-collection-ete/"
   ]
  },
  "lasemo": {
@@ -2046,7 +2054,11 @@
    "https://mainsquarefestival.fr/billetterie/"
   ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-11",
+  "camping": [
+   "Le festival renvoie vers HomeCamper | Campspace, qui propose des emplacements chez l'habitant.",
+   "https://mainsquarefestival.fr/hebergement/"
+  ]
  },
  "mama-festival": {
   "pmr": [
@@ -3140,7 +3152,11 @@
    "https://www.wecandance.be/info-faq"
   ],
   "edition": "2027",
-  "releve": "2026-12-12"
+  "releve": "2026-12-12",
+  "camping": [
+   "Pas de camping sur place ; le festival conseille de réserver tôt à Bruges, Knokke ou dans les stations voisines.",
+   "https://www.wecandance.be/info-faq"
+  ]
  },
  "werchter-boutique": {
   "eau": [
@@ -3184,7 +3200,11 @@
    "https://www.werchterparklife.be/nl/info/tickets"
   ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-11",
+  "camping": [
+   "Pas de camping : le festival dure une journée et le camping sauvage est interdit.",
+   "https://www.werchterparklife.be/nl/info/veelgestelde-vragen"
+  ]
  },
  "yardland-festival": {
   "bar": [

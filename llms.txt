@@ -88,7 +88,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals électro en Belgique](https://lefestiguide.fr/festivals-electro-belgique.html): 11 festivals
 - [Festivals pop en Belgique](https://lefestiguide.fr/festivals-pop-belgique.html): 15 festivals
 - [Festivals rock en Belgique](https://lefestiguide.fr/festivals-rock-belgique.html): 19 festivals
-- [Festivals avec camping](https://lefestiguide.fr/festivals-avec-camping.html): 56 festivals
+- [Festivals avec camping](https://lefestiguide.fr/festivals-avec-camping.html): 58 festivals
 - [Festivals de musique près de Paris](https://lefestiguide.fr/festivals-pres-de-paris.html): 17 festivals
 - [Festivals de musique près de Lille](https://lefestiguide.fr/festivals-pres-de-lille.html): 20 festivals
 - [Festivals de musique près de Bruxelles](https://lefestiguide.fr/festivals-pres-de-bruxelles.html): 37 festivals

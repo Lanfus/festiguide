@@ -2285,7 +2285,7 @@
   "status": "Dates à confirmer",
   "status_note": "Les dates complètes de l'édition 2027 ne sont pas publiées. Premiers rendez-vous annoncés le 18 novembre 2026 : du 1er juin (spectacles) au 23 juillet 2027 (Suzane), dont Jean-Michel Jarre les 15 et 16 juillet pour les 50 ans d'Oxygène. Première billetterie ouverte du 25 novembre 2026 à midi au 20 décembre 2026 sur le site officiel. L'édition 2026 allait du 28 mai au 25 juillet.",
   "price_from": 6.0,
-  "price_label": "de 6 à 75 € selon le spectacle",
+  "price_label": "de 6 à 75 € selon le spectacle (tarif 2026)",
   "prices": [
    [
     "Tarif plein, selon le spectacle",
@@ -3832,7 +3832,7 @@
    "La date a déjà été reportée une fois : vérifier l'annonce officielle avant de réserver transport et hébergement",
    "Attendre le line-up complet si les noms comptent pour vous"
   ],
-  "official": "https://positiveeducation.fr",
+  "official": "https://www.facebook.com/PositiveEducationFestival/",
   "sources": [
    [
     "Resident Advisor : édition reportée en mars 2027",
@@ -5607,7 +5607,7 @@
    ],
    [
     "La Route du Rock : infos pratiques",
-    "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
+    "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
    ]
   ],
   "visiteurs": null,
@@ -5629,14 +5629,6 @@
    [
     "Infos pratiques Collection Hiver",
     "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
-   ],
-   [
-    "Infos pratiques Collection Été",
-    "https://www.laroutedurock.com/collection-ete/infos-pratiques/"
-   ],
-   [
-    "Lieux de la Collection Été (accès)",
-    "https://www.laroutedurock.com/collection-ete/lieux/"
    ]
   ]
  },
@@ -6033,7 +6025,7 @@
   "about": "Festival de musique électronique organisé sur la plage du Barcarès, dans les Pyrénées-Orientales. L'édition 2024 a été annulée et aucune nouvelle édition n'a été annoncée depuis.",
   "access": [],
   "tips": [],
-  "official": "https://www.electrobeach.com/",
+  "official": "",
   "sources": [
    [
     "Wikipédia",
@@ -6849,7 +6841,7 @@
    "Revente officielle des billets sur Reelax Tickets",
    "Le verre est interdit au camping, qui n'accepte ni vans ni camions : un parking est prévu à 900 m"
   ],
-  "official": "https://www.festival-aupontdurock.com/",
+  "official": "https://aupontdurock.com/",
   "sources": [
    [
     "Instagram officiel",
@@ -9787,7 +9779,7 @@
   "status": "Dates annoncées",
   "status_note": "Dates 2027 (20e édition) publiées sur la billetterie du site officiel du festival, les 24, 25 et 26 juin à Ruoms.",
   "price_from": 59,
-  "price_label": "À partir de 59 € (billet 1 jour)",
+  "price_label": "dès 59 € le billet 1 jour (2027)",
   "prices": [
    [
     "Pass 3 jours (édition 2027)",
@@ -11465,7 +11457,7 @@
   "status": "Dates annoncées",
   "status_note": "Dates 2027 publiées sur la page d'accueil du site officiel du festival (programmation à venir). Pour mémoire, l'édition 2026 s'est tenue du 28 juillet au 8 août.",
   "price_from": 20,
-  "price_label": "dès 20 € le concert",
+  "price_label": "dès 20 € le concert (année non précisée par le festival)",
   "prices": [
    [
     "Concert du soir",
@@ -18548,7 +18540,7 @@
     "15 €"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 28/11/2026, hors frais de location. La page billetterie signale déjà des billets épuisés pour certaines catégories : vérifier la disponibilité avant de prévoir le déplacement. Camping « Le Tout Confort » (tentes montées) en supplément.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 28/11/2026, hors frais de location. Seules les places Pass Culture y sont signalées épuisées (relevé du 15/12/2026). Camping « Le Tout Confort » (tentes montées) en supplément.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -18576,8 +18568,9 @@
   "lineup_note": "Artistes annoncés pour 2027 sur le site officiel, avec leur jour (relevé du 15/12/2026). D'autres peuvent suivre.",
   "about": "Grand rendez-vous estival de Loire-Atlantique, installé au bord de l'Erdre dans le parc du Port Mulon, à environ 25 km au nord de Nantes. Quatre soirées début juillet mêlent têtes d'affiche de la chanson et de la pop françaises, rock et grosses scènes électro, avec un camping à quelques minutes à pied du site.",
   "access": [
-   "En tram-train depuis Nantes ou Châteaubriant : environ 35 minutes, billet dédié au festival à 5 € le trajet ; la gare est à une vingtaine de minutes à pied du site",
-   "En navette : trois lignes aller-retour mises en place chaque jour du festival",
+   "En tram-train depuis Nantes ou Châteaubriant : environ 35 minutes, billet « live » à 5 € le trajet depuis toutes les gares de la région ; la gare est à 1,6 km du site, soit 20 minutes à pied",
+   "Retour de nuit : des tram-trains supplémentaires partent chaque soir vers Nantes et Châteaubriant à la fin des concerts",
+   "En navette : trois lignes aller-retour chaque jour, en journée et en soirée, vers les communes proches de Nort-sur-Erdre",
    "En voiture : grand parking pour les festivaliers, et un parking surveillé près du camping pour les campeurs",
    "À vélo : parking vélo sécurisé rue des Brosses, face à l'entrée"
   ],
@@ -18585,7 +18578,11 @@
    "Camping standard à 15 € pour les quatre jours, surveillé jour et nuit, avec douches chaudes, à environ 15 minutes à pied du festival",
    "Vans et camping-cars : espace gratuit près du camping, sans eau ni électricité",
    "Les billets à tarif réduit (11-17 ans) et les entrées gratuites des moins de 11 ans se font sur inscription, en quantité limitée",
-   "Personnes à mobilité réduite : plateforme dédiée, parking et navette adaptée jusqu'à l'entrée"
+   "Personnes à mobilité réduite : plateforme dédiée, parking et navette adaptée jusqu'à l'entrée",
+   "Avec un pass 1 jour, toute sortie est définitive ; les pass 2, 3 et 4 jours permettent de sortir et de revenir",
+   "Les billets ne sont pas remboursés : la revente passe par la bourse officielle du festival",
+   "Les places Pass Culture (17 à 20 ans) étaient épuisées pour les quatre jours au 15/12/2026 ; les billets classiques restaient affichés en vente",
+   "Enfants : entrée gratuite avant 11 ans sur réservation, avec un adulte muni d'un billet ; festival fortement déconseillé avant 6 ans. Casques anti-bruit pour adultes et enfants sur place"
   ],
   "official": "https://lanuitdelerdre.fr/",
   "sources": [
@@ -18608,6 +18605,10 @@
    [
     "La Nuit de l'Erdre : camping",
     "https://lanuitdelerdre.fr/camping/"
+   ],
+   [
+    "La Nuit de l'Erdre : questions fréquentes",
+    "https://lanuitdelerdre.fr/infos-pratiques/faq/"
    ]
   ],
   "liens": [
@@ -18689,6 +18690,10 @@
     "33 €"
    ],
    [
+    "Pass « Capucins » 2027, de 12 à 16 ans",
+    "montant sur la billetterie"
+   ],
+   [
     "Moins de 12 ans",
     "gratuit"
    ]
@@ -18717,11 +18722,15 @@
    "Attention à l'homonyme : c'est Saint-Aubin-sur-Mer en Seine-Maritime (76), pas celui du Calvados"
   ],
   "tips": [
+   "Horaires 2027 : jeudi 8 juillet de 14 h à 5 h, vendredi 9 et samedi 10 juillet de 12 h à 5 h",
+   "Camping : fermeture le dimanche 11 juillet à 15 h. Pour l'ouverture, la page en français indique mercredi 7 juillet à 16 h et la page en anglais jeudi 8 juillet à 12 h : à vérifier avant de partir",
    "Camping à 5 minutes à pied du site, emplacements au premier arrivé : venir tôt ; glamping et emplacements caravane proposés sur la billetterie",
    "Les nuits sont fraîches sur la côte normande : prévoir duvet chaud et couvertures",
    "Alcool interdit sur le site du festival mais autorisé au camping ; chiens, feux et barbecues interdits",
    "Festival ouvert à tous les âges, avec une programmation familiale en journée",
-   "Safe Zone d'écoute en cas de violences sexistes et sexuelles ; évite de laisser des objets de valeur sous la tente (édition 2026)"
+   "Safe Zone d'écoute en cas de violences sexistes et sexuelles ; évite de laisser des objets de valeur sous la tente (édition 2026)",
+   "Pas de consigne ni de casier, sur le festival comme au camping",
+   "Cuisine : stands végétariens, normands et du monde, avec une priorité aux produits locaux, bio ou équitables"
   ],
   "official": "https://petethemonkeyfestival.org/",
   "sources": [
@@ -18744,6 +18753,10 @@
    [
     "Pete the Monkey : billetterie 2027",
     "https://petethemonkeyfestival.org/tickets"
+   ],
+   [
+    "Pete the Monkey : infos pratiques (page en français)",
+    "https://petethemonkeyfestival.org/infos"
    ]
   ],
   "liens": [

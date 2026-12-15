@@ -560,12 +560,19 @@ def annee_prochaine(f):
     return an
 
 
+# Essai du 15/12/2026, à juger dans Search Console après 28 jours : « programmation vieilles charrues 2027 »,
+# 472 affichages en position 4,5 et 0 clic. Sert seulement quand la programmation de l'édition annoncée est connue.
+TITRES_ESSAI = {"vieilles-charrues": "Vieilles Charrues {an} : programmation par jour, prix, dates"}
+
+
 def make_title(f):
     """Titre de page de 60 caractères maximum (au-delà, Google le coupe), avec les mots des requêtes
     Search Console : année, « prix des billets », « programmation ». Sans dates confirmées, le titre dit
     « dates à confirmer » pour ne rien promettre."""
     n = f.get("nom_seo") or f.get("short") or f["name"]
     an = annee_prochaine(f)
+    if f["slug"] in TITRES_ESSAI and f.get("lineup_edition") == edition_annee(f):
+        return TITRES_ESSAI[f["slug"]].format(an=edition_annee(f))
     lu = mot_lineup(f)
     noms = [f"{n} {an}", n] if an and an not in n else [n]
     if f.get("iso") and f.get("type") == "concert":
@@ -927,7 +934,7 @@ def group_defs(fests):
         lst = [f for f in fests if m in (f.get("mois") or [])]
         if len(lst) >= MIN_MOIS:
             defs.append({"slug": f"festivals-musique-{slugify(m)}", "h1": f"Festivals de musique en {m}",
-                         "kind": "mois", "label": m.capitalize(), "list": lst, "ou": f"en {m}"})
+                         "kind": "mois", "label": m.capitalize(), "list": lst, "ou": f"en {m}", "mois": m})
     counts = {}
     for f in fests:
         for g in (f.get("genres") or []):
@@ -965,7 +972,7 @@ def group_defs(fests):
             if len(lst) >= MIN_COMBO_REGION:
                 ou = f"en {m} " + REGION_PREP.get(r, f"en {r}")
                 defs.append({"slug": f"festivals-{slugify(m)}-{slugify(r)}", "h1": f"Festivals {ou}", "kind": "combo",
-                             "label": f"{m.capitalize()} · {r}", "list": lst, "ou": ou})
+                             "label": f"{m.capitalize()} · {r}", "list": lst, "ou": ou, "mois": m, "region": r})
     for m in ("juin", "juillet", "août"):
         for g, (slug, h1) in GENRE_PAGES.items():
             lst = [f for f in fests if m in (f.get("mois") or []) and g in (f.get("genres") or [])]
@@ -1021,6 +1028,8 @@ def voir_aussi(f, defs):
 def group_page(d, defs, fests):
     if d.get("tri") == "prix":
         lst = sorted(d["list"], key=lambda f: (prix_num(f), tri_key(f)))
+    elif d.get("ville"):
+        lst = sorted(d["list"], key=lambda f: (round(P.km(d["centre"], f["geo"])), tri_key(f)))
     else:
         lst = sorted(d["list"], key=lambda f: (-(f.get("visiteurs") or 0), tri_key(f)))
     n = len(lst)
@@ -1051,6 +1060,14 @@ def group_page(d, defs, fests):
             top = max(MOIS_ORDRE, key=lambda m: cnt.get(m, 0))
             bits.append(f"Le mois le plus chargé est {top} ({cnt[top]} festivals).")
     p2 = " ".join(bits)
+    if d.get("ville"):
+        tr = [P.trajet(f) for f in lst]
+        na, nn, loin = sum(1 for a, z in tr if a or z), sum(1 for a, z in tr if z), lst[-1]
+        p1 = (f"{n} festivals à moins de {P.RAYON_PROCHE} km de {d['ville']}, du plus proche au plus éloigné ({loin['name']}, {round(P.km(d['centre'], loin['geo']))} km). "
+              f"{len(conf)} ont des dates confirmées. {na} donnent un trajet sans voiture" + (f", dont {nn} avec une info sur le retour de nuit." if nn else "."))
+    petit = d.get("mois") and n <= 8
+    plus = P.bloc_trajets(sys.modules[__name__], d, lst) if d.get("ville") else (
+        P.bloc_bref(sys.modules[__name__], d, lst) + P.bloc_voisins(sys.modules[__name__], d, lst, fests) if petit else "")
     rows = "".join(carte_fest(f, titre="h2", complet="lieu" if d["kind"] == "lieu" else True) for f in lst)
     an = annee_cible(d["list"])
     tete = f"{n} festivals de musique {d['ou']}" + (f" ({zone})" if zone else "") + (f" {an}" if an else "")
@@ -1068,21 +1085,25 @@ def group_page(d, defs, fests):
     if noms:
         desc = f"{tete} : {', '.join(noms)}…{fin}"
     desc = desc if len(desc) <= 160 else desc[:157] + "…"
+    titre = group_title(d["h1"], annee_cible(d["list"]), " en France et Belgique" if d["kind"] in ("mois", "style") else (f" ({zone})" if zone else ""))
+    if d.get("ville"):
+        titre = f"Festivals près de {d['ville']}{f' {an}' if an else ''} : y aller sans voiture"
+        desc = f"{n} festivals à moins de {P.RAYON_PROCHE} km de {d['ville']}, classés par distance : gare, métro, navettes, retour de nuit, dates{f' {an}' if an else ''} et prix."
     url = f"{BASE_URL}/{d['slug']}.html"
     ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{BASE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": d["h1"], "item": url}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": d["h1"],
         "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{BASE_URL}/{f["slug"]}.html'} for i, f in enumerate(lst)]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-    page = head(group_title(d["h1"], annee_cible(d["list"]), " en France et Belgique" if d["kind"] in ("mois", "style") else (f" ({zone})" if zone else "")), desc, url, ld)
+    page = head(titre, desc, url, ld)
     page += f'''<main id="contenu" class="wrap fiche groupe">
 <div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(d["h1"])}</span></nav>
 <h1>{esc(d["h1"])}</h1>
 <p class="lead">{esc(p1)}</p>
-{('<p>' + esc(p2) + '</p>') if p2 else ""}</div>
+{('<p>' + esc(p2) + '</p>') if p2 else ""}{'<p><a class="btn ghost" href="#sans-voiture">Voir les trajets sans voiture</a></p>' if d.get("ville") and plus else ""}</div>
 <div class="grid{" detail" if d["kind"] == "lieu" else ""}">
 {rows}</div>
-{calendrier(lst) if d["kind"] == "lieu" else ""}<section class="box explore"><h2>Explorer d'autres festivals</h2>
+{plus}{calendrier(lst) if d["kind"] == "lieu" or d.get("ville") else ""}<section class="box explore"><h2>Explorer d'autres festivals</h2>
 {nav_groups(defs, d["slug"])}<p><a href="explorer.html">Voir tous les festivals, avec filtres et carte</a></p></section>
 <p class="small">Les dates marquées « à confirmer » n'ont pas encore été annoncées par une source officielle : vérifiez toujours sur le site du festival avant d'acheter un billet.</p>
 </main>
@@ -1380,6 +1401,7 @@ def build(fests):
         gen = "".join(f'<span class="tag">{genre_html(g)}</span>' for g in (f.get("genres") or []))
         q = html.escape((f.get("maps_q") or f.get("city") or "").replace(" ", "+"), quote=True)
         official = f.get("official") or ""
+        social = re.search(r"//(www\.)?(instagram|facebook)\.com/", official)  # pas de site : la page tenue par le festival n'est pas une billetterie
         dj = duree(f)
         cdt = f'<span class="cd big" data-start="{f["iso"][0]}" data-end="{f["iso"][1]}"></span>' if f.get("iso") else "<b>À confirmer</b>"
         tiles = f'''<ul class="tiles">
@@ -1397,7 +1419,7 @@ def build(fests):
             # « Non relevé » et non « à venir » : la billetterie est parfois ouverte sans que le prix ait pu être lu
             px_big = "Voir les tarifs" if f.get("prices") else "Pas encore publié" if "non publi" in norm(px_note) else "Prix non relevé"
             px_note = px_note or "Voir la billetterie officielle"
-        passe_btn = (f'<a class="btn passe-btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="passe-{f["slug"]}">Billetterie officielle{EXT}</a>'
+        passe_btn = (f'<a class="btn passe-btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="passe-{f["slug"]}">{"Page officielle" if social else "Billetterie officielle"}{EXT}</a>'
                      if official else "")
         dates_txt = f.get("dates") or "Dates à confirmer"
         phares = "".join(f"<li><span>{esc(a)}</span><b>{esc(b)}</b></li>" for a, b in prix_phares(f))
@@ -1417,10 +1439,10 @@ def build(fests):
 <div class="passe-billet"><small>{ic("ticket")}Prix des billets</small><b{' class="long"' if len(px_big) > 12 else ''}>{esc(px_big)}</b>{('<span>' + esc(px_note) + '</span>') if px_note else ""}{phares}<div class="passe-act">{passe_btn}{tous}</div></div>
 <div class="passe-dates"><small>{ic("cal")}{"Prochaine date" if f.get("type") == "concert" else "Prochaine édition"}</small><b{' class="long"' if len(dates_txt) > 26 else ''}>{esc(dates_txt)}</b><span>{esc(f.get("city") or "")}</span></div>
 {prog}</div>'''
-        lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">Site officiel et billetterie{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
+        lien_off = f'<a class="btn" href="{esc(official)}" target="_blank" rel="noopener" data-goatcounter-click="billetterie-{f["slug"]}" data-goatcounter-title="Billetterie {esc(f["name"])}">{"Page officielle du festival" if social else "Site officiel et billetterie"}{EXT}</a>' if official else '<p class="small">Site officiel non renseigné.</p>'
         # Téléphone : prix et billetterie toujours à portée, une fois le bloc prix sorti de l'écran (script.js)
         barre = (f'<div class="barre" hidden><span><b>{esc(px_big)}</b><small>{esc(px_note or "")}</small></span><a class="btn" href="{esc(official)}" target="_blank" '
-                 f'rel="noopener" data-goatcounter-click="barre-{f["slug"]}">Billetterie{EXT}</a></div>\n') if official else ""
+                 f'rel="noopener" data-goatcounter-click="barre-{f["slug"]}">{"Page officielle" if social else "Billetterie"}{EXT}</a></div>\n') if official else ""
         # Raccourcis en tête : prix, dates, programme et plan à portée dès le premier écran, puis collés sous l'en-tête
         toc = ('<nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#prix">Prix</a><a href="#dates">Dates</a><a href="#programme">Programme</a>'
                '<a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>')
@@ -2208,6 +2230,7 @@ h3.utiles{font-size:1rem;font-weight:600;margin:20px 0 6px}
 /* pages de listes */
 .gl-desc{font-size:.98rem;line-height:1.5;max-width:68ch;margin-top:4px}
 .saison ul{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.box.trajets ul{list-style:none;margin:12px 0 0;padding:0}.trajets li{padding:14px 0;border-top:1px solid var(--line)}.trajets li h3{margin:0 0 4px;font-size:1.05rem}.trajets li h3 small{font-weight:400;color:var(--muted)}.trajets li p{display:grid;grid-template-columns:7.6em minmax(0,1fr);gap:0 10px;margin:4px 0 0}#sans-voiture{scroll-margin-top:90px}
 /* pages légales */
 .legal{padding-top:28px;padding-bottom:12px;max-width:820px}
 .legal h1{margin:0 0 8px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,6vw,3.6rem);line-height:.95}
