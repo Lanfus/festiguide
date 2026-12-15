@@ -114,10 +114,20 @@ def affiche_html(f):
     a = AFFICHES.get(f["slug"])
     if a and (AFFICHES_DIR / f'{f["slug"]}.webp').exists():
         v = hashlib.md5((AFFICHES_DIR / f'{f["slug"]}.webp').read_bytes()).hexdigest()[:6]
-        ed = f" {a['edition']}" if a.get("edition") else ""  # facultatif dans affiches.json
-        return (f'<figure class="affiche"><img src="affiches/{f["slug"]}.webp?v={v}" width="{a["w"]}" height="{a["h"]}" '
-                f'alt="{"Logo :" if a.get("logo") else "Affiche officielle de"} {esc(f["name"])}" loading="eager" decoding="async">'
-                f'<figcaption>Visuel officiel{ed} © {esc(f["name"])}</figcaption></figure>')
+        ed = str(a.get("edition") or "")  # facultatif dans affiches.json
+        an = f["iso"][0][:4] if f.get("iso") else ""
+        if a.get("logo"):
+            alt, cap, cls = f"Logo : {f['name']}", f"Logo officiel © {f['name']}", ""
+        elif ed and an and ed[:4] < an:
+            alt = f"Affiche de l'édition {ed} de {f['name']}"
+            cap, cls = f"Affiche de l'édition {ed}, pas celle de {an} : ses artistes ne sont pas ceux de {an}", " ancienne"
+        elif ed:
+            alt, cap, cls = f"Affiche officielle {ed} de {f['name']}", f"Affiche officielle {ed} © {f['name']}", ""
+        else:
+            alt, cap, cls = f"Visuel de {f['name']}", f"Visuel du festival, année non précisée © {f['name']}", ""
+        return (f'<figure class="affiche{cls}"><img src="affiches/{f["slug"]}.webp?v={v}" width="{a["w"]}" height="{a["h"]}" '
+                f'alt="{esc(alt)}" loading="eager" decoding="async">'
+                f'<figcaption>{esc(cap)}</figcaption></figure>')
     return (f'<figure class="affiche vide" aria-label="Affiche non disponible"><div class="aff-ph">{ic("image")}'
             f'<b>Affiche non disponible</b><span>{esc(f["name"])}</span></div>'
             f'<figcaption>Le visuel officiel sera ajouté dès sa publication</figcaption></figure>')
@@ -965,8 +975,8 @@ def newsletter_form(f=None, genres=()):
     if not NEWSLETTER_ACTION:
         return ""
     if f:
-        titre = (f"Préviens-moi quand les dates de {f['name']} sont confirmées" if not f.get("iso")
-                 else f"Reçois les nouvelles de {f['name']} : line-up, billetterie, infos pratiques")
+        titre = ("Être prévenu quand les dates sont confirmées" if not f.get("iso")
+                 else "Être prévenu des nouveautés : artistes, billets, infos pratiques")
         extra = f'<input type="hidden" name="FESTIVAL" value="{esc(f["slug"])}">'
         ctx = f"fiche-{f['slug']}"
     else:
@@ -1079,7 +1089,6 @@ def build(fests):
 <section class="hero">{carte_html(fests)}<div class="wrap">
 <h1>Trouve ton festival de musique en France et en Belgique</h1>
 {chiffres}
-{newsletter_form(None, top_g)}
 </div></section>
 <section class="wrap filters" aria-label="Filtres">
 <input id="q" type="search" placeholder="Festival, ville ou région" aria-label="Rechercher">
@@ -1094,7 +1103,7 @@ def build(fests):
 </div>
 <button type="button" id="geo" class="geo-btn" aria-pressed="false" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</button>
 </section>
-<p id="geo-msg" class="wrap geo-msg" role="status" data-def="Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.">Tu nous autorises à utiliser ta position ? Appuie sur « Près de chez moi » et on te montre les festivals les plus proches de chez toi. Ta position reste sur ton appareil, elle n'est ni envoyée ni enregistrée.</p>
+<p id="geo-msg" class="wrap geo-msg" role="status" data-def="« Près de chez moi » classe les festivals par distance. Ta position reste sur ton appareil.">« Près de chez moi » classe les festivals par distance. Ta position reste sur ton appareil.</p>
 <section class="wrap quick" aria-label="Raccourcis">
 <div class="tchips" role="group" aria-label="Filtrer par type d'évènement">{types_html}</div>
 <div class="months" role="group" aria-label="Filtrer par mois">{months_html}</div>
@@ -1105,6 +1114,7 @@ def build(fests):
 {cards}</div>
 <p id="empty" class="empty" hidden>Aucun festival ne correspond à ta recherche. <button type="button" id="reset" class="linkbtn">Tout afficher</button></p></div>
 {actus_html(fests, LASTMOD)}</section>
+<div class="wrap">{newsletter_form(None, top_g)}</div>
 <section class="wrap note guide-teaser"><h2>Avant d'y aller</h2>
 <p>Faux billets en revente, chaleur, bruit, fouilles à l'entrée : le <a href="guide-securite-festival.html">guide sécurité festival</a> rassemble les règles officielles et les bons réflexes, sources à l'appui.</p></section>
 <section class="wrap note explore"><h2>Explorer par mois, style ou lieu</h2>
@@ -1220,9 +1230,9 @@ def build(fests):
 {tiles}
 </div>
 </div>
-{newsletter_form(f)}
+<nav class="toc" aria-label="Sur cette page"><span>Sur cette page</span><a href="#dates">Dates</a><a href="#prix">Prix</a><a href="#programme">Programme</a><a href="#lieu">Plan</a><a href="#y-aller">Y aller</a><a href="#a-savoir">À savoir</a><a href="#budget">Budget</a></nav>
 <div class="two">
-<section class="box"><h2>{ic("cal")}{("Dates " + f["iso"][0][:4] + " et lieu") if f.get("iso") else "Prochaine édition : dates à confirmer"}</h2>
+<section class="box" id="dates"><h2>{ic("cal")}{("Dates " + f["iso"][0][:4] + " et lieu") if f.get("iso") else "Prochaine édition : dates à confirmer"}</h2>
 <ul class="facts">
 <li>{ic("cal")}<strong>Dates :</strong> <span class="c-date">{esc(f.get("dates") or "À confirmer")}</span></li>
 <li>{ic("pin")}<strong>Lieu :</strong> {esc(f.get("venue") or f.get("city") or "")}</li>
@@ -1233,16 +1243,16 @@ def build(fests):
 <p class="small">{esc(f.get("status_note") or "")}</p>
 {lien_off}
 </section>
-<section class="box"><h2>{ic("ticket")}Prix des billets</h2>
+<section class="box" id="prix"><h2>{ic("ticket")}Prix des billets</h2>
 <table class="prices">{rows}</table>
 <p class="small">{esc(f.get("prices_note") or "")}</p>
 </section>
 </div>
-<section class="box"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
+<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
 {chips}
 <p class="small">{esc(f.get("lineup_note") or "")}</p>
 </section>
-<section class="box"><h2>{ic("pin")}Où se passe {esc(f.get("short") or f["name"])} ? Adresse et plan</h2>
+<section class="box" id="lieu"><h2>{ic("pin")}Adresse et plan</h2>
 <div class="map-wrap" data-map-src="https://www.google.com/maps?q={q}&amp;output=embed" data-map-title="Carte : {esc(f["name"])}">
   <div class="map-ph">
     <p class="map-ph-title">{ic("map")}Carte non chargée</p>
@@ -1254,11 +1264,12 @@ def build(fests):
 {plan_html}
 </section>
 <div class="two">
-<section class="box"><h2>{ic("train")}Y aller</h2><ul>{acc}</ul>{utiles}</section>
+<section class="box" id="y-aller"><h2>{ic("train")}Y aller</h2><ul>{acc}</ul>{utiles}</section>
 {sur_place_html(f)}
-<section class="box"><h2>{ic("info")}À savoir</h2><ul>{tips}</ul>
+<section class="box" id="a-savoir"><h2>{ic("info")}À savoir</h2><ul>{tips}</ul>
 <p class="small">Billets, chaleur, bruit, fouilles : lire le <a href="guide-securite-festival.html">guide sécurité festival</a>.</p></section>
 </div>
+{newsletter_form(f)}
 <section class="box" id="budget"><h2>{ic("euro")}Calculer mon budget</h2>
 <p class="small">Entre tes montants, le total se calcule ici dans ton navigateur. Rien n'est enregistré ni envoyé.</p>
 {budget_fields(f)}
@@ -1825,6 +1836,13 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .top nav a{color:var(--muted);text-decoration:none;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent;transition:color .15s var(--ease),border-color .15s var(--ease)}
 /* alerte e-mail */
 .nl{margin:48px 0 0;padding:20px;border:2px solid var(--plum);border-radius:6px;background:#fff}
+.toc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:18px 0 4px;padding:10px 0;border-top:1px solid rgba(74,29,66,.15);border-bottom:1px solid rgba(74,29,66,.15)}
+.toc span{font-size:.85rem;color:var(--muted);margin-right:4px}
+.toc a{display:inline-block;padding:6px 12px;border:1px solid rgba(74,29,66,.25);border-radius:999px;color:var(--plum);text-decoration:none;font-size:.92rem;line-height:1.2;touch-action:manipulation}
+.toc a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.toc a:hover{background:var(--plum);color:#fff}}
+.fiche .box[id]{scroll-margin-top:16px}
+.affiche.ancienne figcaption{color:var(--accent);font-weight:600}
 .nl h2{margin:0 0 4px;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
 .nl form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:12px}
 .nl-l{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--muted);flex:1 1 220px}
