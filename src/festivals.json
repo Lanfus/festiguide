@@ -8215,7 +8215,7 @@
     "épuisé"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 (40e édition) relevés le 11/12/2026 sur les pages concerts du site officiel, frais de location inclus. Chaque soirée a son propre prix, sans pass à la journée. Au 11/12/2026, les six soirées annoncées et le pass saison sont affichés complets ; onze autres dates restent à annoncer. Vente sur place le soir même seulement s'il reste des places.",
+  "prices_note": "Tarifs de l'édition 2027 (41e édition) relevés le 11/12/2026 sur les pages concerts du site officiel, frais de location inclus. Chaque soirée a son propre prix, sans pass à la journée. Au 11/12/2026, les six soirées annoncées et le pass saison sont affichés complets ; onze autres dates restent à annoncer. Vente sur place le soir même seulement s'il reste des places.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -8237,7 +8237,7 @@
    "DJ Bens (mercredi 21 juillet)"
   ],
   "lineup_note": "Premiers artistes de l'édition 2027 (40 ans du festival) publiés sur le site officiel, relevé du 11/12/2026. Le programme de Poupet Déraille (23 juillet) sera dévoilé le 1er avril 2027 et onze autres dates sont encore à annoncer.",
-  "about": "Festival de concerts né en 1987 à Saint-Malô-du-Bois (Vendée), dans un théâtre de verdure de 5 500 places au bord de la Sèvre nantaise. Les plus grosses soirées se tiennent à quelques kilomètres, à la Clairière du Bois Chabot (Saint-Laurent-sur-Sèvre). 40e édition en 2027.",
+  "about": "Festival de concerts né en 1987 à Saint-Malô-du-Bois (Vendée), dans un théâtre de verdure de 5 500 places au bord de la Sèvre nantaise. Les plus grosses soirées se tiennent à quelques kilomètres, à la Clairière du Bois Chabot (Saint-Laurent-sur-Sèvre). 41e édition en 2027, pour les 40 ans du festival.",
   "access": [
    "Deux lieux : le Théâtre de Verdure de Poupet à Saint-Malô-du-Bois (5 500 places, en pente) et la Clairière du Bois Chabot à Saint-Laurent-sur-Sèvre (grande prairie plate pour les soirées de 30 000 personnes) : vérifie le lieu sur ton billet",
    "Le festival pousse au covoiturage, avec une plateforme dédiée (IKO) indiquée sur sa page pratique",
@@ -10261,7 +10261,7 @@
    "2027-07-18"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 (32e édition) annoncées par le compte Facebook officiel du festival ; la 31e édition s'est tenue du 13 au 19 juillet 2026. Tarifs 2027 non publiés.",
+  "status_note": "Dates 2027 (32e édition) annoncées par le compte Facebook officiel du festival ; la 31e édition s'est tenue du 13 au 19 juillet 2026. Tarifs 2027 par concert non publiés.",
   "price_from": 11.0,
   "price_label": "dès 11 € le concert (2026)",
   "prices": [
@@ -10296,9 +10296,13 @@
    [
     "Pass Soirées + Nuits Suds 2027",
     "110 €"
+   ],
+   [
+    "Pack de Noël 2027, Suds x Rencontres d'Arles",
+    "69 €"
    ]
   ],
-  "prices_note": "Deux pass de l'édition 2027 sont publiés sur la billetterie officielle (relevé du 12/12/2026) ; les tarifs par concert 2027 ne le sont pas encore, les autres lignes sont celles de 2026. Tarif réduit : étudiants, 12 – 18 ans, RSA, ASS, AAH, demandeurs d'emploi.",
+  "prices_note": "Deux pass et un pack de Noël de l'édition 2027 sont publiés sur la billetterie officielle (relevé du 15/12/2026) ; les tarifs par concert 2027 ne le sont pas encore, les autres lignes sont celles de 2026. Tarif réduit : étudiants, 12 – 18 ans, RSA, ASS, AAH, demandeurs d'emploi.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
