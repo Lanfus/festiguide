@@ -20,7 +20,7 @@
    "2027-06-06"
   ],
   "status": "Dates annoncées",
-  "status_note": "16e édition. Billetterie 2027 ouverte (relevé du 5 décembre 2026 sur le site officiel) : billets jour et pass 2 jours disponibles, tarifs « Register » et « Early » épuisés ; billets du dimanche annoncés « très prochainement ».",
+  "status_note": "16e édition. Billetterie 2027 ouverte : des billets jour sont en vente pour les trois jours (relevé du 15/12/2026, site officiel). Le tarif étudiants et demandeurs d'emploi est épuisé.",
   "price_from": 79.0,
   "price_label": "dès 79 € / jour (2027)",
   "prices": [
@@ -34,7 +34,7 @@
    ],
    [
     "Étudiants et demandeurs d'emploi (2027)",
-    "59 €"
+    "59 €, épuisé"
    ],
    [
     "Tarif Voisin, 18-25 ans des communes voisines (2027)",
@@ -71,6 +71,10 @@
    [
     "Options Primary Entry / Green Corner / Green View (2027)",
     "10 € / 29 € / 49 €, en plus d'un billet jour"
+   ],
+   [
+    "Pack Fontaines D.C. : billet du samedi 5 juin + album (jusqu'au 7 janvier)",
+    "89 € en CD, 99 € en vinyle"
    ]
   ],
   "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 14/12/2026 (paiement en 4 fois sans frais ; billet jour Regular à 79 € pour les trois jours). Justificatif obligatoire pour les tarifs réduits. Le billet du samedi 5 juin est affiché dès 89 € sur France Billet (relevé le 14/12/2026), contre 79 € vendredi et dimanche ; la billetterie du festival (AXS) affiche 79 € sans distinction de jour.",
@@ -710,7 +714,7 @@
    "2027-06-20"
   ],
   "status": "Dates annoncées",
-  "status_note": "20e édition : environ 300 groupes et 10 scènes, programmation dévoilée le 26 novembre 2026. Tous les pass 4 jours sont épuisés ; les pass 1 jour seront mis en vente au premier trimestre 2027. Nouveau pass 4 jours « Extreme Zone » (scènes Altar, Forge, Temple et Crypt) attribué par tirage au sort : inscription avant le lundi 30 novembre 2026 à 19h59 sur tickets.hellfest.fr, revente officielle à partir du 3 décembre 2026 à 13h.",
+  "status_note": "20e édition : environ 300 groupes sur 10 scènes. Tous les pass 4 jours sont épuisés, y compris le pass « Extreme Zone ». Il reste la revente officielle sur tickets.hellfest.fr ; les pass 1 jour seront mis en vente au premier trimestre 2027.",
   "price_from": 389.0,
   "price_label": "389 € le pass 4 jours (2027, épuisé)",
   "prices": [
@@ -723,15 +727,15 @@
     "environ 10 €"
    ],
    [
-    "Pass 4 jours Extreme Zone 2027 (tirage au sort jusqu'au 30 novembre 2026, prix relevé par JDS, non affiché sur la billetterie)",
-    "239 € + 7 € de frais"
+    "Pass 4 jours Extreme Zone 2027",
+    "239 €, complet"
    ],
    [
     "Pass 1 jour 2027",
     "En vente au premier trimestre 2027, prix non publié"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027. Le pass 4 jours classique est épuisé : pour une place, passer par la revente officielle ou le tirage au sort Extreme Zone (jusqu'au 30 novembre 2026).",
+  "prices_note": "Tarifs de l'édition 2027 (relevé du 15/12/2026). Les pass 4 jours sont épuisés : pour une place, passer par la revente officielle ou attendre la vente des pass 1 jour.",
   "last_label": "Édition 2026",
   "last_dates": "18 – 21 juin 2026",
   "lineup": [
@@ -743,11 +747,40 @@
    "Judas Priest",
    "Evanescence",
    "Marilyn Manson",
-   "Megadeth",
    "The Prodigy",
-   "Bruce Dickinson"
+   "Bruce Dickinson",
+   "16 Horsepower",
+   "Bad Religion",
+   "Body Count feat Ice-T",
+   "IDLES",
+   "King Gizzard & The Lizard Wizard",
+   "Killswitch Engage",
+   "The Mars Volta",
+   "Viagra Boys",
+   "Carpenter Brut",
+   "Neurosis",
+   "Magma",
+   "Arch Enemy",
+   "Children of Bodom",
+   "Cradle of Filth",
+   "Dimmu Borgir",
+   "Emperor",
+   "Kreator",
+   "Napalm Death",
+   "Paradise Lost",
+   "Venom",
+   "Tom Morello",
+   "Primus",
+   "Billy Talent",
+   "I Prevail",
+   "Rise of the Northstar",
+   "Novelists",
+   "Madball",
+   "Les Sheriff",
+   "Tagada Jones",
+   "Les Wampas"
   ],
-  "lineup_note": "Programmation 2027 dévoilée le 26 novembre 2026 : environ 300 groupes sur 10 scènes. Ici, les têtes d'affiche citées par Ouest-France et JDS ; liste complète sur le site officiel.",
+  "lineup_note": "Sélection parmi environ 300 groupes répartis sur 10 scènes, d'après la page Line-up du site officiel (relevé du 15/12/2026). La liste complète, par jour et par scène, est sur hellfest.fr.",
   "about": "Le grand festival français de metal et de musiques extrêmes, installé à Clisson près de Nantes. L'édition 2027 est la 20e, annoncée comme une édition anniversaire avec davantage de scènes.",
   "access": [
    "TER Nantes – Clisson, puis navettes entre la gare et le festival (3,50 € en 2026)",
@@ -755,7 +788,7 @@
    "Billet TER « Live » à 5 € depuis les gares des Pays de la Loire en 2026"
   ],
   "tips": [
-   "Les pass 4 jours sont épuisés : tente le tirage au sort Extreme Zone avant le 30 novembre 2026 à 19h59, ou passe par la revente officielle, jamais au marché noir",
+   "Les pass 4 jours sont épuisés : passe par la revente officielle, jamais au marché noir, ou attends la vente des pass 1 jour au premier trimestre 2027",
    "Camping-car et van autorisés sur les parkings officiels, mais tentes, tonnelles et feux de camp y sont interdits",
    "Les infos transport 2027 ne sont pas publiées : vérifier le site officiel au printemps",
    "Le pass 4 jours Extreme Zone 2027 donne accès aux scènes Altar, Forge, Temple et Crypt, à Hellcity, au Metal Corner et au camping"
@@ -1008,40 +1041,56 @@
   ],
   "status": "Dates annoncées",
   "status_note": "37e édition, dates annoncées le 6 octobre 2026. Billets jour et forfaits 2, 3 et 4 jours en vente sur le site officiel ; 35 premiers artistes annoncés le 2 décembre 2026.",
-  "price_from": 79.0,
-  "price_label": "dès 79 € le billet du lundi 5 juillet (2027)",
+  "price_from": 67.0,
+  "price_label": "dès 67 € le billet jour (2027)",
   "prices": [
    [
-    "Billet jour du lundi 5 juillet 2027",
+    "Billet jour vendredi, samedi ou dimanche 2027",
+    "67 € (74 € à partir du 1er juin)"
+   ],
+   [
+    "Billet jour du lundi 5 juillet 2027 (Muse)",
     "79 €"
    ],
    [
-    "Forfait 4 jours 2027 (offre limitée)",
+    "Forfait 2 jours 2027",
+    "119 € (129 € à partir du 1er juin)"
+   ],
+   [
+    "Forfait 3 jours 2027",
+    "165 € (180 € à partir du 1er juin)"
+   ],
+   [
+    "Forfait 4 jours 2027",
     "219 €"
+   ],
+   [
+    "Jeunes et étudiants 2027, 1 jour (offre limitée)",
+    "49 €"
    ]
   ],
-  "prices_note": "Camping en accès libre pour les détenteurs d'un billet équipés de leur matériel. Les autres billets jour ne sont pas encore en vente.",
+  "prices_note": "Tarifs 2027 de la billetterie officielle, tous affichés disponibles (relevé du 15/12/2026). Le tarif jeunes passe par la Carte Avantages Jeunes Bourgogne-Franche-Comté ou le statut étudiant.",
   "last_label": "Édition 2026",
   "last_dates": "2 – 5 juillet 2026",
   "lineup": [
    "Muse (clôture, lundi 5 juillet)",
-   "Placebo",
-   "PLK",
-   "Martin Garrix",
-   "Turnstile",
-   "La Fouine",
-   "Angine de Poitrine",
-   "Interpol",
-   "Cassius",
-   "Editors",
-   "Kyo",
-   "Jain",
+   "Placebo (samedi 3 juillet)",
+   "PLK (vendredi 2 juillet)",
+   "Martin Garrix (dimanche 4 juillet)",
+   "Turnstile (samedi 3 juillet)",
+   "La Fouine (vendredi 2 juillet)",
+   "Angine de Poitrine (vendredi 2 juillet)",
+   "Interpol (samedi 3 juillet)",
+   "Cassius (samedi 3 juillet)",
+   "Editors (dimanche 4 juillet)",
+   "Kyo (dimanche 4 juillet)",
+   "Jain (dimanche 4 juillet)",
    "Dominique A",
    "Théa",
-   "Perceval",
+   "Perceval (vendredi 2 juillet)",
    "16 Horsepower",
    "Makala",
-   "Violet Grohl",
+   "Violet Grohl (lundi 5 juillet)",
    "Novah",
    "Revnoir",
    "Lessss",
@@ -1058,9 +1107,9 @@
    "Gurriers",
    "(D)Juno",
    "Darlingchouchou",
-   "Caesaria"
+   "Caesaria (lundi 5 juillet)"
   ],
-  "lineup_note": "Édition 2027 : 35 premiers artistes annoncés le 2 décembre 2026, relevés le 14/12/2026 sur la page Premiers artistes du site officiel, dans l'ordre du site. Pour mémoire, l'affiche 2026 comptait Pulp, The Offspring, Aya Nakamura, Orelsan et Ben Harper.",
+  "lineup_note": "Édition 2027 : 35 premiers artistes annoncés le 2 décembre 2026, relevés le 14/12/2026 sur la page Premiers artistes du site officiel, dans l'ordre du site ; le jour est indiqué quand la billetterie le donne. Pour mémoire, l'affiche 2026 comptait Pulp, The Offspring, Aya Nakamura, Orelsan et Ben Harper.",
   "about": "Festival rock et musiques actuelles installé sur la presqu'île du Malsaucy, à environ 7 km de Belfort. Quatre jours de concerts, du vendredi au lundi.",
   "access": [
    "Navettes train gratuites entre la gare de Belfort-Ville et la gare de Bas-Évette, à quelques pas du site",
@@ -1203,9 +1252,14 @@
    "Eva (samedi 10 juillet)",
    "Chilly Gonzales (lundi 12 juillet, Grand Théâtre)",
    "Pierre de Maere (dimanche 11 juillet)",
-   "Juste Shani (mardi 13 juillet)"
+   "Juste Shani (mardi 13 juillet)",
+   "Meryl (lundi 12 juillet)",
+   "Bamby (lundi 12 juillet)",
+   "Miimii KDS (lundi 12 juillet)",
+   "Triangle des Bermudes (mardi 13 juillet)",
+   "Salebarbes (samedi 10 juillet)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 (19 artistes), annoncés le 19 novembre 2026 et relevés le 14/12/2026 sur la page Programmation du site officiel, dans l'ordre du site, avec leur jour ; scène Jean-Louis Foulquier sauf mention du Grand Théâtre. D'autres artistes sont annoncés « à venir ». Pour mémoire, l'affiche 2026 comptait Orelsan, Aya Nakamura, Gims et Louane.",
+  "lineup_note": "Premiers noms de l'édition 2027 (24 artistes), annoncés à partir du 19 novembre 2026 et relevés le 15/12/2026 sur la page Programmation du site officiel, dans l'ordre du site, avec leur jour ; scène Jean-Louis Foulquier sauf mention du Grand Théâtre. D'autres artistes sont annoncés « à venir ». Pour mémoire, l'affiche 2026 comptait Orelsan, Aya Nakamura, Gims et Louane.",
   "about": "Grand festival de chanson francophone qui investit le centre de La Rochelle chaque été. La scène Jean-Louis Foulquier accueille les grandes soirées, complétées par plusieurs salles de la ville.",
   "access": [
    "Gare SNCF de La Rochelle à environ 10 min à pied du Vieux-Port",
@@ -1614,18 +1668,43 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Placebo (jeudi 1er)",
-   "Ninho (jeudi 1er)",
-   "Vianney (vendredi 2)",
-   "Dimitri Vegas (vendredi 2)",
-   "Adèle Castillon (vendredi 2)",
-   "Angèle (samedi 3)",
-   "Tiakola (samedi 3)",
-   "Royal Blood (samedi 3)",
-   "The Strokes (dimanche 4)",
-   "Suzane (dimanche 4)"
+   "Calvin Harris (mercredi 30 juin)",
+   "Major Lazer (mercredi 30 juin)",
+   "Trinix (mercredi 30 juin)",
+   "Placebo (jeudi 1er juillet)",
+   "Ninho (jeudi 1er juillet)",
+   "Jain (jeudi 1er juillet)",
+   "Two Door Cinema Club (jeudi 1er juillet)",
+   "RnBoi (jeudi 1er juillet)",
+   "Novah (jeudi 1er juillet)",
+   "Chalk (jeudi 1er juillet)",
+   "Vianney (vendredi 2 juillet)",
+   "Dimitri Vegas (vendredi 2 juillet)",
+   "Foals (vendredi 2 juillet)",
+   "16 Horsepower (vendredi 2 juillet)",
+   "I Hate Models (vendredi 2 juillet)",
+   "Adèle Castillon (vendredi 2 juillet)",
+   "Jalen Ngonda (vendredi 2 juillet)",
+   "La Rvfleuze (vendredi 2 juillet)",
+   "Angèle (samedi 3 juillet)",
+   "Tiakola (samedi 3 juillet)",
+   "Royal Blood (samedi 3 juillet)",
+   "Angine de Poitrine (samedi 3 juillet)",
+   "Boys Noize (samedi 3 juillet)",
+   "DIIV (samedi 3 juillet)",
+   "Dub Inc (samedi 3 juillet)",
+   "French 79 (samedi 3 juillet)",
+   "Nono La Grinta (samedi 3 juillet)",
+   "Sam Sauvage (samedi 3 juillet)",
+   "The Strokes (dimanche 4 juillet)",
+   "Suzane (dimanche 4 juillet)",
+   "Mike D 5D (dimanche 4 juillet)",
+   "Ofenbach (dimanche 4 juillet)",
+   "La Fève (dimanche 4 juillet)",
+   "Oscar and the Wolf (dimanche 4 juillet)",
+   "Sébastien Tellier (dimanche 4 juillet)"
   ],
-  "lineup_note": "Programmation 2027 partielle : d'autres artistes sont à venir.",
+  "lineup_note": "35 artistes annoncés pour 2027 sur le site officiel, jour par jour (relevé du 15/12/2026). Le mercredi 30 juin est la soirée « The Day Before ». D'autres artistes sont à venir.",
   "about": "Festival normand qui se tient dans le parc du château de Beauregard, près de Caen. Il propose des pass de 1 à 4 jours, avec camping.",
   "access": [
    "Train jusqu'à la gare de Caen, puis tramway ou navette gratuite vers le site",
@@ -1829,7 +1908,7 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Édition des 25 ans. Les pass 4 jours et les billets du dimanche 11 juillet (David Guetta) sont épuisés. Des pass de 1 à 3 jours restent possibles, mais leurs tarifs 2027 ne sont pas publiés.",
+  "status_note": "Édition des 25 ans. Les pass 4 jours et les billets du dimanche 11 juillet (David Guetta, Eva) sont épuisés. Des pass de 1 à 3 jours restent possibles, mais leurs tarifs 2027 ne sont pas publiés.",
   "price_from": 79.0,
   "price_label": "dès 79 € / jour (tarif 2026)",
   "prices": [
@@ -1858,9 +1937,18 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "David Guetta (dimanche 11 juillet, complet)"
+   "David Guetta (dimanche 11 juillet, complet)",
+   "Eva (dimanche 11 juillet, complet)",
+   "Interpol (jeudi 8 juillet)",
+   "Paul Kalkbrenner (jeudi 8 juillet)",
+   "TeddyBear (jeudi 8 juillet)",
+   "Ino Casablanca (vendredi 9 juillet)",
+   "Tokio Hotel (samedi 10 juillet)",
+   "Theodora (samedi 10 juillet)",
+   "Kyo (samedi 10 juillet)",
+   "Mosimann (samedi 10 juillet)"
   ],
-  "lineup_note": "Seul David Guetta est annoncé pour 2027, et sa date est déjà complète. La programmation complète est annoncée pour les prochains mois.",
+  "lineup_note": "Premiers noms de l'édition 2027 avec leur jour, d'après la billetterie officielle (relevé du 15/12/2026). Le dimanche est épuisé. La suite de la programmation est annoncée « bientôt ».",
   "about": "Festival au bord du lac du Bourget, entre lac et montagne, qui mêle rock, pop, électro et hip-hop. L'édition 2027 fête les 25 ans du festival.",
   "access": [
    "Esplanade du Lac, boulevard Barrier, 73100 Aix-les-Bains",
@@ -2688,6 +2776,10 @@
    [
     "Pass W samedi + dimanche",
     "99 €"
+   ],
+   [
+    "Soirée au Palais d'Auron, 22 ou 24 avril 2027",
+    "36 €"
    ]
   ],
   "prices_note": "Tarifs relevés sur la billetterie officielle à la mi-novembre 2026 : plusieurs paliers existent (la presse cite 55 € en early bird, 59 €, puis 89 € en premium).",
@@ -2705,9 +2797,30 @@
    "Jain (23/04)",
    "Kungs (23/04)",
    "Sniper (23/04)",
-   "Meryl (25/04)"
+   "Meryl (25/04)",
+   "Ladaniva (21/04)",
+   "Adèle Castillon (22/04)",
+   "Marguerite (22/04)",
+   "Ino Casablanca (23/04)",
+   "TeddyBear (23/04)",
+   "Eva (23/04)",
+   "Rnboi (24/04)",
+   "Nono La Grinta (24/04)",
+   "Vacra (24/04)",
+   "Juste Shani (24/04)",
+   "Triangle des Bermudes (25/04)",
+   "Rise of the Northstar (22/04, Palais d'Auron)",
+   "Novelists (22/04, Palais d'Auron)",
+   "Ten56. (22/04, Palais d'Auron)",
+   "Revnoir (22/04, Palais d'Auron)",
+   "Sunborn (22/04, Palais d'Auron)",
+   "Vitalic (24/04, Palais d'Auron)",
+   "Lessss (24/04, Palais d'Auron)",
+   "Roland Cristal (24/04, Palais d'Auron)",
+   "Sköne (24/04, Palais d'Auron)",
+   "Noël Minitel (24/04, Palais d'Auron)"
   ],
-  "lineup_note": "Programmation 2027 du W annoncée par soirée. Les autres lieux de la ville ne sont pas encore détaillés.",
+  "lineup_note": "Programmation 2027 par soirée, d'après la billetterie officielle (relevé du 15/12/2026) : scène du W, sauf mention du Palais d'Auron. Les autres lieux de la ville ne sont pas encore détaillés.",
   "about": "Festival de musiques actuelles qui investit toute la ville de Bourges, avec la grande scène du W et une quinzaine de salles. Il se tient chaque printemps et repère de nouveaux talents avec les iNOUïS.",
   "access": [
    "Concerts au W et dans une quinzaine de lieux de Bourges",
@@ -2806,12 +2919,16 @@
     "mise en vente à venir"
    ],
    [
-    "Billet Closing Day (2026)",
-    "44 € (49 € dernière chance)"
+    "Billet Closing Day 2027",
+    "46 € (50 € en dernière chance)"
    ],
    [
     "Pass Nuits (2026)",
     "110 € plein tarif"
+   ],
+   [
+    "Concert spécial Noisia au Sucre (2027)",
+    "25 €"
    ]
   ],
   "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 14/12/2026 ; les lignes marquées 2026 sont à titre indicatif. Les tarifs réduits exigent un justificatif.",
@@ -2843,9 +2960,39 @@
    "Lorenzo Senni",
    "Zora Jones",
    "Carmen Villain",
-   "Holy Tongue"
+   "Holy Tongue",
+   "Panteros666",
+   "Ultra Sunn",
+   "KAVARI",
+   "Yanamaste",
+   "AliA b2b Hyas",
+   "Commodo x Gantz",
+   "Katatonic Silentio & December",
+   "Mia Koden",
+   "Aracoeli & Sissi Rada",
+   "Debit",
+   "Elsewhere in India",
+   "Malesa",
+   "Pegassi",
+   "Public Property Princess",
+   "Apocalypse 69",
+   "Dom Peter",
+   "JACKSON Kaki",
+   "Mastaï & M.Bass",
+   "Muskila & Simona Abdallah",
+   "Prison Religion",
+   "State OFF",
+   "Abs8lute b2b Roulita",
+   "DJ Schnake",
+   "Evicshen",
+   "Fauna",
+   "Yanka",
+   "Civic Instruction",
+   "Jatun Mama",
+   "Stones Taro",
+   "WAW!"
   ],
-  "lineup_note": "Premiers noms de la 24e édition (5–9 mai 2027), annoncés le 3 décembre 2026 et publiés sur le site officiel (relevé du 14/12/2026). D'autres noms suivront. L'édition 2026 avait réuni environ 98 000 personnes.",
+  "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel (relevé du 15/12/2026). Closing Day : Adam Beyer, Moodymann, Avalon Emerson, Nastia b2b Nastya Vogan, Civic Instruction, Jatun Mama, Stones Taro et WAW!. Noisia joue lors d'un concert spécial au Sucre, à billetterie séparée.",
   "about": "Festival et convention des cultures électroniques, réparti entre plusieurs lieux de Lyon et de La Mulatière. Il alterne Days en journée, Nuits en ville et une Closing Day.",
   "access": [
    "Les Grandes Locos, rue Gabriel Péri, 69350 La Mulatière, pour les Days et la Closing Day",
@@ -3038,31 +3185,27 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Attention : le festival n'est plus à Argelès-sur-Mer. Après un passage par Céret, il est installé au Barcarès depuis 2023, aux Jardins du Lydia. Le site officiel présente l'édition 2027 comme les 20 ans du festival. Les premiers noms sont annoncés, la suite est à venir.",
-  "price_from": 59.89,
-  "price_label": "dès 59,89 € / jour (tarif Early 2026)",
+  "price_from": 169.0,
+  "price_label": "169 € le pass 3 jours (tarif Regular 2027)",
   "prices": [
    [
-    "Pass 1 jour (2026)",
-    "68 € (59,89 € en tarif Early)"
+    "Pass 3 jours Regular (2027)",
+    "169 €"
    ],
    [
-    "Pass 3 jours Blind (2026)",
-    "142,10 €"
+    "Pass 3 jours Early (2027)",
+    "155 €, épuisé"
    ],
    [
-    "Pass 3 jours Early (2026)",
-    "157,33 €"
+    "Pass 3 jours Blind (2027)",
+    "145 €, épuisé"
    ],
    [
-    "Pass 3 jours plein tarif (2026)",
-    "171,54 €"
-   ],
-   [
-    "Christmas Pack 2027 : pass 3 jours + sweat (quantité limitée)",
+    "Christmas Pack 2027 (quantité limitée)",
     "199 € au lieu de 229 €"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026. La billetterie 2027 n'affiche pas de prix lisibles ; un pass 3 jours Early a ouvert en octobre 2026. Tarifs 2027 à confirmer.",
+  "prices_note": "Tarifs 2027 des pass 3 jours affichés sur l'accueil du site officiel (relevé du 15/12/2026).",
   "last_label": "Édition 2026",
   "last_dates": "11 – 13 juillet 2026",
   "lineup": [
@@ -3073,9 +3216,16 @@
    "Lost Frequencies",
    "SDM",
    "Mosimann",
-   "Triangle des Bermudes"
+   "Triangle des Bermudes",
+   "Burna Boy",
+   "Trinix",
+   "Marguerite",
+   "Meryl",
+   "Ino Casablanca",
+   "Bamby",
+   "Rnboi"
   ],
-  "lineup_note": "« Premier arrivage » annoncé pour 2027 ; la suite est annoncée bientôt. Pour mémoire, 2026 réunissait Aya Nakamura, Gims, Damso, Martin Garrix et Armin van Buuren.",
+  "lineup_note": "Artistes de l'édition 2027 affichés sur l'accueil du site officiel (relevé du 15/12/2026) ; la suite est à venir. Pour mémoire, 2026 réunissait Aya Nakamura, Gims, Damso, Martin Garrix et Armin van Buuren.",
   "about": "Festival de rap, de pop et d'électro à deux pas de la Méditerranée, créé en 2007 dans les Pyrénées-Orientales. Il se déroule aujourd'hui aux Jardins du Lydia, au Barcarès.",
   "access": [
    "Jardins du Lydia, 66420 Le Barcarès",
@@ -3483,36 +3633,36 @@
    "2027-06-13"
   ],
   "status": "Dates annoncées",
-  "status_note": "29e édition, qui passe à quatre jours avec une soirée d'ouverture le jeudi 10 juin. Dates issues de la presse locale (octobre 2026) ; la billetterie a ouvert le 15 octobre 2026. Le site officiel n'a pas pu être consulté directement.",
-  "price_from": 45.0,
-  "price_label": "dès 45 € (soirée d'ouverture, 1re phase 2027)",
+  "status_note": "29e édition, qui passe à quatre jours avec une soirée d'ouverture le jeudi 10 juin. Dates et billetterie 2027 affichées sur le site officiel (relevé du 15/12/2026).",
+  "price_from": 8.3,
+  "price_label": "dès 8,30 € le dimanche, 41,20 € vendredi ou samedi (2027)",
   "prices": [
    [
-    "Soirée d'ouverture du jeudi 10 juin 2027, offre communauté",
-    "45 €"
+    "Soirée d'ouverture du jeudi 10 juin 2027 (Orelsan)",
+    "57,68 €"
    ],
    [
-    "Soirée d'ouverture du jeudi 10 juin 2027, tarif standard",
-    "56 €"
+    "Pass 1 jour 2027, vendredi ou samedi",
+    "41,20 €"
    ],
    [
-    "Pass 1 jour (2026)",
-    "39 – 60 €"
+    "Dimanche 13 juin 2027",
+    "8,30 €"
    ],
    [
-    "Pass dimanche (2026)",
-    "15 €"
+    "Pass 2 jours 2027",
+    "79,31 €"
    ],
    [
-    "Pass 2 jours (2026)",
-    "76 – 111 €"
+    "Pass 1 jour VIP 2027",
+    "87,55 €"
    ],
    [
-    "VIP 1 jour (2026)",
-    "85 – 97 €"
+    "Pass 2 jours VIP 2027",
+    "172,01 €"
    ]
   ],
-  "prices_note": "Les tarifs du jeudi concernent la première phase de vente 2027 ; les autres sont ceux de 2026, avec un tarif réduit à 39 € (RSA, demandeurs d'emploi, PSH). Les prix 2027 des autres jours ne sont pas connus.",
+  "prices_note": "Tarifs 2027 de la première phase de vente, frais Shotgun inclus, affichés sur le site officiel (relevé du 15/12/2026).",
   "last_label": "Édition 2026",
   "last_dates": "12 – 14 juin 2026",
   "lineup": [
@@ -3808,7 +3958,7 @@
    "2027-07-20"
   ],
   "status": "Dates annoncées",
-  "status_note": "Les dates apparaissent en bandeau sur le site officiel. La programmation 2027 est présentée le 4 décembre 2026, avec une réservation prioritaire pour les mécènes le même jour. Aucune date de vente publique n'est indiquée.",
+  "status_note": "Dates affichées en bandeau sur le site officiel. Programme détaillé dès le 19 janvier 2027 ; vente des abonnements à partir du 28 janvier et des places à l'unité à partir du 2 février 2027.",
   "price_from": 8.0,
   "price_label": "dès 8 € la place (tarif plein 2026)",
   "prices": [
@@ -3829,15 +3979,25 @@
   "last_label": "Édition 2026",
   "last_dates": "2 – 21 juillet 2026",
   "lineup": [
-   "Die Frau ohne Schatten (Strauss), direction Klaus Mäkelä",
-   "Die Zauberflöte (Mozart), mise en scène Clément Cogitore",
-   "Accabadora (Francesco Filidei), création",
-   "El Cimarrón (Hans Werner Henze)",
-   "Les Vêpres siciliennes (Verdi, en concert)",
-   "Le Château de Barbe-Bleue (Bartók, en concert)",
-   "Requiem de Mozart (Raphaël Pichon et Romeo Castellucci)"
+   "Le nozze di Figaro (Mozart)",
+   "La traviata (Verdi)",
+   "The Dreamers (Hans Abrahamsen)",
+   "Giulio Cesare in Egitto (Sartorio)",
+   "Rodelinda, version de concert (Händel)",
+   "Le Freischütz, cirque-opéra gratuit (d'après Weber)",
+   "Axelle Fanyo et Kunal Lahiry (lundi 5 juillet)",
+   "Somi (mardi 6 juillet)",
+   "Ambrose Akinmusire 4tet (mercredi 7 juillet)",
+   "Theo Hoffman et Anna Gebhardt (jeudi 8 juillet)",
+   "Sir Antonio Pappano et le London Symphony Orchestra (samedi 10 juillet)",
+   "Sabine Devieilhe et Mathieu Pordoy (dimanche 11 juillet)",
+   "Jasmin White et Carlo Vistoli (mardi 13 juillet)",
+   "Sir Simon Rattle et le London Symphony Orchestra (jeudi 15 juillet)",
+   "Waed Bouhassoun (vendredi 16 juillet)",
+   "Ermonela Jaho (lundi 19 juillet)",
+   "Orchestre des Jeunes de la Méditerranée, dir. Sora Elisabeth Lee (mardi 20 juillet)"
   ],
-  "lineup_note": "Programmation 2027 non annoncée, présentation prévue le 4 décembre. Liste issue de l'édition 2026, la première dirigée par Ted Huffman.",
+  "lineup_note": "Opéras et concerts de l'édition 2027 annoncés sur le site officiel (relevé du 15/12/2026). Les dates des opéras ne figurent pas sur la page d'accueil ; le programme détaillé est attendu le 19 janvier 2027. C'est la dernière programmation conçue par Pierre Audi.",
   "about": "Fondé en 1948, c'est un grand festival international d'art lyrique, tourné vers la création d'opéras et la musique contemporaine. Il propose aussi des concerts et le programme gratuit « Aix en juin ».",
   "access": [
    "Gare TGV d'Aix à quelques kilomètres du centre, reliée par la navette ligne 40",
@@ -3895,7 +4055,8 @@
     "Programme 2027",
     "https://www.festival-aix.com/en/2027-programme/about"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -3918,7 +4079,7 @@
    "2027-07-18"
   ],
   "status": "Dates annoncées",
-  "status_note": "Le site officiel affiche 15 dates dans les Arènes du 15 juin au 18 juillet 2027 (30e anniversaire du festival), dont 14 concerts et un spectacle de danse. D'autres noms peuvent s'ajouter. Les concerts se réservent à la date, pas au pass.",
+  "status_note": "Le site officiel affiche des concerts dans les Arènes du 15 juin au 18 juillet 2027 (30e anniversaire du festival), plus un spectacle de danse. Celui de Christophe Maé, le 1er juillet, est complet. D'autres noms peuvent s'ajouter. Les concerts se réservent à la date, pas au pass.",
   "price_from": 46.0,
   "price_label": "dès 46 € le concert (tarif plein 2027)",
   "prices": [
@@ -3932,7 +4093,7 @@
    ],
    [
     "Christophe Maé, 1er juillet 2027",
-    "46 à 84,50 €"
+    "46 à 84,50 €, complet"
    ],
    [
     "Toto et Christopher Cross, 17 juillet 2027",
@@ -3946,19 +4107,22 @@
    "Slash feat. Myles Kennedy & The Conspirators (15 juin)",
    "Fontaines D.C. (16 juin)",
    "Julien Clerc et Laurent Voulzy (19 juin)",
+   "Massive Attack (20 juin)",
    "Queens of the Stone Age (23 juin)",
    "Ninho (25 juin)",
    "Sofiane Pamart (26 juin)",
    "Placebo (29 juin)",
-   "Christophe Maé (1er juillet)",
+   "Alice Cooper, Beth Hart et Jayler (30 juin)",
+   "Christophe Maé (1er juillet, complet)",
    "Hubert-Félix Thiéfaine (7 juillet)",
    "Vianney (9 juillet)",
    "Tokio Hotel + Kyo (11 juillet)",
+   "ZZ Top et Lynyrd Skynyrd (12 juillet)",
    "Scorpions (15 juillet)",
    "Toto et Christopher Cross (17 juillet)",
    "SCH (18 juillet)"
   ],
-  "lineup_note": "Concerts 2027 affichés sur le site officiel au 1er décembre 2026 (SCH le 18 juillet et Placebo le 29 juin font partie des dernières annonces). Le programme compte aussi un spectacle du Béjart Ballet Lausanne le 3 juillet. La programmation peut encore se compléter. Pour mémoire, 2026 comprenait The Cure, Sting, Nick Cave, Lenny Kravitz et Jamiroquai.",
+  "lineup_note": "Concerts 2027 affichés sur le site officiel (relevé du 15/12/2026). Le programme compte aussi un spectacle du Béjart Ballet Lausanne le 3 juillet. La programmation peut encore se compléter. Pour mémoire, 2026 comprenait The Cure, Sting, Nick Cave, Lenny Kravitz et Jamiroquai.",
   "about": "Chaque été, le Festival de Nîmes accueille de grands noms du rock, de la pop et de la chanson dans les Arènes, amphithéâtre romain en plein air au cœur de la ville. Le site officiel présente l'édition 2027 comme celle de son 30e anniversaire.",
   "access": [
    "Parking Q-Park Gare Feuchères à 10 min à pied, forfait soirée à 8 € les soirs de concert",
@@ -4252,7 +4416,7 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 publiées sur le site officiel. Billetterie ouverte : Wave 1 en vente (relevé du 5 décembre 2026).",
+  "status_note": "Dates 2027 publiées sur le site officiel. Billetterie ouverte : Wave 1 en vente (relevé du 15/12/2026).",
   "price_from": 80.0,
   "price_label": "dès 80 € / jour (Wave 1, 2027)",
   "prices": [
@@ -4304,48 +4468,48 @@
    "Limp Bizkit (jeudi 8 juillet)",
    "Busta Rhymes (vendredi 9 juillet)",
    "PLK (samedi 10 juillet)",
-   "Paul Kalkbrenner",
+   "Paul Kalkbrenner (dimanche 11 juillet)",
    "Netsky (jeudi 8 juillet)",
    "KETTAMA (jeudi 8 juillet)",
    "La Fève (dimanche 11 juillet)",
    "KI/KI (samedi 10 juillet)",
-   "Hatebreed",
-   "Channel Tres",
-   "Folamour",
-   "Camo & Krooked (20 ans)",
-   "Angerfist",
-   "VTSS",
-   "Igorrr",
-   "Rise Of The Northstar",
-   "Stand High Patrol",
-   "Anthony B",
-   "SNIPER",
-   "Hugo TSR",
-   "Ziak",
-   "BEN plg",
-   "TeddyBear",
-   "Novah",
-   "Pegassi",
-   "HOLY PRIEST",
-   "Roland Cristal",
-   "Lil Texas",
-   "Iseo & Dodosound",
-   "Guilt Trip",
-   "PRADA2000",
-   "ZEP",
-   "NIKOLINA",
-   "Ueberrest",
-   "Vieze Asbak",
-   "Bou",
-   "Davyboi",
-   "Natte Visstick",
-   "NTO",
-   "Onlynumbers",
-   "Sköne b2b Le Wanski",
-   "Yoshiko",
-   "ZAPRAVKA"
+   "Hatebreed (samedi 10 juillet)",
+   "Channel Tres (jeudi 8 juillet)",
+   "Folamour (vendredi 9 juillet)",
+   "Camo & Krooked (jeudi 8 juillet)",
+   "Angerfist (jeudi 8 juillet)",
+   "VTSS (dimanche 11 juillet)",
+   "Igorrr (vendredi 9 juillet)",
+   "Rise Of The Northstar (jeudi 8 juillet)",
+   "Stand High Patrol (vendredi 9 juillet)",
+   "Anthony B (mercredi 7 juillet)",
+   "SNIPER (vendredi 9 juillet)",
+   "Hugo TSR (vendredi 9 juillet)",
+   "Ziak (dimanche 11 juillet)",
+   "BEN plg (samedi 10 juillet)",
+   "TeddyBear (dimanche 11 juillet)",
+   "Novah (vendredi 9 juillet)",
+   "Pegassi (samedi 10 juillet)",
+   "HOLY PRIEST (jeudi 8 juillet)",
+   "Roland Cristal (samedi 10 juillet)",
+   "Lil Texas (dimanche 11 juillet)",
+   "Iseo & Dodosound (jeudi 8 juillet)",
+   "Guilt Trip (samedi 10 juillet)",
+   "PRADA2000 (jeudi 8 juillet)",
+   "ZEP (samedi 10 juillet)",
+   "NIKOLINA (jeudi 8 juillet)",
+   "Ueberrest (jeudi 8 juillet)",
+   "Vieze Asbak (mercredi 7 juillet)",
+   "Bou (jeudi 8 juillet)",
+   "Davyboi (jeudi 8 juillet)",
+   "Natte Visstick (mercredi 7 juillet)",
+   "NTO (vendredi 9 juillet)",
+   "Onlynumbers (dimanche 11 juillet)",
+   "Sköne b2b Le Wanski (dimanche 11 juillet)",
+   "Yoshiko (vendredi 9 juillet)",
+   "ZAPRAVKA (mercredi 7 juillet)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel (annonce du 4 décembre 2026, relevé du 5 décembre) : jour indiqué quand le site le donne. La DH a rapporté 220 000 participants pour l'édition 2026.",
+  "lineup_note": "Les 43 premiers artistes de l'édition 2027, avec leur jour, d'après la page Line-up du site officiel (relevé du 15/12/2026). Le festival annonce d'autres noms à venir.",
   "about": "Grand festival belge de cinq jours dans le Hainaut, à une cinquantaine de kilomètres de Lille. Il mêle électro, rap, rock et musiques alternatives, avec un camping sur place.",
   "access": [
    "Train SNCB jusqu'à la gare de Quiévrain (réduction de 40 % avec le code du festival), puis navettes gratuites vers le site et les campings",
@@ -4467,15 +4631,18 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Feu! Chatterton",
-   "Grand Corps Malade",
-   "Jeanne Added",
-   "Stephan Eicher",
-   "TeddyBear",
-   "BEN plg",
-   "Théa"
+   "Feu! Chatterton (dimanche 16 mai)",
+   "Grand Corps Malade (vendredi 14 mai)",
+   "Jeanne Added (dimanche 16 mai)",
+   "Stephan Eicher (vendredi 14 mai)",
+   "TeddyBear (samedi 15 mai)",
+   "BEN plg (samedi 15 mai)",
+   "Théa (dimanche 16 mai)",
+   "Juste Shani (vendredi 14 mai)",
+   "Magi Merlin (samedi 15 mai)",
+   "Stinky Toys (dimanche 16 mai)"
   ],
-  "lineup_note": "Premiers noms de la 44e édition annoncés par le festival le 8 décembre 2026, repris par OÜI FM et Sortiraparis (le site officiel ne les affichait pas encore au 9 décembre). OÜI FM cite aussi Juste Shani, Magi Merlin et Stinky Toys, non repris ici faute d'une deuxième source. La suite de la programmation est annoncée pour début 2027.",
+  "lineup_note": "Premiers noms de l'édition 2027 avec leur jour, d'après la page Programmation du site officiel (relevé du 15/12/2026).",
   "about": "Festival de centre-ville à Saint-Brieuc, autour du week-end de Pentecôte : grande scène en plein air, salle de La Passerelle pour des concerts plus intimistes, arts de la rue et village gourmand.",
   "access": [
    "Festival au cœur de la ville : privilégier les parkings publics et suivre le plan de circulation officiel",
@@ -5062,9 +5229,37 @@
    "Angus McSix",
    "Armored Saint",
    "A.A. Williams",
-   "After The Burial"
+   "After The Burial",
+   "Mötley Crüe",
+   "blink-182",
+   "Evanescence",
+   "Marilyn Manson",
+   "Faith No More",
+   "Slash",
+   "Bruce Dickinson",
+   "Helloween",
+   "Parkway Drive",
+   "Pierce The Veil",
+   "Killswitch Engage",
+   "The Sisters of Mercy",
+   "Dropkick Murphys",
+   "Tom Morello",
+   "Simple Plan",
+   "Dimmu Borgir",
+   "Children Of Bodom",
+   "Kreator",
+   "Paradise Lost",
+   "Lorna Shore",
+   "Jinjer",
+   "I Prevail",
+   "Enter Shikari",
+   "Igorrr",
+   "Steel Panther",
+   "Motionless In White",
+   "Suicidal Tendencies",
+   "Eluveitie"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Sélection parmi une centaine de groupes déjà annoncés pour 2027 sur le site officiel (relevé du 15/12/2026), sans jour de passage. La liste complète est sur graspop.be.",
   "about": "Grand rendez-vous européen du metal, à Dessel en province d'Anvers, sur quatre jours. Le festival compte cinq scènes. Les festivaliers dorment aux campings Boneyard et The Crypt, les camping-cars à Metal Town.",
   "access": [
    "Quatre jours et cinq scènes à Dessel : le billet de train n'est pas inclus dans le prix d'entrée (billetterie Ticketmaster).",
@@ -5420,17 +5615,13 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 (30, 31 juillet et 1er août) et 14 premiers artistes publiés sur le site officiel le 11 décembre 2026. La billetterie 2027 ouvre le samedi 12 décembre 2026 à 9 h, avec des « prix d'amis » au lancement.",
+  "status_note": "Dates 2027 (30, 31 juillet et 1er août) et 14 premiers artistes publiés sur le site officiel le 11 décembre 2026. Billetterie ouverte : le pass 3 jours est complet, il reste le pass 2 jours (samedi et dimanche) et le billet 1 jour (relevé du 15/12/2026).",
   "price_from": 44.0,
   "price_label": "dès 44 € le billet jour (tarif 2027)",
   "prices": [
    [
     "Pass 3 jours 2027",
-    "92 €"
-   ],
-   [
-    "Pass 3 jours 2027, « prix d'amis » à l'ouverture",
-    "55 €"
+    "92 €, complet (revente sur la bourse aux billets officielle)"
    ],
    [
     "Pass 2 jours 2027 (samedi + dimanche)",
@@ -5441,7 +5632,7 @@
     "44 €"
    ],
    [
-    "Billet 1 jour 2027, « prix d'amis » à l'ouverture",
+    "Billet 1 jour 2027, « prix d'amis »",
     "23 €"
    ],
    [
@@ -5457,7 +5648,7 @@
     "inclus dans le billet"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 hors frais de location, affichés sur l'accueil du site officiel le 11 décembre 2026 ; la billetterie ouvre le samedi 12 décembre 2026 à 9 h. Les « prix d'amis » sont réservés au lancement de la vente. Pour mémoire, 2026 : billet jour 43 €, pass 3 jours 89 €.",
+  "prices_note": "Tarifs de l'édition 2027 hors frais de location, affichés sur l'accueil du site officiel (relevé du 15/12/2026).",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -5839,59 +6030,75 @@
   ],
   "status": "Dates annoncées",
   "status_note": "35e édition du 21 au 25 juillet 2027 sur l'île du Petit Maroc à Saint-Nazaire, d'après le site officiel (pages d'accueil, programmation et billetterie, relevé du 1er décembre 2026). Les concerts annoncés vont du jeudi 22 au dimanche 25 juillet. Billetterie ouverte le mardi 1er décembre 2026 à midi, avec des forfaits 2, 3 et 4 jours.",
-  "price_from": 16.0,
-  "price_label": "dès 16 € le dimanche (2026)",
+  "price_from": 18.0,
+  "price_label": "dès 18 € le dimanche, 39 € les autres jours (2027)",
   "prices": [
    [
-    "Billet jour vendredi ou samedi 2026, en ligne",
-    "48,50 €"
+    "Billet 1 jour 2027 (jeudi, vendredi ou samedi)",
+    "39 € en première vague, puis 48,50 € et 51 €"
    ],
    [
-    "Billet jour vendredi ou samedi 2026, sur place",
-    "53 €"
+    "Billet 1 jour, acheté le jour même dès 16 h",
+    "56 €"
    ],
    [
-    "Pass 2 jours 2026",
-    "79,50 €"
+    "Dimanche 25 juillet 2027",
+    "18 € (11 € pour les 12–17 ans)"
    ],
    [
-    "Dimanche 2026",
-    "16 € (11 € pour les 12–17 ans)"
+    "Pass 2 jours 2027 (vendredi + samedi)",
+    "84 € puis 92 €"
    ],
    [
-    "Moins de 12 ans",
+    "Pass 3 jours 2027 (jeudi à samedi)",
+    "99 € puis 119 € et 129 €"
+   ],
+   [
+    "Pass 3 jours 2027 (vendredi à dimanche)",
+    "79 € puis 95 € et 99 €"
+   ],
+   [
+    "Pass 4 jours 2027 (jeudi à dimanche)",
+    "109 € puis 139 €"
+   ],
+   [
+    "Festival + Nuit électro 2027 (vendredi ou samedi)",
+    "59 €"
+   ],
+   [
+    "Nuit électro seule 2027 (majeurs uniquement)",
+    "22 €"
+   ],
+   [
+    "12–17 ans et tarif accessibilité 2027 (jeudi à samedi)",
+    "38 €, sur justificatif"
+   ],
+   [
+    "Mercredi 21 juillet 2027, concerts en ville",
     "gratuit"
    ],
    [
-    "Dimanche 25 juillet 2027, tarif unique",
-    "18 €"
-   ],
-   [
-    "12 – 17 ans 2027 (jeudi à samedi / dimanche)",
-    "38 € / 11 €"
-   ],
-   [
-    "Tarif accessibilité 2027 (jeudi à samedi)",
-    "38 €"
+    "Moins de 12 ans (2026)",
+    "gratuit"
    ]
   ],
-  "prices_note": "Billetterie officielle 2027 ouverte (relevé du 12/12/2026) : billets vendus par vagues successives (Première vague, Bon vent, Pleine mer), chaque tarif s'ouvrant quand le précédent est épuisé. Les lignes 2027 sont celles affichées en clair sur la page ; les autres lignes datent de 2026.",
+  "prices_note": "Tarifs 2027 de la billetterie officielle, hors frais Weezevent de 1 à 4 € (relevé du 15/12/2026). Les billets se vendent par vagues : quand un palier est épuisé, le suivant s'ouvre. Vérifier le palier en cours avant d'acheter.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Tiakola",
-   "MC Solaar & Youssoupha",
-   "Jain",
-   "Magic System",
-   "Suzane",
-   "Ben PLG",
-   "TeddyBear",
-   "Saint Levant",
-   "Piche",
-   "Luiza",
-   "Buena Vista All Stars"
+   "Tiakola (vendredi 23 juillet)",
+   "MC Solaar & Youssoupha (jeudi 22 juillet)",
+   "Jain (jeudi 22 juillet)",
+   "Magic System (jeudi 22 juillet)",
+   "Suzane (samedi 24 juillet)",
+   "Ben PLG (vendredi 23 juillet)",
+   "TeddyBear (jeudi 22 juillet)",
+   "Saint Levant (vendredi 23 juillet)",
+   "Piche (vendredi 23 juillet)",
+   "Luiza (dimanche 25 juillet)",
+   "Buena Vista All Stars (samedi 24 juillet)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 dévoilés le 1er décembre 2026 sur le site officiel, avec les « Nuits électro » au Life les nuits du vendredi et du samedi. Programmation complétée au fil des annonces.",
+  "lineup_note": "Premiers noms de l'édition 2027 dévoilés le 1er décembre 2026, avec leur jour, d'après le site officiel (relevé du 15/12/2026). Les « Nuits électro » se tiennent au Life les nuits du vendredi et du samedi. Programmation complétée au fil des annonces.",
   "about": "Festival de musiques du monde et de musiques actuelles dans le port et le centre de Saint-Nazaire, organisé depuis 1992.",
   "access": [
    "Billet TER « Live » à 5 € le trajet depuis toutes les gares des Pays de la Loire, avec des TER de nuit vers Nantes après les concerts",
@@ -6144,45 +6351,49 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Festival place du 1er Mai les 25, 26 et 27 juin 2027. Concert de Sting le mardi 13 juillet 2027 au stade Marcel-Michelin.",
-  "price_from": 54.0,
-  "price_label": "dès 54 € le billet jour (2027)",
+  "price_from": 44.0,
+  "price_label": "dès 44 € le billet jour (2027)",
   "prices": [
    [
     "Billet 1 jour 2027",
-    "54 €"
+    "à partir de 44 €"
    ],
    [
     "Pass 2 jours 2027",
-    "94 €"
+    "à partir de 75 €"
    ],
    [
     "Pass 3 jours 2027",
-    "134 €"
+    "à partir de 110 €"
    ],
    [
     "Concert de Sting au stade Marcel-Michelin (13 juillet 2027)",
-    "billetterie à part"
+    "à partir de 65 €"
+   ],
+   [
+    "Pass Région, 16–25 ans",
+    "30 € de réduction"
    ]
   ],
-  "prices_note": "Tarifs 2027 relevés par l'agenda JDS ; billetterie officielle sur europavox.soticket.net. Billets aussi proposés via le Pass Culture et le Pass Région.",
+  "prices_note": "Tarifs 2027 affichés sur l'accueil du site officiel (relevé du 15/12/2026), billetterie ouverte. Billets aussi proposés via le Pass Culture.",
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
-   "Sting",
-   "Suzane",
-   "Adèle Castillon",
-   "Teddybear",
-   "Eva",
-   "A6EL",
-   "Supremnova",
-   "Mosimann",
-   "Kassav'",
-   "Ino Casablanca",
-   "Jean-Louis Aubert",
-   "Sam Sauvage",
-   "Noël Minitel"
+   "Sting (mardi 13 juillet, stade Marcel-Michelin)",
+   "Suzane (vendredi 25 juin)",
+   "Adèle Castillon (vendredi 25 juin)",
+   "Teddybear (vendredi 25 juin)",
+   "Eva (vendredi 25 juin)",
+   "A6EL (vendredi 25 juin)",
+   "Supremnova (vendredi 25 juin)",
+   "Mosimann (samedi 26 juin)",
+   "Kassav' (samedi 26 juin)",
+   "Ino Casablanca (samedi 26 juin)",
+   "Jean-Louis Aubert (dimanche 27 juin)",
+   "Sam Sauvage (dimanche 27 juin)",
+   "Noël Minitel (dimanche 27 juin)"
   ],
-  "lineup_note": "Seul nom annoncé relevé : Sting, le 13 juillet 2027 au stade Marcel-Michelin.",
+  "lineup_note": "Premiers noms de l'édition 2027 avec leur jour, d'après le site officiel (relevé du 15/12/2026). Sting joue à part, le mardi 13 juillet au stade Marcel-Michelin.",
   "about": "Festival de musiques actuelles à Clermont-Ferrand. En 2027, un concert exceptionnel de Sting est prévu au stade Marcel-Michelin. Les concerts du festival ont lieu place du 1er Mai.",
   "access": [
    "En train : gare de Clermont-Ferrand à environ 10 minutes à pied de la place du 1er-Mai",
@@ -6246,7 +6457,8 @@
     "FAQ : accessibilité",
     "https://www.europavoxfestivals.com/faq/faq-accessibilite/"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -6299,9 +6511,10 @@
    "Guillaume Latil & Matheus Donato + invités (7 mai)",
    "corto.alto (7 mai)",
    "Thomas Dutronc Jazz Nights (8 mai)",
-   "Paul Lay & Lemanic Modern Ensemble (8 mai)"
+   "Paul Lay & Lemanic Modern Ensemble (8 mai)",
+   "Women in jazz (Wizz) #2 (6 mai)"
   ],
-  "lineup_note": "Premiers noms de la 46e édition, publiés sur le site officiel le 27 novembre 2026 ; la suite de la programmation viendra plus tard.",
+  "lineup_note": "Premiers noms de la 46e édition, publiés sur le site officiel à partir du 27 novembre 2026 (relevé du 15/12/2026) ; la suite de la programmation viendra plus tard.",
   "about": "Festival de jazz à Coutances, dans la Manche, dont la 46e édition a lieu en 2027. Il occupe plusieurs salles et des « villages » au centre-ville, avec restauration, bars et animations, et une large part de concerts gratuits (déambulations, fanfares, Jazz in bars).",
   "access": [
    "Billetterie à l'accueil des Unelles, en ligne ou par téléphone au 02 33 76 78 68",
@@ -6775,40 +6988,62 @@
   "price_label": "dès 82 € le pass 1 jour (2027)",
   "prices": [
    [
-    "Pass 1 jour 2027 (journée au choix)",
+    "Pass 1 jour 2027",
     "82 €"
    ],
    [
-    "Pass 4 jours 2027, palier Regular",
+    "Pass 4 jours 2027",
     "239 €"
    ],
    [
-    "Pass 4 jours 2027, Early Bird 3",
-    "228 € (presque épuisé)"
+    "Pass VIP 1 jour 2027",
+    "143 €"
    ],
    [
-    "Pass 4 jours 2027, Early Bird 1 et 2",
-    "198 € et 218 €, épuisés"
+    "Pass VIP 4 jours 2027",
+    "310 €"
+   ],
+   [
+    "Pass 4 jours Early Bird 2027",
+    "épuisés"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur le site officiel : le prix du pass 4 jours monte par paliers, mieux vaut l'acheter tôt.",
+  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur le site officiel (relevé du 15/12/2026). Un pass déjà acheté peut passer en VIP : 66 € pour 1 jour, 85 € pour 4 jours.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Helloween",
-   "Saxon",
-   "Halestorm",
-   "Avatar",
-   "Alestorm",
-   "The HU",
-   "Turbonegro",
-   "Wind Rose",
-   "Cavalera Chaos A.D.",
-   "Gogol Bordello",
-   "DevilDriver",
-   "Gloryhammer"
+   "Helloween (dimanche 22 août)",
+   "Saxon (vendredi 20 août)",
+   "Halestorm (dimanche 22 août)",
+   "Avatar (vendredi 20 août)",
+   "Alestorm (samedi 21 août)",
+   "The HU (jeudi 19 août)",
+   "Turbonegro (samedi 21 août)",
+   "Wind Rose (dimanche 22 août)",
+   "Cavalera Chaos A.D. (jeudi 19 août)",
+   "Gogol Bordello (vendredi 20 août)",
+   "DevilDriver (jeudi 19 août)",
+   "Gloryhammer (samedi 21 août)",
+   "Katatonia (samedi 21 août)",
+   "Eluveitie (jeudi 19 août)",
+   "Igorrr (samedi 21 août)",
+   "Hypocrisy (dimanche 22 août)",
+   "I Am Morbid (vendredi 20 août)",
+   "Kanonenfieber (samedi 21 août)",
+   "Novelists (dimanche 22 août)",
+   "Slomosa (jeudi 19 août)",
+   "Nile (vendredi 20 août)",
+   "The Ocean (vendredi 20 août)",
+   "Marduk (vendredi 20 août)",
+   "Rhapsody of Fire (vendredi 20 août)",
+   "Madball (vendredi 20 août)",
+   "Agnostic Front (samedi 21 août)",
+   "Dark Funeral (samedi 21 août)",
+   "Atreyu (dimanche 22 août)",
+   "Russian Circles (vendredi 20 août)",
+   "Malevolence (dimanche 22 août)"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Sélection parmi plus de 80 groupes annoncés pour 2027 sur le site officiel, avec leur jour (relevé du 15/12/2026). D'autres groupes restent à confirmer ; la liste complète est sur motocultor-festival.com.",
   "about": "Festival de metal créé en 2007, installé sur le site de Kerampuilh à Carhaix-Plouguer (Finistère). L'édition 2027 est la 18e ; l'affiche couvre le heavy, le hardcore, le metalcore, le black et le power metal.",
   "access": [
    "Gare de Carhaix à environ 10 minutes à pied du site",
@@ -7432,8 +7667,10 @@
   "prices_note": "Tarifs de l'édition 2027 (« pass mystère » vendus avant l'annonce de la programmation) relevés le 11/12/2026 sur la billetterie Shotgun liée depuis le site officiel, frais de distribution inclus. Les tarifs normaux 2027 ne sont pas encore publiés. Pour l'édition 2026, Made in Marseille (8/06/2026) indiquait des billets de 21 à 89 €.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Bernard Lavilliers (jeudi 7 octobre)"
+  ],
+  "lineup_note": "Premier nom de l'édition 2027, annoncé sur le site officiel (relevé du 15/12/2026) : concert en extérieur sur l'esplanade Gisèle Halimi. Hors festival, la Fiesta des Suds propose aussi La Yegros à l'Espace Julien le vendredi 30 avril 2027.",
   "about": "Festival de musiques du monde et de musiques actuelles à Marseille, organisé en octobre. Il se tient sur l'esplanade du J4.",
   "access": [
    "Site : esplanade du J4 – Gisèle Halimi, promenade Robert Laffont (2e arrondissement), à côté du Mucem.",
@@ -7502,7 +7739,8 @@
     "Billetterie",
     "https://fiestadessuds.com/billetterie/"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -7781,9 +8019,10 @@
    "Marguerite",
    "Bamby",
    "Juste Shani",
-   "Zélie"
+   "Zélie",
+   "Christophe Willem"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 relevés sur la page « Affiche 2027 » du site officiel le 12/12/2026. Vendredi 16 juillet : PLK (Place Royale, scène Pierre-Rapsat), Bamby (Club Galerie), Juste Shani et Zélie (Village Francofou, scène Proximus) ; samedi 17 : Loïc Nottet (Place Royale) ; dimanche 18 : Christophe Maé et Soprano (Place Royale), Marguerite (Village Francofou). Mariah Carey joue le mercredi 14 juillet 2027 lors d'une soirée « Collector » à billetterie séparée.",
+  "lineup_note": "Premiers noms de l'édition 2027 relevés sur la page « Affiche 2027 » du site officiel le 12/12/2026. Vendredi 16 juillet : PLK (Place Royale, scène Pierre-Rapsat), Bamby (Club Galerie), Juste Shani et Zélie (Village Francofou, scène Proximus) ; samedi 17 : Loïc Nottet (Place Royale) ; dimanche 18 : Christophe Maé et Soprano (Place Royale), Marguerite (Village Francofou). Christophe Willem s'est ajouté ensuite (accueil du site officiel, relevé du 15/12/2026). Mariah Carey joue le mercredi 14 juillet 2027 lors d'une soirée « Collector » à billetterie séparée.",
   "about": "Festival de chanson francophone et de musiques actuelles au cœur de Spa, organisé par l'ASBL Belgomania. Les concerts se partagent entre la Place Royale (grande scène Pierre-Rapsat), le Village Francofou (scène Proximus, Club Galerie) et des concerts en salle au Casino.",
   "access": [],
   "tips": [
@@ -8264,7 +8503,7 @@
    "2027-07-25"
   ],
   "status": "Dates annoncées",
-  "status_note": "25e édition. La billetterie officielle, ouverte le 19 novembre 2026, vend les journées du vendredi 23, samedi 24 et dimanche 25 (juillet 2027) ; Theodora est le premier nom annoncé.",
+  "status_note": "25e édition. La billetterie officielle, ouverte le 19 novembre 2026, vend les journées du vendredi 23, samedi 24 et dimanche 25 (juillet 2027).",
   "price_from": 40.0,
   "price_label": "dès 40 € le dimanche (2027)",
   "prices": [
@@ -8297,13 +8536,13 @@
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Theodora",
-   "Nico Moreno",
-   "Ino Casablanca",
-   "Ben plg",
-   "Ensemble !!!"
+   "Theodora (samedi 24 juillet)",
+   "Nico Moreno (dimanche 25 juillet)",
+   "Ino Casablanca (dimanche 25 juillet)",
+   "Ben plg (dimanche 25 juillet)",
+   "Ensemble !!! (dimanche 25 juillet)"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Premiers noms 2027 avec leur jour, d'après la billetterie officielle (relevé du 15/12/2026). Liste partielle.",
   "about": "Festival de découvertes musicales à Aulnoye-Aymeries, dans le Nord. C'est un festival associatif et indépendant, qui fête ses 25 ans en 2027 avec le retour de la Grande Scène dans la prairie.",
   "access": [],
   "tips": [
@@ -8632,9 +8871,9 @@
    "Nūn",
    "Brainrot Cowboy",
    "Dééfait",
-   "le talu",
-   "Bloody$anjy",
-   "Al-Walid",
+   "le talu (jeudi 20 mai)",
+   "Bloody$anji (jeudi 20 mai)",
+   "Al-Walid (jeudi 20 mai)",
    "a6el",
    "Asfar Shamsi",
    "arøne",
@@ -8647,9 +8886,14 @@
    "Caoilfhionn Rose",
    "Jasper Llewellyn",
    "Curbside Lambsear",
-   "Housepainters"
+   "Housepainters",
+   "Khali (jeudi 20 mai)",
+   "Asinine (jeudi 20 mai)",
+   "Surprise (jeudi 20 mai)",
+   "Darlingchouchou (jeudi 20 mai)",
+   "CRC (jeudi 20 mai)"
   ],
-  "lineup_note": "Programmation 2027 partielle publiée sur le site officiel lesnuits.be (relevé du 11/12/2026) ; Lou Doillon et Girls In Hawaii annoncés en têtes d'affiche le 12/11/2026 (DH). Les 15 et 16 mai accueillent le festival métal Obsidian Dust, avec sa propre billetterie.",
+  "lineup_note": "Programmation 2027 partielle publiée sur le site officiel lesnuits.be (relevé du 15/12/2026) ; Lou Doillon et Girls In Hawaii annoncés en têtes d'affiche le 12/11/2026 (DH). Les 15 et 16 mai accueillent le festival métal Obsidian Dust, avec sa propre billetterie.",
   "about": "Festival du Botanique, au cœur de Bruxelles, depuis 1988. 34e édition en 2027. Il se tient au Botanique, rue Royale 236.",
   "access": [
    "Le Botanique est à 10-15 min à pied de la gare de Bruxelles-Nord ou 20 min de Bruxelles-Central",
@@ -9296,9 +9540,18 @@
    "Brava",
    "Dica",
    "Vel",
-   "Iambp"
+   "Iambp",
+   "Klåra",
+   "Sonic Crew",
+   "Antilogic (samedi 20 février)",
+   "Armando 360 (samedi 20 février)",
+   "Azuur (samedi 20 février)",
+   "FCKG Mood (samedi 20 février)",
+   "Kamen (samedi 20 février)",
+   "Mehdee (samedi 20 février)",
+   "Zebulon (samedi 20 février)"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Artistes de l'édition d'hiver 2027 (18 au 21 février) publiés sur le site officiel (relevé du 15/12/2026). Les noms datés du samedi 20 février sans autre mention jouent à la soirée Dôme, à La Suite.",
   "about": "Festival de musiques électroniques à Brest, avec une édition d'hiver et une édition d'été. Les soirées d'hiver se tiennent sur le port de commerce, et toutes les soirées sont interdites aux mineurs.",
   "access": [
    "Offre TER BreizhGo Astropolis : 19 € l'aller-retour vers Brest depuis toute la Bretagne (édition d'été 2026), en ligne uniquement",
@@ -9417,31 +9670,37 @@
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Sting",
-   "Orelsan",
-   "PLK",
-   "Vianney",
-   "Bob Sinclar",
-   "Lost Frequencies",
-   "Hoshi",
-   "Bon Entendeur",
-   "Superbus",
-   "Suzane",
-   "Pierre de Maere",
-   "Flo Delavega",
-   "Eva",
-   "Sam Sauvage",
-   "Yann Muller",
-   "Typhee",
-   "Ensemble!!!",
-   "Yaniss Odua & FNX",
-   "Manon Lisa",
-   "St Graal",
-   "Nava",
-   "Antes & Madzes",
-   "Mystically"
+   "Sting (jeudi 24 juin)",
+   "Orelsan (samedi 26 juin)",
+   "PLK (vendredi 25 juin)",
+   "Vianney (vendredi 25 juin)",
+   "Bob Sinclar (jeudi 24 juin)",
+   "Lost Frequencies (samedi 26 juin)",
+   "Hoshi (jeudi 24 juin)",
+   "Bon Entendeur (vendredi 25 juin)",
+   "Superbus (vendredi 25 juin)",
+   "Suzane (samedi 26 juin)",
+   "Pierre de Maere (samedi 26 juin)",
+   "Flo Delavega (vendredi 25 juin)",
+   "Eva (jeudi 24 juin)",
+   "Sam Sauvage (samedi 26 juin)",
+   "Yann Muller (samedi 26 juin)",
+   "Typhee (vendredi 25 juin)",
+   "Ensemble!!! (jeudi 24 juin)",
+   "Yaniss Odua & FNX (jeudi 24 juin)",
+   "Manon Lisa (jeudi 24 juin)",
+   "St Graal (vendredi 25 juin)",
+   "Nava (samedi 26 juin)",
+   "Antes & Madzes (samedi 26 juin)",
+   "Mystically (vendredi 25 juin)",
+   "Steve Angello (vendredi 25 juin)",
+   "Upsilone (jeudi 24 juin)",
+   "TLR (jeudi 24 juin)",
+   "La Route des Airs (vendredi 25 juin)",
+   "Juste Shani (samedi 26 juin)",
+   "Gros Monsieur (samedi 26 juin)"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Programmation 2027 publiée sur le site officiel, avec le jour indiqué sur la billetterie (relevé du 15/12/2026).",
   "about": "Festival en Ardèche, à Ruoms. Il fête ses 20 ans en 2027, sur deux scènes : la Scène Étoile et la Scène Météore.",
   "access": [
    "Réseau de 19 lignes de navettes : 1 ligne en rotation continue entre le centre de Ruoms et le site, 18 lignes depuis des villes et villages d'Ardèche",
@@ -9693,9 +9952,39 @@
    "Acid Pach",
    "Roland Cristal",
    "Danse Musique Rhône-Alpes",
-   "Britney Speed"
+   "Britney Speed",
+   "Adiel",
+   "ASNA",
+   "Atoem",
+   "Baalti",
+   "Bambounou",
+   "Claude-Emmanuelle",
+   "Creeds",
+   "Demi-Sel",
+   "DJ Startup",
+   "DJ Travella",
+   "Droges",
+   "Erna",
+   "Etienne Nogues",
+   "Flo Massé",
+   "Hanaa",
+   "Hysta",
+   "Julie Desire",
+   "Kichta",
+   "Le Saint",
+   "Lessss",
+   "Marhu",
+   "Mars O10C",
+   "Noël Minitel",
+   "RDØ",
+   "Roüge",
+   "Shanixx",
+   "Todiefor",
+   "Urumi",
+   "Wolfin",
+   "Yenkov"
   ],
-  "lineup_note": "Premiers noms 2027 publiés sur le site officiel, liste partielle.",
+  "lineup_note": "Premiers noms 2027 publiés sur le site officiel (relevé du 15/12/2026), sans jour de passage.",
   "about": "Festival de rap et d'électro à Morlaix, dans le quartier de la Manufacture.",
   "access": [
    "Gare de Morlaix à 10 minutes à pied du festival",
@@ -9750,7 +10039,8 @@
     "Billetterie",
     "https://www.festivalpanoramas.com/billetterie/"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -10444,39 +10734,39 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates et nouveau lieu annoncés par l'organisateur le 16/11/2026 : le festival quitte l'abbaye de Floreffe (édition 2026 du 31 juillet au 2 août) pour le parc Nelson Mandela à Charleroi (Monceau-sur-Sambre).",
-  "price_from": 58,
-  "price_label": "dès 58 € le billet 1 jour (2027)",
+  "price_from": 59,
+  "price_label": "dès 59 € le billet 1 jour (2027)",
   "prices": [
    [
-    "Pass Confiance 3 jours 2027 (prix valable jusqu'au 30 janvier)",
-    "120 €"
+    "Pass Confiance 3 jours 2027 (jusqu'au 30 janvier)",
+    "122 €"
    ],
    [
     "Pass 3 jours 2027 sur place",
-    "155 €"
+    "168 €"
    ],
    [
-    "Billet 1 jour 2027 (vendredi, samedi ou dimanche)",
-    "58 €"
+    "Billet 1 jour 2027",
+    "59 € (69 € sur place)"
    ],
    [
-    "Billet 1 jour 2027 sur place",
-    "68 €"
-   ],
-   [
-    "Ados 12-15 ans 2027, 1 jour / 3 jours",
+    "Ados 12–15 ans 2027, 1 jour / 3 jours",
     "38 € / 90 €"
    ],
    [
-    "Enfants 6-11 ans 2027",
-    "prix libre dès 10 €"
+    "Enfants 6–11 ans 2027",
+    "prix libre, dès 10 €"
    ],
    [
-    "Camping 2027, uniquement avec un billet festival",
-    "28 € par personne (gratuit pour les enfants jusqu'à 11 ans en camping famille)"
+    "Moins de 6 ans",
+    "gratuit"
+   ],
+   [
+    "Camping 2027, avec un billet festival",
+    "26 € par personne, 18 € avec un billet 1 jour"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 (30 juillet – 1er août, parc Nelson Mandela à Charleroi), relevés sur la page billetterie du site officiel le 12/12/2026. Tarifs riverains, Article 27 et familles : voir les pages dédiées du site.",
+  "prices_note": "Tarifs 2027 de la page billetterie du site officiel (relevé du 15/12/2026).",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -10503,9 +10793,23 @@
    "Les Vulves Assassines",
    "Meryem Aboulouafa",
    "Ko Shin Moon",
-   "Radio Gaza"
+   "Radio Gaza",
+   "Chocolate Remix",
+   "Total Hip Replacement & Anyankofo",
+   "Maddy Street",
+   "Hypercontent!",
+   "Arthur Bandini",
+   "Asteréréotypie",
+   "Article 15",
+   "Graphy-T",
+   "Nicou",
+   "Marylène Corro",
+   "LVDV",
+   "Nena Planeta",
+   "Nsangu",
+   "I Don't Clean the House"
   ],
-  "lineup_note": "",
+  "lineup_note": "Programmation 2027 publiée sur le site officiel (relevé du 15/12/2026), sans jour de passage.",
   "about": "Festival engagé de musiques du monde, qui s'installe en 2027 au parc Nelson Mandela à Charleroi. Pour sa 25e édition, il quitte l'abbaye de Floreffe, son site historique. Sept scènes et espaces d'arts de la rue s'y répartissent, presque tous en plein air : seule La Turbine est en intérieur.",
   "access": [
    "Des parkings vélo gratuits sont prévus à l'entrée 1 du festival et à l'entrée de chaque camping, avec agents de sécurité à proximité"
@@ -10513,7 +10817,7 @@
   "tips": [
    "Robinets d'eau potable gratuits près de tous les bars et dans les deux campings",
    "Camping uniquement dans les espaces organisés : camping Famille (calme) ou camping Festif",
-   "Le Pass Confiance 3 jours (120 €) est annoncé jusqu'au 30 janvier ; sur place, le pass coûte 155 € et le billet jour 68 €"
+   "Le Pass Confiance 3 jours (122 €) est annoncé jusqu'au 30 janvier ; sur place, le pass coûte 168 € et le billet jour 69 €"
   ],
   "official": "https://www.esperanzah.be/",
   "sources": [
@@ -10557,7 +10861,8 @@
   "geo": [
    50.4091,
    4.3805
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -11961,7 +12266,7 @@
    "2027-08-15"
   ],
   "status": "Dates annoncées",
-  "status_note": "9e édition (POSITIV Electronic Festival) les 13, 14 et 15 août 2027 au Théâtre antique d'Orange, d'après la page billetterie du site officiel (relevé du 11/12/2026). Ventes suspendues sur la billetterie au 11/12/2026.",
+  "status_note": "9e édition (POSITIV Electronic Festival) les 13, 14 et 15 août 2027 au Théâtre antique d'Orange, d'après la page billetterie du site officiel (relevé du 11/12/2026). La page officielle propose un bouton de réservation (relevé du 15/12/2026).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -12627,9 +12932,18 @@
    "Guembri Superstar",
    "Clément Janinet",
    "Nicole Mitchell & Ballaké Sissoko",
-   "Compagnie Lubat"
+   "Compagnie Lubat",
+   "Weird of Mouth",
+   "ØKSE",
+   "Camille Émaille & Elvin Brandhi",
+   "Hélène Duret Brut Ensemble",
+   "Rafaelle Rinaudo",
+   "Regleman",
+   "Mike Reed / Sakina Abdou / Louis Laurain / Joshua Abrams",
+   "Thibault Cellier / Sylvain Darrifourcq / Liam Szymonik",
+   "Yacine Boularès / Vincent Segal / Nasheet Waits"
   ],
-  "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
+  "lineup_note": "Artistes de l'édition 2027 annoncés sur la page d'accueil du site officiel (relevé du 15/12/2026), pour 16 soirées. Le jour et la salle de chaque concert sont sur le site.",
   "about": "Festival de jazz et de musiques actuelles dans le Val-de-Marne et en Île-de-France. Les concerts ont lieu dans des théâtres de plusieurs villes du Val-de-Marne et à Paris.",
   "access": [
    "Plusieurs salles du Val-de-Marne, desservies par métro, RER, tram et bus",
@@ -13320,9 +13634,33 @@
    "Rivo (vendredi)",
    "Volkoder (vendredi)",
    "Jamback (vendredi)",
-   "Wade (samedi)"
+   "Wade (samedi)",
+   "A.N.I. (samedi)",
+   "Ben Techy (samedi)",
+   "Benwal b2b Olive Anguz (samedi)",
+   "BØĘRY (samedi)",
+   "BP-EM (samedi)",
+   "Jane Muss (samedi)",
+   "Lisa Korver (samedi)",
+   "Negitiv (samedi)",
+   "Nicolas Julian (samedi)",
+   "SLVL b2b USH (samedi)",
+   "Toxic Machinery (samedi)",
+   "X CLUB. (samedi)",
+   "Yanamaste (samedi)",
+   "Ajna b2b Samm (dimanche)",
+   "Bad Boombox b2b Mija (dimanche)",
+   "Ely Oaks (dimanche)",
+   "Hardsok (dimanche)",
+   "Jazzy (dimanche)",
+   "Jowi (dimanche)",
+   "KARAH b2b Mr. Polska (dimanche)",
+   "Lieks (dimanche)",
+   "Maike Depas (dimanche)",
+   "Rune Evens (dimanche)",
+   "SANTØS (dimanche)"
   ],
-  "lineup_note": "Extrait des 40 noms de l'édition 2027 publiés sur extrema.be/lineup (relevé du 12/12/2026).",
+  "lineup_note": "Noms de l'édition 2027 publiés sur la page Line-up du site officiel, avec leur jour (relevé du 15/12/2026).",
   "about": "Festival de musique électronique en plein air, le week-end férié de mai, autour du lac De Plas à Houthalen-Helchteren (Limbourg belge). Le site est découpé en sept « districts », chacun avec son style (hard techno, trance, house, techno mélodique, afro house…) et sa scène.",
   "access": [
    "Le festival se tient autour du lac De Plas à Houthalen-Helchteren (Limbourg).",
@@ -13437,9 +13775,12 @@
    "TeddyBear (samedi 7 août)",
    "Bigflo & Oli (dimanche 8 août)",
    "Hoshi (dimanche 8 août)",
-   "Pomme (dimanche 8 août)"
+   "Pomme (dimanche 8 août)",
+   "Zwangere Guy (samedi 7 août)",
+   "Fredz (samedi 7 août)",
+   "Camille Yembe (dimanche 8 août)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 (6 artistes) publiés sur la page Artistes du site officiel (relevé du 15 décembre 2026). Le reste de l'affiche n'est pas encore annoncé.",
+  "lineup_note": "Premiers noms de l'édition 2027 (9 artistes) publiés sur la page Artistes du site officiel (relevé du 15 décembre 2026). Le reste de l'affiche n'est pas encore annoncé.",
   "about": "Festival en Hainaut, sur le site de Ronquières. Le site est celui du Plan incliné de Ronquières, sur la commune de Braine-le-Comte.",
   "access": [
    "Site du Plan incliné de Ronquières, commune de Braine-le-Comte (Hainaut)",
@@ -14254,8 +14595,13 @@
   "prices_note": "Forfaits 2027 (séjour, hébergement, forfait de ski et festival) vendus sur la billetterie officielle, avec un acompte de 75 £ seulement à la réservation ; prix détaillés non relevés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Basement Jaxx",
+   "Gorgon City",
+   "Hybrid Minds",
+   "Interplanetary Criminal"
+  ],
+  "lineup_note": "Têtes d'affiche de l'édition 2027 d'après le visuel publié sur le site officiel (relevé du 15/12/2026). L'affiche complète est sur le site.",
   "about": "Festival de musique électronique à Avoriaz. Il est réservé aux plus de 18 ans. Les têtes d'affiche jouent les dimanche, mardi et jeudi soir sur la grande scène.",
   "access": [
    "Navettes depuis l'aéroport de Genève (départ du terminal 1), à réserver avec le forfait",
@@ -14310,7 +14656,8 @@
   "geo": [
    46.172,
    6.7432
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -14906,6 +15253,10 @@
    [
     "Camping, 1 à 3 nuits (tentes uniquement)",
     "8 €"
+   ],
+   [
+    "Pass Culture (15–21 ans)",
+    "46 €"
    ]
   ],
   "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle, hors frais de location, en quantité limitée. Au 11/12/2026 : billets Early et pass 3 jours à l'aveugle et Regular épuisés ; le billet jour Regular n'est plus disponible que pour le dimanche. Gratuité enfants et PMR à demander avant le 15 mai 2027 à midi.",
@@ -15155,7 +15506,7 @@
    "2027-05-08"
   ],
   "status": "Dates annoncées",
-  "status_note": "Site officiel de Horst (Asiat Park, Vilvoorde) : 6–8 mai 2027, billets annoncés complets.",
+  "status_note": "Site officiel de Horst (Asiat Park, Vilvoorde) : 6–8 mai 2027 ; prévente annoncée ouverte sur le site (relevé du 15/12/2026).",
   "price_from": 86.0,
   "price_label": "dès 86 € le billet 1 jour (tarif 2027)",
   "prices": [
@@ -15187,8 +15538,33 @@
   "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la billetterie officielle Paylogic (tickets.horstartsandmusic.com). La FAQ du site annonce des montants un peu plus élevés, « frais de service inclus » : 89 € le jour en regular, 95 € en final release, 209 € le week-end, 139 € le Youth. Billets non remboursables ; revente officielle prévue fin février 2027.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "2manydjs & Tiga",
+   "Overmono (dj set)",
+   "Avalon Emerson",
+   "DVS1",
+   "Eris Drew & Octo Octa",
+   "Aurora Halal",
+   "BASHKKA",
+   "Job Jobse",
+   "Fabio & Grooverider",
+   "Loidis",
+   "Ogazón",
+   "Kikelomo",
+   "Ian Pooley",
+   "James Zabiela",
+   "Shinedoe",
+   "Bobby Beethoven",
+   "Doodseskader",
+   "Cousin",
+   "Leroy Se Meurt",
+   "Substance & Vainqueur",
+   "Onur Özer",
+   "Jex Opolis",
+   "Phara",
+   "Erykah & Nikki Nair"
+  ],
+  "lineup_note": "Sélection parmi une centaine de noms publiés sur la page Festival du site officiel (relevé du 15/12/2026). La liste complète est sur le site. Le programme artistique sera dévoilé début 2027.",
   "about": "Festival de techno et de musique électronique à Bruxelles. Il se tient sur trois jours à Asiat Park, à Vilvoorde, juste au nord de Bruxelles, un ancien arsenal militaire de télécommunications.",
   "access": [
    "Le festival se tient à l'Asiat Park, à Vilvoorde, juste au nord de Bruxelles. Adresse donnée pour le festival : Willem Elsschotstraat 19, 1800 Vilvoorde.",
@@ -15246,7 +15622,8 @@
     "Accès à l'Asiat Park",
     "https://www.horstartsandmusic.com/park"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -16482,14 +16859,12 @@
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
-   "Groundation",
-   "Hilight Tribe",
-   "HK",
-   "Lewis Bennett",
-   "Dawa Hifi",
-   "Jahyanai Live Band"
+   "Alborosie",
+   "Clinton Fearon chante The Gladiators",
+   "Ensemble !!!",
+   "Brain Damage x Sir Jean"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Quelques noms de la programmation 2026, d'après le site officiel.",
+  "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel (relevé du 15/12/2026), sans jour de passage. Pour mémoire, 2026 accueillait Groundation, Hilight Tribe et HK.",
   "about": "Festival reggae né en 2013 dans le Jura, connu pour son modèle sans subvention, sans sponsor ni publicité, financé par les seuls festivaliers. Après des années aux Forges de Fraisans, il s'est installé en 2026 au domaine des 12 Ponts, à Pont-sur-l'Ognon, avec plusieurs scènes dont une scène dub.",
   "access": [
    "Navettes et covoiturage 2027 annoncés par le festival, pas encore ouverts à la réservation (novembre 2026)"
@@ -16535,7 +16910,8 @@
   "geo": [
    47.5174,
    6.3925
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "slug": "les-solidarites",
@@ -16571,7 +16947,7 @@
    ],
    [
     "Pass 3 jours solidaire (2027)",
-    "119 € jusqu'au 21 janvier 2027 ; 20 € pour les moins de 12 ans"
+    "119 € jusqu'au 1er janvier 2027 ; 20 € pour les moins de 12 ans"
    ],
    [
     "Parking festivaliers (2027)",
@@ -16582,11 +16958,11 @@
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "",
   "lineup": [
-   "Orelsan",
-   "TeddyBear",
-   "Theodora"
+   "Orelsan (vendredi 3 septembre)",
+   "TeddyBear (vendredi 3 septembre)",
+   "Theodora (samedi 4 septembre)"
   ],
-  "lineup_note": "Premier nom de l'édition 2027, annoncé par le festival le 16 novembre 2026 (vendredi 3 septembre).",
+  "lineup_note": "Premiers noms de l'édition 2027 avec leur jour, d'après la billetterie officielle (relevé du 15/12/2026).",
   "about": "Festival familial et populaire de la rentrée en Wallonie, organisé à Namur sur trois jours début septembre. Une partie des recettes est reversée à des associations (en 2026, un don au Secours populaire Wallonie-Bruxelles grâce aux festivaliers).",
   "access": [
    "Le site n'est pas accessible en voiture : parking festivaliers à l'aérodrome de Namur, puis navettes gratuites",
@@ -16631,7 +17007,8 @@
   "geo": [
    50.4665,
    4.8662
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "slug": "rock-n-poche",
@@ -17575,7 +17952,7 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Édition des 20 ans sur quatre jours, du 8 au 11 juillet 2027 : dates annoncées par le site officiel (« 8•9•10•11 juillet 2027 au Parc d'Enghien », relevé du 8 décembre 2026) et par la DH (30 novembre 2026), confirmées par Florent le 8 décembre 2026. Un visuel du site indique encore « 8-10 juillet ». Premiers artistes 2027 annoncés (voir la programmation).",
+  "status_note": "Édition des 20 ans sur quatre jours, du 8 au 11 juillet 2027 : dates annoncées par le site officiel (« 8•9•10•11 juillet 2027 au Parc d'Enghien », relevé du 8 décembre 2026) et par la DH (30 novembre 2026). Premiers artistes 2027 annoncés (voir la programmation).",
   "price_from": 76.5,
   "price_label": "76,50 € la journée (early bird 2027)",
   "prices": [
@@ -17614,12 +17991,13 @@
   "lineup": [
    "Suzane",
    "Jean-Louis Aubert",
-   "MC Solaar & Youssoupha",
-   "Supersonic Social Club",
+   "MC Solaar & Youssoupha, Supersonic Social Club",
    "MEUTE",
-   "ENSEMBLE !!!"
+   "ENSEMBLE !!!",
+   "Camille",
+   "Luiza"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 (20 ans du festival), dans l'ordre de la rubrique « À l'affiche » du site officiel (relevé du 8 décembre 2026, page mise à jour le 7 décembre). Selon la DH (30 novembre 2026), MEUTE joue le vendredi 9 juillet et Suzane le dimanche 11 juillet. Le reste de l'affiche n'est pas encore annoncé. Pour mémoire, l'édition 2026 accueillait Julien Doré, Nile Rodgers & Chic et Vanessa Paradis.",
+  "lineup_note": "Premiers noms de l'édition 2027 (20 ans du festival), dans l'ordre de la rubrique « À l'affiche » du site officiel (relevé du 15/12/2026). Selon la DH (30 novembre 2026), MEUTE joue le vendredi 9 juillet et Suzane le dimanche 11 juillet. Le reste de l'affiche n'est pas encore annoncé. Pour mémoire, l'édition 2026 accueillait Julien Doré, Nile Rodgers & Chic et Vanessa Paradis.",
   "about": "Festival familial et écoresponsable installé dans le parc du château d'Enghien, à mi-chemin entre Bruxelles et Mons. Les concerts de chanson, pop et musiques du monde y côtoient une vingtaine d'univers à explorer (spectacles, animations pour enfants, Jardins Divers) et plusieurs campings, dont un réservé aux familles.",
   "access": [
    "En train : gare d'Enghien, avec une navette gratuite vers les campings",
@@ -17755,21 +18133,28 @@
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Major Lazer",
-   "Jean-Louis Aubert",
-   "Vianney",
-   "Gaëtan Roussel",
-   "Vitalic",
-   "Timmy Trumpet",
-   "Hoshi",
-   "Adèle Castillon",
-   "TeddyBear",
-   "Trinix",
-   "La Rvfleuze",
-   "Sam Sauvage",
-   "Coline Rio"
+   "Major Lazer (samedi 3 juillet)",
+   "Jean-Louis Aubert (vendredi 2 juillet)",
+   "Vianney (dimanche 4 juillet)",
+   "Gaëtan Roussel (jeudi 1er juillet)",
+   "Vitalic (vendredi 2 juillet)",
+   "Timmy Trumpet (dimanche 4 juillet)",
+   "Hoshi (samedi 3 juillet)",
+   "Adèle Castillon (jeudi 1er juillet)",
+   "TeddyBear (vendredi 2 juillet)",
+   "Trinix (samedi 3 juillet)",
+   "La Rvfleuze (samedi 3 juillet)",
+   "Sam Sauvage (dimanche 4 juillet)",
+   "Coline Rio (dimanche 4 juillet)",
+   "Pixies (jeudi 1er juillet)",
+   "Jungle (jeudi 1er juillet)",
+   "Lindsey Stirling (dimanche 4 juillet)",
+   "Théa (samedi 3 juillet)",
+   "Marguerite (dimanche 4 juillet)",
+   "Kid Francescoli (dimanche 4 juillet)",
+   "Pure (jeudi 1er juillet)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 annoncés sur le site officiel (relevé du 28/11/2026), d'autres artistes peuvent suivre.",
+  "lineup_note": "Artistes annoncés pour 2027 sur le site officiel, avec leur jour (relevé du 15/12/2026). D'autres peuvent suivre.",
   "about": "Grand rendez-vous estival de Loire-Atlantique, installé au bord de l'Erdre dans le parc du Port Mulon, à environ 25 km au nord de Nantes. Quatre soirées début juillet mêlent têtes d'affiche de la chanson et de la pop françaises, rock et grosses scènes électro, avec un camping à quelques minutes à pied du site.",
   "access": [
    "En tram-train depuis Nantes ou Châteaubriant : environ 35 minutes, billet dédié au festival à 5 € le trajet ; la gare est à une vingtaine de minutes à pied du site",
@@ -17945,9 +18330,25 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates de la 7e édition (19, 20, 21 et 22 août 2027) publiées sur le site officiel. Billetterie complète ouverte depuis le 4 décembre 2026 (pass 1, 2, 3 et 4 jours, VIP, enfant).",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
+  "price_from": 75.0,
+  "price_label": "dès 75 € le pass 1 jour (2027)",
   "prices": [
+   [
+    "Pass 1 jour (2027)",
+    "75 € (85 € en dernière chance)"
+   ],
+   [
+    "Pass 2 jours (2027)",
+    "140 € (150 € en dernière chance)"
+   ],
+   [
+    "Pass 3 jours (2027)",
+    "175 € (185 € en dernière chance)"
+   ],
+   [
+    "Pass 4 jours (2027)",
+    "185 € Fan, 199 € Classique, 215 € dernière chance"
+   ],
    [
     "Billet enfant 14 ans et moins, 1 jour (2027)",
     "15 € (acheté par un adulte)"
@@ -17957,7 +18358,7 @@
     "5 € par nuit, option à choisir à l'achat du pass"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés sur la page billetterie du site officiel le 8 décembre 2026. Les prix des pass adultes ne s'affichent que dans le module de billetterie Weezevent et n'ont pas été relevés ici. Billets aussi proposés via le Pass Culture ; revente officielle sur Reelax Tickets.",
+  "prices_note": "Tarifs relevés sur la page billetterie du site officiel pendant la vente 2027 (relevé du 15/12/2026) ; le palier en cours s'affiche au moment de réserver. Billets aussi proposés via le Pass Culture ; revente officielle sur Reelax Tickets.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -19305,16 +19706,20 @@
    "2027-04-17"
   ],
   "status": "Dates annoncées",
-  "status_note": "Deux soirs, vendredi 16 et samedi 17 avril 2027 (20h le 16) : relevé le 11/12/2026 sur la page officielle de la Plenitude Arena ; dates annoncées le 16 novembre 2026 (Fnac Spectacles).",
+  "status_note": "Deux soirs, vendredi 16 et samedi 17 avril 2027 à 20h : relevé le 15/12/2026 sur la page officielle de la Plenitude Arena ; dates annoncées le 16 novembre 2026 (Fnac Spectacles).",
   "price_from": 49.0,
   "price_label": "dès 49 € (tarif 2027, billetterie officielle)",
   "prices": [
    [
     "Billet le 16 avril 2027",
     "à partir de 49 €"
+   ],
+   [
+    "Billet le 17 avril 2027",
+    "à partir de 49 €"
    ]
   ],
-  "prices_note": "Tarif 2027 affiché sur la billetterie de la Plenitude Arena le 11/12/2026 pour le 16 avril ; tarif du 17 avril non affiché sur la page consultée.",
+  "prices_note": "Tarifs 2027 affichés sur la billetterie de la Plenitude Arena pour les deux soirs (relevé du 15/12/2026).",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -19379,8 +19784,8 @@
   ],
   "lineup_edition": "2027",
   "geo": [
-   48.8956,
-   2.229
+   48.8957,
+   2.2297
   ]
  },
  {
@@ -19673,8 +20078,8 @@
   ],
   "lineup_edition": "2027",
   "geo": [
-   48.8956,
-   2.229
+   48.8957,
+   2.2297
   ]
  },
  {
