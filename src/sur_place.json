@@ -589,6 +589,14 @@
   "releve": "2026-12-11"
  },
  "eurockeennes-de-belfort": {
+  "restauration": [
+   "Stands et foodtrucks avec au moins une option végétarienne chacun ; vaisselle consignée.",
+   "https://www.eurockeennes.fr/faq/"
+  ],
+  "eau": [
+   "4 bars à eau et 50 points d'eau potable gratuits ; gourde vide de 75 cl maximum acceptée.",
+   "https://www.eurockeennes.fr/faq/"
+  ],
   "animations": [
    "Au camping : espace détente, jeux de société, tournoi de foot, yoga le matin.",
    "https://www.eurockeennes.fr/camping-hebergements/"
@@ -597,28 +605,20 @@
    "Camping gratuit pour les détenteurs d'un billet, avec douches et zone confort ; zone séparée pour camping-cars et fourgons.",
    "https://www.eurockeennes.fr/faq/"
   ],
-  "cashless": [
-   "Paiement cashless avec un bracelet à puce ; créer son compte avant évite l'attente.",
-   "https://www.eurockeennes.fr/faq/"
+  "pmr": [
+   "Accueil prioritaire à l'entrée, podiums accessibles et parking PMR sur préinscription ; formulaire de demande d'accompagnement sur le site officiel.",
+   "https://www.eurockeennes.fr/accessibilite/"
   ],
   "consigne": [
    "Consignes à bagages (casques de moto compris) sur le site et au camping.",
    "https://www.eurockeennes.fr/faq/"
   ],
-  "eau": [
-   "4 bars à eau et 50 points d'eau potable gratuits ; gourde vide de 75 cl maximum acceptée.",
+  "cashless": [
+   "Paiement cashless avec un bracelet à puce ; créer son compte avant évite l'attente.",
    "https://www.eurockeennes.fr/faq/"
   ],
   "edition": "2027",
-  "pmr": [
-   "Accueil prioritaire à l'entrée, podiums accessibles et parking PMR sur préinscription ; formulaire de demande d'accompagnement sur le site officiel.",
-   "https://www.eurockeennes.fr/accessibilite/"
-  ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Stands et foodtrucks avec au moins une option végétarienne chacun ; vaisselle consignée.",
-   "https://www.eurockeennes.fr/faq/"
-  ]
+  "releve": "2026-12-04"
  },
  "europavox": {
   "parking": [
@@ -1232,15 +1232,14 @@
   ]
  },
  "freemusic-festival": {
+  "animations": [
+   "Le jour : baignade, glisse sur le lac, bouée tractée et soirée mousse.",
+   "https://freemusic-festival.com/"
+  ],
   "camping": [
    "Camping avec une zone réservée et accessible aux personnes à mobilité réduite.",
    "https://freemusic-festival.com/infos-pratiques/"
   ],
-  "cashless": [
-   "Paiement uniquement avec le bracelet cashless, rechargeable en ligne ou par carte.",
-   "https://freemusic-festival.com/cashless/"
-  ],
-  "edition": "2027",
   "parking": [
    "Parking voitures à environ 10 minutes à pied de l'entrée.",
    "https://freemusic-festival.com/infos-pratiques/"
@@ -1249,6 +1248,15 @@
    "Demande d'accès PMR par e-mail (adresse sur la page officielle) et formulaire pour un billet accompagnant.",
    "https://freemusic-festival.com/infos-pratiques/"
   ],
+  "consigne": [
+   "Pas de consigne.",
+   "https://freemusic-festival.com/faq"
+  ],
+  "cashless": [
+   "Paiement uniquement avec le bracelet cashless, rechargeable en ligne ou par carte.",
+   "https://freemusic-festival.com/cashless/"
+  ],
+  "edition": "2027",
   "releve": "2026-12-04"
  },
  "gaume-jazz-festival": {
@@ -1327,11 +1335,15 @@
   "releve": "2026-12-12"
  },
  "hellfest": {
-  "edition": "2027",
+  "animations": [
+   "Hellcity Square à l'entrée : marché metal, tatouage et piercing, premiers concerts sur la Hellstage.",
+   "https://hellfest.fr/experience"
+  ],
   "pmr": [
    "Accréditation à l'accueil PMR avec attestation médicale, parking PMR sur réservation en ligne (carte mobilité inclusion), plateformes face aux grandes scènes, espace repos et camping PMR.",
    "https://hellfest.fr/accessibilite"
   ],
+  "edition": "2027",
   "releve": "2026-12-04"
  },
  "horst-music-festival": {
@@ -1610,6 +1622,18 @@
   ]
  },
  "lasemo": {
+  "restauration": [
+   "Food-trucks sur la plaine, produits locaux et portions enfants.",
+   "https://www.lasemo.be/faq/"
+  ],
+  "eau": [
+   "Points d'eau gratuits pour remplir sa gourde.",
+   "https://www.lasemo.be/faq/"
+  ],
+  "animations": [
+   "Les Jardins Divers : animations, boum pour enfants, ateliers.",
+   "https://www.lasemo.be/faq/"
+  ],
   "camping": [
    "Camping festif au Champ, camping calme et famille à Brunehault, et camping Cocon.",
    "https://www.lasemo.be/faq/"
@@ -1627,9 +1651,17 @@
    "https://www.lasemo.be/faq/"
   ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-14"
  },
  "le-chien-a-plumes": {
+  "bar": [
+   "Buvette et restauration aussi au camping.",
+   "https://www.chienaplumes.fr/infos-pratiques/"
+  ],
+  "restauration": [
+   "Seize stands de restauration, dont des options végétariennes.",
+   "https://www.chienaplumes.fr/infos-pratiques/"
+  ],
   "camping": [
    "Le camping ouvre le vendredi 31 juillet à 12h et ferme le lundi 3 août à 12h ; les allers-retours avec le site sont interdits.",
    "https://www.chienaplumes.fr/infos-pratiques/"
@@ -1647,7 +1679,7 @@
    "https://www.chienaplumes.fr/"
   ],
   "edition": "2026",
-  "releve": "2026-12-11"
+  "releve": "2026-12-14"
  },
  "le-jardin-du-michel": {
   "animations": [
@@ -1893,12 +1925,32 @@
   "releve": "2026-12-12"
  },
  "les-solidarites": {
+  "eau": [
+   "Points d'eau gratuits pour remplir sa gourde.",
+   "https://lessolidarites.be/faq/"
+  ],
+  "camping": [
+   "Pas de camping ; hôtels et gîtes autour de Namur.",
+   "https://lessolidarites.be/faq/"
+  ],
   "parking": [
    "Parking festivaliers payant : 12 € le vendredi, 27 € le pass 3 jours, 45 € en parking mobilhome.",
    "https://lessolidarites.be/tickets/"
   ],
+  "pmr": [
+   "Plateformes PMR sur les deux grandes scènes (sur réservation), toilettes adaptées, gilets vibrants.",
+   "https://lessolidarites.be/pmr/"
+  ],
+  "consigne": [
+   "Casiers payants à l'entrée.",
+   "https://lessolidarites.be/faq/"
+  ],
+  "cashless": [
+   "Carte bancaire, carte cashless ou espèces.",
+   "https://lessolidarites.be/faq/"
+  ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-14"
  },
  "les-suds-a-arles": {
   "edition": "2027",
@@ -1969,6 +2021,14 @@
   "releve": "2026-12-11"
  },
  "lovely-brive-festival": {
+  "restauration": [
+   "Stands de restauration sur place ; nourriture extérieure interdite.",
+   "https://lovelybrivefestival.com/faq/"
+  ],
+  "eau": [
+   "Points d'eau sur tout le site.",
+   "https://lovelybrivefestival.com/faq/"
+  ],
   "pmr": [
    "Les personnes à mobilité réduite passent par une entrée dédiée, au niveau de l'entrée grand public, avec une file séparée.",
    "https://lovelybrivefestival.com/accessibilite/"
@@ -1978,7 +2038,7 @@
    "https://lovelybrivefestival.com/billetterie-2027/"
   ],
   "edition": "2027",
-  "releve": "2026-12-11"
+  "releve": "2026-12-14"
  },
  "main-square-festival": {
   "pmr": [
@@ -2069,8 +2129,16 @@
   "releve": "2026-12-04"
  },
  "musicalarue": {
+  "bar": [
+   "Buvettes dans l'enceinte arts de la rue, place Saint-Roch, à Tranquilove et à l'Airial.",
+   "https://www.musicalarue.com/le-festival/"
+  ],
   "camping": [
    "Un camping accueille les festivaliers, avec un stand bracelets pour les pass 2 et 3 jours le vendredi.",
+   "https://www.musicalarue.com/le-festival/"
+  ],
+  "pmr": [
+   "Le village tipi n'est pas accessible en fauteuil ; contact dédié sur la page officielle.",
    "https://www.musicalarue.com/le-festival/"
   ],
   "releve": "2026-12-11"
@@ -2196,23 +2264,26 @@
   "releve": "2026-12-12"
  },
  "no-logo-festival": {
-  "animations": [
-   "Fanfares, déambulations et espaces de jeux en libre accès.",
-   "https://nologofestival.fr/infos-pratiques/"
-  ],
   "bar": [
    "Plusieurs bars sur le site du festival et au camping.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "restauration": [
+   "Options végétariennes et véganes sur le site et au camping.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "eau": [
+   "Points d'eau potable.",
+   "https://nologofestival.fr/infos-pratiques/"
+  ],
+  "animations": [
+   "Fanfares, déambulations et espaces de jeux en libre accès.",
    "https://nologofestival.fr/infos-pratiques/"
   ],
   "camping": [
    "Camping réservé aux détenteurs d'un pass camping.",
    "https://nologofestival.fr/infos-pratiques/"
   ],
-  "cashless": [
-   "Espèces à échanger contre une carte de paiement gratuite.",
-   "https://nologofestival.fr/infos-pratiques/"
-  ],
-  "edition": "2027",
   "parking": [
    "Parking ouvert à partir du jeudi midi.",
    "https://nologofestival.fr/infos-pratiques/"
@@ -2221,11 +2292,12 @@
    "Parking et accès dédiés ; prévenir l'organisation au plus tôt par e-mail (adresse sur la page officielle).",
    "https://nologofestival.fr/infos-pratiques/"
   ],
-  "releve": "2026-12-04",
-  "restauration": [
-   "Options végétariennes et véganes sur le site et au camping.",
+  "cashless": [
+   "Espèces à échanger contre une carte de paiement gratuite.",
    "https://nologofestival.fr/infos-pratiques/"
-  ]
+  ],
+  "edition": "2027",
+  "releve": "2026-12-04"
  },
  "nuits-de-fourviere": {
   "bar": [
@@ -2307,7 +2379,6 @@
   "releve": "2026-12-12"
  },
  "nuits-sonores": {
-  "edition": "2027",
   "parking": [
    "Parking réservé aux titulaires de la carte mobilité inclusion stationnement, sur préinscription, et dépose-minute près de l'entrée.",
    "https://nuits-sonores.com/accessibilite/"
@@ -2316,6 +2387,11 @@
    "Formulaire en ligne pour chaque journée avec billetterie accessibilité, fermée la veille ; accompagnateur gratuit avec une carte mobilité inclusion.",
    "https://nuits-sonores.com/accessibilite/"
   ],
+  "consigne": [
+   "Pas de vestiaire ; sacs à dos interdits.",
+   "https://nuits-sonores.com/billetterie-2027/"
+  ],
+  "edition": "2027",
   "releve": "2026-12-04"
  },
  "ostend-beach-festival": {
@@ -2599,6 +2675,10 @@
   "releve": "2026-12-12"
  },
  "rampage": {
+  "restauration": [
+   "Food court au rez-de-chaussée, stands de boissons et de nourriture aux étages.",
+   "https://www.rampage-weekend.eu/faq"
+  ],
   "consigne": [
    "Casier gratuit inclus dans le billet VIP.",
    "https://www.rampage-weekend.eu/tickets"
@@ -2767,16 +2847,24 @@
   ]
  },
  "rock-werchter": {
+  "eau": [
+   "Eau potable gratuite aux sanitaires ; gourde vide autorisée.",
+   "https://www.rockwerchter.be/en/info/frequently-asked-questions"
+  ],
   "camping": [
    "Plusieurs formules de camping, du camping classique aux mobil-homes.",
    "https://www.rockwerchter.be/en/info/camping"
+  ],
+  "pmr": [
+   "Plateformes surélevées devant les scènes, entrée dédiée, toilettes adaptées, espace calme, chiens d'assistance admis.",
+   "https://www.rockwerchter.be/en/info/rock-werchter-for-festivalgoers-with-a-disability"
   ],
   "cashless": [
    "Festival cashless.",
    "https://www.rockwerchter.be/en/"
   ],
   "edition": "2027",
-  "releve": "2026-12-04"
+  "releve": "2026-12-14"
  },
  "rock-zottegem": {
   "bar": [
@@ -2963,6 +3051,10 @@
   "releve": "2026-12-12"
  },
  "v-and-b-fest": {
+  "camping": [
+   "Camping tentes avec sanitaires et douches 24 h/24 ; parking gratuit à part pour véhicules aménagés.",
+   "https://vandbfest.fr/camping/"
+  ],
   "pmr": [
    "Les billets PMR/PSH s'achètent sur la billetterie générale ; le pôle accessibilité recontacte ensuite les personnes concernées.",
    "https://vandbfest.fr/billetterie/"
@@ -3051,6 +3143,10 @@
   "releve": "2026-12-12"
  },
  "werchter-boutique": {
+  "eau": [
+   "Eau potable gratuite dans les blocs sanitaires et aux points d'eau près du stand info et devant The Barn.",
+   "https://www.werchterboutique.be/en/info/frequently-asked-questions"
+  ],
   "animations": [
    "Espace d'allaitement (The Milk Factory) sur le site.",
    "https://www.werchterboutique.be/en/info/frequently-asked-questions"
@@ -3059,11 +3155,6 @@
    "Pas de camping ouvert pour ce festival d'un jour ; le camping sauvage est interdit.",
    "https://www.werchterboutique.be/en/info/frequently-asked-questions"
   ],
-  "eau": [
-   "Eau potable gratuite dans les blocs sanitaires et aux points d'eau près du stand info et devant The Barn.",
-   "https://www.werchterboutique.be/en/info/frequently-asked-questions"
-  ],
-  "edition": "2027",
   "parking": [
    "Parking payant à réserver avec le billet (25 €).",
    "https://www.werchterboutique.be/en/info/werchter-boutique-for-festivalgoers-with-a-disability"
@@ -3072,7 +3163,12 @@
    "Plateformes surélevées devant la grande scène (billet spécifique, un accompagnant), entrée alternative, toilettes adaptées et parking réservé sur demande via un formulaire à remplir avant fin mai / début juin.",
    "https://www.werchterboutique.be/en/info/werchter-boutique-for-festivalgoers-with-a-disability"
   ],
-  "releve": "2026-12-11"
+  "cashless": [
+   "Festival sans espèces : paiement en Coins (bracelet, appli ou caisses).",
+   "https://www.werchterboutique.be/en/info/tickets"
+  ],
+  "edition": "2027",
+  "releve": "2026-12-14"
  },
  "werchter-parklife": {
   "parking": [

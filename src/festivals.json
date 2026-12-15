@@ -109,12 +109,16 @@
   "access": [
    "Métro ligne 1 ou RER A jusqu'à Château de Vincennes",
    "Accès en voiture déconseillé : le festival encourage vélo et transports",
-   "Stations Vélib' gardées à l'entrée"
+   "Stations Vélib' gardées à l'entrée",
+   "Bus 46 et 56, Noctiliens N11 et N33 ; navette de nuit du Château de Vincennes à Nation après le dernier métro (2027)",
+   "Station Vélib' temporaire et parkings vélos ; dépose VTC au Cours des Maréchaux ; pas de parking voiture (2027)"
   ],
   "tips": [
    "Billets nominatifs pour les pass 2 et 3 jours",
    "Pass Culture accepté",
-   "Achat conseillé sur le site officiel pour éviter les majorations de la revente"
+   "Achat conseillé sur le site officiel pour éviter les majorations de la revente",
+   "Un billet par personne, sur son propre téléphone, via l'appli AXS (2027)",
+   "Sacs limités à 50 × 30 × 25 cm ; verre, alcool, enceintes, vélos, trottinettes, tentes et glacières interdits ; sortie définitive"
   ],
   "official": "https://www.welovegreen.fr",
   "sources": [
@@ -145,6 +149,14 @@
    [
     "France Billet : We Love Green 2027",
     "https://www.francebillet.com/artist/festival-we-love-green/"
+   ],
+   [
+    "We Love Green : infos pratiques (2027)",
+    "https://www.welovegreen.fr/infos-pratiques/"
+   ],
+   [
+    "We Love Green : FAQ (2027)",
+    "https://www.welovegreen.fr/faq/"
    ]
   ],
   "visiteurs": 100000,
@@ -489,11 +501,15 @@
   "about": "Le plus grand rassemblement de cultures celtiques au monde, depuis 1971. Dix jours de concerts, fest-noz, expositions et défilés, avec une nation ou région celte invitée d'honneur chaque année.",
   "access": [
    "Lorient (Morbihan), desservie par train",
-   "Billets au guichet des offices de tourisme du Pays de Lorient et au Palais des Congrès"
+   "Billets au guichet des offices de tourisme du Pays de Lorient et au Palais des Congrès",
+   "Gare Lorient Bretagne Sud à 15 min à pied du centre ; Paris-Lorient en moins de 3 h",
+   "Station de bus dédiée au festival ; parkings vélos près des lieux ; covoiturage conseillé"
   ],
   "tips": [
    "Billetterie 2027 ouverte à partir du 26 novembre 2026",
-   "Plateforme de revente officielle : TicketSwap"
+   "Plateforme de revente officielle : TicketSwap",
+   "Grande Parade des Nations Celtes annoncée le dimanche 1er août 2027 à 10 h",
+   "Chiens admis dans les espaces urbains, seuls les chiens d'assistance en salle"
   ],
   "official": "https://www.festival-interceltique.bzh",
   "sources": [
@@ -508,6 +524,18 @@
    [
     "Onivapp : édition 2026",
     "https://onivapp.com/blog/festival-interceltique-lorient-2026"
+   ],
+   [
+    "Festival Interceltique : venir et circuler",
+    "https://www.festival-interceltique.bzh/venir-et-circuler/"
+   ],
+   [
+    "Festival Interceltique : programmation 2027",
+    "https://www.festival-interceltique.bzh/programmation-2027/"
+   ],
+   [
+    "Festival Interceltique : FAQ",
+    "https://www.festival-interceltique.bzh/faq/"
    ]
   ],
   "visiteurs": 1000000,
@@ -536,6 +564,14 @@
    [
     "Accessibilité",
     "https://www.festival-interceltique.bzh/accessibilite/"
+   ],
+   [
+    "Billetterie officielle",
+    "https://billetterie.festival-interceltique.bzh/"
+   ],
+   [
+    "Programmation 2027",
+    "https://www.festival-interceltique.bzh/programmation-2027/"
    ]
   ],
   "geo": [
@@ -721,7 +757,8 @@
   "tips": [
    "Les pass 4 jours sont épuisés : tente le tirage au sort Extreme Zone avant le 30 novembre 2026 à 19h59, ou passe par la revente officielle, jamais au marché noir",
    "Camping-car et van autorisés sur les parkings officiels, mais tentes, tonnelles et feux de camp y sont interdits",
-   "Les infos transport 2027 ne sont pas publiées : vérifier le site officiel au printemps"
+   "Les infos transport 2027 ne sont pas publiées : vérifier le site officiel au printemps",
+   "Le pass 4 jours Extreme Zone 2027 donne accès aux scènes Altar, Forge, Temple et Crypt, à Hellcity, au Metal Corner et au camping"
   ],
   "official": "https://hellfest.fr",
   "sources": [
@@ -764,6 +801,10 @@
    [
     "Accessibilité",
     "https://hellfest.fr/accessibilite"
+   ],
+   [
+    "L'expérience Hellfest",
+    "https://hellfest.fr/experience"
    ]
   ],
   "geo": [
@@ -867,12 +908,18 @@
    "Gare de Carhaix à environ 10 min à pied du site, avec des trains supplémentaires pendant le festival",
    "Lignes de bus finistériennes à prix réduit, mais pas de bus la nuit après les concerts",
    "Navettes gratuites depuis les communes proches",
-   "Voiture déconseillée : covoiturage conseillé"
+   "Voiture déconseillée : covoiturage conseillé",
+   "Train : correspondance à Guingamp, TER renforcé vers Carhaix pendant le festival",
+   "Cars régionaux BreizhGo depuis les grandes villes bretonnes, sans réservation",
+   "Voiture : sortie RN12 Carhaix-Plouguer, puis parking fléché selon la provenance"
   ],
   "tips": [
    "Le camping du festival est gratuit, avec réservation obligatoire à partir de juin 2027",
    "Les billets PSH ont une billetterie dédiée, avec parking et camping réservés",
-   "Le jeudi est épuisé : surveiller l'ouverture des autres billets"
+   "Le jeudi est épuisé : surveiller l'ouverture des autres billets",
+   "Gourde vide autorisée jusqu'à 75 cl, pas en verre",
+   "Billet jour : toute sortie est définitive ; les pass 3 et 4 jours permettent de ressortir",
+   "Camping ouvert dès le jeudi à 10 h ; toilettes sèches et douches froides"
   ],
   "official": "https://www.vieillescharrues.asso.fr",
   "sources": [
@@ -899,6 +946,14 @@
    [
     "JDS : accès et tarifs de référence",
     "https://www.jds.fr/carhaix-plouguer/manifestations/festival/les-vieilles-charrues-264134_A"
+   ],
+   [
+    "Vieilles Charrues : infos pratiques",
+    "https://www.vieillescharrues.asso.fr/infos-pratiques/"
+   ],
+   [
+    "Vieilles Charrues : FAQ",
+    "https://www.vieillescharrues.asso.fr/foire-aux-questions/"
    ]
   ],
   "visiteurs": 280000,
@@ -919,6 +974,10 @@
    [
     "Application mobile officielle",
     "https://app.fragolabs.com/3fd1b991-e5c9-4571-a62e-dea4a0c28081"
+   ],
+   [
+    "FAQ",
+    "https://www.vieillescharrues.asso.fr/foire-aux-questions/"
    ]
   ],
   "geo": [
@@ -948,7 +1007,7 @@
    "2027-07-05"
   ],
   "status": "Dates annoncées",
-  "status_note": "37e édition, dates annoncées le 6 octobre 2026. La billetterie est ouverte depuis le 9 octobre 2026 pour le billet du lundi 5 juillet et le forfait 4 jours.",
+  "status_note": "37e édition, dates annoncées le 6 octobre 2026. Billets jour et forfaits 2, 3 et 4 jours en vente sur le site officiel ; 35 premiers artistes annoncés le 2 décembre 2026.",
   "price_from": 79.0,
   "price_label": "dès 79 € le billet du lundi 5 juillet (2027)",
   "prices": [
@@ -965,9 +1024,43 @@
   "last_label": "Édition 2026",
   "last_dates": "2 – 5 juillet 2026",
   "lineup": [
-   "Muse (clôture, lundi 5 juillet)"
+   "Muse (clôture, lundi 5 juillet)",
+   "Placebo",
+   "PLK",
+   "Martin Garrix",
+   "Turnstile",
+   "La Fouine",
+   "Angine de Poitrine",
+   "Interpol",
+   "Cassius",
+   "Editors",
+   "Kyo",
+   "Jain",
+   "Dominique A",
+   "Théa",
+   "Perceval",
+   "16 Horsepower",
+   "Makala",
+   "Violet Grohl",
+   "Novah",
+   "Revnoir",
+   "Lessss",
+   "Danyl",
+   "Boko Yout",
+   "Paledusk",
+   "Fantom 243",
+   "Westside Cowboy",
+   "High Vis",
+   "Jersey",
+   "LinLin",
+   "Miimii KDS",
+   "The Womack Sisters",
+   "Gurriers",
+   "(D)Juno",
+   "Darlingchouchou",
+   "Caesaria"
   ],
-  "lineup_note": "Seul Muse est annoncé pour 2027. Pour mémoire, l'affiche 2026 comptait Pulp, The Offspring, Aya Nakamura, Orelsan et Ben Harper.",
+  "lineup_note": "Édition 2027 : 35 premiers artistes annoncés le 2 décembre 2026, relevés le 14/12/2026 sur la page Premiers artistes du site officiel, dans l'ordre du site. Pour mémoire, l'affiche 2026 comptait Pulp, The Offspring, Aya Nakamura, Orelsan et Ben Harper.",
   "about": "Festival rock et musiques actuelles installé sur la presqu'île du Malsaucy, à environ 7 km de Belfort. Quatre jours de concerts, du vendredi au lundi.",
   "access": [
    "Navettes train gratuites entre la gare de Belfort-Ville et la gare de Bas-Évette, à quelques pas du site",
@@ -978,7 +1071,9 @@
   "tips": [
    "Le forfait 4 jours est en offre limitée : acheter tôt",
    "Les horaires de navettes 2027 ne sont pas publiés",
-   "Des tarifs TER réduits ont existé en 2026 : à vérifier pour 2027"
+   "Des tarifs TER réduits ont existé en 2026 : à vérifier pour 2027",
+   "Camping du vendredi 2 juillet midi au mardi 6 juillet midi, avec billet (2027)",
+   "Chaises, verre et sacs de plus de 30 L interdits ; gourde vide de 75 cl maximum ; toute sortie est définitive"
   ],
   "official": "https://www.eurockeennes.fr",
   "sources": [
@@ -993,6 +1088,14 @@
    [
     "Stéphane Larue : Muse en clôture",
     "https://stephanelarue.com/eurockeennes-2027-muse-en-cloture-le-5-juillet-billetterie-ouverte/"
+   ],
+   [
+    "Eurockéennes : premiers artistes 2027",
+    "https://www.eurockeennes.fr/programmation/"
+   ],
+   [
+    "Eurockéennes : FAQ",
+    "https://www.eurockeennes.fr/faq/"
    ]
   ],
   "visiteurs": 125000,
@@ -1017,6 +1120,14 @@
    [
     "Accessibilité",
     "https://www.eurockeennes.fr/accessibilite/"
+   ],
+   [
+    "Camping et hébergements",
+    "https://www.eurockeennes.fr/camping-hebergements/"
+   ],
+   [
+    "Premiers artistes 2027",
+    "https://www.eurockeennes.fr/programmation/"
    ]
   ],
   "geo": [
@@ -1099,12 +1210,16 @@
   "access": [
    "Gare SNCF de La Rochelle à environ 10 min à pied du Vieux-Port",
    "Aéroport La Rochelle-Île de Ré à 8 km du centre",
-   "Parkings à proximité du centre et navettes spéciales pendant le festival"
+   "Parkings à proximité du centre et navettes spéciales pendant le festival",
+   "Parkings relais gratuits (Greffières, Simone Veil, Beaulieu) avec bus toutes les 15 à 20 min (2027)",
+   "Parcs à vélos fermés (1,50 € pour 48 h) et vélos Yélo 24 h/24 ; camping-cars sur l'aire de Port Neuf (2027)"
   ],
   "tips": [
    "Billetterie 2027 ouverte sur le site officiel, soirée par soirée ; la suite de la programmation est encore à venir",
    "Les concerts se répartissent entre la scène en plein air et plusieurs salles : vérifier le lieu avant d'acheter",
-   "Des concerts gratuits sont proposés sur des scènes extérieures"
+   "Des concerts gratuits sont proposés sur des scènes extérieures",
+   "Sacs de 10 L maximum, sacs à dos interdits ; gourdes vides et petits en-cas autorisés, verre et canettes refusés",
+   "Moins de 16 ans accompagnés d'un adulte ; enfants de moins de 1,30 m refusés devant les barrières de la grande scène"
   ],
   "official": "https://www.francofolies.fr",
   "sources": [
@@ -1123,6 +1238,14 @@
    [
     "Festival en France : édition 2026",
     "https://www.festivalenfrance.com/festival/les-francofolies-de-la-rochelle"
+   ],
+   [
+    "Francofolies : venir (2027)",
+    "https://www.francofolies.fr/infos-pratiques/transport/"
+   ],
+   [
+    "Francofolies : objets interdits",
+    "https://www.francofolies.fr/infos-pratiques/objets-interdits/"
    ]
   ],
   "visiteurs": 130000,
@@ -1143,6 +1266,10 @@
    [
     "Accessibilité",
     "https://www.francofolies.fr/accessibilite-psh/"
+   ],
+   [
+    "Objets autorisés et interdits",
+    "https://www.francofolies.fr/infos-pratiques/objets-interdits/"
    ]
   ],
   "geo": [
@@ -1739,12 +1866,16 @@
    "Esplanade du Lac, boulevard Barrier, 73100 Aix-les-Bains",
    "En train : 11 min depuis Chambéry, 40 min d'Annecy, 1h de Grenoble, 1h15 de Lyon, 3h20 de Paris",
    "Navettes gratuites depuis les parkings relais ; détails annoncés au printemps 2027",
-   "Parking à vélos gardienné et gratuit près du festival"
+   "Parking à vélos gardienné et gratuit près du festival",
+   "Gare d'Aix-les-Bains Le Revard à un peu plus de 2 km de l'entrée (2027)",
+   "Navette payante sur réservation depuis la gare routière de Chambéry (2027)",
+   "Parking vélos gardé et gratuit, avenue du Petit Port, à une dizaine de minutes à pied (2027)"
   ],
   "tips": [
    "Les places de parking autour du site saturent vite : privilégier train, navettes ou covoiturage",
    "En 2026, le bus urbain ONDEA était gratuit pour les détenteurs d'un billet : à vérifier pour 2027",
-   "Les pass 4 jours étant épuisés, viser un pass de 1 à 3 jours ou la revente sécurisée"
+   "Les pass 4 jours étant épuisés, viser un pass de 1 à 3 jours ou la revente sécurisée",
+   "Chiens refusés ; le stand Les Amis des Bêtes, près de l'entrée, les garde contre un don (2027)"
   ],
   "official": "https://www.musilac.com",
   "sources": [
@@ -1759,6 +1890,14 @@
    [
     "JDS : tarifs 2026 de référence",
     "https://www.jds.fr/chambery/manifestations/festival/festival-musilac-267069_A"
+   ],
+   [
+    "Musilac : venir au festival (2027)",
+    "https://www.musilac.com/infos/venir-au-festival"
+   ],
+   [
+    "Musilac : le village (2027)",
+    "https://www.musilac.com/infos/le-village"
    ]
   ],
   "visiteurs": 110000,
@@ -1863,7 +2002,8 @@
   "about": "Festival ardennais installé en centre-ville de Charleville-Mézières, au bord de la Meuse. Il mélange rap, pop, rock et électro sur quatre jours.",
   "access": [
    "Square Bayard, 08000 Charleville-Mézières, en centre-ville au bord de la Meuse",
-   "Détails d'accès 2027 (train, navettes, parkings) pas encore publiés"
+   "Détails d'accès 2027 (train, navettes, parkings) pas encore publiés",
+   "Gare SNCF en centre-ville, à environ 8 minutes à pied de l'entrée (2027)"
   ],
   "tips": [
    "Les prix de lancement sont plus bas que le tarif regular : 229 € au lieu de 239 € pour le pass 4 jours",
@@ -1879,6 +2019,10 @@
    [
     "Info-lux : annonce de l'édition 2027",
     "https://www.info-lux.com/orelsan-cabaret-vert-2027-charleville-mezieres/pays/france/grand-est/ardennes/charleville-mezieres-ardennes/"
+   ],
+   [
+    "Cabaret Vert : venir (2027)",
+    "https://cabaretvert.com/infos-pratiques/venir/"
    ]
   ],
   "visiteurs": 106000,
@@ -2645,36 +2789,32 @@
    "2027-05-09"
   ],
   "status": "Dates annoncées",
-  "status_note": "24e édition, dates affichées sur le site officiel avec une billetterie déjà ouverte. Les Days ont lieu du 5 au 8 mai aux Grandes Locos. L'identité visuelle 2027 a été publiée le 12 novembre 2026. Aucun artiste n'est encore annoncé.",
+  "status_note": "24e édition, dates affichées sur le site officiel avec une billetterie ouverte. Les Days ont lieu du 5 au 8 mai aux Grandes Locos. L'identité visuelle 2027 a été publiée le 12 novembre 2026.",
   "price_from": 36.0,
-  "price_label": "Pass Days 2027 dès 140 € ; soirée dès 36 € (tarif 2026)",
+  "price_label": "Billet Days 2027 dès 36 € (réduit) ; Pass Days 2027 épuisé",
   "prices": [
    [
+    "Billet Days 2027",
+    "44 € (48 € dernière chance, 36 € réduit)"
+   ],
+   [
     "Pass Days 2027 (5 au 8 mai)",
-    "à partir de 140 €"
+    "140 € plein tarif, 120 € early bird : épuisé"
    ],
    [
-    "Billet Days (2026)",
-    "43 € (47 € dernière chance, 36 € réduit)"
-   ],
-   [
-    "Billet Nuits (2026)",
-    "36 € (39 € dernière chance, 30 € réduit)"
+    "Billet Nuits 2027",
+    "mise en vente à venir"
    ],
    [
     "Billet Closing Day (2026)",
     "44 € (49 € dernière chance)"
    ],
    [
-    "Pass Days (2026)",
-    "135 € plein tarif, 120 € early bird"
-   ],
-   [
     "Pass Nuits (2026)",
     "110 € plein tarif"
    ]
   ],
-  "prices_note": "Seul le Pass Days 2027 a un prix publié. Les prix unitaires sont ceux de l'édition 2026, à titre indicatif. Les tarifs réduits exigent un justificatif.",
+  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 14/12/2026 ; les lignes marquées 2026 sont à titre indicatif. Les tarifs réduits exigent un justificatif.",
   "last_label": "Édition 2026 (23e)",
   "last_dates": "13 – 17 mai 2026",
   "lineup": [
@@ -2695,19 +2835,30 @@
    "Skee Mask b2b Zenker Brothers",
    "Low Jack",
    "IDIOTAPE",
-   "Deena Abdelwahed & Mala Femmina"
+   "Deena Abdelwahed & Mala Femmina",
+   "Surgeon",
+   "Merzbow",
+   "Avalon Emerson",
+   "Nastia b2b Nastya Vogan",
+   "Lorenzo Senni",
+   "Zora Jones",
+   "Carmen Villain",
+   "Holy Tongue"
   ],
-  "lineup_note": "Premiers noms de la 24e édition (5–9 mai 2027), annoncés le 3 décembre 2026 et relayés le même jour par Konbini et Lyon Clubbing : seuls les noms cités par les deux médias sont repris ici. D'autres noms suivront. L'édition 2026 avait réuni environ 98 000 personnes.",
+  "lineup_note": "Premiers noms de la 24e édition (5–9 mai 2027), annoncés le 3 décembre 2026 et publiés sur le site officiel (relevé du 14/12/2026). D'autres noms suivront. L'édition 2026 avait réuni environ 98 000 personnes.",
   "about": "Festival et convention des cultures électroniques, réparti entre plusieurs lieux de Lyon et de La Mulatière. Il alterne Days en journée, Nuits en ville et une Closing Day.",
   "access": [
    "Les Grandes Locos, rue Gabriel Péri, 69350 La Mulatière, pour les Days et la Closing Day",
    "La Sucrière à Lyon pour les Nuits",
-   "Desserte par le métro, le tramway et les bus de Lyon"
+   "Desserte par le métro, le tramway et les bus de Lyon",
+   "Grandes Locos : métro B station Oullins, bus 15 arrêt Ateliers SNCF (2027)"
   ],
   "tips": [
    "La billetterie des Days est ouverte sur Shotgun, qui permet de revendre son billet si besoin",
    "En 2026, le tarif réduit exigeait un justificatif déposé sous 7 jours, faute de quoi la commande était annulée",
-   "Un billet accompagnateur gratuit existe pour les personnes en situation de handicap"
+   "Un billet accompagnateur gratuit existe pour les personnes en situation de handicap",
+   "Days, Nuits et Closing Day interdits aux moins de 18 ans, même accompagnés (2027)",
+   "Pas de vestiaire ; sacs à dos et objets encombrants interdits (2027)"
   ],
   "official": "https://nuits-sonores.com/",
   "sources": [
@@ -2730,6 +2881,14 @@
    [
     "Lyon Clubbing : premiers noms de Nuits sonores 2027 (3 décembre 2026)",
     "https://www.lyonclubbing.com/article/14252/nuits-sonores-2027-noisia-moodymann-et-ki-ki-parmi-les-premiers-noms"
+   ],
+   [
+    "Nuits sonores : billetterie 2027",
+    "https://nuits-sonores.com/billetterie-2027/"
+   ],
+   [
+    "Nuits sonores : accessibilité 2027",
+    "https://nuits-sonores.com/accessibilite/"
    ]
   ],
   "visiteurs": 98000,
@@ -2742,7 +2901,13 @@
    45.758,
    4.8351
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "liens": [
+   [
+    "Accessibilité et accès",
+    "https://nuits-sonores.com/accessibilite/"
+   ]
+  ]
  },
  {
   "short": "",
@@ -4173,7 +4338,12 @@
    "Vieze Asbak",
    "Bou",
    "Davyboi",
-   "Natte Visstick"
+   "Natte Visstick",
+   "NTO",
+   "Onlynumbers",
+   "Sköne b2b Le Wanski",
+   "Yoshiko",
+   "ZAPRAVKA"
   ],
   "lineup_note": "Premiers noms de l'édition 2027 publiés sur le site officiel (annonce du 4 décembre 2026, relevé du 5 décembre) : jour indiqué quand le site le donne. La DH a rapporté 220 000 participants pour l'édition 2026.",
   "about": "Grand festival belge de cinq jours dans le Hainaut, à une cinquantaine de kilomètres de Lille. Il mêle électro, rap, rock et musiques alternatives, avec un camping sur place.",
@@ -4181,13 +4351,17 @@
    "Train SNCB jusqu'à la gare de Quiévrain (réduction de 40 % avec le code du festival), puis navettes gratuites vers le site et les campings",
    "Event-Shuttle le vendredi et le samedi depuis Anderlecht, Berchem, Hal, Vilvorde, Malines et Nivelles",
    "Cars Ontours depuis Lille et Paris ; FlixBus jusqu'à Mons puis train jusqu'à Quiévrain",
-   "Parkings payants sur réservation, en quantité limitée (25 à 55 € en 2026)"
+   "Parkings payants sur réservation, en quantité limitée (25 à 55 € en 2026)",
+   "Pass parking obligatoire, un par véhicule, en prévente de 25 à 50 € selon la distance (2027)",
+   "Bus à réserver dans la billetterie, la plupart des départs depuis la France (2027)"
   ],
   "tips": [
    "On ne dort que dans les campings du festival : dormir dans sa voiture sur les parkings ou camper sauvage est interdit",
    "Campings ouverts du mercredi midi au lundi midi ; courses autorisées, mais pas de contenants en verre",
    "Paiement cashless sur bracelet, rechargeable en espèces ou par carte bancaire sur place",
-   "Entrée gratuite pour les enfants de moins de 8 ans ; les mineurs doivent de préférence être accompagnés d'un adulte"
+   "Entrée gratuite pour les enfants de moins de 8 ans ; les mineurs doivent de préférence être accompagnés d'un adulte",
+   "Ticket nécessaire dès 8 ans ; moins de 12 ans accompagnés d'un adulte (FAQ 2027)",
+   "Animaux refusés sur le site et aux campings, sauf chiens d'assistance (FAQ 2027)"
   ],
   "official": "https://www.dourfestival.eu",
   "sources": [
@@ -4214,6 +4388,14 @@
    [
     "Dour Festival : tickets et formules 2027",
     "https://dourfestival.eu/tickets"
+   ],
+   [
+    "Dour Festival : FAQ 2027",
+    "https://www.dourfestival.eu/infos/faq"
+   ],
+   [
+    "Dour Festival : line-up 2027",
+    "https://dourfestival.eu/line-up"
    ]
   ],
   "visiteurs": 220000,
@@ -4230,6 +4412,10 @@
    [
     "FAQ",
     "https://www.dourfestival.eu/faq/"
+   ],
+   [
+    "Campings",
+    "https://dourfestival.eu/campings"
    ]
   ],
   "geo": [
@@ -4740,13 +4926,16 @@
   "about": "L'un des plus gros festivals de rock et de pop d'Europe, organisé à Werchter, entre Louvain et Malines. Quatre jours de concerts avec camping sur place.",
   "access": [
    "Chaque billet comprend l'aller-retour en train (2de classe) depuis n'importe quelle gare belge jusqu'à Louvain ou Aarschot, plus la navette du festival entre ces gares et Werchter.",
-   "Les billets de parking seront mis en vente plus tard (information du site officiel, novembre 2026)."
+   "Les billets de parking seront mis en vente plus tard (information du site officiel, novembre 2026).",
+   "Fauteuil roulant : navette accessible depuis les gares de Louvain ou d'Aarschot, dépose à environ 2 km de l'entrée (2027)"
   ],
   "tips": [
    "Achète uniquement via Ticketmaster, partenaire officiel : TicketSwap n'en est pas un, et un billet acheté hors circuit officiel peut être refusé à l'entrée.",
    "Billets 100 % numériques : ouvre-les dans l'application Ticketmaster avant de partir, ils seront scannables sans connexion.",
    "Festival sans espèces : bar et restauration se paient avec des « Coins », la monnaie numérique du festival.",
-   "Maximum 6 billets par commande. Revente sécurisée possible sur Ticketmaster à partir de fin novembre ; le camping The Hive ouvre le mercredi 30 juin à 14 h."
+   "Maximum 6 billets par commande. Revente sécurisée possible sur Ticketmaster à partir de fin novembre ; le camping The Hive ouvre le mercredi 30 juin à 14 h.",
+   "Nourriture personnelle admise hors verre ; boissons interdites mais gourde vide autorisée, eau potable gratuite aux sanitaires (2027)",
+   "Chaises pliantes de 50 cm de haut maximum ; pas de tarif enfant, chaque visiteur a besoin d'un billet (2027)"
   ],
   "official": "https://www.rockwerchter.be/en/",
   "sources": [
@@ -4773,6 +4962,14 @@
    [
     "Massive Attack en ouverture (DH, 28/10/2026)",
     "https://www.dhnet.be/dernieres-depeches/2026/10/28/massive-attack-tete-daffiche-de-la-journee-douverture-de-rock-werchter-P3OBFAQBQBHYZPRZXIFVJDBJR4/"
+   ],
+   [
+    "Rock Werchter : FAQ 2027",
+    "https://www.rockwerchter.be/en/info/frequently-asked-questions"
+   ],
+   [
+    "Rock Werchter : accessibilité 2027",
+    "https://www.rockwerchter.be/en/info/rock-werchter-for-festivalgoers-with-a-disability"
    ]
   ],
   "visiteurs": null,
@@ -4789,6 +4986,14 @@
    [
     "Camping",
     "https://www.rockwerchter.be/en/info/camping"
+   ],
+   [
+    "FAQ",
+    "https://www.rockwerchter.be/en/info/frequently-asked-questions"
+   ],
+   [
+    "Accessibilité",
+    "https://www.rockwerchter.be/en/info/rock-werchter-for-festivalgoers-with-a-disability"
    ]
   ],
   "geo": [
@@ -6788,11 +6993,13 @@
    "Le site est sur la Grote Kaai, dans le centre de Lokeren, à distance de marche de la gare.",
    "Viens plutôt en train, à vélo ou en covoiturage : on ne peut pas se garer dans le centre.",
    "Des parkings de festival sont prévus hors du centre, reliés au site par une navette (ticket à acheter sur place).",
-   "La SNCB propose chaque année une formule aller-retour à prix réduit pour le festival."
+   "La SNCB propose chaque année une formule aller-retour à prix réduit pour le festival.",
+   "À vélo : parking à vélos près du site ; l'entrée du Club Studio Brussel est côté Sportlaan, à environ 150 m de l'entrée principale (2027)"
   ],
   "tips": [
    "Festival cashless",
-   "Billets camping commandables avec les billets classiques ou séparément"
+   "Billets camping commandables avec les billets classiques ou séparément",
+   "Camping 2027 ouvert du 31 juillet (15 h) au 10 août (12 h) ; ni voiture, ni caravane, ni animal sur le terrain"
   ],
   "official": "https://www.lokersefeesten.be/",
   "sources": [
@@ -6831,6 +7038,10 @@
    [
     "DH : Electric Callboy et Tokio Hotel (03/12/2026)",
     "https://www.dhnet.be/dernieres-depeches/2026/12/03/electric-callboy-et-tokio-hotel-se-produiront-aux-lokerse-feesten-D3RQIW2SQRF4VL3GSKI7UEE4T4/"
+   ],
+   [
+    "Lokerse Feesten : entrée (2027)",
+    "https://www.lokersefeesten.be/nl/info/toegang"
    ]
   ],
   "visiteurs": null,
@@ -6864,6 +7075,10 @@
    [
     "Parkings",
     "https://www.lokersefeesten.be/en/information/tickets/parking-tickets"
+   ],
+   [
+    "Entrée et bracelets (néerlandais)",
+    "https://www.lokersefeesten.be/nl/info/toegang"
    ]
   ]
  },
@@ -12406,14 +12621,21 @@
    "Tyshawn Sorey & Pat Thomas",
    "Damon Locks",
    "Joachim Kühn",
-   "Pierre Bastien & Louis Laurain"
+   "Pierre Bastien & Louis Laurain",
+   "Etenesh Wassié Quartet",
+   "Hieroglyphic Being",
+   "Guembri Superstar",
+   "Clément Janinet",
+   "Nicole Mitchell & Ballaké Sissoko",
+   "Compagnie Lubat"
   ],
   "lineup_note": "Premiers noms 2027 relevés sur le site officiel le 11/12/2026. Liste partielle.",
   "about": "Festival de jazz et de musiques actuelles dans le Val-de-Marne et en Île-de-France. Les concerts ont lieu dans des théâtres de plusieurs villes du Val-de-Marne et à Paris.",
   "access": [
    "Plusieurs salles du Val-de-Marne, desservies par métro, RER, tram et bus",
    "Créteil : métro ligne 8 Créteil-Préfecture ; parking gratuit à l'Hôtel de Ville",
-   "Navette gratuite après certains concerts vers la place de la Nation à Paris 12e, dans la limite des places"
+   "Navette gratuite après certains concerts vers la place de la Nation à Paris 12e, dans la limite des places",
+   "Théâtre Antoine Watteau (Nogent-sur-Marne) : RER E Nogent-Le Perreux, juste en face ; navette gratuite aller-retour depuis Paris (2027)"
   ],
   "tips": [
    "Chaque soirée a sa propre billetterie : achète depuis la page du concert sur le site officiel.",
@@ -12656,7 +12878,8 @@
    "Feu et camping sauvage interdits à cause du risque de feux de forêt ; animaux interdits",
    "Mineurs non accompagnés refusés ; festival déconseillé aux moins de 3 ans",
    "Revente officielle via Festik, Ticketmaster ou See Tickets selon le lieu d'achat",
-   "Billet accompagnateur gratuit avec la carte mobilité inclusion « besoin d'accompagnement » ou « cécité »"
+   "Billet accompagnateur gratuit avec la carte mobilité inclusion « besoin d'accompagnement » ou « cécité »",
+   "Véhicules de plus de 3,5 t refusés au camping, dirigés vers des zones dédiées à Luxey"
   ],
   "official": "https://www.musicalarue.com/le-festival/",
   "sources": [
@@ -12695,6 +12918,10 @@
    [
     "Guide d'accès PMR/PSH (2026)",
     "https://files.heeds.eu/130/2024-10-01-ELSA-ELEMENTS-COMM-guide-accessibilite-2026v3-20260716-121620.pdf"
+   ],
+   [
+    "Billetterie officielle",
+    "https://billetterie.festik.net/musicalarue/fr-site-bouton"
    ]
   ],
   "geo": [
@@ -14147,7 +14374,8 @@
   "tips": [
    "Gobelets (25 cl ou 40 cl) et carafes de 1,5 L consignés et réutilisables",
    "Dépose des skis obligatoire sur les sites de concert, racks gratuits non gardés",
-   "Sites de concert majoritairement accessibles via une remontée adaptée Handiski"
+   "Sites de concert majoritairement accessibles via une remontée adaptée Handiski",
+   "Bouchons d'oreilles gratuits au stand boutique du festival"
   ],
   "official": "https://www.rockthepistes.com/",
   "sources": [
@@ -14199,6 +14427,10 @@
    [
     "FAQ et infos pratiques",
     "https://www.rockthepistes.com/"
+   ],
+   [
+    "FAQ (accès, navettes, horaires)",
+    "https://www.rockthepistes.com/faq/"
    ]
   ]
  },
@@ -14719,7 +14951,9 @@
    "Gourde de plus d'1 L, parasols, alcool et objets roulants (sauf fauteuils) sont interdits",
    "Pas de consigne sur le site : utilise les casiers en libre-service avec ton propre cadenas",
    "Festival déconseillé aux moins de 6 ans ; les moins de 16 ans doivent venir avec un adulte. Bouchons d'oreilles au stand prévention",
-   "Les derniers TER vers Nancy partent vers 22 h : pour rester jusqu'à la fin, réserve une navette My Sam"
+   "Les derniers TER vers Nancy partent vers 22 h : pour rester jusqu'à la fin, réserve une navette My Sam",
+   "Bouteilles en verre, boîtes métalliques et couteaux interdits (2027)",
+   "Entrée gratuite jusqu'à 10 ans inclus avec un adulte ; casques anti-bruit enfant en prêt ou à l'achat (2027)"
   ],
   "official": "https://jardin-du-michel.fr/",
   "sources": [
@@ -14840,14 +15074,18 @@
   "access": [
    "La soirée a lieu à l'AFAS Dome (ancien Sportpaleis), à Anvers ; les portes sont annoncées à 21 h les deux soirs.",
    "Le billet inclut les transports en commun De Lijn gratuits vers et depuis la salle.",
-   "Attention : jusqu'au 10 juillet 2027, aucun tram ne circule entre la rive gauche (Linkeroever) et la rive droite d'Anvers à cause de travaux dans le tunnel du métro."
+   "Attention : jusqu'au 10 juillet 2027, aucun tram ne circule entre la rive gauche (Linkeroever) et la rive droite d'Anvers à cause de travaux dans le tunnel du métro.",
+   "En train : Anvers-Central puis tram 3 direction Merksem, arrêt Sport ; premier tram du matin vers 5 h 30 (2027)",
+   "Parking vélos à 100 m à gauche de l'entrée principale (2027)"
   ],
   "tips": [
    "Âge minimum : 16 ans, et tolérance zéro pour la drogue.",
    "Achète sur la billetterie officielle (Paylogic depuis rampage-weekend.eu, ou Ticketmaster depuis la page AFAS Dome).",
    "Avec un billet Friends 4+1, les cinq personnes doivent entrer ensemble, chaque soir : pas d'exception.",
    "Ton billet inclut le bus et le tram De Lijn jusqu'à la salle et au retour : laisse la voiture.",
-   "Stroboscopes, flashs et pics de son sont signalés par la salle : bouchons d'oreilles conseillés."
+   "Stroboscopes, flashs et pics de son sont signalés par la salle : bouchons d'oreilles conseillés.",
+   "Entrée fermée à 1 h ; sans pièce d'identité valide, ni entrée ni remboursement",
+   "Sortie définitive ; parfums, aérosols, perches à selfie et drapeaux interdits ; casiers disponibles"
   ],
   "official": "https://www.rampage-weekend.eu/",
   "sources": [
@@ -15132,6 +15370,10 @@
    [
     "Line-up",
     "https://www.werchterboutique.be/en/line-up/overview"
+   ],
+   [
+    "Billets",
+    "https://www.werchterboutique.be/en/info/tickets"
    ]
   ]
  },
@@ -15814,6 +16056,10 @@
    [
     "Application mobile officielle",
     "https://app.fragolabs.com/7ca9fa12-7cda-4025-a5cf-7602800e8b20"
+   ],
+   [
+    "Billetterie officielle 2027",
+    "https://tickets.rosefestival.fr/"
    ]
   ],
   "geo": [
@@ -15843,7 +16089,7 @@
    "2027-06-19"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 publiées sur le site officiel du festival et reprises par l'office de tourisme de Jonzac Haute-Saintonge. Billetterie et premiers artistes pas encore annoncés.",
+  "status_note": "Dates 2027 publiées sur le site officiel, billetterie ouverte et 4 premiers artistes annoncés (relevé du 14/12/2026).",
   "price_from": 39,
   "price_label": "dès 39 € le pass vendredi (2027)",
   "prices": [
@@ -15860,27 +16106,25 @@
   "last_label": "Édition 2026",
   "last_dates": "19 et 20 juin 2026",
   "lineup": [
-   "Claudio Capéo",
-   "Biga*Ranx",
-   "Luiza",
-   "Jahneration",
-   "La Ruda",
-   "Soom T",
-   "Cachemire",
-   "THK",
-   "Flymeon"
+   "Josman",
+   "Aupinard",
+   "A6EL",
+   "Roland Cristal"
   ],
-  "lineup_note": "Aucun artiste 2027 annoncé. Noms de la grande scène de l'édition 2026, d'après l'affiche officielle.",
+  "lineup_note": "Édition 2027 : 4 premiers noms affichés sur le site officiel (relevé du 14/12/2026). Pour mémoire, la grande scène 2026 accueillait Claudio Capéo, Biga*Ranx, Luiza et Jahneration.",
   "about": "Festival de Charente-Maritime né en 2001, installé au bord du lac de Montendre, à environ une heure de Bordeaux. Deux jours de concerts sur deux scènes, avec une affiche qui mêle reggae, rap, électro, rock et chanson, et une plage ouverte l'après-midi.",
   "access": [
    "La gare de Montendre est à deux pas de l'entrée ; TER à partir de 5 € (Petit Prix Événement)",
    "Navettes toutes les 15 min entre la gare, les parkings de Montendre et le festival",
-   "Parking voitures à environ 10 min à pied de l'entrée ; parking PMR près de l'entrée"
+   "Parking voitures à environ 10 min à pied de l'entrée ; parking PMR près de l'entrée",
+   "Navettes depuis la gare de Montendre (arrivées en train) et plusieurs parkings de la ville ; parking vélos au lac"
   ],
   "tips": [
    "Le camping « au cœur du festival » est réservé aux 16 ans et plus et interdit aux véhicules ; les campings du Domaine du Lac, à 5 minutes à pied, accueillent les familles et les vans (complets en 2026)",
    "Paiement sur place en cashless : recharger son compte avant d'arriver",
-   "Revente uniquement via la bourse aux billets officielle (Reelax Tickets) : le festival ne rembourse pas les billets"
+   "Revente uniquement via la bourse aux billets officielle (Reelax Tickets) : le festival ne rembourse pas les billets",
+   "Pas de consigne ; fouille des sacs à l'entrée",
+   "Distributeurs de billets dans le centre de Montendre, à 10 min à pied"
   ],
   "official": "https://freemusic-festival.com/",
   "sources": [
@@ -15907,6 +16151,10 @@
    [
     "Freemusic Festival : accès (site officiel)",
     "https://freemusic-festival.com/infos-pratiques/"
+   ],
+   [
+    "Freemusic Festival : FAQ",
+    "https://freemusic-festival.com/faq"
    ]
   ],
   "visiteurs": 15000,
@@ -15923,12 +16171,17 @@
    [
     "FAQ",
     "https://freemusic-festival.com/faq"
+   ],
+   [
+    "Infos pratiques, plan et horaires",
+    "https://freemusic-festival.com/infos-pratiques/"
    ]
   ],
   "geo": [
    45.2859,
    -0.3862
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "slug": "festival-du-roi-arthur",
@@ -16244,7 +16497,9 @@
   "tips": [
    "Le camping est réservé aux détenteurs d'un pass camping : vérifier ce qui figure sur le billet",
    "Trois formules de camping : tentes, vans et camping-cars, village de tipis",
-   "Revente et recherche de billets via la billetterie officielle Weezevent"
+   "Revente et recherche de billets via la billetterie officielle Weezevent",
+   "Verre et plastique jetable interdits ; gourdes vides en inox ou plastique dur acceptées",
+   "Plateforme surélevée réservée aux PMR ; circulation en fauteuil difficile en cas de pluie"
   ],
   "official": "https://nologofestival.fr/",
   "sources": [
@@ -16263,6 +16518,10 @@
    [
     "No Logo Festival : histoire",
     "https://nologofestival.fr/le-festival/"
+   ],
+   [
+    "No Logo Festival : infos pratiques",
+    "https://nologofestival.fr/infos-pratiques/"
    ]
   ],
   "liens": [
@@ -16323,14 +16582,17 @@
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "",
   "lineup": [
-   "Orelsan"
+   "Orelsan",
+   "TeddyBear",
+   "Theodora"
   ],
   "lineup_note": "Premier nom de l'édition 2027, annoncé par le festival le 16 novembre 2026 (vendredi 3 septembre).",
   "about": "Festival familial et populaire de la rentrée en Wallonie, organisé à Namur sur trois jours début septembre. Une partie des recettes est reversée à des associations (en 2026, un don au Secours populaire Wallonie-Bruxelles grâce aux festivaliers).",
   "access": [
    "Le site n'est pas accessible en voiture : parking festivaliers à l'aérodrome de Namur, puis navettes gratuites",
    "Navettes gratuites aussi depuis la gare de Namur (quai B) ; plan des navettes dans la FAQ officielle",
-   "Dépose-minute rue de l'Artisanat, près de l'entrée"
+   "Dépose-minute rue de l'Artisanat, près de l'entrée",
+   "Parking PMR gratuit sur réservation obligatoire, rue de l'Artisanat, avec dépose-minute (2027)"
   ],
   "tips": [
    "Ajouter ses billets au portefeuille du téléphone via l'appli Ticketmaster pour éviter les soucis de réseau à l'entrée",
@@ -16350,6 +16612,10 @@
    [
     "Les Solidarités : FAQ (mobilité)",
     "https://lessolidarites.be/faq/"
+   ],
+   [
+    "Les Solidarités : accès PMR 2027",
+    "https://lessolidarites.be/pmr/"
    ]
   ],
   "liens": [
@@ -16909,7 +17175,9 @@
   ],
   "tips": [
    "Depuis le parking de la Guierle, la voie verte mène au site en une dizaine de minutes à pied",
-   "Certaines soirées affichent complet : réserver tôt sur la billetterie officielle"
+   "Certaines soirées affichent complet : réserver tôt sur la billetterie officielle",
+   "Appareils photo interdits ; bouteilles de 1 L maximum, sans bouchon (2027)",
+   "Jusqu'à 16 ans, accompagnement d'un adulte obligatoire ; bouchons d'oreilles aux bars, aux caisses et au point info (2027)"
   ],
   "official": "https://lovelybrivefestival.com/",
   "sources": [
@@ -16928,6 +17196,10 @@
    [
     "Brive Tourisme : programmation 2027",
     "https://www.brive-tourisme.com/en/agenda-2/major-events/music-festivals/brive-festival/programming/"
+   ],
+   [
+    "Lovely Brive Festival : FAQ 2027",
+    "https://lovelybrivefestival.com/faq/"
    ]
   ],
   "slug": "lovely-brive-festival",
@@ -17358,7 +17630,9 @@
    "Le billet festival ne comprend ni le camping, ni le parking, ni la navette",
    "Paiement sur place uniquement en cashless : le solde restant se fait rembourser après le festival",
    "Cinq campings au choix (festif, calme, cocon, famille, van) selon le rythme de nuit souhaité",
-   "Une équipe accessibilité en chasubles bleues accompagne les personnes à besoins spécifiques ; les bus et navettes ne sont pas accessibles en fauteuil"
+   "Une équipe accessibilité en chasubles bleues accompagne les personnes à besoins spécifiques ; les bus et navettes ne sont pas accessibles en fauteuil",
+   "Chiens interdits (sauf chiens d'assistance) ; verre, vélos, drones et tentes interdits sur la plaine (2026)",
+   "Gourdes d'eau autorisées ; casques anti-bruit pour enfants prêtés au stand info contre une pièce d'identité (2026)"
   ],
   "official": "https://www.lasemo.be/",
   "sources": [
@@ -17389,6 +17663,10 @@
    [
     "DH : MEUTE à l'affiche des 20 ans de LaSemo (30 novembre 2026)",
     "https://www.dhnet.be/dernieres-depeches/2026/11/30/le-collectif-allemand-meute-a-laffiche-des-20-ans-de-lasemo-en-juillet-2027-VCAJZWRFJBAHVDPV324C4Q6HDA/"
+   ],
+   [
+    "LaSemo : FAQ (2026)",
+    "https://www.lasemo.be/faq/"
    ]
   ],
   "liens": [
@@ -17708,7 +17986,9 @@
    "Toute sortie du site des concerts est définitive",
    "Camping réservé aux tentes : l'option se coche à la deuxième étape de l'achat du pass",
    "Personnes à mobilité réduite ou en situation de handicap : billets sur la billetterie générale, case dédiée à cocher pour être recontacté par le pôle accessibilité",
-   "Billets non remboursables : n'acheter que sur la billetterie officielle, le Pass Culture ou Reelax Tickets"
+   "Billets non remboursables : n'acheter que sur la billetterie officielle, le Pass Culture ou Reelax Tickets",
+   "Véhicules aménagés : parking dédié gratuit, sans douches ni électricité, tentes interdites dessus",
+   "Parking PMR, plateformes surélevées sur trois scènes et boucles magnétiques"
   ],
   "official": "https://vandbfest.fr/",
   "sources": [
@@ -17731,6 +18011,10 @@
    [
     "Ouest-France : premiers artistes du V and B Fest' 2027",
     "https://www.ouest-france.fr/festivals/v-and-b-fest/video-theodora-black-eyed-peas-martin-garrix-les-premiers-artistes-du-v-and-b-fest-2027-devoiles-4b40433b-5e8d-3986-a403-35a1eebaafd6"
+   ],
+   [
+    "V and B Fest' : accessibilité",
+    "https://vandbfest.fr/accessibilite/"
    ]
   ],
   "visiteurs": null,
@@ -18534,7 +18818,9 @@
    "Paiement uniquement en cashless sur le site, pas d'espèces : recharge ton bracelet à l'avance en ligne.",
    "Toute sortie est définitive, même avec un pass 3 jours : pas d'aller-retour entre le camping et le site.",
    "Revends ton billet seulement via Reelax Tickets, la plateforme officielle de revente.",
-   "Les moins de 16 ans doivent être accompagnés d'un adulte."
+   "Les moins de 16 ans doivent être accompagnés d'un adulte.",
+   "Verre, animaux, engins pyrotechniques et fumigènes interdits (2026)",
+   "Camping réservé aux tentes, sur billet camping ; espace prévu pour les véhicules aménagés (2026)"
   ],
   "official": "https://www.chienaplumes.fr",
   "sources": [
@@ -18557,6 +18843,10 @@
    [
     "Collecte de l'association après l'édition 2025 (HelloAsso)",
     "https://www.helloasso.com/associations/le-chien-a-plumes/collectes/le-chien-a-plumes-a-besoin-de-vous"
+   ],
+   [
+    "Le Chien à Plumes : infos pratiques (2026)",
+    "https://www.chienaplumes.fr/infos-pratiques/"
    ]
   ],
   "visiteurs": 10000,
@@ -18710,6 +19000,10 @@
    [
     "Appli officielle (Android)",
     "https://play.google.com/store/apps/details?id=com.emisys.audienceevent.lesgensdere"
+   ],
+   [
+    "Accès et mobilité",
+    "https://www.lesgensdere.be/infospratiques/acces-et-mobilite"
    ]
   ],
   "geo": [
