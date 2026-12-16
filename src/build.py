@@ -1000,6 +1000,26 @@ def group_defs(fests):
     return defs + P.defs_en_plus(sys.modules[__name__], fests)
 
 
+# Tri des listes pour Google (16/12/2026) : 23 pages sur 27 inspectées étaient sorties de l'index, et les listes
+# n'avaient que 6 % de texte propre. Les listes contenues dans une autre restent en ligne, à la même adresse,
+# mais en noindex et hors sitemap. Pour en remettre une dans Google : l'ajouter à COMBOS_INDEXES ou la retirer ci-dessous.
+COMBOS_INDEXES = {"festivals-juillet-occitanie", "festivals-juillet-bretagne"}  # 5 clics ou plus en 28 jours
+LISTES_HORS_INDEX = {
+    "festivals-pres-de-paris", "festivals-pres-de-bruxelles", "festivals-pres-de-marseille", "festivals-pres-de-nantes",  # = page de la région
+    "festivals-soul", "festivals-musiques-actuelles",
+}
+MIN_MOIS_INDEX = 5  # en dessous, une page de mois est trop courte pour Google
+
+
+def indexable(d):
+    """Cette page de liste doit-elle être proposée à Google ?"""
+    if d["slug"] in LISTES_HORS_INDEX:
+        return False
+    if d["kind"] == "combo":
+        return d["slug"] in COMBOS_INDEXES
+    return d["kind"] != "mois" or len(d["list"]) >= MIN_MOIS_INDEX
+
+
 def group_title(h1, an=None, geo=""):
     """Titre d'une page de liste : avec l'année des dates confirmées et la zone quand ça tient en 60 caractères."""
     noms = [f"{h1} {an}", h1] if an else [h1]
@@ -1025,13 +1045,13 @@ def nav_groups(defs, current=None):
 
 
 def voir_aussi(f, defs):
-    """Liens vers toutes les pages de listes qui contiennent ce festival (mois, styles, lieu, budget, combinaisons).
+    """Liens vers les pages de listes proposées à Google qui contiennent ce festival (mois, styles, lieu, budget).
     Avant le 04/12/2026 : deux styles et deux pages d'intention au plus. Search Console montrait alors une vingtaine
-    de pages de listes sans aucune impression, peu liées depuis les fiches : on lie désormais chaque page de liste
-    depuis toutes les fiches qu'elle contient, y compris les plus vues (Vieilles Charrues, Hellfest)."""
+    de pages de listes sans aucune impression, peu liées depuis les fiches. Depuis le 16/12/2026, les listes hors
+    index ne sont plus liées ici : elles restent accessibles depuis « Explorer d'autres festivals » sur les listes."""
     ordre = {"mois": 0, "style": 1, "lieu": 2, "budget": 3, "combo": 4}
     links = [f'<a href="{d["slug"]}.html">{esc(d["h1"])}</a>'
-             for d in sorted((d for d in defs if f in d["list"]), key=lambda d: ordre.get(d["kind"], 9))]
+             for d in sorted((d for d in defs if f in d["list"] and indexable(d)), key=lambda d: ordre.get(d["kind"], 9))]
     return ("<p class=\"small see\">Voir aussi : " + " · ".join(links) + "</p>") if links else ""
 
 
@@ -1105,7 +1125,7 @@ def group_page(d, defs, fests):
         {"@type": "ListItem", "position": 2, "name": d["h1"], "item": url}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
     ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": d["h1"],
         "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{BASE_URL}/{f["slug"]}.html'} for i, f in enumerate(lst)]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
-    page = head(titre, desc, url, ld)
+    page = head(titre, desc, url, ("" if indexable(d) else '<meta name="robots" content="noindex">\n') + ld)
     page += f'''<main id="contenu" class="wrap fiche groupe">
 <div class="bandeau"><nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <span>{esc(d["h1"])}</span></nav>
 <h1>{esc(d["h1"])}</h1>
@@ -1560,7 +1580,7 @@ def build(fests):
         return f"<lastmod>{d}</lastmod>" if d else ""
     plus_recent = max(LASTMOD.values())
     pages = [("", plus_recent), ("explorer.html", plus_recent), ("artistes.html", plus_recent), ("guide-festival.html", None), (GUIDE_SLUG, None), ("a-propos.html", None)]
-    pages += [(f'{d["slug"]}.html', max(LASTMOD[x["slug"]] for x in d["list"])) for d in defs]
+    pages += [(f'{d["slug"]}.html', max(LASTMOD[x["slug"]] for x in d["list"])) for d in defs if indexable(d)]
     pages += [(f'{f["slug"]}.html', LASTMOD[f["slug"]]) for f in fests]
     pages += [(x, None) for x in LEGAL_PAGES]
     urls = "".join(f"  <url><loc>{BASE_URL}/{s}</loc>{lm(d)}</url>\n" for s, d in pages)
