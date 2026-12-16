@@ -211,6 +211,20 @@ class Pages(unittest.TestCase):
             self.assertNotIn(n, s)
             self.assertIn("noindex", P[n])
 
+    def test_listes_hors_index(self):
+        """Une liste est soit dans le sitemap, soit en noindex, jamais les deux ni aucun des deux."""
+        s = (R / "sitemap.xml").read_text(encoding="utf-8")
+        for n in (n for n in P if n.startswith("festivals-")):
+            self.assertNotEqual(f"/{n}</loc>" in s, '<meta name="robots" content="noindex">' in P[n], n)
+        self.assertIn("/festivals-rock.html</loc>", s)
+        self.assertNotIn("/festivals-pres-de-paris.html</loc>", s)
+
+    def test_fiches_toujours_indexables(self):
+        s = (R / "sitemap.xml").read_text(encoding="utf-8")
+        for f in F:
+            self.assertIn(f"/{f['slug']}.html</loc>", s)
+            self.assertNotIn('content="noindex"', P[f["slug"] + ".html"], f["slug"])
+
     def test_compteur_sans_recherche(self):
         self.assertNotIn("q: location.search,", (R / "goatcounter.js").read_text(encoding="utf-8"))
 
