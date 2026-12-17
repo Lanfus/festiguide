@@ -1,31 +1,20 @@
 # Contrôle des données
 
-Écrit par `python src/controle.py` le 15/12/2026. Ne pas modifier à la main.
+Écrit par `python src/controle.py` le 17/12/2026. Ne pas modifier à la main.
 
-172 fiches. Erreurs : 1. Alertes : 19. À suivre : 86.
+172 fiches. Erreurs : 0. Alertes : 3. À suivre : 86.
+
+Liens externes non testés : lancer avec `--liens`.
 
 ## Erreurs à corriger
 
-- **Positive Education Festival** (`positive-education-festival`) : site officiel introuvable (404) : https://positiveeducation.fr
+Rien.
 
 ## À vérifier
 
 - **Fête de l'Humanité** (`fete-de-l-humanite`) : dates confirmées sans source sur le site officiel
 - **Positive Education Festival** (`positive-education-festival`) : dates confirmées sans source sur le site officiel
-- **Festival de Carcassonne** (`festival-de-carcassonne`) : source « Ville de Carcassonne : décision fixant des tarifs du festival 2026 » introuvable (404) : https://www.carcassonne.org/sites/default/files/actes-administratifs-2025-12/D%C3%A9cision%20180.pdf
-- **Au Pont du Rock** (`au-pont-du-rock`) : dates confirmées sans source sur le site officiel
-- **Lokerse Feesten** (`lokerse-feesten`) : source « Actualité officielle : vente du pass combiné 2026 » introuvable (404) : https://www.lokersefeesten.be/en/news/combi-ticket-sales-start-on-saturday-20-december-at-10-a-m ; source « Parkings (site officiel) » introuvable (404) : https://www.lokersefeesten.be/en/information/tickets/parking-tickets
-- **Rio Loco** (`rio-loco`) : source « Office de tourisme de Toulouse : Rio Loco 2026 » introuvable (404) : https://www.toulouse-tourisme.com/en/agenda/rio-loco/
-- **Festival international de Colmar** (`festival-international-de-colmar`) : source « Festival international de Colmar : programme 2026 » introuvable (404) : https://www.festival-colmar.com/fr/billetterie
-- **Marktrock** (`marktrock`) : source « Belga News Agency : retour de Marktrock en 2025 (22–23 août, scène payante et scène gratuite) » introuvable (404) : https://www.belganewsagency.eu/marktrock-festival-returns-to-leuven-after-decade-long-absence
-- **Rise Festival** (`rise-festival`) : source « Office de tourisme des 2 Alpes » introuvable (404) : https://www.les2alpes.com/winter/offers/rise-festival-les-deux-alpes-en-winter-3409488 ; source « Les 2 Alpes : agenda Rise Festival 2026 » introuvable (404) : https://explore.les2alpes.com/en/events/rise-festival
-- **Snowattack** (`snowattack`) : source « Isère Tourisme : Snowattack (édition 2025) » introuvable (404) : https://alpes-isere.com/en/sit/snowattack-5977220
-- **Ecaussysteme** (`ecaussysteme`) : source « Ecaussysteme : annonce de la 25e édition (dates 2027) » introuvable (404) : https://www.ecaussysteme.com/25eme-edition-deja/ ; source « Ecaussysteme : annulation de l'édition 2026 » introuvable (404) : https://www.ecaussysteme.com/annulation/
-- **LaSemo** (`lasemo`) : source « LaSemo : site officiel, line-up 2026 » introuvable (404) : https://www.lasemo.be/line-up-2026/
-- **Festival Django Reinhardt** (`festival-django-reinhardt`) : source « Seine-et-Marne Tourisme (création en 1983) » introuvable (404) : https://www.tourisme-seine-et-marne.fr/en/agenda/6028327-django-reinhardt-festival
-- **Jazz à Junas** (`jazz-a-junas`) : source « Gard Tourisme / office de tourisme du Pays de Sommières, édition 2026 » introuvable (410) : https://www.tourismegard.com/fr/fiche/fete-et-manifestation/festival-jazz-a-junas-junas_TFO7830174/
-- **Kolorz Festival** (`kolorz-festival`) : source « Provence Guide, Vaucluse Provence Attractivité (dates et tarif 2026) » introuvable (404) : https://www.provenceguide.co.uk/festivals-and-events/mont-ventoux/kolorz-festival-summer-edition/provence-6059275-1.html
-- **Werchter Parklife** (`werchter-parklife`) : source « Live Nation (édition 2026, 28 juin 2026) » introuvable (404) : https://www.livenation.be/event/werchter-parklife-2026-werchter-ticket-edp1605915
+- **Electrobeach Music Festival** (`electrobeach`) : pas de site officiel
 
 ## À suivre
 
@@ -47,7 +36,7 @@
 - **Festival de Carcassonne** (`festival-de-carcassonne`) : dates à confirmer
 - **Jazz à Juan** (`jazz-a-juan`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Tomorrowland Belgium** (`tomorrowland-belgium`) : fiche complète à 50 %, manque : Prix relevé, Programmation de l'édition, Accès, Services sur place
-- **Electrobeach Music Festival** (`electrobeach`) : dates à confirmer ; fiche complète à 38 %, manque : Dates confirmées, Prix relevé, Programmation de l'édition, Accès, Services sur place
+- **Electrobeach Music Festival** (`electrobeach`) : dates à confirmer ; fiche complète à 25 %, manque : Dates confirmées, Prix relevé, Programmation de l'édition, Accès, Services sur place, Site officiel
 - **Les Rendez-vous de l'Erdre** (`rendez-vous-de-l-erdre`) : programmation de l'édition 2026, la prochaine n'est pas annoncée ; tarifs 2027 pas encore relevés
 - **Calvi on the Rocks** (`calvi-on-the-rocks`) : dates à confirmer ; programmation de l'édition 2024, la prochaine n'est pas annoncée ; fiche complète à 50 %, manque : Dates confirmées, Prix relevé, Programmation de l'édition, Services sur place
 - **Nice Jazz Festival** (`nice-jazz-festival`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
