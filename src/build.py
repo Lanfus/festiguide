@@ -826,6 +826,15 @@ def make_desc(f):
             break
         infos.pop()
     desc = tete + (" " + phrase if phrase else "")
+    accroche = re.split(r"(?<=[.!?])\s", (f.get("about") or "").strip())[0]
+    # Sans prix ni têtes d'affiche, « À lire : conseils. » ne dit rien au lecteur : la première phrase du
+    # descriptif passe devant quand elle tient (Search Console, 17/11–15/12/2026 : Tomorrowland Belgique,
+    # environ 900 affichages en position 8 à 9 sur « tomorrowland 2027 belgique » / « date tomorrowland 2027 »,
+    # 1 clic ; sa première phrase donne le calendrier officiel des ventes).
+    if not prix and not noms and len(infos) <= 1 and accroche and len(tete) + 1 + len(accroche) <= 160:
+        desc = tete + " " + accroche
+        if len(desc) + 1 + len(phrase) <= 160 and phrase:
+            desc += " " + phrase
     # Têtes d'affiche de l'édition annoncée : après les dates et le prix, avant le descriptif. Autant de noms
     # que la limite de 160 caractères le permet (3 au plus) ; s'il n'y a pas la place pour un seul nom,
     # on retire « conseils » puis « accès », jamais les dates ni le prix.
@@ -843,8 +852,7 @@ def make_desc(f):
         else:
             break
     genres = ", ".join((f.get("genres") or [])[:2])
-    accroche = re.split(r"(?<=[.!?])\s", (f.get("about") or "").strip())[0]
-    complements = [accroche, f"Style : {genres}." if genres else "",
+    complements = [accroche if accroche not in desc else "", f"Style : {genres}." if genres else "",
                    "Dates, lieu, style et lien vers la billetterie officielle.",
                    "Sources citées sur la fiche.", "Site officiel en lien.", "Infos sourcées."]
     for m in complements:
