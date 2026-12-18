@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//FestiGuide//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:rose-festival-20270826@lanfus.github.io
+UID:rose-festival-20270827@lanfus.github.io
 DTSTAMP:20261113T000000Z
-DTSTART;VALUE=DATE:20270826
-DTEND;VALUE=DATE:20270829
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
 SUMMARY:Rose Festival
 LOCATION:MEETT\, parc des expositions de Toulouse\, Aussonne
 DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/rose-festival.html
