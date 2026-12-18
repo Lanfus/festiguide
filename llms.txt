@@ -56,7 +56,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique dans les Pays de la Loire](https://lefestiguide.fr/festivals-musique-pays-de-la-loire.html): 9 festivals
 - [Festivals de musique en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-musique-provence-alpes-cote-d-azur.html): 15 festivals
 - [Festivals de musique en Wallonie](https://lefestiguide.fr/festivals-musique-wallonie.html): 10 festivals
-- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 69 festivals
+- [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 70 festivals
 - [Festivals de musique gratuits](https://lefestiguide.fr/festivals-gratuits.html): 4 festivals
 - [Festivals en mars en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-mars-auvergne-rhone-alpes.html): 5 festivals
 - [Festivals en juin en Île-de-France](https://lefestiguide.fr/festivals-juin-ile-de-france.html): 6 festivals
@@ -131,6 +131,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Le Jardin du Michel](https://lefestiguide.fr/le-jardin-du-michel.html): Toul, 28 – 30 mai 2027
 - [Durbuy Rock Festival](https://lefestiguide.fr/durbuy-rock-festival.html): Bomal-sur-Ourthe (Durbuy), 28 – 29 mai 2027
 - [SDM au Stade de France](https://lefestiguide.fr/sdm-stade-de-france-2027.html): Saint-Denis, 29 et 30 mai 2027
+- [Festival de Saint-Denis](https://lefestiguide.fr/festival-de-saint-denis.html): Saint-Denis, 3 – 26 juin 2027
 - [We Love Green](https://lefestiguide.fr/we-love-green.html): Paris (Bois de Vincennes), 4 – 6 juin 2027
 - [Rio Loco](https://lefestiguide.fr/rio-loco.html): Toulouse, 9 – 13 juin 2027
 - [Marsatac](https://lefestiguide.fr/marsatac.html): Marseille (Bouches-du-Rhône), 10 – 13 juin 2027
@@ -158,7 +159,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Solidays](https://lefestiguide.fr/solidays.html): Paris (Hippodrome de Longchamp), Juin 2027 (dates à confirmer)
 - [Les Nuits de Fourvière](https://lefestiguide.fr/nuits-de-fourviere.html): Lyon (Rhône), Juin – juillet 2027 (dates à confirmer)
 - [Les Siestes Électroniques](https://lefestiguide.fr/les-siestes-electroniques.html): Toulouse (Haute-Garonne), Fin juin 2027 (dates à confirmer)
-- [Festival de Saint-Denis](https://lefestiguide.fr/festival-de-saint-denis.html): Saint-Denis, À confirmer
 - [Musiques Métisses](https://lefestiguide.fr/musiques-metisses.html): Angoulême, À confirmer
 - [Paris Jazz Festival](https://lefestiguide.fr/paris-jazz-festival.html): Paris, À confirmer
 - [Les Ardentes](https://lefestiguide.fr/les-ardentes.html): Liège (Rocourt), 1er – 4 juillet 2027

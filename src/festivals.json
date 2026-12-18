@@ -8656,13 +8656,32 @@
   "mois": [
    "juin"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Le site officiel annonce un début le 3 juin 2027 ; la date de fin n'a pas été relevée.",
-  "price_from": null,
-  "price_label": "Voir la billetterie officielle",
+  "dates": "3 – 26 juin 2027",
+  "iso": [
+   "2027-06-03",
+   "2027-06-26"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Programme 2027 affiché sur le site officiel (relevé du 18/12/2026) : premier concert le jeudi 3 juin (Le Messie de Haendel, basilique), dernier le samedi 26 juin (Symphonie n°3 de Mahler). Réservations à partir du mardi 5 janvier 2027 à 11 h.",
+  "price_from": 5.0,
+  "price_label": "De 5 à 70 € selon le concert",
   "prices": [
+   [
+    "Concerts dans la basilique, grande scène",
+    "de 10 à 70 € selon le concert et la catégorie"
+   ],
+   [
+    "Concerts au chœur haut de la basilique",
+    "de 10 à 26 €"
+   ],
+   [
+    "Spectacles jeune public",
+    "de 5 à 10 €"
+   ],
+   [
+    "Lithophonies (8 juin) et Orchestre Démos (14 juin)",
+    "gratuit sur réservation"
+   ],
    [
     "Tarif jeune (moins de 26 ans), toutes catégories",
     "10 € la place (édition 2027)"
@@ -8676,11 +8695,19 @@
     "2,50 €"
    ]
   ],
-  "prices_note": "Édition 2027 : programmation et ouverture des réservations le mardi 5 janvier 2027 à 11 h ; la grille tarifaire 2027 plein tarif n'était pas lisible en ligne au relevé du 11/12/2026 (billetterie officielle, festival-saint-denis.com/billetterie). Seuls les tarifs jeunes et les frais de location ci-dessus y sont affichés. Billets réglés non remboursés.",
+  "prices_note": "Fourchettes de prix 2027 affichées concert par concert sur le site officiel (relevé du 18/12/2026). Réservations à partir du mardi 5 janvier 2027 à 11 h ; la grille tarifaire détaillée est en PDF sur la billetterie officielle. Billets réglés non remboursés.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Haendel, Le Messie : Concert de la Loge, Julien Chauvin (3 juin)",
+   "Cherubini, Requiem : accentus, Orchestre de chambre de Paris, Thomas Hengelbrock (17 juin)",
+   "Bruckner et Tchaïkovski : accentus, Sigvards Klava (19 juin)",
+   "Beethoven, Missa solemnis : Le Cercle de l'Harmonie, Jérémie Rhorer (22 juin)",
+   "Mahler, Symphonie n°3 : Orchestre National de France, Cristian Măcelaru (26 juin)",
+   "Rachmaninov et Strauss : Orchestre philharmonique de Strasbourg, Aziz Shokhakimov (15 juin)",
+   "Ciné-concert Ben-Hur : Quentin Guérillot (12 juin)"
+  ],
+  "lineup_note": "Principaux concerts de l'édition 2027 d'après le programme du site officiel (relevé du 18/12/2026) ; le programme complet compte aussi des concerts au chœur haut de la basilique et des spectacles jeune public.",
   "about": "Festival de musique classique créé en 1969 qui associe concerts et patrimoine : la plupart se jouent à la basilique de Saint-Denis et à la Maison d'éducation de la Légion d'honneur, d'autres au musée Paul-Éluard, à l'église Saint-Denys-de-l'Estrée et dans des lieux de quartier. La programmation s'ouvre aussi au jazz, aux musiques du monde et au jeune public.",
   "access": [
    "Transports en commun : arrêt Basilique de Saint-Denis (sortie centre-ville), juste à côté de la Basilique.",
@@ -8702,6 +8729,10 @@
   "sources": [
    [
     "Site officiel",
+    "https://festival-saint-denis.com/"
+   ],
+   [
+    "Site officiel : programme 2027 (relevé du 18/12/2026)",
     "https://festival-saint-denis.com/"
    ],
    [
@@ -8740,7 +8771,8 @@
     "À propos du festival",
     "https://festival-saint-denis.com/a-propos/"
    ]
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -11206,22 +11238,30 @@
   "status": "Dates annoncées",
   "status_note": "Dates 2027 données par la billetterie et la page Facebook officielles. Concerts de la Vieille Charité les 1er et 2 juillet : 40 € plein tarif, 35 € tarif réduit, 15 € tarif jeune (billetterie officielle).",
   "price_from": 15.0,
-  "price_label": "De 15 à 40 € la soirée à la Vieille Charité",
+  "price_label": "De 15 à 45 € la soirée",
   "prices": [
    [
-    "PASS 3 jours",
-    "110 € : 3 soirées au choix"
+    "Soirées des 1er et 2 juillet, Vieille Charité : plein / réduit / jeune",
+    "40 € / 35 € / 15 €"
    ],
    [
-    "PASS ALL JAZZ",
-    "250 € : tous les concerts (hors soirées du Jazz Club 222)"
+    "Soirées des 7 et 10 juillet, parc Henri-Fabre : plein / réduit / jeune",
+    "45 € / 40 € / 15 €"
+   ],
+   [
+    "PASS 3 jours (soirées au choix)",
+    "110 €"
+   ],
+   [
+    "Early Pass All Jazz, 8 soirées du 30 juin au 10 juillet (offre limitée)",
+    "190 € au lieu de 250 €"
    ],
    [
     "Tarif réduit",
     "étudiants européens, RSA, demandeurs d'emploi, AAH, carte mobilité inclusion, familles nombreuses, Marseille City Pass"
    ]
   ],
-  "prices_note": "Prix des pass relevés dans la FAQ officielle en novembre 2026, hors frais de service : ils peuvent encore être ceux de l'édition 2026. Prix des billets à l'unité sur la billetterie officielle.",
+  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 18/12/2026 (« TARIFS 2027 »). Achat en ligne uniquement, pas de billetterie sur les lieux de concert.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -11606,7 +11646,7 @@
    "2027-07-11"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 annoncées par l'organisateur sur la page d'accueil de son site officiel (« RZ 2027 vindt plaats op 9, 10 & 11 juli », relevé du 11/12/2026), à la fin du remerciement de l'édition 2026. Pas encore de line-up ni de billetterie 2027.",
+  "status_note": "Dates 2027 (9, 10 et 11 juillet) affichées sur la page d'accueil du site officiel. Mise en vente des billets annoncée pour le mardi 22 décembre 2026 à 10 h (relevé du 18/12/2026).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
   "prices": [],
@@ -11614,20 +11654,12 @@
   "last_label": "Édition 2026",
   "last_dates": "10 – 12 juillet 2026",
   "lineup": [
-   "Kraftwerk",
-   "Snow Patrol",
-   "dEUS",
-   "OMD",
-   "Steel Panther",
-   "Clouseau",
-   "Pommelien Thijs",
-   "Kraantje Pappie",
-   "Etienne de Crécy",
-   "Channel Zero",
-   "Sylvie Kreusch",
-   "The Scabs"
+   "Crowded House (vendredi 9 juillet)",
+   "Goldband (vendredi 9 juillet)",
+   "John Fogerty (samedi 10 juillet)",
+   "Bart Peeters (dimanche 11 juillet)"
   ],
-  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
+  "lineup_note": "Premiers noms de l'édition 2027 affichés sur le site officiel, avec leur jour (relevé du 18/12/2026) ; d'autres noms sont annoncés.",
   "about": "Festival de rock et de pop de trois jours, à Zottegem en Flandre-Orientale. Il se tient au complexe sportif des Bevegemse Vijvers, avec une grande scène et une scène dance, un camping et une zone de restauration.",
   "access": [
    "En train : la gare SNCB de Zottegem est à 15 minutes à pied du site ; pas de trains supplémentaires, horaires habituels",
@@ -11646,7 +11678,7 @@
   "official": "https://www.rock-zottegem.be/",
   "sources": [
    [
-    "Site officiel : RZ 2027 les 9, 10 et 11 juillet",
+    "Site officiel : dates, premiers noms et billetterie 2027 (relevé du 18/12/2026)",
     "https://rock-zottegem.be/"
    ],
    [
@@ -11672,7 +11704,7 @@
    50.8642,
    3.8103
   ],
-  "lineup_edition": "2026",
+  "lineup_edition": "2027",
   "liens": [
    [
     "Infos pratiques (édition 2026)",
@@ -14288,8 +14320,8 @@
     "https://www.brusselstimes.com/1716160/marktrock-leuven-does-not-return-despite-2025-success"
    ],
    [
-    "Belga News Agency : retour de Marktrock en 2025 (22–23 août, scène payante et scène gratuite)",
-    "https://www.belganewsagency.eu/marktrock-festival-returns-to-leuven-after-decade-long-absence"
+    "Belga News Agency : retour de Marktrock en 2025 (22–23 août, scène payante et scène gratuite) (copie archivée)",
+    "https://web.archive.org/web/20260114123719/https://www.belganewsagency.eu/marktrock-festival-returns-to-leuven-after-decade-long-absence"
    ],
    [
     "Brussels Times / Belga : bilan de l'édition 2025 (24/08/2025)",
@@ -14729,8 +14761,8 @@
   "official": "https://www.rise-festival.com/",
   "sources": [
    [
-    "Office de tourisme des 2 Alpes",
-    "https://www.les2alpes.com/winter/offers/rise-festival-les-deux-alpes-en-winter-3409488"
+    "Office de tourisme des 2 Alpes (copie archivée)",
+    "https://web.archive.org/web/20260816165840/https://www.les2alpes.com/winter/offers/rise-festival-les-deux-alpes-en-winter-3409488/"
    ],
    [
     "Fiche Music Festival Wizard (non officiel)",
@@ -14749,8 +14781,8 @@
     "https://www.rise-festival.com/getting-here"
    ],
    [
-    "Les 2 Alpes : agenda Rise Festival 2026",
-    "https://explore.les2alpes.com/en/events/rise-festival"
+    "Les 2 Alpes : agenda Rise Festival 2026 (copie archivée)",
+    "https://web.archive.org/web/20251210024938/https://explore.les2alpes.com/en/events/rise-festival"
    ]
   ],
   "visiteurs": null,
@@ -17615,8 +17647,8 @@
     "https://www.ecaussysteme.com/billetterie/"
    ],
    [
-    "Ecaussysteme : annulation de l'édition 2026",
-    "https://www.ecaussysteme.com/annulation/"
+    "Ecaussysteme : annulation de l'édition 2026 (copie archivée)",
+    "https://web.archive.org/web/20260813023757/https://www.ecaussysteme.com/annulation/"
    ],
    [
     "Ecaussysteme : Jean-Louis Aubert en 2027 (25/11/2026)",
@@ -18434,8 +18466,8 @@
     "https://www.lasemo.be/"
    ],
    [
-    "LaSemo : site officiel, line-up 2026",
-    "https://www.lasemo.be/line-up-2026/"
+    "LaSemo : site officiel, line-up 2026 (copie archivée)",
+    "https://web.archive.org/web/20260612104353/https://www.lasemo.be/line-up-2026/"
    ],
    [
     "LaSemo : campings et navette depuis la gare",
@@ -19563,7 +19595,7 @@
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non annoncées au 11/12/2026 (aucune édition 2027 en vente sur la page Shotgun de l'organisateur). L'édition d'été 2026 s'est tenue les 25 et 26 juillet 2026 à l'Hôtel-Dieu (billetterie officielle Shotgun et Vaucluse Provence Attractivité, office de tourisme du département).",
+  "status_note": "Le site officiel annonce cinq rendez-vous en 2027 (relevé du 18/12/2026) : trois soirées Kolorz Kabaret (16 janvier, 6 mars, 24 avril), une soirée au Grand Rendez-vous des Vins AOC Ventoux à l'Hôtel-Dieu le samedi 24 juillet et un évènement au théâtre antique de Vaison-la-Romaine le samedi 19 juin. Pas encore d'édition d'été sur deux jours annoncée comme en 2026 (25 et 26 juillet 2026 à l'Hôtel-Dieu).",
   "price_from": 19.8,
   "price_label": "dès 19,80 € (tarif 2026)",
   "prices": [
@@ -19597,12 +19629,16 @@
   "official": "https://shotgun.live/fr/venues/kolorz-festival",
   "sources": [
    [
+    "Site officiel : calendrier 2027 (relevé du 18/12/2026)",
+    "https://www.kolorzfestival.fr/"
+   ],
+   [
     "Billetterie officielle Shotgun, édition d'été 2026",
     "https://shotgun.live/fr/festivals/kolorz-festival-summer-edition-2026"
    ],
    [
-    "Provence Guide, Vaucluse Provence Attractivité (dates et tarif 2026)",
-    "https://www.provenceguide.co.uk/festivals-and-events/mont-ventoux/kolorz-festival-summer-edition/provence-6059275-1.html"
+    "Provence Guide, Vaucluse Provence Attractivité (dates et tarif 2026) (copie archivée)",
+    "https://web.archive.org/web/20260718023843/https://www.provenceguide.co.uk/festivals-and-events/mont-ventoux/kolorz-festival-summer-edition/provence-6059275-1.html"
    ],
    [
     "L'Écho du mardi, 17/07/2023 (édition d'été, deux scènes)",
