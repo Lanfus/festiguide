@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-de-saint-denis-20270603@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270627
+SUMMARY:Festival de Saint-Denis
+LOCATION:Basilique de Saint-Denis
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/festival-de-saint-denis.html
+URL:https://festival-saint-denis.com/
+END:VEVENT
+END:VCALENDAR
