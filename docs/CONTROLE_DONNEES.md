@@ -2,7 +2,9 @@
 
 Écrit par `python src/controle.py` le 18/12/2026. Ne pas modifier à la main.
 
-172 fiches. Erreurs : 0. Alertes : 13. À suivre : 83.
+172 fiches. Erreurs : 0. Alertes : 3. À suivre : 82.
+
+Liens externes non testés : lancer avec `--liens`.
 
 ## Erreurs à corriger
 
@@ -12,16 +14,7 @@ Rien.
 
 - **Fête de l'Humanité** (`fete-de-l-humanite`) : dates confirmées sans source sur le site officiel
 - **Positive Education Festival** (`positive-education-festival`) : dates confirmées sans source sur le site officiel
-- **Festival de Carcassonne** (`festival-de-carcassonne`) : source « Ville de Carcassonne : décision fixant des tarifs du festival 2026 » introuvable (404) : https://www.carcassonne.org/sites/default/files/actes-administratifs-2025-12/D%C3%A9cision%20180.pdf
 - **Electrobeach Music Festival** (`electrobeach`) : pas de site officiel
-- **Lokerse Feesten** (`lokerse-feesten`) : source « Actualité officielle : vente du pass combiné 2026 » introuvable (404) : https://www.lokersefeesten.be/en/news/combi-ticket-sales-start-on-saturday-20-december-at-10-a-m ; source « Parkings (site officiel) » introuvable (404) : https://www.lokersefeesten.be/en/information/tickets/parking-tickets
-- **Rio Loco** (`rio-loco`) : source « Office de tourisme de Toulouse : Rio Loco 2026 » introuvable (404) : https://www.toulouse-tourisme.com/en/agenda/rio-loco/
-- **Festival international de Colmar** (`festival-international-de-colmar`) : source « Festival international de Colmar : programme 2026 » introuvable (404) : https://www.festival-colmar.com/fr/billetterie
-- **Snowattack** (`snowattack`) : source « Isère Tourisme : Snowattack (édition 2025) » introuvable (404) : https://alpes-isere.com/en/sit/snowattack-5977220
-- **Ecaussysteme** (`ecaussysteme`) : source « Ecaussysteme : annonce de la 25e édition (dates 2027) » introuvable (404) : https://www.ecaussysteme.com/25eme-edition-deja/
-- **Festival Django Reinhardt** (`festival-django-reinhardt`) : source « Seine-et-Marne Tourisme (création en 1983) » introuvable (404) : https://www.tourisme-seine-et-marne.fr/en/agenda/6028327-django-reinhardt-festival
-- **Jazz à Junas** (`jazz-a-junas`) : source « Gard Tourisme / office de tourisme du Pays de Sommières, édition 2026 » introuvable (410) : https://www.tourismegard.com/fr/fiche/fete-et-manifestation/festival-jazz-a-junas-junas_TFO7830174/
-- **Werchter Parklife** (`werchter-parklife`) : source « Live Nation (édition 2026, 28 juin 2026) » introuvable (404) : https://www.livenation.be/event/werchter-parklife-2026-werchter-ticket-edp1605915
 
 ## À suivre
 
@@ -68,7 +61,6 @@ Rien.
 - **Sons d'Hiver** (`sons-d-hiver`) : pas de position : absent de la carte
 - **Marktrock** (`marktrock`) : dates à confirmer ; fiche complète à 38 %, manque : Dates confirmées, Prix relevé, Programmation de l'édition, Accès, Services sur place
 - **Paradise City** (`paradise-city`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
-- **Rose Festival** (`rose-festival`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Décibulles** (`decibulles`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Crammerock** (`crammerock`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Reggae Geel** (`reggae-geel`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée

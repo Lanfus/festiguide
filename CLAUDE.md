@@ -166,6 +166,8 @@ Les fiches ajoutées ont peu de prix, d'accès et de conseils (`prices`, `access
 
 ## État au 13 novembre 2026
 
+18/12/2026 (brief) : Rose Festival tranché : 27–29 août 2027 (site officiel, accueil et page Line-up), 12 premiers noms 2027. Carcassonne : concerts du IN publiés du 1er au 28 juillet 2027, toujours sans début/fin officiels. Dub Inc a annulé tous ses concerts 2027 (TL7, Tendance Ouest) : retiré de Beauregard et Terres du Son (Le Chien à Plumes garde sa liste 2026).
+
 14/12/2026 (brief) : 139 festivals sur 171 ont des dates confirmées (La Roque-d'Anthéron 9 juillet – 13 août 2027, compte Facebook/Instagram officiel, pas encore sur festival-piano.com ; Jazz à Junas 21–24 juillet 2027, page officielle jazzajunas.fr/festival-jazz-a-junas/ ; MaMA 13–15 octobre 2027, page Facebook officielle du festival lue via extrait de recherche ; à relire sur le site officiel). Lot vérifié sans changement : Jazz in Marciac, Carcassonne (8 concerts annoncés du 8 au 27 juillet, début/fin non publiés), Patrimonio, Dream Nation, Solidays ; Cactus, Colmar, Gaume Jazz, Printemps de Bourges, We Love Green reconfirmés. Les Déferlantes : 9–11 juillet 2027 au Barcarès (Jardins du Lydia) confirmé par le site officiel ; la fiche était déjà correcte (ville, `geo`, département 66), l'alerte « Argelès-sur-Mer » du brief était une erreur. Rose Festival : 27–29 (accueil) contre 26–28 (billetterie), toujours contradictoire.
 
 12/12/2026 (fusion) : PR des concerts fusionnée avec les fiches complétées. Pour 13 fiches remplies des deux côtés, la version la plus détaillée (jours des artistes, notes par édition) a été gardée et les sources réunies. Auvers-sur-Oise : 25 mars d'après la page française du site officiel, 26 mars sur la page anglaise.
