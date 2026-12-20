@@ -2,7 +2,7 @@
 
 Écrit par `python src/controle.py` le 20/12/2026. Ne pas modifier à la main.
 
-172 fiches. Erreurs : 0. Alertes : 14. À suivre : 82.
+172 fiches. Erreurs : 0. Alertes : 14. À suivre : 81.
 
 ## Erreurs à corriger
 
@@ -51,7 +51,6 @@ Rien.
 - **Fête de la Musique** (`fete-de-la-musique`) : tarifs 2027 pas encore relevés ; pas de position : absent de la carte ; fiche complète à 50 %, manque : Lieu précis, Programmation de l'édition, Accès, Services sur place
 - **Chorégies d'Orange** (`choregies-d-orange`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Jazz à la Villette** (`jazz-a-la-villette`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
-- **Festival Radio France Occitanie Montpellier** (`festival-radio-france-montpellier`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Family Piknik** (`family-piknik`) : dates à confirmer
 - **Festival d'Ambronay** (`festival-d-ambronay`) : dates à confirmer
 - **Festival Berlioz** (`festival-berlioz`) : dates à confirmer

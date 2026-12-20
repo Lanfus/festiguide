@@ -496,7 +496,7 @@
   "lineup": [
    "Yann Tiersen",
    "Agnès Obel",
-   "Grande Parade des Nations Celtes (2 août)",
+   "Grande Parade des Nations Celtes (dimanche 1er août, 10 h)",
    "Championnat National des Bagadoù",
    "Nuits Interceltiques",
    "Fest-noz quotidiens"
@@ -517,6 +517,10 @@
   ],
   "official": "https://www.festival-interceltique.bzh",
   "sources": [
+   [
+    "Site officiel : dates à retenir 2027 (relevé du 20/12/2026)",
+    "https://www.festival-interceltique.bzh/programmation-2027/"
+   ],
    [
     "Tourisme Lorient Bretagne Sud : édition 2027",
     "https://www.lorientbretagnesudtourisme.fr/fr/fiche/festival-interceltique-de-lorient-lorient_TFOYFESTIVALINTERCELTIQUEFESTIVALINTERCELTIQUEINGENIE/"
@@ -9295,6 +9299,10 @@
   "price_label": "Voir la billetterie officielle",
   "prices": [
    [
+    "Herbie Hancock, 13 juillet 2027, Opéra Berlioz (prévente)",
+    "de 20 à 110 €, hors formule « 3 concerts et + »"
+   ],
+   [
     "Moins de 28 ans : 3 concerts (2026)",
     "21 €"
    ],
@@ -9303,24 +9311,13 @@
     "15 % de réduction"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 relevés sur le site officiel le 11/12/2026. Tarifs 2027 non publiés.",
+  "prices_note": "Prix du concert d'Herbie Hancock (édition 2027) relevé sur le site officiel le 20/12/2026, en prévente. Les autres lignes sont les formules de l'édition 2026 (relevé du 11/12/2026) ; les tarifs 2027 complets ne sont pas encore publiés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Renaud Capuçon",
-   "Hilary Hahn",
-   "Mikhaïl Pletnev",
-   "Iván Fischer",
-   "Matthias Goerne",
-   "Marie-Nicole Lemieux",
-   "Bertrand Chamayou",
-   "Bill Frisell",
-   "Kenny Garrett",
-   "Camille",
-   "Vanessa Wagner",
-   "Orchestre National de France"
+   "Herbie Hancock (mardi 13 juillet 2027, Opéra Berlioz)"
   ],
-  "lineup_note": "Aucun artiste 2027 relevé. Noms de l'édition 2026, d'après le site officiel (11/12/2026).",
+  "lineup_note": "Premier concert de l'édition 2027 annoncé sur le site officiel, en prévente (relevé du 20/12/2026). Une deuxième date doit être dévoilée prochainement.",
   "about": "Festival de musique classique et de jazz à Montpellier, organisé en juillet. Il propose une centaine de concerts dans une cinquantaine de lieux, à Montpellier et dans les 30 communes de la Métropole.",
   "access": [
    "Le festival se tient dans une cinquantaine de lieux de Montpellier et de sa métropole : vérifie l'adresse de chaque concert sur la page Lieux du site officiel.",
@@ -9337,6 +9334,10 @@
   ],
   "official": "https://lefestival.eu/",
   "sources": [
+   [
+    "Site officiel : édition 2027 et préventes (relevé du 20/12/2026)",
+    "https://lefestival.eu/"
+   ],
    [
     "Festival Radio France Montpellier : site officiel",
     "https://lefestival.eu/"
@@ -9372,7 +9373,7 @@
    43.61,
    3.8742
   ],
-  "lineup_edition": "2026",
+  "lineup_edition": "2027",
   "liens": [
    [
     "Billetterie officielle",
@@ -11282,6 +11283,10 @@
     "190 € au lieu de 250 €"
    ],
    [
+    "Billet solidaire Solijazz (pour les structures du champ social, médico-social ou d'insertion)",
+    "1 €"
+   ],
+   [
     "Tarif réduit",
     "étudiants européens, RSA, demandeurs d'emploi, AAH, carte mobilité inclusion, familles nombreuses, Marseille City Pass"
    ]
@@ -11758,7 +11763,7 @@
   "dates": "À confirmer",
   "iso": null,
   "status": "Dates à confirmer",
-  "status_note": "Dates 2027 pas encore confirmées par l'organisateur : l'édition 2026 s'est tenue du 20 au 27 juillet.",
+  "status_note": "Le site officiel annonce la fin des Nuits de la Guitare après 37 ans, et la naissance d'un nouveau festival, « Les Nuits de Patrimonio », au théâtre de verdure de Patrimonio en juillet 2027 : nouvelle équipe, format différent, dates pas encore publiées (relevé du 20/12/2026). L'édition 2026 des Nuits de la Guitare s'est tenue du 20 au 27 juillet.",
   "price_from": 37.0,
   "price_label": "dès 37 € la soirée (2026)",
   "prices": [
@@ -11807,6 +11812,10 @@
   ],
   "official": "https://www.festival-guitare-patrimonio.com/",
   "sources": [
+   [
+    "Site officiel : fin des Nuits de la Guitare et annonce des Nuits de Patrimonio (relevé du 20/12/2026)",
+    "https://www.festival-guitare-patrimonio.com/"
+   ],
    [
     "Site officiel",
     "https://www.festival-guitare-patrimonio.com/"
@@ -18768,7 +18777,7 @@
     "gratuit"
    ]
   ],
-  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026). Le pass camping ne donne pas accès au festival. Billets ni remboursables ni échangeables ; accompagnant gratuit pour les personnes en situation de handicap (FAQ officielle).",
+  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026). Le pass camping ne donne pas accès au festival. Billets ni remboursables ni échangeables ; accompagnant gratuit pour les personnes en situation de handicap (FAQ officielle). Au 20/12/2026, le site officiel indique « Vague 1 sold out » : la première vague de billets est épuisée, une liste d'attente est ouverte.",
   "last_label": "Édition 2026",
   "last_dates": "10 – 12 juillet 2026",
   "lineup": [
