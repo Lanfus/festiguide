@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Génère le site FestiGuide à partir de festivals.json."""
-import hashlib, html, json, re, shutil, sys, unicodedata
+import hashlib, html, json, re, shutil, sys, unicodedata, urllib.parse
 from collections import Counter
 from pathlib import Path
 
@@ -1432,9 +1432,17 @@ def build(fests):
         liens = f.get("liens") or []
         plans = [(t, u) for t, u in liens if norm(t).startswith("plan")]
         autres = [(t, u) for t, u in liens if not norm(t).startswith("plan")]
+        def plan_type(u):  # type du fichier officiel, d'après l'adresse : le bouton l'annonce
+            ext = urllib.parse.urlparse(u).path.lower().rsplit(".", 1)[-1]
+            return "PDF" if ext == "pdf" else "image" if ext in ("jpg", "jpeg", "png", "webp", "gif", "svg") else "page web"
         plan_html = ('<p class="plan-links">' + "".join(
-            f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}{esc(t)}{EXT}</a>'
-            for t, u in plans) + '</p><p class="small">Plan publié par le festival, sur son site officiel : il peut changer d\'une édition à l\'autre.</p>') if plans \
+            f'<a class="btn ghost" href="{esc(u)}" target="_blank" rel="noopener" data-goatcounter-click="plan-{f["slug"]}">{ic("map")}<span>{esc(t)}<span class="plan-type"> · {plan_type(u)}</span></span>{EXT}</a>'
+            for t, u in plans) + '</p><p class="small">Plan publié par le festival, sur son site officiel : il peut changer d\'une édition à l\'autre.</p>'
+            '<details class="plan-save"><summary>Garder le plan sur son téléphone ou son ordinateur</summary><ul>'
+            '<li><strong>iPhone</strong> : ouvrez le plan, puis touchez Partager et « Enregistrer l\'image » (pour un PDF : « Enregistrer dans Fichiers »).</li>'
+            '<li><strong>Android</strong> : ouvrez le plan, puis appui long sur l\'image et « Télécharger l\'image » (pour un PDF : menu à trois points, puis « Télécharger »).</li>'
+            '<li><strong>Ordinateur</strong> : ouvrez le plan, puis clic droit et « Enregistrer sous ».</li>'
+            '</ul><p class="small">Le fichier reste sur le site du festival : FestiGuide n\'en garde pas de copie.</p></details>') if plans \
             else ('' if f.get("type") == "concert" else '<p class="small">Pas de plan trouvé sur le site officiel pour l\'instant : il paraît en général quelques semaines avant l\'édition.</p>')
         utiles = ('<h3 class="utiles">Pages utiles' + ('' if f.get("type") == "concert" else ' du festival') + '</h3><ul class="src">' + "".join(
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in autres) + '</ul>') if autres else ""
@@ -2260,6 +2268,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .map{width:100%;height:340px;border:0;border-radius:6px;background:var(--doux);display:block}
 .map-wrap{width:100%}
 .plan-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
+.plan-type{font-weight:400;color:var(--muted)}
+.plan-save{margin:10px 0 0}.plan-save summary{cursor:pointer;font-weight:500;padding:6px 0}.plan-save ul{margin:6px 0 8px;padding-left:20px}.plan-save li{margin:4px 0}
 h3.utiles{font-size:1rem;font-weight:600;margin:20px 0 6px}
 .map-ph-title{margin:0 0 8px;font-weight:600;font-size:1rem}
 .map-ph .small{max-width:560px;margin:0 auto 16px}
