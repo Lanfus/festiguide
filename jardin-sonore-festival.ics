@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jardin-sonore-festival-20270708@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270711
+SUMMARY:Jardin Sonore Festival
+LOCATION:Domaine de Fontblanche\, Vitrolles
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/jardin-sonore-festival.html
+URL:https://jardinsonorefestival.com/
+END:VEVENT
+END:VCALENDAR

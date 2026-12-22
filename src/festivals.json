@@ -21271,5 +21271,251 @@
    44.4565,
    1.439
   ]
+ },
+ {
+  "short": "",
+  "region": "Occitanie",
+  "venue": "Cap Découverte, 81450 Le Garric",
+  "maps_q": "Cap Découverte Le Garric",
+  "genres": [
+   "Metal",
+   "Punk",
+   "Rock"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "29 – 31 juillet 2027",
+  "iso": [
+   "2027-07-29",
+   "2027-07-31"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "14e édition annoncée sur le site officiel : soirée warm-up au camping le jeudi 29 juillet, puis deux jours de festival le vendredi 30 et le samedi 31 juillet 2027 à Cap Découverte (relevé du 22/12/2026). Billetterie 2027 ouverte sur Weezevent. Format resserré par rapport à 2026 (30 juillet – 2 août).",
+  "price_from": 95,
+  "price_label": "95 € le pass 2 jours, camping inclus (2027)",
+  "prices": [
+   [
+    "Pass 2 jours (vendredi et samedi), camping et parking inclus",
+    "95 € + frais de location"
+   ],
+   [
+    "Pass warm-up du jeudi 29 juillet (concerts et camping dès le jeudi)",
+    "15 € + frais de location"
+   ],
+   [
+    "Pass 1 jour",
+    "à venir"
+   ],
+   [
+    "Moins de 16 ans, accompagnés d'un adulte",
+    "gratuit"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 relevés le 22/12/2026 sur les pages Billetterie et Infos pratiques du site officiel. Le site annonce un tarif unique de 95 € pour le pass 2 jours, quel que soit le moment de l'achat. Pass 1 jour pas encore en vente.",
+  "last_label": "Édition 2026",
+  "last_dates": "30 juillet – 2 août 2026",
+  "lineup": [
+   "Enhancer",
+   "Get The Shot",
+   "Ten 56",
+   "The Casualties",
+   "Ratsalad",
+   "Pest Control",
+   "Aurore",
+   "Chaser"
+  ],
+  "lineup_note": "Premiers groupes de l'édition 2027, dans l'ordre de la page Programmation du site officiel (relevé du 22/12/2026), sans les jours. D'autres noms suivront.",
+  "about": "Festival associatif et indépendant de musiques extrêmes (punk rock, hardcore, metal) porté par Pollux Asso, sur l'ancien site minier de Cap Découverte, entre Albi et Carmaux. Pour sa 14e édition, il revient à un format à taille humaine : deux jours de concerts sur deux scènes à l'ombre sous les halles, précédés d'une soirée warm-up au camping.",
+  "access": [
+   "Cap Découverte, 81450 Le Garric : par la N88, sortie Cap Découverte, environ 45 minutes de Rodez, 1 h 15 de Toulouse et 3 heures de Bordeaux",
+   "En train : gare de Carmaux à 6 km, gares d'Albi-Ville et Albi-Madeleine à 12 km ; aucune navette organisée par le festival",
+   "À vélo ou à pied : piste cyclable de l'Échappée Verte, environ 20 minutes depuis Carmaux et une heure depuis Albi-Madeleine",
+   "Parkings inclus dans le billet (camping, vans et véhicules aménagés, P1 pour repartir le soir, parking PMR près du site) ; poids lourds de plus de 3,5 t interdits"
+  ],
+  "tips": [
+   "Camping inclus selon les jours du pass, avec sanitaires et douches gratuits ; feux, barbecues et réchauds à gaz interdits",
+   "Paiement uniquement en cashless sur les bars et la restauration du festival, à recharger en ligne ou sur l'appli officielle",
+   "Bracelet à retirer à la billetterie (Maison de la Musique de Cap Découverte) avant le camping : le billet sur smartphone suffit",
+   "Autorisation parentale obligatoire pour tout mineur ; achat d'alcool interdit aux 16-18 ans",
+   "Revente uniquement sur TicketSwap ; pas de billets à la Fnac ni chez Ticketmaster cette année",
+   "Casques et bouchons d'oreilles gratuits à l'espace de la Fête Sûre et Responsable"
+  ],
+  "official": "https://xtremefest.fr/",
+  "sources": [
+   [
+    "Xtreme Fest : site officiel (14e édition, nouveautés 2027, premiers groupes)",
+    "https://xtremefest.fr/"
+   ],
+   [
+    "Xtreme Fest : infos pratiques (dates 29–31 juillet 2027, accès, camping, tarifs)",
+    "https://xtremefest.fr/infos-pratiques/"
+   ],
+   [
+    "Xtreme Fest : billetterie (tarifs 2027)",
+    "https://xtremefest.fr/billetterie/"
+   ],
+   [
+    "Xtreme Fest : programmation 2027",
+    "https://xtremefest.fr/programmation/"
+   ],
+   [
+    "Billetterie officielle Weezevent : Xtreme Fest #14",
+    "https://my.weezevent.com/xtreme-fest-14"
+   ],
+   [
+    "Hard Force : première annonce de l'édition 2027 et ouverture de la billetterie",
+    "https://hardforce.com/actu/47381/xtreme-fest-2027-premiere-annonce-ouverture-billetterie"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "xtreme-fest",
+  "name": "Xtreme Fest",
+  "city": "Le Garric (Tarn)",
+  "country": "France",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://xtremefest.fr/infos-pratiques/"
+   ],
+   [
+    "Billetterie et conditions",
+    "https://xtremefest.fr/billetterie/"
+   ],
+   [
+    "La Fête Sûre et Responsable",
+    "https://xtremefest.fr/la-fete-sure-et-responsable/"
+   ],
+   [
+    "Appli officielle",
+    "https://xtremefest.fr/app/"
+   ]
+  ],
+  "geo": [
+   44.0029,
+   2.1711
+  ],
+  "lineup_edition": "2027"
+ },
+ {
+  "short": "",
+  "region": "Provence-Alpes-Côte d'Azur",
+  "venue": "Domaine de Fontblanche, Vitrolles",
+  "maps_q": "Domaine de Fontblanche Vitrolles",
+  "genres": [
+   "Pop",
+   "Rock",
+   "Chanson",
+   "Indie"
+  ],
+  "type": "plein-air",
+  "mois": [
+   "juillet"
+  ],
+  "dates": "8 – 10 juillet 2027",
+  "iso": [
+   "2027-07-08",
+   "2027-07-10"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "10e édition du jeudi 8 au samedi 10 juillet 2027 au Domaine de Fontblanche, d'après la page d'accueil du site officiel (relevé du 22/12/2026). Billetterie 2027 ouverte.",
+  "price_from": 55,
+  "price_label": "dès 55 € / jour (tarif normal 2027)",
+  "prices": [
+   [
+    "Billet jeudi 8 juillet (pelouse debout)",
+    "55 €"
+   ],
+   [
+    "Billet vendredi 9 juillet (pelouse debout)",
+    "57 € ; 49 € au tarif réduit « Otaké »"
+   ],
+   [
+    "Billet samedi 10 juillet (pelouse debout)",
+    "55 € ; 47 € au tarif réduit « Otaké »"
+   ],
+   [
+    "Pass 2 jours au choix (pelouse debout)",
+    "99 € ; 88 € au tarif réduit « Otaké »"
+   ],
+   [
+    "Pass 3 jours (pelouse debout)",
+    "150 € ; 130 € au tarif réduit « Otaké »"
+   ]
+  ],
+  "prices_note": "Tarifs de l'édition 2027 affichés « à partir de » sur la page d'accueil du site officiel (relevé du 22/12/2026). Selon MusiqueAlliance (20/12/2026), ce sont des tarifs de lancement et le tarif « Otaké » est un tarif réduit, notamment pour les étudiants, demandeurs d'emploi et bénéficiaires du RSA, sur justificatif. Billets VIP et PMR / PSH en vente, prix non relevés.",
+  "last_label": "Édition 2026",
+  "last_dates": "",
+  "lineup": [
+   "Christophe Maé (jeudi 8 juillet)",
+   "IDLES (vendredi 9 juillet)",
+   "Feu! Chatterton (samedi 10 juillet)",
+   "Cat Power (samedi 10 juillet)"
+  ],
+  "lineup_note": "Quatre premiers noms de l'édition 2027 avec leur jour, d'après la page d'accueil du site officiel (relevé du 22/12/2026). D'autres artistes suivront.",
+  "about": "Festival de plein air dans le parc ombragé du Domaine de Fontblanche à Vitrolles, à quelques kilomètres de Marseille et d'Aix-en-Provence. Trois soirées de juillet qui mêlent têtes d'affiche de la pop et du rock et artistes à découvrir ; la 10e édition a lieu en 2027.",
+  "access": [
+   "Domaine de Fontblanche à Vitrolles, à quelques kilomètres de Marseille et d'Aix-en-Provence ; plan d'accès et entrées détaillés dans les infos pratiques du site officiel"
+  ],
+  "tips": [
+   "Acheter uniquement sur la billetterie officielle : le festival met en garde contre les faux billets et la revente sur Viagogo et StubHub",
+   "Achat limité à 6 billets par catégorie ; assurance annulation proposée lors de l'achat",
+   "Accueil des personnes en situation de handicap : billets PMR / PSH dédiés et infos sur la page Accessibilité",
+   "Consigne et liste des objets interdits ou autorisés à lire avant de venir"
+  ],
+  "official": "https://jardinsonorefestival.com/",
+  "sources": [
+   [
+    "Jardin Sonore Festival : site officiel (dates, premiers noms et tarifs 2027)",
+    "https://jardinsonorefestival.com/"
+   ],
+   [
+    "Jardin Sonore Festival : infos pratiques",
+    "https://jardinsonorefestival.com/infos-pratiques/"
+   ],
+   [
+    "Jardin Sonore Festival : billet du vendredi 9 juillet (conditions d'achat)",
+    "https://jardinsonorefestival.com/billetterie/j2-vendredi-09-07/"
+   ],
+   [
+    "MusiqueAlliance : Jardin Sonore 2027, 4 premiers noms et tarifs des pass (20/12/2026)",
+    "https://www.musiquealliance.fr/34381-jardin-sonore-festival-2027-vitrolles-christophe-mae-idles-cat-power.html"
+   ],
+   [
+    "Fréquence Sud : le programme 2027 se dévoile",
+    "https://www.frequence-sud.fr/art-54842-festival_jardin_sonore_2027__le_programme_se_devoile_vitrolles"
+   ]
+  ],
+  "visiteurs": null,
+  "visiteurs_note": "",
+  "slug": "jardin-sonore-festival",
+  "name": "Jardin Sonore Festival",
+  "city": "Vitrolles (Bouches-du-Rhône)",
+  "country": "France",
+  "liens": [
+   [
+    "Infos pratiques",
+    "https://jardinsonorefestival.com/infos-pratiques/"
+   ],
+   [
+    "Accès au festival",
+    "https://jardinsonorefestival.com/infos-pratiques/#acces"
+   ],
+   [
+    "Accessibilité",
+    "https://jardinsonorefestival.com/infos-pratiques/#accessibilite"
+   ],
+   [
+    "Billetterie",
+    "https://jardinsonorefestival.com/billetterie/"
+   ]
+  ],
+  "geo": [
+   43.4509,
+   5.2656
+  ],
+  "lineup_edition": "2027"
  }
 ]
