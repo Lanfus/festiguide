@@ -8,7 +8,8 @@ OPT = {"short": "", "region": None, "venue": None, "maps_q": None, "genres": [],
        "iso": None, "status": "Dates à confirmer", "status_note": "", "price_from": None,
        "price_label": "Tarifs non publiés", "prices": [], "prices_note": "", "last_label": "",
        "last_dates": "", "lineup": [], "lineup_note": "", "about": "", "access": [], "tips": [],
-       "official": "", "sources": [], "liens": [], "visiteurs": None, "visiteurs_note": "", "geo": None, "nom_seo": "", "lineup_edition": "", "type": None}
+       "official": "", "sources": [], "liens": [], "visiteurs": None, "visiteurs_note": "", "geo": None, "nom_seo": "", "lineup_edition": "", "type": None,
+       "releves": None, "exemples": [], "exemples_note": ""}
 TYPES = ["plein-air", "ville", "saison", "classique", "montagne", "concert"]  # voir TYPES dans build.py
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
@@ -18,6 +19,20 @@ MOIS_N = {unicodedata.normalize("NFD", m).encode("ascii", "ignore").decode(): m 
 def slugify(s):
     s = unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s)).strip("-")
+
+
+def prix_mal(f):
+    """Champs `releves` et `exemples` : ce qui empêcherait build.py d'afficher le tableau ou de calculer le total."""
+    textes = lambda l, n: isinstance(l, (list, tuple)) and len(l) == n and all(isinstance(x, str) and x.strip() for x in l)
+    r, ex = f.get("releves"), f.get("exemples")
+    if r and not (isinstance(r, dict) and set(r) == {"dates", "lignes", "note"} and textes(r["dates"], 2) and isinstance(r["lignes"], list) and r["lignes"]
+                  and all(textes(x, 3) for x in r["lignes"]) and textes([r["note"]], 1)):
+        yield 'releves mal formé (attendu : {"dates": [avant, après], "lignes": [[billet, prix, prix]], "note": sources})'
+    if ex and not (isinstance(ex, list) and all(isinstance(e, dict) and set(e) == {"titre", "lignes"} and textes([e["titre"]], 1) and isinstance(e["lignes"], list) and e["lignes"]
+                   and all(textes(x, 2) and re.fullmatch(r"\d+(,\d+)? €", x[1]) for x in e["lignes"]) for e in ex)):
+        yield 'exemples mal formé (attendu : [{"titre": …, "lignes": [[poste, "63 €"]]}])'
+    if ex and not f.get("exemples_note"):
+        yield "exemples sans exemples_note (précisez la source et la date)"
 
 
 def clean(f, problems):
@@ -55,6 +70,7 @@ def clean(f, problems):
     out["sources"] = [[t, u] for t, u in out["sources"] if u.startswith("http")]
     # liens utiles du festival (plan du site, FAQ, appli...) : [libellé, url officielle]
     out["liens"] = [[t, u] for t, u in out["liens"] if u.startswith("http")]
+    problems.extend(f"{out['name']} : {m}" for m in prix_mal(out))
     g = out.get("geo")
     if g is not None and not (isinstance(g, list) and len(g) == 2 and all(isinstance(x, (int, float)) for x in g)
                               and 41 < g[0] < 52 and -6 < g[1] < 10):
