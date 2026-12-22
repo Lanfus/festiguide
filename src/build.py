@@ -1455,7 +1455,7 @@ def build(fests):
             f'<li><a href="{g["slug"]}.html">{esc(g["name"])}</a><span class="small">{esc(g.get("city") or "")} · {esc(g.get("dates") or "Dates à confirmer")}</span></li>'
             for g in related(f, [g for g in fests if g["slug"] not in {a["slug"] for a, _ in alt}]))
         prices = f.get("prices") or []
-        rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td></tr>" for a, b in prices) \
+        rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b).replace(' €', '&nbsp;€')}</td></tr>" for a, b in prices) \
             or '<tr><td colspan="2">Tarifs pas encore publiés pour la prochaine édition.</td></tr>'
         chips = P.lineup_html(sys.modules[__name__], f)
         acc = "".join(f"<li>{esc(a)}</li>" for a in (f.get("access") or [])) or "<li>Voir le site officiel.</li>"
