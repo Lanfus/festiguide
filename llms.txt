@@ -1,6 +1,6 @@
 # FestiGuide
 
-> Annuaire gratuit de 172 festivals et concerts en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
+> Annuaire gratuit de 174 festivals et concerts en France et en Belgique : dates, lieu, prix, line-up, accès et site officiel. Chaque fiche cite ses sources. Aucun billet n'est vendu ici : les achats se font sur les billetteries officielles.
 
 Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncées ») que si une source officielle la confirme ; sinon la fiche indique « Dates à confirmer ». Données indicatives, à vérifier sur le site officiel du festival.
 
@@ -24,13 +24,13 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en avril](https://lefestiguide.fr/festivals-musique-avril.html): 3 festivals
 - [Festivals de musique en mai](https://lefestiguide.fr/festivals-musique-mai.html): 16 festivals
 - [Festivals de musique en juin](https://lefestiguide.fr/festivals-musique-juin.html): 29 festivals
-- [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 73 festivals
+- [Festivals de musique en juillet](https://lefestiguide.fr/festivals-musique-juillet.html): 75 festivals
 - [Festivals de musique en août](https://lefestiguide.fr/festivals-musique-aout.html): 43 festivals
 - [Festivals de musique en septembre](https://lefestiguide.fr/festivals-musique-septembre.html): 9 festivals
 - [Festivals de musique en octobre](https://lefestiguide.fr/festivals-musique-octobre.html): 3 festivals
 - [Festivals électro](https://lefestiguide.fr/festivals-electro.html): 65 festivals
-- [Festivals pop](https://lefestiguide.fr/festivals-pop.html): 60 festivals
-- [Festivals rock](https://lefestiguide.fr/festivals-rock.html): 59 festivals
+- [Festivals pop](https://lefestiguide.fr/festivals-pop.html): 61 festivals
+- [Festivals rock](https://lefestiguide.fr/festivals-rock.html): 61 festivals
 - [Festivals rap](https://lefestiguide.fr/festivals-rap.html): 30 festivals
 - [Festivals de jazz](https://lefestiguide.fr/festivals-jazz.html): 21 festivals
 - [Festivals de musique classique](https://lefestiguide.fr/festivals-musique-classique.html): 16 festivals
@@ -38,11 +38,11 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals techno](https://lefestiguide.fr/festivals-techno.html): 11 festivals
 - [Festivals hip-hop](https://lefestiguide.fr/festivals-hip-hop.html): 11 festivals
 - [Festivals de musiques actuelles](https://lefestiguide.fr/festivals-musiques-actuelles.html): 12 festivals
-- [Festivals de chanson](https://lefestiguide.fr/festivals-chanson.html): 19 festivals
-- [Festivals indie](https://lefestiguide.fr/festivals-indie.html): 9 festivals
+- [Festivals de chanson](https://lefestiguide.fr/festivals-chanson.html): 20 festivals
+- [Festivals indie](https://lefestiguide.fr/festivals-indie.html): 10 festivals
 - [Festivals soul](https://lefestiguide.fr/festivals-soul.html): 7 festivals
 - [Festivals de musique en montagne](https://lefestiguide.fr/festivals-musique-en-montagne.html): 7 festivals
-- [Festivals metal](https://lefestiguide.fr/festivals-metal.html): 6 festivals
+- [Festivals metal](https://lefestiguide.fr/festivals-metal.html): 7 festivals
 - [Festivals house](https://lefestiguide.fr/festivals-house.html): 6 festivals
 - [Festivals de musique en Belgique](https://lefestiguide.fr/festivals-musique-belgique.html): 40 festivals
 - [Festivals de musique en Auvergne-Rhône-Alpes](https://lefestiguide.fr/festivals-musique-auvergne-rhone-alpes.html): 17 festivals
@@ -52,9 +52,9 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals de musique en Île-de-France](https://lefestiguide.fr/festivals-musique-ile-de-france.html): 18 festivals
 - [Festivals de musique en Normandie](https://lefestiguide.fr/festivals-musique-normandie.html): 6 festivals
 - [Festivals de musique en Nouvelle-Aquitaine](https://lefestiguide.fr/festivals-musique-nouvelle-aquitaine.html): 7 festivals
-- [Festivals de musique en Occitanie](https://lefestiguide.fr/festivals-musique-occitanie.html): 16 festivals
+- [Festivals de musique en Occitanie](https://lefestiguide.fr/festivals-musique-occitanie.html): 17 festivals
 - [Festivals de musique dans les Pays de la Loire](https://lefestiguide.fr/festivals-musique-pays-de-la-loire.html): 9 festivals
-- [Festivals de musique en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-musique-provence-alpes-cote-d-azur.html): 15 festivals
+- [Festivals de musique en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-musique-provence-alpes-cote-d-azur.html): 16 festivals
 - [Festivals de musique en Wallonie](https://lefestiguide.fr/festivals-musique-wallonie.html): 10 festivals
 - [Festivals pas chers : billet à 50 € ou moins](https://lefestiguide.fr/festivals-pas-chers.html): 70 festivals
 - [Festivals de musique gratuits](https://lefestiguide.fr/festivals-gratuits.html): 4 festivals
@@ -64,8 +64,8 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals en juillet en Bretagne](https://lefestiguide.fr/festivals-juillet-bretagne.html): 6 festivals
 - [Festivals en juillet en Flandre](https://lefestiguide.fr/festivals-juillet-flandre.html): 10 festivals
 - [Festivals en juillet en Île-de-France](https://lefestiguide.fr/festivals-juillet-ile-de-france.html): 5 festivals
-- [Festivals en juillet en Occitanie](https://lefestiguide.fr/festivals-juillet-occitanie.html): 10 festivals
-- [Festivals en juillet en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-juillet-provence-alpes-cote-d-azur.html): 10 festivals
+- [Festivals en juillet en Occitanie](https://lefestiguide.fr/festivals-juillet-occitanie.html): 11 festivals
+- [Festivals en juillet en Provence-Alpes-Côte d'Azur](https://lefestiguide.fr/festivals-juillet-provence-alpes-cote-d-azur.html): 11 festivals
 - [Festivals en juillet en Wallonie](https://lefestiguide.fr/festivals-juillet-wallonie.html): 6 festivals
 - [Festivals en août en Bretagne](https://lefestiguide.fr/festivals-aout-bretagne.html): 7 festivals
 - [Festivals en août en Flandre](https://lefestiguide.fr/festivals-aout-flandre.html): 10 festivals
@@ -74,13 +74,13 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals pop en juin](https://lefestiguide.fr/festivals-pop-juin.html): 12 festivals
 - [Festivals rock en juin](https://lefestiguide.fr/festivals-rock-juin.html): 11 festivals
 - [Festivals électro en juillet](https://lefestiguide.fr/festivals-electro-juillet.html): 25 festivals
-- [Festivals pop en juillet](https://lefestiguide.fr/festivals-pop-juillet.html): 32 festivals
-- [Festivals rock en juillet](https://lefestiguide.fr/festivals-rock-juillet.html): 31 festivals
+- [Festivals pop en juillet](https://lefestiguide.fr/festivals-pop-juillet.html): 33 festivals
+- [Festivals rock en juillet](https://lefestiguide.fr/festivals-rock-juillet.html): 33 festivals
 - [Festivals rap en juillet](https://lefestiguide.fr/festivals-rap-juillet.html): 13 festivals
 - [Festivals de jazz en juillet](https://lefestiguide.fr/festivals-jazz-juillet.html): 10 festivals
 - [Festivals de musique classique en juillet](https://lefestiguide.fr/festivals-musique-classique-juillet.html): 9 festivals
 - [Festivals de musiques du monde en juillet](https://lefestiguide.fr/festivals-musiques-du-monde-juillet.html): 13 festivals
-- [Festivals de chanson en juillet](https://lefestiguide.fr/festivals-chanson-juillet.html): 13 festivals
+- [Festivals de chanson en juillet](https://lefestiguide.fr/festivals-chanson-juillet.html): 14 festivals
 - [Festivals électro en août](https://lefestiguide.fr/festivals-electro-aout.html): 13 festivals
 - [Festivals pop en août](https://lefestiguide.fr/festivals-pop-aout.html): 11 festivals
 - [Festivals rock en août](https://lefestiguide.fr/festivals-rock-aout.html): 12 festivals
@@ -88,12 +88,12 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Festivals électro en Belgique](https://lefestiguide.fr/festivals-electro-belgique.html): 11 festivals
 - [Festivals pop en Belgique](https://lefestiguide.fr/festivals-pop-belgique.html): 15 festivals
 - [Festivals rock en Belgique](https://lefestiguide.fr/festivals-rock-belgique.html): 19 festivals
-- [Festivals avec camping](https://lefestiguide.fr/festivals-avec-camping.html): 58 festivals
+- [Festivals avec camping](https://lefestiguide.fr/festivals-avec-camping.html): 59 festivals
 - [Festivals de musique près de Paris](https://lefestiguide.fr/festivals-pres-de-paris.html): 17 festivals
 - [Festivals de musique près de Lille](https://lefestiguide.fr/festivals-pres-de-lille.html): 20 festivals
 - [Festivals de musique près de Bruxelles](https://lefestiguide.fr/festivals-pres-de-bruxelles.html): 37 festivals
 - [Festivals de musique près de Nantes](https://lefestiguide.fr/festivals-pres-de-nantes.html): 9 festivals
-- [Festivals de musique près de Marseille](https://lefestiguide.fr/festivals-pres-de-marseille.html): 8 festivals
+- [Festivals de musique près de Marseille](https://lefestiguide.fr/festivals-pres-de-marseille.html): 9 festivals
 
 ## Festivals
 - [Les Trans Musicales de Rennes](https://lefestiguide.fr/les-trans-musicales.html): Rennes (Ille-et-Vilaine), À confirmer
@@ -181,6 +181,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Jazz à Juan](https://lefestiguide.fr/jazz-a-juan.html): Antibes (Juan-les-Pins), 8 – 18 juillet 2027
 - [LaSemo](https://lefestiguide.fr/lasemo.html): Enghien, 8 au 11 juillet 2027
 - [Pete the Monkey Festival](https://lefestiguide.fr/pete-the-monkey.html): Saint-Aubin-sur-Mer (Seine-Maritime), 8 – 10 juillet 2027
+- [Jardin Sonore Festival](https://lefestiguide.fr/jardin-sonore-festival.html): Vitrolles (Bouches-du-Rhône), 8 – 10 juillet 2027
 - [Les Déferlantes Sud de France](https://lefestiguide.fr/les-deferlantes.html): Le Barcarès (Pyrénées-Orientales), 9 – 11 juillet 2027
 - [Terres du Son](https://lefestiguide.fr/terres-du-son.html): Monts (Indre-et-Loire), 9 – 11 juillet 2027
 - [Festival de La Roque-d'Anthéron](https://lefestiguide.fr/la-roque-d-antheron.html): La Roque-d'Anthéron, 9 juillet – 13 août 2027
@@ -202,6 +203,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Les Gens d'Ere](https://lefestiguide.fr/les-gens-d-ere.html): Tournai, 22 – 25 juillet 2027
 - [Les Nuits Secrètes](https://lefestiguide.fr/les-nuits-secretes.html): Aulnoye-Aymeries, 23 – 25 juillet 2027
 - [Festival Pablo Casals](https://lefestiguide.fr/festival-pablo-casals.html): Prades, 26 juillet – 6 août 2027
+- [Xtreme Fest](https://lefestiguide.fr/xtreme-fest.html): Le Garric (Tarn), 29 – 31 juillet 2027
 - [Festival Interceltique de Lorient](https://lefestiguide.fr/festival-interceltique-de-lorient.html): Lorient (Morbihan), 30 juillet – 8 août 2027
 - [Festival du Bout du Monde](https://lefestiguide.fr/festival-du-bout-du-monde.html): Crozon, 30 juillet – 1er août 2027
 - [Au Pont du Rock](https://lefestiguide.fr/au-pont-du-rock.html): Malestroit, 30 – 31 juillet 2027

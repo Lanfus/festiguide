@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:xtreme-fest-20270729@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270801
+SUMMARY:Xtreme Fest
+LOCATION:Cap Découverte\, 81450 Le Garric
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/xtreme-fest.html
+URL:https://xtremefest.fr/
+END:VEVENT
+END:VCALENDAR
