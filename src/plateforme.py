@@ -417,7 +417,7 @@ def defs_en_plus(b, fests):
 
 
 TRANSPORT = re.compile(r"\b(gares?|trains?|rer|métros?|trams?|tramway|navettes?|sncb|stib|cars?|bus|shuttle|noctiliens?)\b", re.I)
-NUIT = re.compile(r"noctilien|noctis|collecto|de nuit|la nuit|dernier métro|derniers concerts|fin des concerts|après 23 h|\d h[–-]\d+ h|horaires habituels", re.I)
+NUIT = re.compile(r"noctilien|noctis|collecto|de nuit|la nuit|dernier métro|derniers concerts|fin des concerts|après 23 h|\d h[–-]\d+ h|horaires habituels|fermeture du site", re.I)
 PAS_ALLER = re.compile(r"^(en voiture|voiture|parking|pas de|à vélo|à moto|en taxi|fauteuil|pmr|attention|horaires|les infos|infos|le site officiel indique)|pas inclus|pas encore publié|n'inclut pas|édition 2024|en 2024", re.I)
 
 

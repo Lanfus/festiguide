@@ -311,48 +311,52 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billetterie 2027 ouverte depuis le vendredi 4 décembre 2026 : au 06/12/2026, les tickets 1 jour et pass 2 jours « Wave 1 » sont épuisés, les tickets 1 jour « Wave 2 » (105 €) et les pass 4 jours « Wave 1 » (275 €) sont en vente (billetterie officielle).",
+  "status_note": "Dates 1–4 juillet 2027 confirmées sur le site officiel (relevé du 30/11/2026). Billetterie 2027 ouverte depuis le vendredi 4 décembre 2026 : au 22/12/2026, tous les billets d'entrée sont en « Wave 2 », à 105 € le jour et 295 € le pass 4 jours (billetterie officielle).",
   "price_from": 105.0,
   "price_label": "dès 105 € / jour (Wave 2, tarif 2027)",
   "prices": [
-   [
-    "Ticket 1 jour, Wave 1 (2027, épuisé)",
-    "99 €"
-   ],
    [
     "Ticket 1 jour, Wave 2 (2027)",
     "105 €"
    ],
    [
-    "Pass 2 jours, Wave 1 (2027, épuisé)",
-    "190 € (300 € avec camping indoor, épuisé)"
+    "Pass 2 jours, Wave 2 (2027)",
+    "200 € (315 € avec camping indoor)"
    ],
    [
-    "Pass 4 jours, Wave 1 (2027)",
-    "275 €"
+    "Pass 4 jours, Wave 2 (2027)",
+    "295 €"
    ],
    [
-    "Pass 4 jours + camping outdoor, Wave 1 (2027)",
-    "335 €"
+    "Pass 4 jours + camping outdoor, Wave 2 (2027)",
+    "360 €"
    ],
    [
-    "Pass 4 jours + camping indoor, Wave 1 (2027)",
-    "420 €"
+    "Pass 4 jours + camping indoor, Wave 2 (2027)",
+    "455 €"
    ],
    [
-    "VIP Club 1 jour, Wave 1 (2027)",
-    "245 €"
+    "VIP Club 1 jour, Wave 2 (2027)",
+    "255 €"
    ],
    [
-    "VIP Club pass 4 jours, Wave 1 (2027)",
-    "600 €"
+    "VIP Club pass 4 jours, Wave 2 (2027)",
+    "610 €"
+   ],
+   [
+    "Emplacement camping-car, en plus du pass 4 jours avec camping outdoor (2027)",
+    "140 €"
    ],
    [
     "Bus aller-retour 4 jours depuis Paris ou Lille, Wave 1 (2027)",
     "114 € (Paris), 84 € (Lille)"
+   ],
+   [
+    "Bus aller-retour 1 jour depuis Bruxelles, Namur, Mons ou Louvain, Wave 1 (2027)",
+    "46 €"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 06/12/2026, TVA comprise. Les tickets 1 jour et les pass 2 jours « Wave 1 » sont déjà épuisés ; les tickets 1 jour sont passés en « Wave 2 » à 105 €. Paiement en plusieurs fois proposé.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 22/12/2026, TVA comprise. Tous les billets d'entrée sont passés en « Wave 2 ». Paiement en plusieurs fois proposé.",
   "last_label": "Édition 2026 (20e)",
   "last_dates": "2 – 5 juillet 2026",
   "lineup": [
@@ -395,7 +399,8 @@
   "about": "Festival belge de rap, hip-hop et musiques urbaines, né en 2006 à Liège. Quatre jours de concerts du jeudi au dimanche, avec des sets électro tard dans la nuit. Environ 50 000 festivaliers par jour.",
   "access": [
    "Site de Rocourt, au nord de Liège",
-   "Gare de Liège-Guillemins puis navettes spéciales pendant le festival",
+   "Gare d'Ans, puis navettes gratuites vers le festival et le camping outdoor (édition 2026) ; train à prix réduit avec le code du ticket. Infos 2027 pas encore publiées",
+   "Camping indoor : train jusqu'à Liège-Guillemins, puis tram jusqu'à Liège Expo (édition 2026) ; navettes gratuites chaque jour vers le festival (2027)",
    "Camping outdoor : navettes gratuites depuis le centre-ville à l'arrivée et au départ (2027)",
    "Parking à 50 m du camping, à réserver sur la billetterie (2027)"
   ],
@@ -410,10 +415,6 @@
    [
     "Site officiel : 1-4 juillet 2027",
     "https://lesardentes.be/"
-   ],
-   [
-    "Billetterie officielle Les Ardentes 2027 (tarifs relevés le 06/12/2026)",
-    "https://tickets.lesardentes.be/"
    ],
    [
     "Les Ardentes : line-up 2027 (site officiel, relevé du 21/12/2026)",
@@ -446,6 +447,14 @@
    [
     "Les Ardentes : camping 2027",
     "https://lesardentes.be/camping/"
+   ],
+   [
+    "Billetterie officielle Les Ardentes 2027 (tarifs relevés les 06/12 et 22/12/2026)",
+    "https://tickets.lesardentes.be/"
+   ],
+   [
+    "Info-lux : accès, gares et navettes de l'édition 2026",
+    "https://www.info-lux.com/les-ardentes-2026-acces-camping-navettes-parkings/actualites/"
    ]
   ],
   "visiteurs": null,
@@ -472,7 +481,85 @@
     "Accessibilité PMR",
     "https://lesardentes.be/pmr/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "6 déc.",
+    "22 déc."
+   ],
+   "lignes": [
+    [
+     "Ticket 1 jour",
+     "105 €",
+     "105 €"
+    ],
+    [
+     "Pass 2 jours",
+     "190 €",
+     "200 €"
+    ],
+    [
+     "Pass 4 jours",
+     "275 €",
+     "295 €"
+    ],
+    [
+     "Pass 4 jours + camping outdoor",
+     "335 €",
+     "360 €"
+    ],
+    [
+     "Pass 4 jours + camping indoor",
+     "420 €",
+     "455 €"
+    ],
+    [
+     "VIP Club 1 jour",
+     "245 €",
+     "255 €"
+    ],
+    [
+     "VIP Club pass 4 jours",
+     "600 €",
+     "610 €"
+    ],
+    [
+     "Bus 4 jours depuis Paris",
+     "114 €",
+     "114 €"
+    ]
+   ],
+   "note": "Prix lus sur la billetterie officielle les 6 et 22 décembre 2026. Le ticket 1 jour était déjà en « Wave 2 » le 6 décembre, après une « Wave 1 » à 99 € ; le pass 2 jours « Wave 1 » à 190 € y était épuisé."
+  },
+  "exemples": [
+   {
+    "titre": "4 jours depuis Paris, en tente",
+    "lignes": [
+     [
+      "Pass 4 jours + camping outdoor",
+      "360 €"
+     ],
+     [
+      "Bus aller-retour depuis Paris",
+      "114 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour depuis Bruxelles",
+    "lignes": [
+     [
+      "Ticket 1 jour",
+      "105 €"
+     ],
+     [
+      "Bus aller-retour depuis Bruxelles",
+      "46 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Par personne, avec les prix de la billetterie officielle au 22/12/2026. Repas et boissons non compris. Au camping, une douche coûte 1,33 € (2027)."
  },
  {
   "short": "",
@@ -964,12 +1051,12 @@
   "lineup_note": "Premiers noms de l'édition 2027 (23 artistes), publiés sur la page Programmation du site officiel (relevé du 2 décembre 2026, annonce du 1er décembre). Ordre de la page Programmation officielle. Le reste de l'affiche sera dévoilé plus tard.",
   "about": "Festival 100 % associatif au cœur de la Bretagne, qui revendique des tarifs parmi les plus accessibles pour un événement de cette ampleur. Quatre jours de concerts à Carhaix.",
   "access": [
-   "Gare de Carhaix à environ 10 min à pied du site, avec des trains supplémentaires pendant le festival",
+   "Gare de Carhaix à environ 10 min à pied du site, avec des trains supplémentaires pendant le festival ; offre festival à 19 € l'aller-retour en TER depuis une gare bretonne",
    "Lignes de bus finistériennes à prix réduit, mais pas de bus la nuit après les concerts",
    "Navettes gratuites depuis les communes proches",
    "Voiture déconseillée : covoiturage conseillé",
    "Train : correspondance à Guingamp, TER renforcé vers Carhaix pendant le festival",
-   "Cars régionaux BreizhGo depuis les grandes villes bretonnes, sans réservation",
+   "Cars régionaux BreizhGo sans réservation : 2 € le trajet depuis Quimper, Brest, Morlaix, Lorient ou Vannes, 10 € depuis Rennes via Loudéac",
    "Voiture : sortie RN12 Carhaix-Plouguer, puis parking fléché selon la provenance"
   ],
   "tips": [
@@ -1013,6 +1100,14 @@
    [
     "Vieilles Charrues : FAQ",
     "https://www.vieillescharrues.asso.fr/foire-aux-questions/"
+   ],
+   [
+    "JDS : tarifs de l'édition 2026",
+    "https://www.jds.fr/carhaix-plouguer/actu/vieilles-charrues-2026-nouveaux-noms-annonces-et-programmation-complete-par-jour-1375079_A"
+   ],
+   [
+    "Festivals en France : tarifs de l'édition 2026",
+    "https://www.festivalenfrance.com/festival/les-vieilles-charrues/2026"
    ]
   ],
   "visiteurs": 280000,
@@ -1044,7 +1139,51 @@
    -3.5654
   ],
   "nom_seo": "Festival des Vieilles Charrues",
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Billet jeudi",
+     "61 €",
+     "61 €"
+    ],
+    [
+     "Billet vendredi",
+     "52 €",
+     "53 €"
+    ],
+    [
+     "Pass 3 jours vendredi-samedi-dimanche",
+     "144 €",
+     "147 €"
+    ]
+   ],
+   "note": "Prix les plus bas de chaque édition, au tarif « Presto », en quantité limitée. Une fois ce quota épuisé, le tarif « Regular » 2027 est de 65 € le jeudi, 57 € le vendredi et 157 € le pass 3 jours. 2026 : JDS et Festivals en France. 2027 : billetterie officielle, relevé du 06/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "3 jours en train depuis une gare bretonne, en tente",
+    "lignes": [
+     [
+      "Pass 3 jours vendredi-samedi-dimanche, tarif Regular",
+      "157 €"
+     ],
+     [
+      "TER aller-retour, offre festival",
+      "19 €"
+     ],
+     [
+      "Camping du festival, sur réservation",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Par personne. Pass au prix du 06/12/2026 ; offre TER affichée sur le site officiel le 22/12/2026, sans année indiquée : à revérifier avant de réserver. Repas et boissons non compris."
  },
  {
   "short": "",
@@ -17452,14 +17591,14 @@
    ],
    [
     "Pass 3 jours solidaire (2027)",
-    "119 € jusqu'au 1er janvier 2027 ; 20 € pour les moins de 12 ans"
+    "119 € jusqu'au 31 décembre 2026 ; 20 € pour les moins de 12 ans"
    ],
    [
     "Parking festivaliers (2027)",
     "12 € le jour, 27 € les 3 jours, 45 € en mobilhome"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 publiés sur le site officiel en novembre 2026. Les tickets « jeune -18 ans » n'existent plus. Billets aussi en vente dans le réseau Night & Day ; tickets Article 27 à partir d'avril.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur le site officiel le 22/12/2026. Le parking est vendu en prévente seulement, pas sur place. Les tickets « jeune -18 ans » n'existent plus. Billets aussi en vente dans le réseau Night & Day ; tickets Article 27 à partir d'avril.",
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "",
   "lineup": [
@@ -17470,8 +17609,9 @@
   "lineup_note": "Premiers noms de l'édition 2027 avec leur jour, d'après la billetterie officielle (relevé du 15/12/2026).",
   "about": "Festival familial et populaire de la rentrée en Wallonie, organisé à Namur sur trois jours début septembre. Une partie des recettes est reversée à des associations (en 2026, un don au Secours populaire Wallonie-Bruxelles grâce aux festivaliers).",
   "access": [
-   "Le site n'est pas accessible en voiture : parking festivaliers à l'aérodrome de Namur, puis navettes gratuites",
+   "Le site n'est pas accessible en voiture : parking festivaliers à l'aérodrome de Namur (E42, sortie 13), puis navettes gratuites ou environ 25 min à pied par un chemin fléché",
    "Navettes gratuites aussi depuis la gare de Namur (quai B) ; plan des navettes dans la FAQ officielle",
+   "Navettes aller-retour en continu, de l'ouverture à la fermeture du site (plan de mobilité 2026)",
    "Dépose-minute rue de l'Artisanat, près de l'entrée",
    "Parking PMR gratuit sur réservation obligatoire, rue de l'Artisanat, avec dépose-minute (2027)"
   ],
@@ -17497,6 +17637,18 @@
    [
     "Les Solidarités : accès PMR 2027",
     "https://lessolidarites.be/pmr/"
+   ],
+   [
+    "Les Solidarités : parking et chemin à pied",
+    "https://lessolidarites.be/news/tickets-parking-disponibles-en-prevente/"
+   ],
+   [
+    "L'Avenir : tarifs 2026",
+    "https://www.lavenir.net/regions/namur/namur/2026/01/21/le-festival-les-solidarites-namur-accueillera-christophe-mae-gaetan-roussel-et-marguerite-pour-sa-cloture-le-dimanche-6-septembre-E4UVSZELU5FFZEYEV5HPUJ7TPA/"
+   ],
+   [
+    "Info-lux : tarif jour 2026",
+    "https://www.info-lux.com/les-solidarites-2026-namur-festival-programmation/"
    ]
   ],
   "liens": [
@@ -17521,7 +17673,67 @@
    50.4665,
    4.8662
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Ticket 1 jour adulte, prévente",
+     "59 €",
+     "63 €"
+    ]
+   ],
+   "note": "2026 : L'Avenir et Info-lux. 2027 : site officiel, relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "1 jour en voiture, une personne",
+    "lignes": [
+     [
+      "Ticket 1 jour, prévente",
+      "63 €"
+     ],
+     [
+      "Parking festivaliers",
+      "12 €"
+     ]
+    ]
+   },
+   {
+    "titre": "3 jours en voiture, une personne",
+    "lignes": [
+     [
+      "Pass 3 jours, jusqu'au 31 décembre 2026",
+      "119 €"
+     ],
+     [
+      "Parking festivaliers 3 jours",
+      "27 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en famille : 2 adultes, 2 enfants de moins de 12 ans",
+    "lignes": [
+     [
+      "2 tickets adulte",
+      "126 €"
+     ],
+     [
+      "2 tickets enfant",
+      "20 €"
+     ],
+     [
+      "Parking festivaliers",
+      "12 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix du site officiel au 22/12/2026. Les navettes entre le parking, la gare de Namur et le festival sont gratuites. Repas, boissons et logement non compris : le festival n'a pas de camping."
  },
  {
   "slug": "rock-n-poche",

@@ -1257,6 +1257,39 @@ def newsletter_form(f=None, genres=()):
 '''
 
 
+def euros(v):
+    """Montant d'un relevé (« 59,90 € » → 59.9). None si la case ne contient pas un prix seul."""
+    m = re.fullmatch(r"(\d+(?:,\d+)?) €", v)
+    return float(m.group(1).replace(",", ".")) if m else None
+
+
+def releves_html(f):
+    """« Évolution des prix » : les prix lus à deux dates, saisis dans la fiche. Seul l'écart est calculé."""
+    r = f.get("releves")
+    if not r:
+        return ""
+    lignes = ""
+    for lab, avant, apres in r["lignes"]:
+        x, y = euros(avant), euros(apres)
+        ec = "" if x is None or y is None else "stable" if x == y else ("+" if y > x else "−") + fmt_prix(abs(y - x))
+        lignes += f'<tr><th scope="row">{esc(lab)}</th><td>{esc(avant)}</td><td>{esc(apres)}</td><td>{ec}</td></tr>'
+    d1, d2 = r["dates"]
+    return (f'<section class="box" id="evolution"><h2>{ic("euro")}Évolution des prix</h2><table class="evo"><thead><tr><th scope="col">Billet</th>'
+            f'<th scope="col">{esc(d1)}</th><th scope="col">{esc(d2)}</th><th scope="col">Écart</th></tr></thead><tbody>{lignes}</tbody></table>'
+            f'<p class="small">{esc(r["note"])}</p></section>\n')
+
+
+def exemples_html(f):
+    """Exemples de budget : uniquement des prix publiés, le total est leur somme."""
+    out = ""
+    for e in f.get("exemples") or []:
+        total = sum(euros(m) for _, m in e["lignes"])
+        li = "".join(f'<tr><th scope="row">{esc(a)}</th><td>{esc(m)}</td></tr>' for a, m in e["lignes"])
+        out += (f'<table class="evo"><caption>{esc(e["titre"])}</caption><tbody>{li}</tbody>'
+                f'<tfoot><tr><th scope="row">Total</th><td>{fmt_prix(total)}</td></tr></tfoot></table>')
+    return f'<h3>Exemples avec les prix publiés</h3>{out}<p class="small">{esc(f["exemples_note"])}</p><h3>Avec tes montants</h3>' if out else ""
+
+
 def budget_fields(f):
     """Champs du calculateur de budget : le visiteur saisit ses montants, le site n'estime rien.
     Le billet n'est prérempli que si un tarif a été relevé (prix le plus bas, à ajuster)."""
@@ -1525,7 +1558,7 @@ def build(fests):
 {lien_off}
 </section>
 </div>
-{P.bloc_alternatives(sys.modules[__name__], f, alt)}<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
+{releves_html(f)}{P.bloc_alternatives(sys.modules[__name__], f, alt)}<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
 {chips}
 <p class="small">{esc(f.get("lineup_note") or "")}</p>
 </section>
@@ -1548,7 +1581,7 @@ def build(fests):
 </div>
 {newsletter_form(f)}
 <section class="box" id="budget"><h2>{ic("euro")}Calculer mon budget</h2>
-<p class="small">Entre tes montants, le total se calcule ici dans ton navigateur. Rien n'est enregistré ni envoyé.</p>
+{exemples_html(f)}<p class="small">Entre tes montants, le total se calcule ici dans ton navigateur. Rien n'est enregistré ni envoyé.</p>
 {budget_fields(f)}
 <p class="budget-total" aria-live="polite"></p></section>
 <section class="box"><h2>Autres festivals à découvrir</h2><ul class="rel">{voisins}</ul>
@@ -2265,6 +2298,12 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .prices td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .prices td:last-child{text-align:right;font-weight:600;padding-left:12px}
 .prices td[colspan]{text-align:left;font-weight:400;color:var(--muted)}
+.evo{width:100%;max-width:680px;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:0 0 18px}
+.evo caption{text-align:left;font-weight:600;padding:6px 0}
+.evo th,.evo td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-weight:400}
+.evo td,.evo thead th+th{text-align:right;padding-left:12px;white-space:nowrap}
+.evo thead th{font-size:.88rem;color:var(--muted)}
+.evo thead+tbody td:last-child,.evo tfoot th,.evo tfoot td{font-weight:600}
 .map{width:100%;height:340px;border:0;border-radius:6px;background:var(--doux);display:block}
 .map-wrap{width:100%}
 .plan-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
