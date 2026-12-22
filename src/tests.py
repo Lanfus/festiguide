@@ -277,9 +277,13 @@ class Admin(unittest.TestCase):
         self.assertEqual(self.appel("/api/sauver", {"fiche": {**n, "about": "B"}, "origine": self.f})[0], 400)  # modifiée entre-temps
 
     def test_refus(self):
-        for k, v in (("iso", ["2020-01-01", "2020-01-02"]), ("official", "javascript:alert(1)"), ("sources", []), ("type", "cinéma"), ("truc", 1)):
+        for k, v in (("iso", ["2020-01-01", "2020-01-02"]), ("official", "javascript:alert(1)"), ("sources", []), ("type", "cinéma"), ("truc", 1),
+                     ("releves", {"dates": ["2026"], "lignes": [], "note": ""}), ("exemples", [{"titre": "x", "lignes": [["billet", "dès 5 €"]]}])):
             self.assertEqual(self.appel("/api/sauver", {"fiche": {**self.f, k: v}, "origine": self.f})[0], 400, k)
         self.assertEqual(admin.lire(admin.DONNEES, []), F)
+
+    def test_releves_et_exemples_bien_formes(self):
+        self.assertEqual([(f["slug"], m) for f in F for m in admin.check.prix_mal(f)], [])
 
     def test_archive_et_retour(self):
         s = self.f["slug"]

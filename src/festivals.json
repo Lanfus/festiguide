@@ -20,7 +20,7 @@
    "2027-06-06"
   ],
   "status": "Dates annoncées",
-  "status_note": "16e édition. Billetterie 2027 ouverte : des billets jour sont en vente pour les trois jours (relevé du 15/12/2026, site officiel). Le tarif étudiants et demandeurs d'emploi est épuisé.",
+  "status_note": "16e édition. Billetterie 2027 ouverte : des billets jour sont en vente pour les trois jours (relevé du 22/12/2026, site officiel). Le tarif étudiants et demandeurs d'emploi est épuisé.",
   "price_from": 79.0,
   "price_label": "dès 79 € / jour (2027)",
   "prices": [
@@ -77,7 +77,7 @@
     "89 € en CD, 99 € en vinyle"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 14/12/2026 (paiement en 4 fois sans frais ; billet jour Regular à 79 € pour les trois jours). Justificatif obligatoire pour les tarifs réduits. Le billet du samedi 5 juin est affiché dès 89 € sur France Billet (relevé le 14/12/2026), contre 79 € vendredi et dimanche ; la billetterie du festival (AXS) affiche 79 € sans distinction de jour.",
+  "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle le 22/12/2026 (paiement en 4 fois sans frais ; billet jour Regular à 79 € pour les trois jours). Justificatif obligatoire pour les tarifs réduits. Le billet du samedi 5 juin est affiché dès 89 € sur France Billet (relevé le 14/12/2026), contre 79 € vendredi et dimanche ; la billetterie du festival (AXS) affiche 79 € sans distinction de jour.",
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "5 – 7 juin 2026",
   "lineup": [
@@ -187,7 +187,64 @@
    48.8589,
    2.347
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "1er tarif",
+    "22 déc."
+   ],
+   "lignes": [
+    [
+     "Billet 1 jour",
+     "54 €",
+     "79 €"
+    ],
+    [
+     "Pass 2 jours",
+     "119 €",
+     "149 €"
+    ],
+    [
+     "Pass 3 jours",
+     "159 €",
+     "199 €"
+    ]
+   ],
+   "note": "Prix de la billetterie officielle, relevés les 5 et 22 décembre 2026. Le premier tarif est « Register » pour le billet 1 jour et le pass 3 jours, « Early » pour le pass 2 jours. Tous sont épuisés. Entre les deux, le billet 1 jour a coûté 64 € et le pass 3 jours 179 €."
+  },
+  "exemples": [
+   {
+    "titre": "1 jour en famille : 2 adultes, 1 ado, 1 enfant de 5 à 11 ans",
+    "lignes": [
+     [
+      "2 billets 1 jour Regular",
+      "158 €"
+     ],
+     [
+      "1 billet Teens, 12 à 17 ans",
+      "49 €"
+     ],
+     [
+      "1 billet Kids",
+      "29 €"
+     ]
+    ]
+   },
+   {
+    "titre": "Samedi avec entrée 30 minutes avant",
+    "lignes": [
+     [
+      "Billet 1 jour Regular",
+      "79 €"
+     ],
+     [
+      "Option Primary Entry",
+      "10 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie officielle au 22/12/2026. Transport, repas et boissons non compris. L'entrée est gratuite avant 5 ans."
  },
  {
   "short": "",
@@ -3160,10 +3217,10 @@
    ],
    [
     "Concert spécial Noisia au Sucre (2027)",
-    "25 €"
+    "25 €, complet"
    ]
   ],
-  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 14/12/2026 ; les lignes marquées 2026 sont à titre indicatif. Les tarifs réduits exigent un justificatif.",
+  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle le 22/12/2026 ; les lignes marquées 2026 sont à titre indicatif. Les tarifs réduits exigent un justificatif.",
   "last_label": "Édition 2026 (23e)",
   "last_dates": "13 – 17 mai 2026",
   "lineup": [
@@ -3237,7 +3294,8 @@
    "En 2026, le tarif réduit exigeait un justificatif déposé sous 7 jours, faute de quoi la commande était annulée",
    "Un billet accompagnateur gratuit existe pour les personnes en situation de handicap",
    "Days, Nuits et Closing Day interdits aux moins de 18 ans, même accompagnés (2027)",
-   "Pas de vestiaire ; sacs à dos et objets encombrants interdits (2027)"
+   "Pas de vestiaire ; sacs à dos et objets encombrants interdits (2027)",
+   "Les billets Nuits 2027 ne sont pas encore en vente ; pour 2026, les pass Nuits étaient sortis le 7 janvier et les billets à l'unité le 28 janvier"
   ],
   "official": "https://nuits-sonores.com/",
   "sources": [
@@ -3268,6 +3326,10 @@
    [
     "Nuits sonores : accessibilité 2027",
     "https://nuits-sonores.com/accessibilite/"
+   ],
+   [
+    "Nuits sonores : billetterie officielle 2026 (page archivée)",
+    "https://web.archive.org/web/20251215203741/https://nuits-sonores.com/billetterie/"
    ]
   ],
   "visiteurs": 98000,
@@ -3286,7 +3348,66 @@
     "Accessibilité et accès",
     "https://nuits-sonores.com/accessibilite/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Billet Days",
+     "43 €",
+     "44 €"
+    ],
+    [
+     "Billet Days, dernière chance",
+     "47 €",
+     "48 €"
+    ],
+    [
+     "Billet Days, tarif réduit",
+     "36 €",
+     "36 €"
+    ],
+    [
+     "Pass Days, plein tarif",
+     "135 €",
+     "140 €"
+    ],
+    [
+     "Billet Closing Day",
+     "44 €",
+     "46 €"
+    ]
+   ],
+   "note": "Prix de la billetterie officielle. 2026 : copie de la page archivée en décembre 2025. 2027 : relevé du 22/12/2026. Le pass Days est épuisé pour 2027 ; il l'était déjà mi-décembre l'année précédente."
+  },
+  "exemples": [
+   {
+    "titre": "Un Day et la Closing Day",
+    "lignes": [
+     [
+      "Billet Days",
+      "44 €"
+     ],
+     [
+      "Billet Closing Day",
+      "46 €"
+     ]
+    ]
+   },
+   {
+    "titre": "Les 4 Days, avec des billets à l'unité",
+    "lignes": [
+     [
+      "4 billets Days",
+      "176 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie officielle au 22/12/2026, au tarif régulier. Le pass Days à 140 €, moins cher que 4 billets, est épuisé. Transport, repas et boissons non compris."
  },
  {
   "short": "",
@@ -3439,9 +3560,17 @@
    [
     "Christmas Pack 2027 (quantité limitée)",
     "199 € au lieu de 229 €"
+   ],
+   [
+    "Moins de 12 ans (2027, quantité limitée)",
+    "50 € les 3 jours, 20 € le jour"
+   ],
+   [
+    "Def'Camp 3 jours, en plus du pass 3 jours (2027)",
+    "15 € par personne"
    ]
   ],
-  "prices_note": "Tarifs 2027 des pass 3 jours affichés sur l'accueil du site officiel (relevé du 15/12/2026).",
+  "prices_note": "Tarifs 2027 relevés sur la billetterie et la FAQ officielles le 22/12/2026. Le Christmas Pack était affiché sur l'accueil du site officiel le 15/12/2026.",
   "last_label": "Édition 2026",
   "last_dates": "11 – 13 juillet 2026",
   "lineup": [
@@ -3496,6 +3625,10 @@
    [
     "Les Déferlantes : FAQ 2027",
     "https://lesdeferlantes.fr/f-a-q/"
+   ],
+   [
+    "Les Déferlantes : billetterie officielle 2027",
+    "https://lesdeferlantes.fr/billetterie/"
    ]
   ],
   "visiteurs": null,
@@ -3514,7 +3647,50 @@
     "FAQ",
     "https://lesdeferlantes.fr/f-a-q/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "1er tarif",
+    "22 déc."
+   ],
+   "lignes": [
+    [
+     "Pass 3 jours",
+     "145 €",
+     "169 €"
+    ]
+   ],
+   "note": "Prix de la billetterie officielle. Le premier tarif, « Blind », est épuisé, tout comme le tarif « Early » à 155 €. Le tarif « Regular » à 169 € est en vente (relevé du 22/12/2026)."
+  },
+  "exemples": [
+   {
+    "titre": "3 jours en tente, une personne",
+    "lignes": [
+     [
+      "Pass 3 jours Regular",
+      "169 €"
+     ],
+     [
+      "Accès au Def'Camp",
+      "15 €"
+     ]
+    ]
+   },
+   {
+    "titre": "3 jours en famille : 2 adultes, 2 enfants de moins de 12 ans",
+    "lignes": [
+     [
+      "2 pass 3 jours Regular",
+      "338 €"
+     ],
+     [
+      "2 pass 3 jours enfant",
+      "100 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie et de la FAQ officielles au 22/12/2026. Repas, boissons et trajet non compris. Le pass enfant est vendu en quantité limitée. Le Def'Camp est réservé aux détenteurs d'un pass 3 jours."
  },
  {
   "short": "",
@@ -5876,7 +6052,7 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 (30, 31 juillet et 1er août) et 14 premiers artistes publiés sur le site officiel le 11 décembre 2026. Billetterie ouverte : le pass 3 jours est complet, il reste le pass 2 jours (samedi et dimanche) et le billet 1 jour (relevé du 15/12/2026).",
+  "status_note": "Dates 2027 (30, 31 juillet et 1er août) et 14 premiers artistes publiés sur le site officiel le 11 décembre 2026. Billetterie ouverte : le pass 3 jours est complet, il reste le pass 2 jours (samedi et dimanche) et le billet 1 jour (relevé du 22/12/2026).",
   "price_from": 44.0,
   "price_label": "dès 44 € le billet jour (tarif 2027)",
   "prices": [
@@ -5909,7 +6085,7 @@
     "inclus dans le billet"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 hors frais de location, affichés sur l'accueil du site officiel (relevé du 15/12/2026).",
+  "prices_note": "Tarifs de l'édition 2027 hors frais de location, affichés sur l'accueil du site officiel (relevé du 22/12/2026).",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -5989,6 +6165,14 @@
    [
     "Bout du Monde : entrer",
     "https://www.festivalduboutdumonde.com/preparer-ma-venue/entrer"
+   ],
+   [
+    "Bout du Monde : billetterie officielle 2027",
+    "https://www.festivalduboutdumonde.com/billetterie"
+   ],
+   [
+    "Bout du Monde : billetterie officielle 2026 (page archivée)",
+    "https://web.archive.org/web/2026/https://www.festivalduboutdumonde.com/billetterie"
    ]
   ],
   "visiteurs": null,
@@ -6015,7 +6199,72 @@
     "Plan de la prairie, secours et services",
     "https://www.festivalduboutdumonde.com/sur-place#plan"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Pass 3 jours",
+     "89 €",
+     "92 €"
+    ],
+    [
+     "Pass 2 jours, samedi et dimanche",
+     "74 €",
+     "76 €"
+    ],
+    [
+     "Billet 1 jour",
+     "43 €",
+     "44 €"
+    ]
+   ],
+   "note": "Prix hors frais de location, lus sur la billetterie officielle. 2026 : copie de la page archivée en 2026. 2027 : relevé du 22/12/2026, avec le pass 3 jours déjà complet."
+  },
+  "exemples": [
+   {
+    "titre": "2 jours en train depuis une gare bretonne, en tente",
+    "lignes": [
+     [
+      "Pass 2 jours",
+      "76 €"
+     ],
+     [
+      "TER aller-retour, offre festival",
+      "19 €"
+     ],
+     [
+      "2 trajets en car BreizhGo depuis Brest ou Quimper",
+      "4 €"
+     ],
+     [
+      "Camping",
+      "0 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en voiture, 2 adultes et 1 enfant de moins de 12 ans",
+    "lignes": [
+     [
+      "2 billets 1 jour",
+      "88 €"
+     ],
+     [
+      "1 enfant, sans billet",
+      "0 €"
+     ],
+     [
+      "Parking",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix du site officiel au 22/12/2026, hors frais de location. Repas, boissons et essence non compris. Il n'y a pas de car la nuit après les concerts."
  },
  {
   "short": "",
@@ -7045,7 +7294,7 @@
     "gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur la billetterie officielle (relevé du 12/12/2026). Billetterie PSH et Pass Culture annoncées « à venir ».",
+  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur la billetterie officielle (relevé du 22/12/2026). Billetterie PSH et Pass Culture annoncées « à venir ».",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -7071,7 +7320,7 @@
     "https://www.instagram.com/aupontdurock/?hl=en"
    ],
    [
-    "Au Pont du Rock : billetterie officielle (2026)",
+    "Au Pont du Rock : billetterie officielle",
     "https://aupontdurock.com/billetterie/"
    ],
    [
@@ -7107,7 +7356,65 @@
     "Accessibilité",
     "https://aupontdurock.com/acces-handicape/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Forfait 2 jours",
+     "69 €",
+     "71 €"
+    ],
+    [
+     "Forfait 2 jours avec camping",
+     "71 €",
+     "75 €"
+    ],
+    [
+     "Billet 1 jour",
+     "41 €",
+     "43 €"
+    ],
+    [
+     "Billet 1 jour avec camping",
+     "43 €",
+     "45 €"
+    ]
+   ],
+   "note": "Prix hors frais de location, lus sur la billetterie officielle pour les deux éditions. 2026 : relevé du 18/11/2026. 2027 : relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "2 jours depuis Vannes en car, en tente",
+    "lignes": [
+     [
+      "Forfait 2 jours avec camping",
+      "75 €"
+     ],
+     [
+      "2 trajets en car BreizhGo, plus de 26 ans",
+      "5 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en famille : 2 adultes, 2 enfants de moins de 12 ans",
+    "lignes": [
+     [
+      "2 billets 1 jour",
+      "86 €"
+     ],
+     [
+      "2 enfants, sans billet",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix du site officiel au 22/12/2026, hors frais de location. Le trajet en car coûte 2 € avant 26 ans. Repas et boissons non compris."
  },
  {
   "short": "",
@@ -7644,7 +7951,7 @@
     "gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la page billetterie du site officiel (bluespassions.com/infos-pratiques/billetterie/). Le pass 4 jours à 150 € est présenté comme une offre de Noël. Les billets jour et pass ne donnent pas accès aux concerts à billet séparé (Groove au château, The Road to Soul, Beyond the Blues).",
+  "prices_note": "Tarifs de l'édition 2027 relevés le 22/12/2026 sur la page billetterie du site officiel (bluespassions.com/infos-pratiques/billetterie/). Le pass 4 jours à 150 € est présenté comme une offre de Noël. Les billets jour et pass ne donnent pas accès aux concerts à billet séparé (Groove au château, The Road to Soul, Beyond the Blues).",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -7745,7 +8052,65 @@
     "Hébergement et restauration",
     "https://bluespassions.com/infos-pratiques/hebergement-et-restauration/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Billet 1 jour le moins cher (Jarnac en 2027)",
+     "44 €",
+     "44 €"
+    ],
+    [
+     "Pass 4 jours",
+     "160 €",
+     "150 €"
+    ],
+    [
+     "Enfant de 6 à 12 ans",
+     "20 €",
+     "20 €"
+    ]
+   ],
+   "note": "Prix du site officiel. 2026 : pages archivées du festival. 2027 : relevé du 22/12/2026. Le pass à 150 € est une offre de Noël, son prix normal n'est pas affiché."
+  },
+  "exemples": [
+   {
+    "titre": "Une soirée à Cognac à deux",
+    "lignes": [
+     [
+      "Offre Duo, 2 billets",
+      "100 €"
+     ]
+    ]
+   },
+   {
+    "titre": "Une soirée à Cognac en famille : 2 adultes, 2 enfants de 6 à 12 ans",
+    "lignes": [
+     [
+      "Offre Duo, 2 billets",
+      "100 €"
+     ],
+     [
+      "2 billets enfant",
+      "40 €"
+     ]
+    ]
+   },
+   {
+    "titre": "Les 4 soirées, une personne",
+    "lignes": [
+     [
+      "Pass 4 jours, offre de Noël",
+      "150 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix du site officiel au 22/12/2026. L'offre Duo est en quantité limitée ; sans elle, 2 billets coûtent 110 €. Trajet, logement et repas non compris."
  },
  {
   "short": "Couleur Café",
@@ -10479,7 +10844,7 @@
     "5 € pour 1 jour, 10 € pour les 3 jours"
    ]
   ],
-  "prices_note": "Tarifs 2027 pour Landerneau, relevés sur la billetterie officielle Weezevent (relevé du 15/12/2026). Le camping n'est pas compris dans les billets. Les prix montent par paliers.",
+  "prices_note": "Tarifs 2027 pour Landerneau, relevés sur la billetterie officielle Weezevent (relevé du 22/12/2026). Le camping n'est pas compris dans les billets. Les prix montent par paliers.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -10549,7 +10914,50 @@
     "Infos pratiques (office de tourisme)",
     "https://www.tourisme-landerneau-daoulas.fr/en/agenda-animations-evenements/evenements-temps-forts/fete-du-bruit-landerneau/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "1er tarif",
+    "22 déc."
+   ],
+   "lignes": [
+    [
+     "Forfait 3 jours",
+     "125 €",
+     "165 €"
+    ]
+   ],
+   "note": "Prix de la billetterie officielle pour Landerneau. Trois offres sont épuisées : « Super Fan » à 125 €, « Fan » à 135 € et « Noël » à 155 €. Le dernier palier annoncé est à 180 €. Le camping n'est pas compris (relevé du 22/12/2026)."
+  },
+  "exemples": [
+   {
+    "titre": "3 jours en tente, une personne",
+    "lignes": [
+     [
+      "Forfait 3 jours",
+      "165 €"
+     ],
+     [
+      "Camping 3 jours",
+      "10 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour avec une nuit au camping",
+    "lignes": [
+     [
+      "Billet 1 jour",
+      "59,90 €"
+     ],
+     [
+      "Camping 1 jour",
+      "5 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie officielle au 22/12/2026. Repas, boissons et trajet non compris. La gare de Landerneau est à environ 5 minutes à pied du site."
  },
  {
   "short": "",
