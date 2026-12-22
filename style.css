@@ -195,6 +195,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .evo th,.evo td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-weight:400}
 .evo td,.evo thead th+th{text-align:right;padding-left:12px;white-space:nowrap}
 .evo thead th{font-size:.88rem;color:var(--muted)}
+.evo.cal td,.evo.cal thead th+th{text-align:left;white-space:normal}
+.evo.cal th[scope=row],.evo.cal thead th:first-child{width:30%}
 .evo thead+tbody td:last-child,.evo tfoot th,.evo tfoot td{font-weight:600}
 .map{width:100%;height:340px;border:0;border-radius:6px;background:var(--doux);display:block}
 .map-wrap{width:100%}

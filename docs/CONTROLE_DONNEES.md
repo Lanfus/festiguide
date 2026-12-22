@@ -2,7 +2,7 @@
 
 Écrit par `python src/controle.py` le 22/12/2026. Ne pas modifier à la main.
 
-174 fiches. Erreurs : 0. Alertes : 14. À suivre : 81.
+174 fiches. Erreurs : 0. Alertes : 13. À suivre : 77.
 
 ## Erreurs à corriger
 
@@ -10,7 +10,6 @@ Rien.
 
 ## À vérifier
 
-- **Fête de l'Humanité** (`fete-de-l-humanite`) : dates confirmées sans source sur le site officiel
 - **Positive Education Festival** (`positive-education-festival`) : dates confirmées sans source sur le site officiel
 - **Festival de Carcassonne** (`festival-de-carcassonne`) : source « Ville de Carcassonne : décision fixant des tarifs du festival 2026 » introuvable (404) : https://www.carcassonne.org/sites/default/files/actes-administratifs-2025-12/D%C3%A9cision%20180.pdf
 - **Electrobeach Music Festival** (`electrobeach`) : pas de site officiel
@@ -27,13 +26,10 @@ Rien.
 ## À suivre
 
 - **Solidays** (`solidays`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
-- **Festival Interceltique de Lorient** (`festival-interceltique-de-lorient`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Fête de l'Humanité** (`fete-de-l-humanite`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Rock en Seine** (`rock-en-seine`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Lollapalooza Paris** (`lollapalooza-paris`) : dates à confirmer ; programmation de l'édition 2025, la prochaine n'est pas annoncée
-- **Les Papillons de Nuit** (`papillons-de-nuit`) : tarifs 2027 pas encore relevés
 - **Les Nuits de Fourvière** (`nuits-de-fourviere`) : dates à confirmer
-- **Jazz in Marciac** (`jazz-in-marciac`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Festival de Cornouaille** (`festival-de-cornouaille`) : programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Peacock Society** (`peacock-society`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée
 - **Dream Nation** (`dream-nation`) : dates à confirmer ; programmation de l'édition 2026, la prochaine n'est pas annoncée

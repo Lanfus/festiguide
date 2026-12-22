@@ -639,35 +639,73 @@
    "2027-08-08"
   ],
   "status": "Dates annoncées",
-  "status_note": "56e édition, thème « Les femmes des Pays Celtes ». Premiers noms et ouverture de la billetterie prévus le jeudi 26 novembre 2026.",
-  "price_from": 5.0,
-  "price_label": "dès 5 € le spectacle (tarif 2026)",
+  "status_note": "56e édition, thème « Les femmes des Pays Celtes ». Premiers noms et billetterie ouverts le 26 novembre 2026 : 22 représentations en vente au 22/12/2026.",
+  "price_from": 16.0,
+  "price_label": "16 € la Grande Parade, plein tarif (2027)",
   "prices": [
    [
-    "Spectacles (selon l'événement, 2026)",
-    "5 € à 50 €"
+    "Grande Parade des Nations Celtes, 1er août",
+    "16 € plein, 13 € réduit, 11 € de 7 à 12 ans"
    ],
    [
-    "Badge de soutien (2026)",
-    "10 €"
+    "Voix celtes, l'après-midi au Palais",
+    "18 € plein, 15 € réduit"
    ],
    [
-    "Supplément en achat au guichet",
-    "1,80 à 2 €"
+    "Soirée d'ouverture « Merc'hed Breizh »",
+    "22 € plein, 18 € réduit"
+   ],
+   [
+    "Autres soirées au Palais (Irlande, Celtes du Sud, Cousins d'Amérique, Yule)",
+    "22 € plein"
+   ],
+   [
+    "Soirée Bouge ton Celte ! (debout), 6 août",
+    "27 € plein, 23 € réduit"
+   ],
+   [
+    "Soirée Légendes celtiques, 4 août",
+    "39 € plein"
+   ],
+   [
+    "Loreena McKennitt, 31 juillet, 1er et 2 août",
+    "55 € plein, 49 € réduit"
+   ],
+   [
+    "Enfants de moins de 7 ans",
+    "gratuit, billet obligatoire"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026. Les tarifs 2027 seront connus à l'ouverture de la billetterie.",
+  "prices_note": "Tarifs 2027 relevés le 22/12/2026 sur la billetterie officielle. Les prix d'Horizons Celtiques et des concerts au Théâtre s'affichent sur le plan de salle de la billetterie : ils n'ont pas été relevés ici.",
   "last_label": "Édition 2026 (55e)",
   "last_dates": "31 juillet – 9 août 2026",
   "lineup": [
-   "Yann Tiersen",
-   "Agnès Obel",
+   "Loreena McKennitt (31 juillet, 1er et 2 août)",
+   "Horizons Celtiques (31 juillet, 1er, 3 et 4 août)",
    "Grande Parade des Nations Celtes (dimanche 1er août, 10 h)",
-   "Championnat National des Bagadoù",
-   "Nuits Interceltiques",
-   "Fest-noz quotidiens"
+   "Soirée d'ouverture « Merc'hed Breizh » (vendredi 30 juillet)",
+   "The Henry Girls (samedi 31 juillet)",
+   "Anne Auffret et Gwenola Ropars (dimanche 1er août)",
+   "Gwennyn (dimanche 1er août)",
+   "Bagad Bro Konk Kerne et Blue Glaz (lundi 2 août)",
+   "Paun (mardi 3 août)",
+   "Mercedes Peón (mardi 3 août)",
+   "Deixaas (mardi 3 août)",
+   "Muyeres (mardi 3 août)",
+   "Ruth Keggin et Rachel Hair (mercredi 4 août)",
+   "Altan (mercredi 4 août)",
+   "Solas (mercredi 4 août)",
+   "Anna Anise (jeudi 5 août)",
+   "Germaine (jeudi 5 août)",
+   "Vishtèn (jeudi 5 août)",
+   "Toxic Frogs (vendredi 6 août)",
+   "Scottish Fish (vendredi 6 août)",
+   "Cherish The Ladies (vendredi 6 août)",
+   "Sian (samedi 7 août)",
+   "Julie Fowlis (samedi 7 août)",
+   "Yule (samedi 7 août)"
   ],
-  "lineup_note": "Extrait de la programmation 2026, dont le thème était « La Cornouailles, au cœur de la Mer Celtique ».",
+  "lineup_note": "Spectacles 2027 en vente sur la billetterie officielle (relevé du 22/12/2026). La programmation complète n'est pas encore publiée.",
   "about": "Le plus grand rassemblement de cultures celtiques au monde, depuis 1971. Dix jours de concerts, fest-noz, expositions et défilés, avec une nation ou région celte invitée d'honneur chaque année.",
   "access": [
    "Lorient (Morbihan), desservie par train",
@@ -676,7 +714,7 @@
    "Station de bus dédiée au festival ; parkings vélos près des lieux ; covoiturage conseillé"
   ],
   "tips": [
-   "Billetterie 2027 ouverte à partir du 26 novembre 2026",
+   "Les habitants de Lorient Agglomération ont un tarif réduit jusqu'au 29 juillet, avec un justificatif de domicile (2027)",
    "Plateforme de revente officielle : TicketSwap",
    "Grande Parade des Nations Celtes annoncée le dimanche 1er août 2027 à 10 h",
    "Chiens admis dans les espaces urbains, seuls les chiens d'assistance en salle"
@@ -710,6 +748,26 @@
    [
     "Festival Interceltique : FAQ",
     "https://www.festival-interceltique.bzh/faq/"
+   ],
+   [
+    "Festival Interceltique : billetterie 2027",
+    "https://billetterie.festival-interceltique.bzh/"
+   ],
+   [
+    "Jaime Radio : premiers noms et billetterie 2027 (26/11/2026)",
+    "https://www.jaimeradio.fr/2026/11/26/festival-interceltique-lorient-2027-premiers-artistes-billetterie/"
+   ],
+   [
+    "Festival Interceltique : premiers noms 2026 (26/11/2025)",
+    "https://www.festival-interceltique.bzh/fil-2026-les-premiers-noms/"
+   ],
+   [
+    "Festival Interceltique : nouveaux noms 2026 (15/01/2026)",
+    "https://www.festival-interceltique.bzh/decouvrez-les-nouveaux-noms/"
+   ],
+   [
+    "Festival Interceltique : toute la programmation 2026 (17/03/2026)",
+    "https://www.festival-interceltique.bzh/fil-2026-toute-la-programmation/"
    ]
   ],
   "visiteurs": 1000000,
@@ -751,7 +809,37 @@
   "geo": [
    47.7494,
    -3.3799
-  ]
+  ],
+  "lineup_edition": "2027",
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Premiers noms",
+     "26 novembre 2025",
+     "26 novembre 2026"
+    ],
+    [
+     "Billetterie",
+     "28 novembre 2025",
+     "26 novembre 2026"
+    ],
+    [
+     "Deuxième vague de noms",
+     "15 janvier 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Programmation complète",
+     "17 mars 2026",
+     "Pas encore annoncé"
+    ]
+   ],
+   "note": "Sources : actualités du site officiel pour 2026, Jaime Radio (26 novembre 2026) et billetterie officielle pour 2027. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -837,6 +925,22 @@
    [
     "Tourisme 93 : dates et horaires 2026",
     "https://uk.tourisme93.com/humanite.html"
+   ],
+   [
+    "JDS : ouverture de la billetterie 2026 (30/03/2026)",
+    "https://www.jds.fr/paris/actu/la-fete-de-l-humanite-2026-les-pass-3-jours-en-vente-1453558_A"
+   ],
+   [
+    "Le Journal toulousain : premiers noms 2026 (31/03/2026)",
+    "https://www.lejournaltoulousain.fr/ile-de-france/essonne/houdi-louane-maureen-10-premiers-artistes-fete-de-lhumanite-2026-devoiles-373578/"
+   ],
+   [
+    "JDS : artistes par jour 2026 (28/08/2026)",
+    "https://www.jds.fr/paris/actu/programme-de-la-fete-de-l-humanite-2026-les-artistes-au-rendez-vous-a-bretigny-sur-orge-1712460_A"
+   ],
+   [
+    "Fête de l'Humanité : programme complet 2026",
+    "https://fete.humanite.fr/blog/programme-complet/"
    ]
   ],
   "visiteurs": 610000,
@@ -862,7 +966,36 @@
   "geo": [
    48.6054,
    2.3404
-  ]
+  ],
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Billetterie, 1er palier à 55 €",
+     "30 mars 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "10 premiers noms",
+     "Article du 31 mars 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Une cinquantaine d'artistes, par jour",
+     "Article du 28 août 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Programme complet",
+     "2 septembre 2026",
+     "Pas encore annoncé"
+    ]
+   ],
+   "note": "Sources : JDS (30 mars et 28 août 2026), Le Journal toulousain (31 mars 2026), page « programme complet » du site officiel (2 septembre 2026). Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -2134,28 +2267,36 @@
    "2027-05-16"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates confirmées par le site officiel : 25e édition les 14, 15 et 16 mai 2027 à Saint-Laurent-de-Cuves. Premiers artistes 2027 annoncés en novembre et le 1er décembre 2026 ; billetterie 2027 ouverte sur le site officiel (tarifs 2027 non relevés ici).",
-  "price_from": 54.0,
-  "price_label": "dès 54 € / jour (tarif 2026)",
+  "status_note": "Dates confirmées par le site officiel : 25e édition les 14, 15 et 16 mai 2027 à Saint-Laurent-de-Cuves. Premiers artistes 2027 annoncés en novembre et le 1er décembre 2026 ; billetterie 2027 ouverte sur le site officiel.",
+  "price_from": 56.0,
+  "price_label": "dès 56 € / jour (tarif 2027)",
   "prices": [
    [
-    "Billet 1 jour (2026)",
-    "54 €"
+    "Billet 1 jour, régulier",
+    "56 €"
    ],
    [
-    "Pass 2 jours (2026)",
-    "99 €"
+    "Forfait 2 jours, régulier (ven/sam ou sam/dim)",
+    "103 €"
    ],
    [
-    "Pass 3 jours, forfait régulier (2026)",
-    "138 €"
+    "Forfait 3 jours, régulier",
+    "144 €"
    ],
    [
-    "Pass 3 jours, billet combiné (2026)",
-    "162 €"
+    "Billet combiné 3 jours, palier suivant",
+    "168 €"
+   ],
+   [
+    "Billet 1 jour Premium",
+    "142 €"
+   ],
+   [
+    "Enfants jusqu'à 11 ans",
+    "gratuit, dans la limite des places"
    ]
   ],
-  "prices_note": "Tarifs 2026 donnés à titre de référence. Le camping était offert avec tous les billets en 2026.",
+  "prices_note": "Tarifs 2027 relevés le 22/12/2026 sur la billetterie officielle. Le billet combiné 3 jours y est indiqué « à venir ».",
   "last_label": "Édition 2026",
   "last_dates": "22 – 24 mai 2026",
   "lineup": [
@@ -2211,6 +2352,22 @@
    [
     "Papillons de Nuit : billetterie 2027",
     "https://papillonsdenuit.com/billetterie/"
+   ],
+   [
+    "Tendance Ouest : vente des forfaits 2026 (04/11/2025)",
+    "https://www.tendanceouest.com/actualite-433548-sud-manche-top-depart-pour-la-vente-des-pass-3-jours-de-papillons-de-nuit"
+   ],
+   [
+    "Magmusic : premiers noms 2026 (12/11/2025)",
+    "https://magmusic.fr/2025/11/les-premiers-noms-devoiles-pour-papillons-de-nuit/"
+   ],
+   [
+    "HandsUp Electro : programmation complète 2026 (20/03/2026)",
+    "https://handsupelectro.fr/evenement/festivals/papillons-de-nuit-2026-devoile-sa-programmation-complete/"
+   ],
+   [
+    "Onivapp : édition 2026",
+    "https://onivapp.com/blog/papillons-de-nuit-2026"
    ]
   ],
   "visiteurs": null,
@@ -2233,7 +2390,90 @@
     "Billetterie enfant",
     "https://papillonsdenuit.com/billetterie-enfant/"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Billet 1 jour",
+     "54 €",
+     "56 €"
+    ],
+    [
+     "Forfait 2 jours",
+     "99 €",
+     "103 €"
+    ],
+    [
+     "Forfait 3 jours, régulier",
+     "138 €",
+     "144 €"
+    ],
+    [
+     "Billet combiné 3 jours",
+     "162 €",
+     "168 €"
+    ]
+   ],
+   "note": "Prix 2027 : billetterie officielle, relevé du 22/12/2026. Prix 2026 : JDS et Onivapp, et Tendance Ouest (4 novembre 2025) pour les billets 3 jours."
+  },
+  "exemples": [
+   {
+    "titre": "Deux adultes et un enfant de 8 ans, le samedi",
+    "lignes": [
+     [
+      "Adulte 1",
+      "56 €"
+     ],
+     [
+      "Adulte 2",
+      "56 €"
+     ],
+     [
+      "Enfant",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Billetterie officielle 2027, relevé du 22/12/2026, hors transport et repas. Le billet enfant se réserve, dans la limite des places.",
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Vente des forfaits 3 jours",
+     "4 novembre 2025",
+     "Ouverte"
+    ],
+    [
+     "Vente des billets 1 et 2 jours",
+     "Date non retrouvée",
+     "20 novembre 2026, midi"
+    ],
+    [
+     "Premiers noms",
+     "Article du 12 novembre 2025",
+     "Novembre 2026"
+    ],
+    [
+     "Vague suivante",
+     "Date non retrouvée",
+     "1er décembre 2026"
+    ],
+    [
+     "Programmation complète",
+     "Article du 20 mars 2026",
+     "Pas encore annoncé"
+    ]
+   ],
+   "note": "Sources : Tendance Ouest (4 novembre 2025 et 1er décembre 2026), Magmusic (12 novembre 2025), HandsUp Electro (20 mars 2026), JDS pour la vente du 20 novembre 2026. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -3135,64 +3375,74 @@
    "juillet",
    "août"
   ],
-  "dates": "Juillet – août 2027 (dates à confirmer)",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "49e édition annoncée pour 2027 sur le site officiel, mais aucune date n'y figure encore. Pour mémoire, l'édition 2026 allait du 20 juillet au 5 août.",
-  "price_from": 38.0,
-  "price_label": "dès 38 € / soirée (Chapiteau, cat. 3, tarif 2026)",
+  "dates": "20 juillet – 7 août 2027",
+  "iso": [
+   "2027-07-20",
+   "2027-08-07"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Dates affichées sur le site officiel : 49e édition du 20 juillet au 7 août 2027. Premiers noms dévoilés le 21 décembre 2026, billetterie ouverte. Plusieurs soirées restent à annoncer.",
+  "price_from": 35.0,
+  "price_label": "dès 35 € / soirée (Chapiteau, cat. 3, tarif 2027)",
   "prices": [
    [
-    "Soirée Chapiteau, catégorie 1 (2026)",
-    "58 à 70 € selon le concert"
+    "Soirée Chapiteau, catégorie 1",
+    "54 à 72 € selon le concert"
    ],
    [
-    "Soirée Chapiteau, catégorie 2 (2026)",
-    "51 à 63 €"
+    "Soirée Chapiteau, catégorie 2",
+    "46 à 64 €"
    ],
    [
-    "Soirée Chapiteau, gradins (2026)",
-    "44 à 56 €"
+    "Soirée Chapiteau, gradins",
+    "42 à 68 €"
    ],
    [
-    "Soirée Chapiteau, catégorie 3 (2026)",
-    "38 à 50 €"
+    "Soirée Chapiteau, catégorie 3",
+    "35 à 40 €"
    ],
    [
-    "Étudiants et demandeurs d'emploi, catégorie 2 (2026)",
-    "30 à 65 € selon le concert"
+    "Lang Lang, samedi 7 août",
+    "60 à 115 €, carré or 150 €"
    ],
    [
-    "Enfants de moins de 12 ans (2026)",
+    "Formule 4 soirées (hors 6 et 7 août)",
+    "254 € en cat. 1, 226 € en cat. 2"
+   ],
+   [
+    "Étudiants et demandeurs d'emploi, catégorie 2",
+    "31 ou 75 € selon le concert"
+   ],
+   [
+    "Enfants de moins de 12 ans",
     "15 € en toute catégorie"
-   ],
-   [
-    "Abonnement complet Chapiteau (2026)",
-    "735 €"
-   ],
-   [
-    "Festival Bis, place de la mairie",
-    "Gratuit"
    ]
   ],
-  "prices_note": "Tarifs de la grille officielle 2026 ; les tarifs 2027 ne sont pas publiés. Des concerts à L'Astrada démarrent à 15 €.",
+  "prices_note": "Tarifs 2027 de la grille officielle, relevés le 22/12/2026, pour les dix soirées déjà annoncées. Billets achetés sur internet : frais de dossier en plus. Le prix de l'abonnement complet 2027 n'est pas encore indiqué.",
   "last_label": "Édition 2026 (48e)",
   "last_dates": "20 juillet – 5 août 2026",
   "lineup": [
-   "Sting",
-   "Diana Krall",
-   "Pat Metheny",
-   "Cécile McLorin Salvant",
-   "Samara Joy",
-   "Marcus Miller",
-   "Ibrahim Maalouf",
-   "Kenny Barron",
-   "Richard Bona",
-   "Selah Sue",
-   "Thomas Dutronc",
-   "Asaf Avidan"
+   "Melody Gardot (jeudi 22 juillet)",
+   "Ekep Nkwelle (jeudi 22 juillet)",
+   "Branford Marsalis et Dianne Reeves (vendredi 23 juillet)",
+   "Robin McKelle (vendredi 23 juillet)",
+   "Stephan Eicher (lundi 26 juillet)",
+   "Morcheeba (lundi 26 juillet)",
+   "Herbie Hancock (mercredi 28 juillet)",
+   "Skylar Tang (mercredi 28 juillet)",
+   "Ibrahim Maalouf (jeudi 29 juillet)",
+   "Thomas Leleu (jeudi 29 juillet)",
+   "Chilly Gonzales (vendredi 30 juillet)",
+   "Hiromi (vendredi 30 juillet)",
+   "Jalen Ngonda (dimanche 1er août)",
+   "Buena Vista All Stars (mardi 3 août)",
+   "Gonzalo Rubalcaba (mardi 3 août)",
+   "Maria Schneider et Clasijazz Big Band (jeudi 5 août)",
+   "Mingus Big Band (jeudi 5 août)",
+   "Lang Lang (samedi 7 août)",
+   "Gautier Capuçon et Jérôme Ducros (samedi 7 août)"
   ],
-  "lineup_note": "Artistes de l'édition 2026 : la programmation 2027 n'est pas encore annoncée.",
+  "lineup_note": "Soirées du Chapiteau déjà annoncées pour 2027 sur le site officiel (relevé du 22/12/2026). Les autres soirées et le Festival Bis ne sont pas encore publiés.",
   "about": "Festival de jazz du Gers, organisé sous un grand chapiteau de plusieurs milliers de places au cœur d'une bastide gasconne. Il dure environ deux à trois semaines en été.",
   "access": [
    "Depuis Bordeaux ou Pau : A65, sortie 6 ou 8 ; depuis Tarbes : A64 sortie 12 puis D935 ; depuis Toulouse : N21 vers Auch puis D3",
@@ -3238,6 +3488,26 @@
    [
     "Jazz in Marciac : cashless",
     "https://jazzinmarciac.com/le-journal/cashless"
+   ],
+   [
+    "Jazz in Marciac : grille tarifaire 2027 (PDF officiel)",
+    "https://jazzinmarciac.com/sites/default/files/2026-12/tarifs_public_jim_2027.pdf"
+   ],
+   [
+    "Jazz in Marciac : programmation 2027 par date",
+    "https://jazzinmarciac.com/programmation-par-date"
+   ],
+   [
+    "Jazz Radio : premiers noms 2027 (21/12/2026)",
+    "https://www.jazzradio.fr/news/musique/43525/jazz-marciac-2027-gardot-hancock-maalouf-premiers-noms"
+   ],
+   [
+    "TSF Jazz : premiers noms 2026 (17/12/2025)",
+    "https://www.tsfjazz.com/jazznews/breve/jazz-in-marciac-livre-ses-premiers-noms"
+   ],
+   [
+    "TSF Jazz : programmation 2026 bouclée (02/03/2026)",
+    "https://www.tsfjazz.com/jazznews/breve/une-pluie-detoiles-sur-jazz-in-marciac"
    ]
   ],
   "visiteurs": null,
@@ -3267,7 +3537,53 @@
     "Plan du festival (édition 2026)",
     "https://www.jazzinmarciac.com/sites/default/files/inline-images/JIM-2026---Plan.png"
    ]
-  ]
+  ],
+  "lineup_edition": "2027",
+  "exemples": [
+   {
+    "titre": "Deux soirées pour une personne, catégorie 2",
+    "lignes": [
+     [
+      "Herbie Hancock, 28 juillet",
+      "62 €"
+     ],
+     [
+      "Hiromi, 30 juillet",
+      "52 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Grille officielle 2027 relevée le 22/12/2026, plein tarif, hors frais de dossier, transport et logement.",
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Premiers noms",
+     "17 décembre 2025",
+     "21 décembre 2026"
+    ],
+    [
+     "Grille des prix",
+     "Février 2026",
+     "Décembre 2026"
+    ],
+    [
+     "Billetterie",
+     "Date non retrouvée",
+     "Ouverte"
+    ],
+    [
+     "Programmation bouclée",
+     "2 mars 2026",
+     "Pas encore annoncé"
+    ]
+   ],
+   "note": "Sources : TSF Jazz (17 décembre 2025 et 2 mars 2026), Jazz Radio (21 décembre 2026), grilles tarifaires du site officiel. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -4664,10 +4980,9 @@
    "Environ 9 500 places dans les parkings du centre, et parkings-relais avec navettes gratuites"
   ],
   "tips": [
-   "Suivre l'annonce du programme du 4 décembre : en 2026, les abonnements ouvraient fin janvier et les places à l'unité début février",
+   "Les places à l'unité ouvrent le 2 février 2027 à 10 h, cinq jours après les abonnements (à partir de 3 spectacles en 2026)",
    "Loger dans la vieille ville évite les retours tardifs ; une navette de nuit vers Marseille existait en 2026",
-   "Penser aux parkings-relais, le centre étant très fréquenté en juillet",
-   "Calendrier 2027 annoncé : programme détaillé le 19 janvier, abonnements dès le 28 janvier, places à l'unité dès le 2 février"
+   "Penser aux parkings-relais, le centre étant très fréquenté en juillet"
   ],
   "official": "https://www.festival-aix.com",
   "sources": [
@@ -4690,6 +5005,18 @@
    [
     "Festival d'Aix : votre séjour",
     "https://www.festival-aix.com/en/information/your-stay-aix"
+   ],
+   [
+    "Festival d'Aix : quand et comment réserver en 2027",
+    "https://festival-aix.com/en/actualites/2027-festival-daix-when-and-how-book"
+   ],
+   [
+    "ResMusica : programmation 2026 (12/12/2025)",
+    "https://www.resmusica.com/2025/12/12/festival-daix-en-provence-2026-sous-le-signe-des-chemins-de-vie/"
+   ],
+   [
+    "Fréquence Sud : ouverture de la billetterie 2026",
+    "https://www.frequence-sud.fr/art-47060-festival_d_aix-en-provence__aix_en_provence"
    ]
   ],
   "visiteurs": null,
@@ -4712,7 +5039,36 @@
     "https://www.festival-aix.com/en/2027-programme/about"
    ]
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Annonce de la programmation",
+     "12 décembre 2025",
+     "4 décembre 2026"
+    ],
+    [
+     "Programme détaillé",
+     "Date non retrouvée",
+     "19 janvier 2027"
+    ],
+    [
+     "Vente des abonnements",
+     "27 janvier 2026, midi",
+     "28 janvier 2027, midi"
+    ],
+    [
+     "Vente des places à l'unité",
+     "3 février 2026, 10 h",
+     "2 février 2027, 10 h"
+    ]
+   ],
+   "note": "Dates 2027 : site officiel. Dates 2026 : ResMusica (12 décembre 2025) et Fréquence Sud. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -5027,6 +5383,14 @@
    [
     "Les Trans : accessibilité (2026)",
     "https://www.lestrans.com/le-festival/infos-pratiques/accessibilite/"
+   ],
+   [
+    "Les Trans : toute la programmation révélée (17/09/2026)",
+    "https://www.lestrans.com/actu-festival/toute-la-programmation-revelee/"
+   ],
+   [
+    "Les Trans : artistes accompagnés en 2026 (27/08/2026)",
+    "https://www.lestrans.com/article/trans-musicales-2026-quels-sont-les-4-groupes-accompagnes-cette-annee/"
    ]
   ],
   "visiteurs": null,
@@ -5056,7 +5420,36 @@
     "Plan du Parc Expo (édition 2026)",
     "https://www.lestrans.com/wp-content/uploads/2026/11/trans26-plan-parc-expo.pdf"
    ]
-  ]
+  ],
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Artistes accompagnés",
+     "27 août 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Programmation complète",
+     "17 septembre 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Document de programmation",
+     "Octobre 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Festival",
+     "2 – 6 décembre 2026",
+     "Dates pas encore annoncées"
+    ]
+   ],
+   "note": "Source : dates de publication sur le site officiel des Trans. La date d'ouverture de la billetterie 2026 n'a pas été retrouvée. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -6251,6 +6644,22 @@
    [
     "La Route du Rock : infos pratiques",
     "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
+   ],
+   [
+    "La Route du Rock : première tête d'affiche été 2026 (03/12/2025)",
+    "https://www.laroutedurock.com/fontaines-d-c-a-la-route-du-rock/"
+   ],
+   [
+    "La Route du Rock : suite de la programmation été 2026 (10/04/2026)",
+    "https://www.laroutedurock.com/decouvrez-la-suite-de-la-programmation/"
+   ],
+   [
+    "La Route du Rock : programmation complète été 2026 (10/06/2026)",
+    "https://www.laroutedurock.com/decouvrez-lensemble-de-la-programmation-ete-2026/"
+   ],
+   [
+    "Ouï FM : billetterie été 2026 (05/12/2025)",
+    "https://www.ouifm.fr/fontaines-d-c-rejoint-la-route-du-rock-2026-seule-date-francaise-en-festival"
    ]
   ],
   "visiteurs": null,
@@ -6273,7 +6682,41 @@
     "Infos pratiques Collection Hiver",
     "https://www.laroutedurock.com/collection-hiver/infos-pratiques/"
    ]
-  ]
+  ],
+  "calendrier": {
+   "dates": [
+    "Été 2026",
+    "Été 2027"
+   ],
+   "lignes": [
+    [
+     "Première tête d'affiche",
+     "3 décembre 2025",
+     "Pas encore annoncé"
+    ],
+    [
+     "Billetterie",
+     "Déjà ouverte le 5 décembre 2025",
+     "Pas encore annoncé"
+    ],
+    [
+     "Suite des noms",
+     "10 avril 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Programmation complète",
+     "10 juin 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Festival",
+     "12 – 15 août 2026",
+     "11 – 14 août 2027"
+    ]
+   ],
+   "note": "Ce tableau concerne la Collection Été ; la Collection Hiver 2027 est déjà en vente. Sources : actualités du site officiel, et Ouï FM (5 décembre 2025) pour la billetterie. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -6567,6 +7010,18 @@
    [
     "Tomorrowland Belgium : billets 2027",
     "https://belgium.tomorrowland.com/en/tickets"
+   ],
+   [
+    "Rave Jungle : calendrier des ventes 2026",
+    "https://www.ravejungle.com/2025/12/04/tomorrowland-reveals-dates-and-ticket-info-for-tomorrowland-2026/"
+   ],
+   [
+    "Pollstar : affiche 2026 (23/01/2026)",
+    "https://news.pollstar.com/2026/01/23/calvin-harris-david-guetta-martin-garrix-headline-stacked-tomorrowland-belgium-lineup"
+   ],
+   [
+    "EDMTunes : horaires 2026 (18/06/2026)",
+    "https://www.edmtunes.com/2026/06/18/tomorrowland-2026-full-lineup-timetable-revealed-for-consciencia/"
    ]
   ],
   "visiteurs": null,
@@ -6593,7 +7048,46 @@
     "Préinscription 2027",
     "https://my.tomorrowland.com/event/tomorrowland-belgium-2027"
    ]
-  ]
+  ],
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Préinscription",
+     "8 décembre 2025",
+     "Ouverte"
+    ],
+    [
+     "Vente Global Journey",
+     "17 janvier 2026",
+     "30 janvier 2027"
+    ],
+    [
+     "Vente belge / prévente mondiale",
+     "24 janvier 2026",
+     "6 février 2027"
+    ],
+    [
+     "Vente mondiale",
+     "31 janvier 2026",
+     "13 février 2027"
+    ],
+    [
+     "Affiche complète",
+     "Article du 23 janvier 2026",
+     "Pas encore annoncé"
+    ],
+    [
+     "Horaires par scène",
+     "Article du 18 juin 2026",
+     "Pas encore annoncé"
+    ]
+   ],
+   "note": "Ventes 2027 : site officiel. Ventes 2026 : Rave Jungle (4 décembre 2025). Affiche : Pollstar. Horaires : EDMTunes. La vente du 24 janvier 2026 était réservée à la Belgique, celle du 6 février 2027 est une prévente mondiale. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",
@@ -14365,17 +14859,21 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 données par le site officiel (37e édition). 31 premiers noms annoncés début décembre 2026 ; billetterie du festival accessible depuis le site officiel.",
+  "status_note": "Dates 2027 données par le site officiel (37e édition). L'édition 2026, prévue du 31 juillet au 2 août, avait été annulée par arrêté préfectoral le 27 juillet 2026 à cause des incendies de forêt. 31 premiers noms annoncés le 2 décembre 2026, billetterie 2027 ouverte.",
   "price_from": 55.0,
-  "price_label": "55 € la soirée (2026)",
+  "price_label": "55 € la soirée en prévente, hors frais (2027)",
   "prices": [
    [
-    "Soirée (prévente 2026)",
-    "55 € hors frais de location"
+    "Soirée, prévente",
+    "55 € (56,70 € avec les frais)"
    ],
    [
-    "Pass 2 jours et 3 jours (2026)",
-    "épuisés en prévente, pas de vente sur place"
+    "Pass 2 jours, prévente",
+    "95 € (97,90 € avec les frais)"
+   ],
+   [
+    "Pass 3 jours, prévente",
+    "135 € (139,10 € avec les frais)"
    ],
    [
     "Enfants de moins de 10 ans",
@@ -14386,7 +14884,7 @@
     "compris dans le billet"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 (page officielle) : ceux de 2027 ne sont pas encore publiés. Les pass 2 et 3 jours partent en prévente, sans vente sur place.",
+  "prices_note": "Tarifs 2027 : page officielle du festival et billetterie Festik (montants avec frais), relevés le 22/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -14453,6 +14951,22 @@
    [
     "Musicalarue : 31 premiers noms 2027 (programmation par jour)",
     "https://www.musicalarue.com/le-festival/#programmation"
+   ],
+   [
+    "ICI : premiers noms 2026 (11/12/2025)",
+    "https://www.ici.fr/infos/culture-loisirs/musicalarue-2026-luxey-pret-a-vibrer-pour-la-36eme-edition-1253655"
+   ],
+   [
+    "News Tank : annulation de l'édition 2026 (29/07/2026)",
+    "https://culture.newstank.fr/article/view/449697/incendies-musicalarue-annule-landes-manifestations-culturelles-interdites.html"
+   ],
+   [
+    "ICI : dates 2027 après l'annulation (05/11/2026)",
+    "https://www.ici.fr/nouvelle-aquitaine/landes-40/luxey/musicalarue-apres-l-annulation-l-ete-dernier-le-festival-aura-bien-lieu-en-2027-5700660"
+   ],
+   [
+    "Musicalarue : billetterie 2027 (Festik)",
+    "https://billetterie.festik.net/musicalarue/"
    ]
   ],
   "visiteurs": null,
@@ -14487,7 +15001,85 @@
    44.2382,
    -0.5061
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Soirée",
+     "55 €",
+     "55 €"
+    ],
+    [
+     "Pass 2 jours",
+     "95 €",
+     "95 €"
+    ],
+    [
+     "Pass 3 jours",
+     "135 €",
+     "135 €"
+    ]
+   ],
+   "note": "Prévente hors frais de location. Prix 2026 : page officielle archivée le 20 avril 2026. Prix 2027 : page officielle et billetterie, relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "Deux adultes et un enfant de 8 ans, pass 3 jours",
+    "lignes": [
+     [
+      "Adulte 1",
+      "139,10 €"
+     ],
+     [
+      "Adulte 2",
+      "139,10 €"
+     ],
+     [
+      "Enfant",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Billetterie Festik 2027, relevé du 22/12/2026, frais de location compris. Le camping est compris dans le billet ; transport et repas en plus.",
+  "calendrier": {
+   "dates": [
+    "Édition 2026",
+    "Édition 2027"
+   ],
+   "lignes": [
+    [
+     "Premiers noms",
+     "11 décembre 2025",
+     "2 décembre 2026"
+    ],
+    [
+     "Annonce des dates",
+     "Date non retrouvée",
+     "5 novembre 2026"
+    ],
+    [
+     "Billetterie",
+     "Date non retrouvée",
+     "Ouverte"
+    ],
+    [
+     "Programmation complète",
+     "Date non retrouvée",
+     "Pas encore annoncé"
+    ],
+    [
+     "Festival",
+     "Annulé le 27 juillet 2026 (incendies)",
+     "30 juillet – 1er août 2027"
+    ]
+   ],
+   "note": "Sources : ICI (11 décembre 2025, 5 novembre et 2 décembre 2026), News Tank Culture (29 juillet 2026) pour l'annulation. Les dates passées servent de repère : elles n'annoncent pas celles de la prochaine édition."
+  }
  },
  {
   "short": "",

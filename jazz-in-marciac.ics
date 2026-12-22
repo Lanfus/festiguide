@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jazz-in-marciac-20270720@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270808
+SUMMARY:Jazz in Marciac
+LOCATION:Chapiteau de Marciac et L'Astrada\, avec des concerts gratuits place de la mairie
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/jazz-in-marciac.html
+URL:https://www.jazzinmarciac.com/
+END:VEVENT
+END:VCALENDAR

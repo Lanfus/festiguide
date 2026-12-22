@@ -13,7 +13,7 @@
       return r.json().then(function (j) { if (!r.ok) throw new Error(j.erreur); return j; });
     });
   }
-  var AIDE = { iso: 'dates confirmées par une source officielle : ["2027-07-01","2027-07-04"], sinon null', prices: 'paires [libellé, prix]', sources: 'paires [titre, adresse]', liens: 'paires [titre, adresse]', geo: '[latitude, longitude]', lineup_edition: 'année de la programmation', visiteurs_note: 'édition et source du chiffre', prices_note: 'édition des tarifs', releves: '{"dates": [avant, après], "lignes": [[billet, prix, prix]], "note": sources}, sinon null', exemples: '[{"titre": …, "lignes": [[poste, "63 €"]]}]', exemples_note: 'source et date des prix' };
+  var AIDE = { iso: 'dates confirmées par une source officielle : ["2027-07-01","2027-07-04"], sinon null', prices: 'paires [libellé, prix]', sources: 'paires [titre, adresse]', liens: 'paires [titre, adresse]', geo: '[latitude, longitude]', lineup_edition: 'année de la programmation', visiteurs_note: 'édition et source du chiffre', prices_note: 'édition des tarifs', releves: '{"dates": [avant, après], "lignes": [[billet, prix, prix]], "note": sources}, sinon null', calendrier: '{"dates": [édition passée, édition à venir], "lignes": [[étape, date passée, état actuel]], "note": sources}, sinon null', exemples: '[{"titre": …, "lignes": [[poste, "63 €"]]}]', exemples_note: 'source et date des prix' };
   function charge(s) {
     return api('liste').then(function (j) {
       D = j; ['neuf', 'imp', 'gen'].forEach(function (b) { $(b).disabled = D.lecture; });
@@ -38,7 +38,7 @@
     var d = $('d'), ch = {}; d.textContent = ''; d.scrollTop = 0; d.appendChild(el('h2', s ? x.f.name : 'Nouvelle fiche'));
     var ul = el('ul', null, 'pb'); x.pb.forEach(function (p) { ul.appendChild(el('li', p[1], p[0])); }); d.appendChild(ul);
     D.champs.forEach(function (k) {
-      var v = x.f[k], o = D.vide[k], objet = Array.isArray(o) || Array.isArray(v) || k === 'iso' || k === 'geo' || k === 'releves', lab = el('label', k + ' '), c = el(objet || k === 'about' || /note/.test(k) ? 'textarea' : 'input');
+      var v = x.f[k], o = D.vide[k], objet = Array.isArray(o) || Array.isArray(v) || k === 'iso' || k === 'geo' || k === 'releves' || k === 'calendrier', lab = el('label', k + ' '), c = el(objet || k === 'about' || /note/.test(k) ? 'textarea' : 'input');
       if (AIDE[k]) lab.appendChild(el('small', AIDE[k]));
       c.id = 'c-' + k; lab.htmlFor = c.id; c.value = objet ? JSON.stringify(v === undefined ? o : v, null, 1) : v == null ? '' : v; c.readOnly = D.lecture || (k === 'slug' && !!s);
       var dep = c.value; c.oninput = function () { sale = true; };

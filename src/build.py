@@ -1279,6 +1279,18 @@ def releves_html(f):
             f'<p class="small">{esc(r["note"])}</p></section>\n')
 
 
+def calendrier_html(f):
+    """« Ce qui sort, et quand » : dates d'annonce de l'édition passée et ce qui est publié pour la suivante, saisis dans la fiche."""
+    c = f.get("calendrier")
+    if not c:
+        return ""
+    d1, d2 = c["dates"]
+    lignes = "".join(f'<tr><th scope="row">{esc(e)}</th><td>{esc(a)}</td><td>{esc(b)}</td></tr>' for e, a, b in c["lignes"])
+    return (f'<section class="box" id="calendrier"><h2>{ic("cal")}Ce qui sort, et quand</h2><table class="evo cal"><thead><tr><th scope="col">Étape</th>'
+            f'<th scope="col">{esc(d1)}</th><th scope="col">{esc(d2)}</th></tr></thead><tbody>{lignes}</tbody></table>'
+            f'<p class="small">{esc(c["note"])}</p></section>\n')
+
+
 def exemples_html(f):
     """Exemples de budget : uniquement des prix publiés, le total est leur somme."""
     out = ""
@@ -1558,7 +1570,7 @@ def build(fests):
 {lien_off}
 </section>
 </div>
-{releves_html(f)}{P.bloc_alternatives(sys.modules[__name__], f, alt)}<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
+{releves_html(f)}{calendrier_html(f)}{P.bloc_alternatives(sys.modules[__name__], f, alt)}<section class="box" id="programme"><h2>{ic("micro")}{("Programmation (line-up) " + esc(f["lineup_edition"])) if f.get("lineup_edition") else ("Programmation (line-up) : " + esc(f.get("last_label") or "dernière édition") + ((" (" + esc(f["last_dates"]) + ")") if f.get("last_dates") else ""))}</h2>
 {chips}
 <p class="small">{esc(f.get("lineup_note") or "")}</p>
 </section>
@@ -2303,6 +2315,8 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .evo th,.evo td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-weight:400}
 .evo td,.evo thead th+th{text-align:right;padding-left:12px;white-space:nowrap}
 .evo thead th{font-size:.88rem;color:var(--muted)}
+.evo.cal td,.evo.cal thead th+th{text-align:left;white-space:normal}
+.evo.cal th[scope=row],.evo.cal thead th:first-child{width:30%}
 .evo thead+tbody td:last-child,.evo tfoot th,.evo tfoot td{font-weight:600}
 .map{width:100%;height:340px;border:0;border-radius:6px;background:var(--doux);display:block}
 .map-wrap{width:100%}

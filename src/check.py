@@ -9,7 +9,7 @@ OPT = {"short": "", "region": None, "venue": None, "maps_q": None, "genres": [],
        "price_label": "Tarifs non publiés", "prices": [], "prices_note": "", "last_label": "",
        "last_dates": "", "lineup": [], "lineup_note": "", "about": "", "access": [], "tips": [],
        "official": "", "sources": [], "liens": [], "visiteurs": None, "visiteurs_note": "", "geo": None, "nom_seo": "", "lineup_edition": "", "type": None,
-       "releves": None, "exemples": [], "exemples_note": ""}
+       "releves": None, "calendrier": None, "exemples": [], "exemples_note": ""}
 TYPES = ["plein-air", "ville", "saison", "classique", "montagne", "concert"]  # voir TYPES dans build.py
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
@@ -22,11 +22,14 @@ def slugify(s):
 
 
 def prix_mal(f):
-    """Champs `releves` et `exemples` : ce qui empêcherait build.py d'afficher le tableau ou de calculer le total."""
+    """Champs `releves`, `calendrier` et `exemples` : ce qui empêcherait build.py d'afficher le tableau ou de calculer le total."""
     textes = lambda l, n: isinstance(l, (list, tuple)) and len(l) == n and all(isinstance(x, str) and x.strip() for x in l)
-    r, ex = f.get("releves"), f.get("exemples")
-    if r and not (isinstance(r, dict) and set(r) == {"dates", "lignes", "note"} and textes(r["dates"], 2) and isinstance(r["lignes"], list) and r["lignes"]
-                  and all(textes(x, 3) for x in r["lignes"]) and textes([r["note"]], 1)):
+    r, c, ex = f.get("releves"), f.get("calendrier"), f.get("exemples")
+    tableau = lambda r: (isinstance(r, dict) and set(r) == {"dates", "lignes", "note"} and textes(r["dates"], 2) and isinstance(r["lignes"], list) and r["lignes"]
+                         and all(textes(x, 3) for x in r["lignes"]) and textes([r["note"]], 1))
+    if c and not tableau(c):
+        yield 'calendrier mal formé (attendu : {"dates": [édition passée, édition à venir], "lignes": [[étape, date passée, état actuel]], "note": sources})'
+    if r and not tableau(r):
         yield 'releves mal formé (attendu : {"dates": [avant, après], "lignes": [[billet, prix, prix]], "note": sources})'
     if ex and not (isinstance(ex, list) and all(isinstance(e, dict) and set(e) == {"titre", "lignes"} and textes([e["titre"]], 1) and isinstance(e["lignes"], list) and e["lignes"]
                    and all(textes(x, 2) and re.fullmatch(r"\d+(,\d+)? €", x[1]) for x in e["lignes"]) for e in ex)):
