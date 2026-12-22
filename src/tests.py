@@ -278,7 +278,7 @@ class Admin(unittest.TestCase):
 
     def test_refus(self):
         for k, v in (("iso", ["2020-01-01", "2020-01-02"]), ("official", "javascript:alert(1)"), ("sources", []), ("type", "cinéma"), ("truc", 1),
-                     ("releves", {"dates": ["2026"], "lignes": [], "note": ""}), ("exemples", [{"titre": "x", "lignes": [["billet", "dès 5 €"]]}])):
+                     ("releves", {"dates": ["2026"], "lignes": [], "note": ""}), ("calendrier", {"dates": ["2026", "2027"], "lignes": [["Prix", "mars"]], "note": "x"}), ("exemples", [{"titre": "x", "lignes": [["billet", "dès 5 €"]]}])):
             self.assertEqual(self.appel("/api/sauver", {"fiche": {**self.f, k: v}, "origine": self.f})[0], 400, k)
         self.assertEqual(admin.lire(admin.DONNEES, []), F)
 
