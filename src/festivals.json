@@ -1889,12 +1889,12 @@
   "price_label": "dès 74 € le pass 1 jour (2027)",
   "prices": [
    [
-    "Pass 1 jour",
+    "Pass 1 jour, du jeudi au dimanche",
     "74 €"
    ],
    [
-    "Pass 1 jour + camping",
-    "84 €"
+    "Pass 2 jours consécutifs",
+    "134 €"
    ],
    [
     "Pass 3 jours",
@@ -1905,19 +1905,23 @@
     "224 €"
    ],
    [
-    "Pass 4 jours + camping",
-    "254 €"
+    "Soirée The Day Before, mercredi 30 juin",
+    "79 €"
    ],
    [
-    "Offre Fan 3 jours (5 000 pass, par paliers)",
-    "135 à 155 €"
+    "Pass 5 jours, avec The Day Before",
+    "299 €"
    ],
    [
-    "Offre Fan 4 jours (5 000 pass, par paliers)",
-    "175 à 195 €"
+    "Camping, en plus du pass",
+    "10 € (1 jour), 20 € (2 jours), 25 € (3 jours), 30 € (4 jours)"
+   ],
+   [
+    "Moins de 12 ans, du jeudi au dimanche",
+    "Gratuit, camping compris"
    ]
   ],
-  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle et confirmés par la presse locale. L'offre Fan monte de 10 € à chaque palier. Le prix du Day Before n'est pas publié.",
+  "prices_note": "Tarifs 2027 lus sur la billetterie officielle le 22/12/2026. L'offre Fan d'octobre 2026 (135 à 155 € les 3 jours, 175 à 195 € les 4 jours) n'y est plus proposée. L'entrée est interdite avant 3 ans.",
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
@@ -2000,6 +2004,14 @@
    [
     "Tendance Ouest : Dub Inc annule sa venue à Beauregard (15/12/2026)",
     "https://www.tendanceouest.com/actualite-445070-festival-beauregard-un-groupe-annule-sa-venue-de-nouveaux-noms-devoiles-demain"
+   ],
+   [
+    "Beauregard : billetterie 2027",
+    "https://www.festivalbeauregard.com/billetterie"
+   ],
+   [
+    "Beauregard : tarifs 2026 (copie archivée)",
+    "https://web.archive.org/web/20251119045100/https://www.festivalbeauregard.com/fr/Billetterie"
    ]
   ],
   "visiteurs": null,
@@ -2022,7 +2034,83 @@
    49.2042,
    -0.3324
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Pass 1 jour",
+     "69 €",
+     "74 €"
+    ],
+    [
+     "Pass 2 jours",
+     "125 €",
+     "134 €"
+    ],
+    [
+     "Pass 3 jours",
+     "165 €",
+     "179 €"
+    ],
+    [
+     "Pass 4 jours",
+     "205 €",
+     "224 €"
+    ],
+    [
+     "The Day Before",
+     "75 €",
+     "79 €"
+    ],
+    [
+     "Pass 5 jours",
+     "280 €",
+     "299 €"
+    ]
+   ],
+   "note": "Prix du site et de la billetterie officiels, sans camping. 2026 : copie de la page archivée en novembre 2025. 2027 : relevé du 22/12/2026. Les offres de lancement ne sont pas comptées."
+  },
+  "exemples": [
+   {
+    "titre": "4 jours avec camping, en tram depuis Caen",
+    "lignes": [
+     [
+      "Pass 4 jours",
+      "224 €"
+     ],
+     [
+      "Camping 4 jours",
+      "30 €"
+     ],
+     [
+      "Navette depuis l'arrêt Saint-Clair",
+      "0 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en voiture : 2 adultes et 1 enfant de 3 à 11 ans",
+    "lignes": [
+     [
+      "2 pass 1 jour",
+      "148 €"
+     ],
+     [
+      "1 enfant",
+      "0 €"
+     ],
+     [
+      "Parking",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie et du site officiels au 22/12/2026. Ticket de tram, essence, repas et boissons non compris. Le parking gratuit est à 1,9 km à pied du festival."
  },
  {
   "short": "",
@@ -2342,11 +2430,11 @@
     "dès 69 €"
    ],
    [
-    "Pass Enfant",
-    "3 € par jour, stocks limités"
+    "Enfant de 6 à 11 ans, 1 jour",
+    "3,99 €, stocks limités"
    ]
   ],
-  "prices_note": "Tarifs 2027 relevés sur la billetterie officielle, hors frais de location. L'offre Fan 4 jours à 199 € est épuisée.",
+  "prices_note": "Tarifs 2027 lus sur la billetterie officielle le 22/12/2026, hors frais sauf le billet enfant. Frais à ajouter : 5,50 € (1 jour), 6 € (2 jours), 7 € (3 jours), 8 € (4 jours). L'offre Fan 4 jours à 199 € est épuisée.",
   "last_label": "Édition 2026 (20e)",
   "last_dates": "20 – 23 août 2026",
   "lineup": [
@@ -2368,8 +2456,9 @@
   ],
   "tips": [
    "Les prix de lancement sont plus bas que le tarif regular : 229 € au lieu de 239 € pour le pass 4 jours",
-   "Des tarifs spécifiques existent : Ardennais dès 59 €, Pass Culture dès 69 €, Pass Enfant à 3 € par jour",
-   "Les pass camping sortiront plus tard : suivre la newsletter pour ne pas les manquer"
+   "Des tarifs spécifiques existent : Ardennais dès 59 €, Pass Culture dès 69 €, billet enfant à 3,99 € par jour",
+   "Les pass camping sortiront plus tard : suivre la newsletter pour ne pas les manquer",
+   "Festival fortement déconseillé avant 6 ans ; les moins de 15 ans viennent avec un adulte muni d'un billet (2027)"
   ],
   "official": "https://cabaretvert.com/",
   "sources": [
@@ -2384,6 +2473,14 @@
    [
     "Cabaret Vert : venir (2027)",
     "https://cabaretvert.com/infos-pratiques/venir/"
+   ],
+   [
+    "Cabaret Vert : billetterie 2027",
+    "https://cabaretvert.com/billetterie/"
+   ],
+   [
+    "Cabaret Vert : tarifs 2026 (copie archivée)",
+    "https://web.archive.org/web/20260402073553/https://cabaretvert.com/billetterie/"
    ]
   ],
   "visiteurs": 106000,
@@ -2414,7 +2511,69 @@
    49.7802,
    4.7304
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Pass 1 jour",
+     "69 €",
+     "69 €"
+    ],
+    [
+     "Pass 2 jours",
+     "125 €",
+     "129 €"
+    ],
+    [
+     "Pass 3 jours",
+     "179 €",
+     "179 €"
+    ],
+    [
+     "Pass 4 jours",
+     "225 €",
+     "229 €"
+    ]
+   ],
+   "note": "Tarif Early, hors frais, du site officiel. 2026 : grille archivée en avril 2026. 2027 : relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "2 jours, frais compris",
+    "lignes": [
+     [
+      "Pass 2 jours, tarif Early",
+      "129 €"
+     ],
+     [
+      "Frais de location",
+      "6 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en famille : 2 adultes et 1 enfant de 6 à 11 ans",
+    "lignes": [
+     [
+      "2 pass 1 jour, tarif Early",
+      "138 €"
+     ],
+     [
+      "Frais de location",
+      "11 €"
+     ],
+     [
+      "1 billet enfant",
+      "3,99 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie officielle au 22/12/2026. Le camping 2027 n'est pas encore en vente ; en 2026, il coûtait 19 € pour tout le festival. Transport, repas et boissons non compris."
  },
  {
   "short": "",
@@ -2730,7 +2889,7 @@
     "Gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 relevés le 11/12/2026 sur la page Billetterie et tarifs du site officiel. Les enfants de moins de 4 ans n'ont pas de billet : le festival déconseille fortement de les emmener. Billetterie 2027 ouverte (annoncée avec les premiers noms le 25/11/2026) : n'achète que sur le site officiel, le festival met en garde contre Viagogo, Ticketbis, eBay ou Leboncoin.",
+  "prices_note": "Tarifs de l'édition 2027 relus le 22/12/2026 sur la page Billetterie et tarifs du site officiel. Les enfants de moins de 4 ans n'ont pas de billet : le festival déconseille fortement de les emmener. Billetterie 2027 ouverte (annoncée avec les premiers noms le 25/11/2026) : n'achète que sur le site officiel, le festival met en garde contre Viagogo, Ticketbis, eBay ou Leboncoin.",
   "last_label": "Édition 2026 (45e)",
   "last_dates": "25 juin – 11 juillet 2026",
   "lineup": [
@@ -2826,6 +2985,10 @@
    [
     "Jazz à Vienne : handi-accueil",
     "https://www.jazzavienne.com/fr/handi-accueil"
+   ],
+   [
+    "Jazz à Vienne : tarifs 2026 (copie archivée)",
+    "https://web.archive.org/web/20260308033627/https://www.jazzavienne.com/en/tickets-pricing"
    ]
   ],
   "visiteurs": 210000,
@@ -2873,7 +3036,88 @@
     "Plan du festival en ville (édition 2026)",
     "https://www.jazzavienne.com/sites/default/files/uploads/images/2026-03/JAV26_Plan_Cyb%C3%A8le.png"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Soirée la moins chère, plein tarif",
+     "40 €",
+     "40 €"
+    ],
+    [
+     "Soirée la plus chère, plein tarif",
+     "65 €",
+     "65 €"
+    ],
+    [
+     "Soirée, 15-25 ans",
+     "30 €",
+     "30 €"
+    ],
+    [
+     "Pack trio",
+     "114 €",
+     "114 €"
+    ],
+    [
+     "Pass 7 soirées",
+     "205 €",
+     "205 €"
+    ],
+    [
+     "Pass intégral",
+     "355 €",
+     "355 €"
+    ]
+   ],
+   "note": "Page des tarifs du site officiel. 2026 : copie archivée en mars 2026. 2027 : relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "1 soirée en train depuis Lyon, au prix le plus bas",
+    "lignes": [
+     [
+      "Billet plein tarif",
+      "40 €"
+     ],
+     [
+      "TER aller-retour, avec le billet",
+      "5 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 soirée en voiture : 2 adultes, 2 enfants de 4 à 14 ans",
+    "lignes": [
+     [
+      "2 billets plein tarif, au prix le plus bas",
+      "80 €"
+     ],
+     [
+      "2 billets 4-14 ans",
+      "12 €"
+     ],
+     [
+      "Parking relais et navette",
+      "0 €"
+     ]
+    ]
+   },
+   {
+    "titre": "3 soirées au choix",
+    "lignes": [
+     [
+      "Pack trio",
+      "114 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix du site officiel au 22/12/2026. Le plein tarif va de 40 à 65 € selon la soirée. Essence, repas et boissons non compris. Les parkings relais n'ont pas de navette les 27 juin et 4 juillet."
  },
  {
   "short": "",
@@ -10415,7 +10659,7 @@
     "56 €"
    ]
   ],
-  "prices_note": "Tarifs affichés sur la billetterie officielle pour l'édition 2027 (24–26 juin), dans la limite des places disponibles ; majoration de 2 € à la billetterie sur place. Gratuit pour les moins de 8 ans sur préinscription.",
+  "prices_note": "Tarifs affichés sur la billetterie officielle pour l'édition 2027 (24–26 juin), dans la limite des places disponibles ; majoration de 2 € à la billetterie sur place. Gratuit pour les moins de 8 ans sur préinscription. Relevé du 22/12/2026.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -10486,6 +10730,10 @@
    [
     "Aluna Festival : infos pratiques",
     "https://aluna-festival.fr/infos-pratiques-festival-ardeche/"
+   ],
+   [
+    "Aluna Festival : tarifs 2026 (copie archivée)",
+    "https://web.archive.org/web/20260412185031/https://aluna-festival.fr/billetterie-festival-ardeche/"
    ]
   ],
   "visiteurs": null,
@@ -10516,7 +10764,69 @@
     "Plan des navettes (édition 2027)",
     "https://aluna-festival.fr/wp-content/uploads/2027/Navettes-Plan-2027-Aluna.pdf"
    ]
-  ]
+  ],
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Pass 3 jours",
+     "141 €",
+     "141 €"
+    ],
+    [
+     "Billet 1 jour",
+     "59 €",
+     "59 €"
+    ],
+    [
+     "Billet 1 jour, tarif réduit",
+     "56 €",
+     "56 €"
+    ],
+    [
+     "Billet 1 jour, moins de 12 ans",
+     "26 €",
+     "26 €"
+    ]
+   ],
+   "note": "Prix du site officiel. 2026 : copie de la page archivée en avril 2026. 2027 : relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "3 jours en navette depuis le centre de Ruoms",
+    "lignes": [
+     [
+      "Pass 3 jours",
+      "141 €"
+     ],
+     [
+      "3 allers-retours, ligne A",
+      "9 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en voiture : 2 adultes et 1 enfant de 8 à 11 ans",
+    "lignes": [
+     [
+      "2 billets 1 jour",
+      "118 €"
+     ],
+     [
+      "1 billet moins de 12 ans",
+      "26 €"
+     ],
+     [
+      "Parking à Ruoms",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix du site officiel au 22/12/2026, frais de réservation des navettes en plus. La ligne A passe de 3 à 5 € à partir du 14 juin 2027. Logement, repas et boissons non compris."
  },
  {
   "short": "",
@@ -14730,7 +15040,7 @@
     "30 €"
    ]
   ],
-  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 15/12/2026). Le prix du pass 3 jours monte par paliers. En 2026, le tarif enfant valait pour les moins de 10 ans et l'entrée était gratuite avant 2 ans.",
+  "prices_note": "Tarifs 2027 lus sur la billetterie officielle le 22/12/2026. Le prix du pass 3 jours monte par paliers : ceux à 129, 134 et 149 € sont épuisés. En 2026, le tarif enfant valait pour les moins de 10 ans et l'entrée était gratuite avant 2 ans.",
   "last_label": "",
   "last_dates": "",
   "lineup": [
@@ -14803,7 +15113,50 @@
    50.6084,
    4.2235
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "1er tarif",
+    "22 déc."
+   ],
+   "lignes": [
+    [
+     "Pass 3 jours",
+     "129 €",
+     "159 €"
+    ]
+   ],
+   "note": "Édition 2027, billetterie officielle lue le 22/12/2026. Paliers : Very Early Bird 129 €, Early Bird 134 €, Premiers arrivés 149 €, tous épuisés, puis Lève-tôt 159 €."
+  },
+  "exemples": [
+   {
+    "titre": "3 jours avec camping",
+    "lignes": [
+     [
+      "Pass 3 jours, palier Lève-tôt",
+      "159 €"
+     ],
+     [
+      "Camping",
+      "30 €"
+     ]
+    ]
+   },
+   {
+    "titre": "1 jour en famille : 2 adultes et 1 enfant",
+    "lignes": [
+     [
+      "2 tickets 1 jour",
+      "138 €"
+     ],
+     [
+      "1 ticket enfant",
+      "10 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix de la billetterie officielle au 22/12/2026. Transport, parking, repas et boissons non compris. Les conditions d'âge du ticket enfant 2027 restent à vérifier."
  },
  {
   "short": "",
@@ -17377,23 +17730,23 @@
   ],
   "status": "Dates annoncées",
   "status_note": "6e édition au MEETT d'Aussonne, du vendredi 27 au dimanche 29 août 2027 d'après le site officiel (page d'accueil et page Line-up, relevé du 18/12/2026). La Dépêche du Midi avait annoncé en octobre 2026 du jeudi 26 au samedi 28 août : ce sont les dates du site officiel qui sont retenues.",
-  "price_from": 169.0,
-  "price_label": "169 € le pass 3 jours Early (2027)",
+  "price_from": 79.0,
+  "price_label": "79 € le billet 1 jour, 199 € le pass 3 jours (2027)",
   "prices": [
    [
-    "Pass 3 jours « Early Bird » 2027 (mis en vente le 6 octobre 2026, quantité très limitée)",
-    "150 €"
+    "Billet 1 jour 2027, vendredi, samedi ou dimanche (niveau 2/3)",
+    "79 €"
    ],
    [
-    "Pass 3 jours tarif Early 2027 (mis en vente le 10 novembre 2026)",
-    "169 €"
+    "Billet 1 jour, dernier palier à venir (niveau 3/3)",
+    "89 €"
    ],
    [
-    "Pass 1 jour 2027",
-    "Pas encore annoncé"
+    "Pass 3 jours 2027 (dernier palier, 3/3)",
+    "199 €"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027 : 150 € d'après La Dépêche, 169 € d'après le visuel publié sur le site officiel. La billetterie officielle indiquait « Pass early 3J sold out » à la mi-novembre 2026 : vérifier ce qui reste en vente avant d'acheter.",
+  "prices_note": "Tarifs 2027 lus sur la billetterie officielle le 22/12/2026. Paliers épuisés : pass 3 jours à 150, 169 et 189 €, billet 1 jour à 69 €. Pas de gratuité ni de tarif réduit pour les enfants et les adolescents.",
   "last_label": "Édition 2026",
   "last_dates": "27 au 29 août 2026",
   "lineup": [
@@ -17421,7 +17774,8 @@
   "tips": [
    "Les premiers pass 3 jours partent vite : surveille les ouvertures de billetterie annoncées sur le site et les réseaux officiels",
    "Public très jeune : 84 % des festivaliers 2026 avaient moins de 30 ans selon le bilan publié",
-   "Entre deux éditions, le site officiel ne montre que sa page d'accueil : les infos pratiques 2027 seront publiées plus tard"
+   "Entre deux éditions, le site officiel ne montre que sa page d'accueil : les infos pratiques 2027 seront publiées plus tard",
+   "Accès interdit avant 3 ans et déconseillé de 3 à 6 ans ; jusqu'à 14 ans, venir avec un adulte (2027)"
   ],
   "official": "https://rosefestival.fr",
   "sources": [
@@ -17482,7 +17836,55 @@
    43.6841,
    1.3278
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "1er tarif",
+    "22 déc."
+   ],
+   "lignes": [
+    [
+     "Pass 3 jours",
+     "150 €",
+     "199 €"
+    ],
+    [
+     "Billet 1 jour",
+     "69 €",
+     "79 €"
+    ]
+   ],
+   "note": "Édition 2027. Le pass 3 jours est parti de 150 € le 6 octobre 2026 (La Dépêche), puis 169 et 189 €. Prix du 22/12/2026 : billetterie officielle. Le billet 1 jour doit encore passer à 89 €."
+  },
+  "exemples": [
+   {
+    "titre": "1 jour en tram depuis Toulouse",
+    "lignes": [
+     [
+      "Billet 1 jour",
+      "79 €"
+     ],
+     [
+      "Ticket Tisséo Rose Festival, tarif 2026",
+      "3 €"
+     ]
+    ]
+   },
+   {
+    "titre": "3 jours en tram depuis Toulouse",
+    "lignes": [
+     [
+      "Pass 3 jours",
+      "199 €"
+     ],
+     [
+      "3 tickets Tisséo Rose Festival, tarif 2026",
+      "9 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Billets : billetterie officielle au 22/12/2026. Tram : prix aller-retour par jour de l'édition 2026, à confirmer pour 2027. Logement, repas et boissons non compris."
  },
  {
   "short": "",
@@ -17626,23 +18028,27 @@
   ],
   "status": "Dates annoncées",
   "status_note": "Dates 2027 publiées sur le site officiel du festival. Billetterie 2027 ouverte (site officiel, relevé du 9 décembre 2026) ; selon JDS, les premières offres à tarif préférentiel sont déjà épuisées.",
-  "price_from": null,
-  "price_label": "Tarifs 2027 non publiés",
+  "price_from": 52.5,
+  "price_label": "dès 52,50 € le pass 1 jour (2027)",
   "prices": [
    [
-    "Pass 3 jours (affiché en novembre 2026)",
-    "129 €"
+    "Pass 1 jour 2027",
+    "52,50 €"
    ],
    [
-    "Pass 2 jours (affiché en novembre 2026)",
-    "94,50 €"
+    "Pass 1 jour enfant, de 6 à 11 ans",
+    "21,50 €"
    ],
    [
-    "Pass 1 jour (affiché en novembre 2026)",
-    "51 €"
+    "Pass 2 jours 2027, vendredi et samedi ou samedi et dimanche",
+    "96 €"
+   ],
+   [
+    "Pass 3 jours 2027",
+    "130,50 €"
    ]
   ],
-  "prices_note": "Montants hors frais affichés sur l'accueil du site officiel, déjà en novembre 2026 avant l'ouverture de la billetterie 2027 et toujours au 9 décembre 2026 après son ouverture ; les tarifs du module de billetterie n'ont pas pu être lus, donc ils ne sont pas présentés comme ceux de 2027. Tarif spécial pour les moins de 12 ans et Pass Culture accepté.",
+  "prices_note": "Tarifs 2027 de la billetterie officielle, frais compris, lus le 22/12/2026. Le site affiche les prix hors frais : 51, 94,50 et 129 €. Le premier palier du pass 3 jours, à 110,50 €, est épuisé, comme le pass enfant du dimanche. Pass Culture accepté.",
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
@@ -17700,6 +18106,14 @@
    [
     "Roi Arthur : services",
     "https://www.festivalduroiarthur.fr/royaume/pratique/services/"
+   ],
+   [
+    "Roi Arthur : tarifs 2026 (copie archivée)",
+    "https://web.archive.org/web/20260606135026/https://www.festivalduroiarthur.fr/"
+   ],
+   [
+    "Roi Arthur : camping 2026 (copie archivée)",
+    "https://web.archive.org/web/20260613062652/https://www.festivalduroiarthur.fr/billetterie/"
    ]
   ],
   "liens": [
@@ -17730,7 +18144,64 @@
    48.0444,
    -1.8733
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "releves": {
+   "dates": [
+    "2026",
+    "2027"
+   ],
+   "lignes": [
+    [
+     "Pass 1 jour",
+     "49,50 €",
+     "51 €"
+    ],
+    [
+     "Pass 2 jours",
+     "92 €",
+     "94,50 €"
+    ],
+    [
+     "Pass 3 jours",
+     "124 €",
+     "129 €"
+    ]
+   ],
+   "note": "Prix hors frais affichés sur l'accueil du site officiel. 2026 : copie archivée en juin 2026. 2027 : relevé du 22/12/2026."
+  },
+  "exemples": [
+   {
+    "titre": "3 jours en tente, en navette depuis Rennes",
+    "lignes": [
+     [
+      "Pass 3 jours, frais compris",
+      "130,50 €"
+     ],
+     [
+      "Navette aller-retour, tarif 2026",
+      "10 €"
+     ],
+     [
+      "Camping, gratuit en 2026",
+      "0 €"
+     ]
+    ]
+   },
+   {
+    "titre": "Samedi en famille : 2 adultes et 1 enfant de 6 à 11 ans",
+    "lignes": [
+     [
+      "2 pass 1 jour, frais compris",
+      "105 €"
+     ],
+     [
+      "1 pass enfant",
+      "21,50 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Billets : billetterie officielle au 22/12/2026. Navette et camping : conditions de l'édition 2026, à confirmer pour 2027. Repas et boissons non compris."
  },
  {
   "slug": "decibulles",
@@ -18780,15 +19251,19 @@
     "199 €"
    ],
    [
-    "Pass Platinium 2027 (entrée et plateforme VIP)",
-    "dès 129 € (1 jour), 249 € (2 jours), 379 € (3 jours)"
+    "Enfant de 5 à 10 ans, 1 jour",
+    "12 €"
    ],
    [
-    "Avec le Pass Culture",
-    "mêmes prix : 89 €, 169 € ou 199 €"
+    "Pass Platinium 2027 (entrée et plateforme VIP)",
+    "129 € (1 jour), 249 € (2 jours), 369 € (3 jours)"
+   ],
+   [
+    "Pass Platinium avec parking",
+    "139 € (1 jour), 259 € (2 jours), 379 € (3 jours)"
    ]
   ],
-  "prices_note": "Tarifs 2027 affichés sur la billetterie officielle (relevé du 15/12/2026). Paiement en 3 ou 4 fois. Un camping est proposé en plus, prix non relevé.",
+  "prices_note": "Tarifs 2027 de la billetterie officielle (relevé du 22/12/2026), au palier « regular ». Un camping doit ouvrir près du festival : prix pas encore publié.",
   "last_label": "Édition 2027 (premiers noms)",
   "last_dates": "28 au 30 août 2026",
   "lineup": [
@@ -18854,7 +19329,40 @@
    47.3319,
    5.0322
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "exemples": [
+   {
+    "titre": "1 jour en famille : 2 adultes, 1 enfant de 5 à 10 ans",
+    "lignes": [
+     [
+      "2 pass 1 jour",
+      "178 €"
+     ],
+     [
+      "1 billet enfant",
+      "12 €"
+     ],
+     [
+      "Parking gratuit, à réserver",
+      "0 €"
+     ]
+    ]
+   },
+   {
+    "titre": "3 jours, en navette depuis Dijon",
+    "lignes": [
+     [
+      "Pass 3 jours",
+      "199 €"
+     ],
+     [
+      "Navette, gratuite en 2026",
+      "0 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Billets : billetterie officielle au 22/12/2026. La navette gratuite est celle de l'édition 2026, à confirmer pour 2027. Logement, repas et boissons non compris."
  },
  {
   "short": "FIMU Belfort",
@@ -19111,18 +19619,18 @@
   "status": "Dates annoncées",
   "status_note": "Édition des 20 ans sur quatre jours, du 8 au 11 juillet 2027 : dates annoncées par le site officiel (« 8•9•10•11 juillet 2027 au Parc d'Enghien », relevé du 8 décembre 2026) et par la DH (30 novembre 2026). Premiers artistes 2027 annoncés (voir la programmation).",
   "price_from": 76.5,
-  "price_label": "76,50 € la journée (early bird 2027)",
+  "price_label": "dès 76,50 € la journée (early bird 2027)",
   "prices": [
    [
-    "Ticket journée adulte, vendredi ou samedi (early bird 2027)",
+    "Ticket 1 jour adulte, vendredi, samedi ou dimanche (early bird 2027)",
     "76,50 €"
    ],
    [
-    "Ticket journée étudiant 16-25 ans (early bird 2027)",
+    "Ticket 1 jour étudiant 16-25 ans (early bird 2027)",
     "71,50 €"
    ],
    [
-    "Ticket journée enfant 3-15 ans (early bird 2027)",
+    "Ticket 1 jour enfant 3-15 ans (early bird 2027)",
     "34,50 €"
    ],
    [
@@ -19140,9 +19648,25 @@
    [
     "Enfants de moins de 3 ans",
     "Gratuit"
+   ],
+   [
+    "Camping 4 jours (famille, calme, festif ou van)",
+    "38 € par adulte, 22 € par enfant (famille et van)"
+   ],
+   [
+    "Camping 1 nuit (famille ou calme)",
+    "22 € par adulte"
+   ],
+   [
+    "Emplacement pour un van, 4 jours, en plus du camping par personne",
+    "38 €"
+   ],
+   [
+    "Parking",
+    "22 € la journée, 38 € les 4 jours"
    ]
   ],
-  "prices_note": "Tarifs early bird de l'édition 2027 relevés sur la billetterie officielle le 27/11/2026, hors frais de service (à partir de 2,49 € par commande). Camping, parking et navette se paient à part. Prix du ticket dimanche non relevé.",
+  "prices_note": "Tarifs early bird de l'édition 2027 lus sur la billetterie officielle le 22/12/2026, hors frais de service (à partir de 2,49 € par commande). Le ticket du festival ne comprend ni le camping, ni le parking, ni la navette.",
   "last_label": "Édition 2026",
   "last_dates": "10 au 12 juillet 2026",
   "lineup": [
@@ -19202,6 +19726,14 @@
    [
     "LaSemo : FAQ (2026)",
     "https://www.lasemo.be/faq/"
+   ],
+   [
+    "LaSemo : billetterie officielle 2027, campings",
+    "https://shop.lasemo.be/a51a3d0db0514d03832dcb013dcaa939/camping"
+   ],
+   [
+    "LaSemo : billetterie officielle 2027, parkings",
+    "https://shop.lasemo.be/a51a3d0db0514d03832dcb013dcaa939/parking"
    ]
   ],
   "liens": [
@@ -19226,7 +19758,44 @@
    50.6957,
    4.0412
   ],
-  "lineup_edition": "2027"
+  "lineup_edition": "2027",
+  "exemples": [
+   {
+    "titre": "3 jours en voiture, avec camping",
+    "lignes": [
+     [
+      "Pass 3 jours adulte",
+      "175 €"
+     ],
+     [
+      "Camping 4 jours",
+      "38 €"
+     ],
+     [
+      "Parking 4 jours",
+      "38 €"
+     ]
+    ]
+   },
+   {
+    "titre": "Samedi en famille : 2 adultes, 2 enfants de 3 à 15 ans",
+    "lignes": [
+     [
+      "2 tickets adulte",
+      "153 €"
+     ],
+     [
+      "2 tickets enfant",
+      "69 €"
+     ],
+     [
+      "Parking P1",
+      "22 €"
+     ]
+    ]
+   }
+  ],
+  "exemples_note": "Prix early bird de la billetterie officielle au 22/12/2026, hors frais de service. Repas, boissons et essence non compris. Le parking est à 25 minutes à pied du festival."
  },
  {
   "slug": "la-nuit-de-l-erdre",
