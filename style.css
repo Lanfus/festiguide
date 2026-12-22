@@ -190,6 +190,12 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;t
 .prices td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .prices td:last-child{text-align:right;font-weight:600;padding-left:12px}
 .prices td[colspan]{text-align:left;font-weight:400;color:var(--muted)}
+.evo{width:100%;max-width:680px;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:0 0 18px}
+.evo caption{text-align:left;font-weight:600;padding:6px 0}
+.evo th,.evo td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-weight:400}
+.evo td,.evo thead th+th{text-align:right;padding-left:12px;white-space:nowrap}
+.evo thead th{font-size:.88rem;color:var(--muted)}
+.evo thead+tbody td:last-child,.evo tfoot th,.evo tfoot td{font-weight:600}
 .map{width:100%;height:340px;border:0;border-radius:6px;background:var(--doux);display:block}
 .map-wrap{width:100%}
 .plan-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
