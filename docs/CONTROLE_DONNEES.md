@@ -4,8 +4,6 @@
 
 174 fiches. Erreurs : 0. Alertes : 2. À suivre : 76.
 
-Liens externes non testés : lancer avec `--liens`.
-
 ## Erreurs à corriger
 
 Rien.

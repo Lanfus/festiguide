@@ -114,16 +114,16 @@
  "au-foin-de-la-rue": {
   "camping": [
    "Bornes de recharge et de regonflage pour fauteuils roulants au camping.",
-   "https://www.aufoindelarue.com/acces-pour-tous/"
+   "https://aufoindelarue.com/infos-pratiques/accessibilite/"
   ],
   "edition": "2027",
   "parking": [
    "Parkings adaptés dédiés.",
-   "https://www.aufoindelarue.com/acces-pour-tous/"
+   "https://aufoindelarue.com/infos-pratiques/accessibilite/"
   ],
   "pmr": [
    "Bénévoles formés pour accompagner sur tout le site, bénévoles en langue des signes au bar et à la restauration ; contacter l'équipe dédiée pour organiser sa venue.",
-   "https://www.aufoindelarue.com/acces-pour-tous/"
+   "https://aufoindelarue.com/infos-pratiques/accessibilite/"
   ],
   "releve": "2026-12-04"
  },
@@ -2020,7 +2020,7 @@
   "edition": "2027",
   "parking": [
    "Places réservées aux personnes à mobilité réduite près de l'entrée, en nombre limité ; parkings de festival hors du centre avec navette.",
-   "https://www.lokersefeesten.be/en/information/tickets/parking-tickets"
+   "https://www.lokersefeesten.be/en/information/transport-parking"
   ],
   "pmr": [
    "Podium pour fauteuils roulants avec un billet podium, demande par e-mail (adresse sur la page officielle).",
