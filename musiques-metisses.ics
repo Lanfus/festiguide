@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FestiGuide//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:musiques-metisses-20270603@lanfus.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:Musiques Métisses
+LOCATION:Angoulême
+DESCRIPTION:Fiche FestiGuide : https://lefestiguide.fr/musiques-metisses.html
+URL:https://www.angouleme-tourisme.com/en/agenda/les-festivals/musiques-metisses/
+END:VEVENT
+END:VCALENDAR

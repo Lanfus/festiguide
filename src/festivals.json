@@ -13572,10 +13572,13 @@
   "mois": [
    "juin"
   ],
-  "dates": "À confirmer",
-  "iso": null,
-  "status": "Dates à confirmer",
-  "status_note": "Dates 2027 non confirmées par une source officielle : l'office de tourisme annonce la prochaine édition en juin 2027, sans programme ni jours précis.",
+  "dates": "3 – 5 juin 2027",
+  "iso": [
+   "2027-06-03",
+   "2027-06-05"
+  ],
+  "status": "Dates annoncées",
+  "status_note": "Édition 2027 (51e) du 3 au 5 juin, annoncée par l'office de tourisme d'Angoulême (page mise à jour le 17/12/2026) et par le compte Instagram officiel du festival (relevé du 24/12/2026). Le site du festival affichait encore l'édition 2026 à cette date ; programmation et tarifs 2027 non publiés.",
   "price_from": 28,
   "price_label": "dès 28 € / jour (tarif 2026)",
   "prices": [
@@ -13633,6 +13636,10 @@
   "official": "https://www.angouleme-tourisme.com/en/agenda/les-festivals/musiques-metisses/",
   "sources": [
    [
+    "Office de tourisme d'Angoulême : prochaine édition du 3 au 5 juin 2027",
+    "https://www.angouleme-tourisme.com/agenda/les-festivals/musiques-metisses/"
+   ],
+   [
     "Office de tourisme d'Angoulême",
     "https://www.angouleme-tourisme.com/en/agenda/les-festivals/musiques-metisses/"
    ],
@@ -13647,6 +13654,10 @@
    [
     "Musiques Métisses : accès (site officiel)",
     "https://www.musiques-metisses.com/infos-pratiques/"
+   ],
+   [
+    "Musiques Métisses (compte Instagram officiel)",
+    "https://www.instagram.com/musiquesmetisses/"
    ]
   ],
   "visiteurs": null,

@@ -132,6 +132,7 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Durbuy Rock Festival](https://lefestiguide.fr/durbuy-rock-festival.html): Bomal-sur-Ourthe (Durbuy), 28 – 29 mai 2027
 - [SDM au Stade de France](https://lefestiguide.fr/sdm-stade-de-france-2027.html): Saint-Denis, 29 et 30 mai 2027
 - [Festival de Saint-Denis](https://lefestiguide.fr/festival-de-saint-denis.html): Saint-Denis, 3 – 26 juin 2027
+- [Musiques Métisses](https://lefestiguide.fr/musiques-metisses.html): Angoulême, 3 – 5 juin 2027
 - [We Love Green](https://lefestiguide.fr/we-love-green.html): Paris (Bois de Vincennes), 4 – 6 juin 2027
 - [Rio Loco](https://lefestiguide.fr/rio-loco.html): Toulouse, 9 – 13 juin 2027
 - [Marsatac](https://lefestiguide.fr/marsatac.html): Marseille (Bouches-du-Rhône), 10 – 13 juin 2027
@@ -159,7 +160,6 @@ Règles de lecture : une date n'est donnée comme confirmée (« Dates annoncée
 - [Solidays](https://lefestiguide.fr/solidays.html): Paris (Hippodrome de Longchamp), Juin 2027 (dates à confirmer)
 - [Les Nuits de Fourvière](https://lefestiguide.fr/nuits-de-fourviere.html): Lyon (Rhône), Juin – juillet 2027 (dates à confirmer)
 - [Les Siestes Électroniques](https://lefestiguide.fr/les-siestes-electroniques.html): Toulouse (Haute-Garonne), Fin juin 2027 (dates à confirmer)
-- [Musiques Métisses](https://lefestiguide.fr/musiques-metisses.html): Angoulême, À confirmer
 - [Paris Jazz Festival](https://lefestiguide.fr/paris-jazz-festival.html): Paris, À confirmer
 - [Les Ardentes](https://lefestiguide.fr/les-ardentes.html): Liège (Rocourt), 1er – 4 juillet 2027
 - [Festival d'Aix-en-Provence](https://lefestiguide.fr/festival-d-aix-en-provence.html): Aix-en-Provence (Bouches-du-Rhône), 1er – 20 juillet 2027
