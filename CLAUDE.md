@@ -16,6 +16,7 @@ Demandée par Florent (« refonte intégrale »). Détails dans `docs/` (commenc
 - `goatcounter.js` est modifié : il n'envoie ni recherche ni liste partagée. Ne pas le remplacer par la version d'origine.
 - `fond-hero.svg`, `motif.svg`, `trame.svg` et leurs fonctions sont supprimés.
 - Après chaque modification : `build.py`, `verif_seo.py`, `tests.py`, `controle.py`. Une erreur de `controle.py` se corrige ou s'explique dans la PR.
+- Signaler des pages à Bing (IndexNow, gratuit, sans compte) : `python src/indexnow.py --page x.html --envoyer`, seulement après la mise en ligne et quand Florent le demande. 30 pages au plus, uniquement des pages vraiment modifiées. Le fichier `<clé>.txt` à la racine est la clé publique : ne pas le supprimer.
 - Administration locale : `python src/admin.py`. Ne jamais la publier ni la faire écouter ailleurs que sur 127.0.0.1.
 
 ## Règle la plus importante
