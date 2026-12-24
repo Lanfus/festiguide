@@ -1382,8 +1382,8 @@ def build(fests):
 <p class="accroche">Dates, prix, programmation et accès des festivals de musique en France et en Belgique, avec leurs sources.</p>
 <form class="filters" id="recherche" role="search" aria-label="Trouver un festival" action="explorer.html" method="get">
 <div><input id="q" name="q" type="search" placeholder="Festival, artiste, ville ou style" aria-label="Rechercher un festival, un artiste, une ville ou un style" enterkeyhint="search" data-suggest></div>
-<select id="mois" name="mois" aria-label="Mois"><option value="">Tous les mois</option>{"".join(f'<option value="{m}">{m.capitalize()}</option>' for m in mois_dispo)}</select>
-<select id="region" name="region" aria-label="Région"><option value="">Toutes les régions</option>{opt(regions)}</select>
+<select id="mois" name="mois" aria-label="Mois"><option value="">Mois</option>{"".join(f'<option value="{m}">{m.capitalize()}</option>' for m in mois_dispo)}</select>
+<select id="region" name="region" aria-label="Région"><option value="">Région</option>{opt(regions)}</select>
 <button type="submit" class="btn" id="voir">Rechercher</button>
 <a href="explorer.html?proche=1" id="geo" class="geo-btn" data-goatcounter-click="pres-de-chez-moi">{ic("pin")}Près de chez moi</a>
 </form>
@@ -1684,7 +1684,7 @@ GUIDE_SLUG = "guide-securite-festival.html"
 GUIDE_SOURCES = [
     ("Code pénal, article 313-6-2 (revente de billets) — Légifrance", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025492294"),
     ("Décret n° 2017-1244 du 7 août 2017 relatif aux sons amplifiés — Légifrance", "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035388481"),
-    ("Les recommandations « canicule » — ministère de la Santé", "https://sante.gouv.fr/IMG/pdf/Les_recommandations_canicule_.pdf"),
+    ("Les recommandations en cas de vague de chaleur — ministère de la Santé", "https://sante.gouv.fr/les-recommandations-en-cas-de-vague-de-chaleur"),
     ("Les fortes chaleurs nous concernent tous — Santé publique France", "https://www.santepubliquefrance.fr/les-actualites/les-fortes-chaleurs-nous-concernent-tous-adoptons-les-bons-reflexes"),
     ("Drogues Info Service — drogues.gouv.fr", "https://www.drogues.gouv.fr/drogues-info-service-informer-dialoguer-et-offrir-une-aide-personnalisee"),
 ]

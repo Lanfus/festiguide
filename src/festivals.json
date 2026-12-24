@@ -5955,27 +5955,43 @@
   "iso": null,
   "status": "Dates à confirmer",
   "status_note": "Édition 2027 annoncée par le site officiel : concerts du IN publiés du 1er au 28 juillet 2027 (agenda officiel, relevé du 18/12/2026), billetterie ouverte depuis le 8 décembre 2026. Les dates de début et de fin du festival ne sont pas encore publiées, d'où « à confirmer ».",
-  "price_from": null,
-  "price_label": "Tarifs non relevés",
+  "price_from": 25.0,
+  "price_label": "dès 25 € le spectacle (2e série, tarif 2027)",
   "prices": [
    [
-    "Exemple de concert 2026 au théâtre Jean-Deschamps : Carré Or",
-    "64 €"
+    "Grands concerts au théâtre Jean-Deschamps, plein tarif ou placement libre",
+    "59 à 79 €"
    ],
    [
-    "Même concert, tarif unique",
-    "54 €"
+    "Mêmes concerts, Carré d'or numéroté",
+    "69 à 89 €"
    ],
    [
-    "Tarifs réduits (comités d'entreprise, associations, groupes de 10 et plus)",
-    "51 à 61 €"
+    "Les Musiciens du Louvre, placement libre",
+    "39 €"
    ],
    [
-    "Spectacles du Festival OFF (environ 80 sur 120)",
+    "Jeanne Cherhal, placement libre",
+    "44 €"
+   ],
+   [
+    "Soirées de danse : 2e série / 1re série / Carré d'or",
+    "25 € / 35 € / 44 €"
+   ],
+   [
+    "Roberto Alagna : 2e série / 1re série / Carré d'or",
+    "49 € / 59 € / 79 €"
+   ],
+   [
+    "Jeunes et étudiants / seniors, sur certaines dates",
+    "20 € / 25 €"
+   ],
+   [
+    "Spectacles du Festival OFF",
     "gratuits"
    ]
   ],
-  "prices_note": "Les prix changent à chaque spectacle : exemple tiré d'une décision municipale fixant les tarifs d'un concert de l'édition 2026. Les spectacles du OFF sont gratuits.",
+  "prices_note": "Tarifs 2027, frais de location inclus, relevés le 24/12/2026 sur les pages officielles des 15 spectacles du IN. Le prix change à chaque spectacle. Les tarifs réduits sont proposés dans la limite des places prévues.",
   "last_label": "Édition 2026",
   "last_dates": "",
   "lineup": [
@@ -6032,10 +6048,6 @@
     "https://www.sortiraparis.com/en/getaways-from-paris/southwest/articles/50328-carcassonne-festival-2026-booba-joins-the-lineup"
    ],
    [
-    "Ville de Carcassonne : décision fixant des tarifs du festival 2026",
-    "https://www.carcassonne.org/sites/default/files/actes-administratifs-2025-12/D%C3%A9cision%20180.pdf"
-   ],
-   [
     "Grand Carcassonne Tourisme : Festival de Carcassonne",
     "https://www.grand-carcassonne-tourisme.fr/temps-fort/festival-de-carcassonne/"
    ],
@@ -6046,6 +6058,18 @@
    [
     "Festival de Carcassonne : FAQ",
     "https://www.festivaldecarcassonne.fr/article-page/foire-aux-questions-faq"
+   ],
+   [
+    "Festival de Carcassonne : tarifs de Tom Jones 2027",
+    "https://www.festivaldecarcassonne.fr/manifestations/tom-jones"
+   ],
+   [
+    "Festival de Carcassonne : tarifs des Musiciens du Louvre 2027",
+    "https://www.festivaldecarcassonne.fr/manifestations/les-musiciens-du-louvre"
+   ],
+   [
+    "Festival de Carcassonne : tarifs du Ballet de Barcelone 2027",
+    "https://www.festivaldecarcassonne.fr/manifestations/ballet-de-barcelone"
    ]
   ],
   "visiteurs": null,
@@ -8528,7 +8552,7 @@
     "295 €"
    ]
   ],
-  "prices_note": "Seul le tarif de l'édition 2026 est publié : pass combiné 10 jours à 295 €, vendu à partir du 20/12/2025 et épuisé (FAQ et actualité du site officiel, relevé le 11/12/2026). Prix des billets à la journée et tarifs 2027 non relevés : la billetterie officielle n'a pas pu être consultée.",
+  "prices_note": "Seul le tarif de l'édition 2026 est publié : pass combiné 10 jours à 295 €, épuisé (FAQ du site officiel, relevé du 24/12/2026). Prix des billets à la journée et tarifs 2027 non relevés : la billetterie officielle n'a pas pu être consultée.",
   "last_label": "Programmation 2027 (partielle)",
   "last_dates": "",
   "lineup": [
@@ -8573,16 +8597,12 @@
     "https://www.lokersefeesten.be/en/information/faq-1"
    ],
    [
-    "Actualité officielle : vente du pass combiné 2026",
-    "https://www.lokersefeesten.be/en/news/combi-ticket-sales-start-on-saturday-20-december-at-10-a-m"
-   ],
-   [
     "Camping 2027 (site officiel)",
     "https://www.lokersefeesten.be/nl/info/camping"
    ],
    [
-    "Parkings (site officiel)",
-    "https://www.lokersefeesten.be/en/information/tickets/parking-tickets"
+    "Transport et parkings (site officiel)",
+    "https://www.lokersefeesten.be/en/information/transport-parking"
    ],
    [
     "SNCB : offre train Lokerse Feesten",
@@ -10495,7 +10515,7 @@
     "Gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2026 (10–14 juin 2026), relevés le 11/12/2026 dans le livret d'infos pratiques officiel du festival et sur l'agenda de l'office de tourisme de Toulouse. Les tarifs 2027 ne sont pas encore publiés.",
+  "prices_note": "Tarifs de l'édition 2026 (10–14 juin 2026), relevés le 11/12/2026 dans le livret d'infos pratiques officiel du festival. Les tarifs 2027 ne sont pas encore publiés.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -10537,10 +10557,6 @@
    [
     "Livret FALC officiel (édition 2026)",
     "https://rio-loco.org/wp-content/uploads/2026/06/Livret-FALC-Festival-Rio-Loco-2026.pdf"
-   ],
-   [
-    "Office de tourisme de Toulouse : Rio Loco 2026",
-    "https://www.toulouse-tourisme.com/en/agenda/rio-loco/"
    ]
   ],
   "visiteurs": null,
@@ -11842,8 +11858,8 @@
     "https://www.aufoindelarue.com/infos-pratiques"
    ],
    [
-    "Site officiel : histoire",
-    "https://www.aufoindelarue.com/histoire"
+    "Site officiel : à propos (histoire de l'association)",
+    "https://aufoindelarue.com/a-propos/"
    ]
   ],
   "visiteurs": null,
@@ -14254,8 +14270,8 @@
     "https://www.festival-colmar.com/fr/le-festival/comment-acceder-au-festival"
    ],
    [
-    "Festival international de Colmar : programme 2026",
-    "https://www.festival-colmar.com/fr/billetterie"
+    "Festival international de Colmar : programme 2026 (copie archivée)",
+    "https://web.archive.org/web/20261029141807/https://festival-colmar.com/fr/billetterie"
    ],
    [
     "Festival international de Colmar : programmation (site officiel)",
@@ -16477,10 +16493,6 @@
    [
     "Office de tourisme des 2 Alpes : Snowattack 2027",
     "https://explore.les2alpes.com/en/events/snowattack"
-   ],
-   [
-    "Isère Tourisme : Snowattack (édition 2025)",
-    "https://alpes-isere.com/en/sit/snowattack-5977220"
    ],
    [
     "Billetterie officielle Snowattack International",
@@ -19323,7 +19335,7 @@
    "2027-08-01"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates de la 25e édition publiées sur le site officiel le 7 octobre 2026. L'édition 2026 avait été interdite par arrêté préfectoral à cause de la canicule.",
+  "status_note": "Dates de la 25e édition affichées sur le site officiel (relevé du 24/12/2026). L'édition 2026 avait été interdite par arrêté préfectoral à cause de la canicule.",
   "price_from": 52.0,
   "price_label": "dès 52 € le billet 1 jour (tarif 2027)",
   "prices": [
@@ -19427,8 +19439,8 @@
   "official": "https://www.ecaussysteme.com/",
   "sources": [
    [
-    "Ecaussysteme : annonce de la 25e édition (dates 2027)",
-    "https://www.ecaussysteme.com/25eme-edition-deja/"
+    "Ecaussysteme : site officiel (dates 2027)",
+    "https://www.ecaussysteme.com/"
    ],
    [
     "Ecaussysteme : billetterie",
@@ -19990,7 +20002,7 @@
    "2027-05-16"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates de la 40e édition annoncées par l'organisateur (Ville de Belfort) sur le site officiel et sur les comptes officiels du festival, lors de l'appel à candidatures des musiciens. Programmation 2027 pas encore dévoilée.",
+  "status_note": "Dates de la 40e édition annoncées par l'organisateur (Ville de Belfort) sur le compte Instagram officiel du festival, lors de l'appel à candidatures des musiciens. Programmation 2027 pas encore dévoilée.",
   "price_from": 0,
   "price_label": "Gratuit",
   "prices": [
@@ -20018,8 +20030,8 @@
   "official": "https://www.fimu.com/",
   "sources": [
    [
-    "FIMU : site officiel (édition 2026, dates 2027 sur la page hébergeurs)",
-    "https://www.fimu.com/hebergeurs"
+    "FIMU : candidatures des artistes pour 2027 (site officiel)",
+    "https://www.fimu.com/apply"
    ],
    [
     "FIMU : présentation de l'édition 2026 (dates, gratuité, 223 concerts)",
@@ -21284,7 +21296,7 @@
    "Adrien Moignard Quartet (28 juin)"
   ],
   "lineup_note": "Extrait de la programmation de l'édition 2026 (46e), relevée par Sortiraparis (programme par jour). La programmation 2027 n'est pas annoncée au 11/12/2026.",
-  "about": "Festival créé en 1983 en hommage à Django Reinhardt, figure du jazz manouche, longtemps installé sur l'île du Berceau à Samois-sur-Seine. Il se tient désormais dans le parc du château de Fontainebleau et mêle jazz manouche, jazz, soul et musiques du monde.",
+  "about": "Festival né en 1968 à l'occasion des 15 ans de la mort de Django Reinhardt, figure du jazz manouche, et longtemps installé sur l'île du Berceau à Samois-sur-Seine. Il se tient désormais dans le parc du château de Fontainebleau et mêle jazz manouche, jazz, soul et musiques du monde.",
   "access": [
    "En train : ligne R depuis Paris-Gare de Lyon jusqu'à Fontainebleau-Avon (un train toutes les 30 minutes), puis navettes gratuites entre la gare et le festival (site officiel, édition 2026).",
    "Bus retour vers Paris (Porte d'Orléans et Châtelet) chaque soir après les derniers concerts, sur réservation sur le site du festival.",
@@ -21314,8 +21326,8 @@
     "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/52959-django-reinhardt-festival-2026-full-lineup-and-concert-schedule"
    ],
    [
-    "Seine-et-Marne Tourisme (création en 1983)",
-    "https://www.tourisme-seine-et-marne.fr/en/agenda/6028327-django-reinhardt-festival"
+    "Site officiel : histoire du festival (né en 1968)",
+    "https://www.festivaldjangoreinhardt.com/decouvrir-le-festival/"
    ],
    [
     "Festival Django Reinhardt : restauration",
@@ -21391,7 +21403,7 @@
     "Gratuit"
    ]
   ],
-  "prices_note": "Édition 2026 : tarifs de l'affiche officielle ; la gratuité pour les moins de 16 ans vient de la fiche de l'office de tourisme du Pays de Sommières (Gard Tourisme). Tarifs 2027 non publiés.",
+  "prices_note": "Édition 2026 : tarifs de l'affiche officielle ; la gratuité pour les moins de 16 ans est confirmée par la page d'infos pratiques du festival. Tarifs 2027 non publiés.",
   "last_label": "Édition 2026",
   "last_dates": "22 – 25 juillet 2026",
   "lineup": [
@@ -21411,7 +21423,7 @@
   "lineup_note": "Édition 2026 (thème « Rencontre avec la Pologne »), d'après la fiche de l'office de tourisme du Pays de Sommières et le bilan d'Objectif Gard du 02/08/2026.",
   "about": "Festival de jazz créé en 1993 dans le village de Junas, dans le Gard, entre Nîmes et Montpellier, dont les concerts du soir se jouent dans le cadre minéral des anciennes carrières. Chaque édition invite un pays (la Pologne en 2026) et ajoute des concerts gratuits dans le village, des stages et une saison de concerts l'hiver.",
   "access": [
-   "Parking à proximité et dépose possible devant le site ; site accessible en fauteuil roulant, avec ou sans aide, d'après la fiche de l'office de tourisme.",
+   "Parking à proximité et dépose possible devant le site ; site accessible en fauteuil roulant, avec ou sans aide, d'après la fiche 2026 de l'office de tourisme.",
    "Pas de gare à Junas : la plus proche est Vergèze-Codognan (environ 12 km), puis Gallargues, Lunel, Baillargues",
    "Bus liO 136 et 141 vers Sommières ; Sommières est à environ 3,7 km à pied",
    "Covoiturage via Togetzer : une boisson offerte par passager dès 4 personnes dans la voiture"
@@ -21438,10 +21450,6 @@
    [
     "Objectif Gard, bilan de l'édition 2026 (22–25 juillet 2026)",
     "https://www.objectifsud.fr/culture/culture-bilan-positif-pour-le-festival-jazz-a-junas-2026-167642.php"
-   ],
-   [
-    "Gard Tourisme / office de tourisme du Pays de Sommières, édition 2026",
-    "https://www.tourismegard.com/fr/fiche/fete-et-manifestation/festival-jazz-a-junas-junas_TFO7830174/"
    ],
    [
     "Jazz à Junas : infos pratiques",
@@ -21891,10 +21899,6 @@
    [
     "DH, 16/11/2026",
     "https://www.dhnet.be/dernieres-depeches/2026/11/16/les-foo-fighters-en-tete-daffiche-du-werchter-parklife-2027-PLQR7URWN5B3HHM7XUT23KUITM/"
-   ],
-   [
-    "Live Nation (édition 2026, 28 juin 2026)",
-    "https://www.livenation.be/event/werchter-parklife-2026-werchter-ticket-edp1605915"
    ]
   ],
   "visiteurs": null,
