@@ -16,6 +16,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 import admin
 import controle
+import indexnow
 import modele as M
 
 R = Path(__file__).parent.parent
@@ -305,6 +306,19 @@ class Video(unittest.TestCase):
         for n, h in {"accueil-av1.mp4": "a4db90ce6e9a7e73c565274f8d903b3055264391d3ad6309df03ee9b6d046326", "accueil-h264.mp4": "fb7fa1d5a55f9175eb152b959efb18453e2419d43a8ed5ff609a760cb3ab2571"}.items():
             for d in ("src/photos", "photos"):
                 self.assertEqual(hashlib.sha256((R / d / n).read_bytes()).hexdigest(), h, n)
+
+
+class IndexNow(unittest.TestCase):
+    PLAN = "<url><loc>https://lefestiguide.fr/a.html</loc><lastmod>2026-12-24</lastmod></url><url><loc>https://lefestiguide.fr/b.html</loc><lastmod>2026-12-01</lastmod></url>"
+
+    def test_choix(self):
+        self.assertEqual(indexnow.choisir(self.PLAN, "2026-12-20"), ["https://lefestiguide.fr/a.html"])
+        self.assertEqual(indexnow.choisir(self.PLAN, pages=["b.html"]), ["https://lefestiguide.fr/b.html"])
+        with self.assertRaises(SystemExit):
+            indexnow.choisir(self.PLAN, pages=["hors-sitemap.html"])
+
+    def test_cle(self):
+        self.assertEqual(len(indexnow.cle()), 32)
 
 
 if __name__ == "__main__":
