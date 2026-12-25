@@ -1710,7 +1710,7 @@ VECU_HTML = """<section class="box" id="vecu"><h2>Vu de l'intérieur : mes cons
 <p>Il peut toujours y avoir un coin où ça circule et où ça se vend. Passe ton chemin : ça peut finir très mal. Si quelqu'un va mal, préviens tout de suite les secouristes ou la sécurité, <a href="#secours">les numéros utiles sont plus bas</a>.</p>
 <h3>Ce que j'en retiens</h3>
 <p>La foule qui s'amuse avec toi. Personne n'est là pour te regarder ni se moquer, et l'ambiance est bonne presque partout.</p>
-<p>En salle, j'ai aussi fait Indochine à l'Accor Arena (Bercy). Le public était plus âgé, très respectueux, et j'ai été surpris de voir à quel point c'était agréable. Deux défauts : le prix de la nourriture, et la fosse sans chaise, donc 3 à 4 heures debout.</p>
+<p>En 2025 toujours, j'ai travaillé à la sécurité d'Indochine à l'Accor Arena (Bercy). Le public était plus âgé, très respectueux, et j'ai été surpris de voir à quel point c'était agréable. Deux défauts : le prix de la nourriture, et la fosse sans chaise, donc 3 à 4 heures debout.</p>
 <p class="small">Témoignage de {editeur}, éditeur de {site}. Il raconte la saison 2025 et n'engage aucun festival : vérifie les règles de l'édition où tu vas.</p>
 </section>"""
 
