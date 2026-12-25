@@ -458,14 +458,16 @@
    "Site de Rocourt, au nord de Liège",
    "Gare d'Ans, puis navettes gratuites vers le festival et le camping outdoor (édition 2026) ; train à prix réduit avec le code du ticket. Infos 2027 pas encore publiées",
    "Camping indoor : train jusqu'à Liège-Guillemins, puis tram jusqu'à Liège Expo (édition 2026) ; navettes gratuites chaque jour vers le festival (2027)",
-   "Camping outdoor : navettes gratuites depuis le centre-ville à l'arrivée et au départ (2027)",
+   "Camping outdoor : navettes gratuites depuis le centre-ville le mercredi et le jeudi, retour le dimanche et le lundi (2027)",
    "Parking à 50 m du camping, à réserver sur la billetterie (2027)"
   ],
   "tips": [
+   "Moins de 16 ans : venir avec un adulte, au festival comme au camping. De 16 à 18 ans : autorisation parentale signée et copie de la carte d'identité des parents (FAQ officielle)",
    "Billets nominatifs",
    "Pass 2 jours épuisés dès mai en 2026 : acheter tôt",
    "Camping ouvert dès 18 h le 30 juin 2027 ; accès camping-car vendu en supplément",
-   "Gourdes vides de 1 L maximum autorisées ; grands sacs à dos interdits"
+   "Gourdes vides de 1 L maximum autorisées ; grands sacs à dos interdits",
+   "Camping : 6 canettes de bière et 6 softs de 50 cl au maximum par personne, pas d'alcool en bouteille (2027)"
   ],
   "official": "https://www.lesardentes.be",
   "sources": [
@@ -1202,7 +1204,7 @@
     "209 €"
    ],
    [
-    "Enfants nés après le 16 juillet 2013",
+    "Enfants nés après le 15 juillet 2013",
     "-50 %, en points de vente physiques seulement"
    ],
    [
@@ -1250,12 +1252,16 @@
    "Voiture : sortie RN12 Carhaix-Plouguer, puis parking fléché selon la provenance"
   ],
   "tips": [
+   "Ouverture des concerts à 14 h 30, le Park et le Jardin dès midi",
+   "Chaque billet doit porter un nom : e-mail au printemps, à remplir avant mi-juin, puis envoi des billets à partir de fin juin (2027)",
    "Le camping du festival est gratuit, avec réservation obligatoire à partir de juin 2027",
    "Les billets PSH ont une billetterie dédiée, avec parking et camping réservés",
    "Le jeudi est épuisé : surveiller l'ouverture des autres billets",
    "Gourde vide autorisée jusqu'à 75 cl, pas en verre",
    "Billet jour : toute sortie est définitive ; les pass 3 et 4 jours permettent de ressortir",
-   "Camping ouvert dès le jeudi à 10 h ; toilettes sèches et douches froides"
+   "Camping ouvert dès le jeudi à 10 h ; toilettes sèches et douches froides",
+   "Pas de revente possible pour un billet payé en plusieurs fois ou avec le Pass Culture",
+   "Compte cashless : activation gratuite jusqu'au 12 juillet, 1 € ensuite"
   ],
   "official": "https://www.vieillescharrues.asso.fr",
   "sources": [
@@ -2017,7 +2023,7 @@
    "2027-07-04"
   ],
   "status": "Dates annoncées",
-  "status_note": "19e édition. Le mercredi 30 juin est une soirée « The Day Before », puis les concerts principaux se tiennent du 1er au 4 juillet. Une offre Fan limitée à 5 000 pass a été lancée en octobre 2026.",
+  "status_note": "19e édition. Le mercredi 30 juin est une soirée « The Day Before », puis les concerts principaux se tiennent du 1er au 4 juillet. Une offre Fan limitée à 5 000 pass a été lancée en octobre 2026. Au 25/12/2026, le site officiel annonce le samedi bientôt complet et 76 % des pass du mercredi vendus.",
   "price_from": 74.0,
   "price_label": "dès 74 € le pass 1 jour (2027)",
   "prices": [
@@ -2083,6 +2089,7 @@
    "Boys Noize (samedi 3 juillet)",
    "DIIV (samedi 3 juillet)",
    "French 79 (samedi 3 juillet)",
+   "Ino Casablanca (samedi 3 juillet)",
    "Nono La Grinta (samedi 3 juillet)",
    "Sam Sauvage (samedi 3 juillet)",
    "The Strokes (dimanche 4 juillet)",
@@ -2091,9 +2098,10 @@
    "Ofenbach (dimanche 4 juillet)",
    "La Fève (dimanche 4 juillet)",
    "Oscar and the Wolf (dimanche 4 juillet)",
-   "Sébastien Tellier (dimanche 4 juillet)"
+   "Sébastien Tellier (dimanche 4 juillet)",
+   "Radio Free Alice (dimanche 4 juillet)"
   ],
-  "lineup_note": "35 artistes annoncés pour 2027 sur le site officiel, jour par jour (relevé du 15/12/2026). Le mercredi 30 juin est la soirée « The Day Before ». D'autres artistes sont à venir. Dub Inc, annoncé au départ, a annulé tous ses concerts de 2027 « pour des raisons personnelles et internes » (TL7 et Tendance Ouest, 15–16/12/2026) : retiré de la liste.",
+  "lineup_note": "36 artistes annoncés pour 2027 sur le site officiel, jour par jour (relevé du 25/12/2026). Le mercredi 30 juin est la soirée « The Day Before ». D'autres artistes sont à venir. Dub Inc, annoncé au départ, a annulé tous ses concerts de 2027 « pour des raisons personnelles et internes » (TL7 et Tendance Ouest, 15–16/12/2026) : retiré de la liste.",
   "about": "Festival normand qui se tient dans le parc du château de Beauregard, près de Caen. Il propose des pass de 1 à 4 jours, avec camping.",
   "access": [
    "Train jusqu'à la gare de Caen, puis tramway ou navette gratuite vers le site",
@@ -2103,10 +2111,14 @@
    "En voiture : suivre le fléchage du parking gratuit, pas « parc de Beauregard » sur le GPS ; stationnement hors parking verbalisé"
   ],
   "tips": [
+   "Interdits : sacs de plus de 20 L, chaises et tabourets, parapluies, drapeaux (2027)",
+   "Moins de 16 ans avec un adulte ; de 16 à 18 ans, autorisation parentale à télécharger sur le site officiel (2027)",
    "Les pass multi-jours sont indivisibles : impossible de céder une journée à quelqu'un d'autre",
    "Avec un pass 1 jour, toute sortie est définitive",
    "Les pass 1, 3 et 4 jours sont disponibles sur l'appli Pass Culture",
-   "Moins de 3 ans interdits ; moins de 12 ans gratuits du jeudi au dimanche (2027)"
+   "Moins de 3 ans interdits ; moins de 12 ans gratuits du jeudi au dimanche (2027)",
+   "Revente sur la bourse officielle, au prix d'origine maximum tant que la journée n'est pas complète",
+   "Camping : tente 2 personnes à 100 €, équipée à 180 €, même prix quelle que soit la durée ; réchauds et gaz interdits (2027)"
   ],
   "official": "https://www.festivalbeauregard.com",
   "sources": [
@@ -4118,10 +4130,6 @@
     "145 €, épuisé"
    ],
    [
-    "Christmas Pack 2027 (quantité limitée)",
-    "199 € au lieu de 229 €"
-   ],
-   [
     "Moins de 12 ans (2027, quantité limitée)",
     "50 € les 3 jours, 20 € le jour"
    ],
@@ -4130,7 +4138,7 @@
     "15 € par personne"
    ]
   ],
-  "prices_note": "Tarifs 2027 relevés sur la billetterie et la FAQ officielles le 22/12/2026. Le Christmas Pack était affiché sur l'accueil du site officiel le 15/12/2026.",
+  "prices_note": "Tarifs 2027 relevés sur la billetterie et la FAQ officielles le 22/12/2026. Les pass 1 jour seront vendus plus tard, une fois les jours de passage annoncés (billetterie officielle, relevé du 25/12/2026).",
   "last_label": "Édition 2026",
   "last_dates": "11 – 13 juillet 2026",
   "lineup": [
@@ -4150,7 +4158,7 @@
    "Bamby",
    "Rnboi"
   ],
-  "lineup_note": "Artistes de l'édition 2027 affichés sur l'accueil du site officiel (relevé du 15/12/2026) ; la suite est à venir. Pour mémoire, 2026 réunissait Aya Nakamura, Gims, Damso, Martin Garrix et Armin van Buuren.",
+  "lineup_note": "Artistes de l'édition 2027 affichés sur l'accueil du site officiel (relevé du 15/12/2026) ; la suite est à venir. Le festival n'a pas encore publié les jours de passage : la presse (Sortir à Paris, JDS) annonce Burna Boy le vendredi 9, Angèle le samedi 10 et Ninho le dimanche 11 juillet. Pour mémoire, 2026 réunissait Aya Nakamura, Gims, Damso, Martin Garrix et Armin van Buuren.",
   "about": "Festival de rap, de pop et d'électro à deux pas de la Méditerranée, créé en 2007 dans les Pyrénées-Orientales. Il se déroule aujourd'hui aux Jardins du Lydia, au Barcarès.",
   "access": [
    "Jardins du Lydia, 66420 Le Barcarès",
@@ -4158,11 +4166,16 @@
    "Def'Camp : accès voiture par la sortie 13 de la RD83, parking réservé aux campeurs (2027)"
   ],
   "tips": [
+   "Ouverture à 16 h, entrée possible jusqu'à 22 h, fin à 2 h (2027)",
+   "Toute sortie est définitive pour la journée en cours",
    "Les pass 3 jours sont moins chers en Blind ou Early : acheter avant l'annonce complète",
    "Vérifier le lieu : le festival n'est plus à Argelès-sur-Mer mais au Barcarès",
    "Consulter la FAQ du festival pour les consignes et l'accès",
    "Gourdes et thermos de 1 L maximum ; verre, canettes, chaises pliantes et grands sacs interdits",
-   "Recharge ton cashless avant le festival"
+   "Recharge ton cashless avant le festival",
+   "Interdit avant 3 ans, déconseillé avant 6 ans ; moins de 16 ans avec un adulte (2027)",
+   "Def'Camp dès 16 ans ; ni véhicule, ni feu, ni animal sur le camping (2027)",
+   "Pass 3 jours payable en 3 fois sans frais, disponible sur le Pass Culture (2027)"
   ],
   "official": "https://www.festival-lesdeferlantes.com/",
   "sources": [
@@ -4189,6 +4202,14 @@
    [
     "Les Déferlantes : billetterie officielle 2027",
     "https://lesdeferlantes.fr/billetterie/"
+   ],
+   [
+    "Sortir à Paris : jours de passage annoncés",
+    "https://www.sortiraparis.com/en/getaways-from-paris/southwest/articles/50320-les-deferlantes-2027-in-le-barcares-six-new-acts-announced"
+   ],
+   [
+    "JDS : Les Déferlantes 2027",
+    "https://www.jds.fr/perpignan/manifestations/festival/festival-les-deferlantes-267239_A"
    ]
   ],
   "visiteurs": null,
@@ -5336,19 +5357,21 @@
   "about": "Rendez-vous de décembre à Rennes consacré à la découverte : le festival programme des artistes émergents des musiques actuelles, avec des concerts publics et un volet professionnel (rencontres, conférences-concerts).",
   "access": [
    "Parc Expo à Bruz, à une dizaine de kilomètres du centre de Rennes (édition 2025)",
-   "Consulter l'itinéraire et les navettes sur le site officiel pour l'édition 2026",
+   "Navettes en 2026 : jeudi de 19 h à 3 h 30, vendredi et samedi de 19 h 20 à 7 h 30, un départ toutes les 5 à 10 min",
    "Navettes STAR depuis l'esplanade Charles-de-Gaulle vers le Parc Expo, au tarif STAR (1,70 € le trajet, 3,40 € l'aller-retour) (édition 2026)",
    "Vendredi et samedi, 6 lignes directes entre le Parc Expo et 25 communes de Rennes Métropole (édition 2026)",
    "Parkings relais aux terminus des métros A et B ; parking du Parc Expo par la 2x2 voies Rennes – Redon, porte A",
    "TER Bretagne : aller-retour à 19 € depuis toute gare bretonne (édition 2026)",
-   "À vélo : environ 35 minutes depuis Rennes, parking vélo surveillé toute la nuit au Parc Expo"
+   "À vélo : environ 35 minutes depuis Rennes, parking vélo surveillé toute la nuit au Parc Expo",
+   "Lignes directes vers les communes de Rennes Métropole : retours du Parc Expo à 4 h 15, 5 h 30 et 6 h 45 (2026)"
   ],
   "tips": [
    "Décembre en Bretagne : prévoir des vêtements chauds, une partie des trajets se fait à pied entre les lieux",
    "Vérifier quel lieu accueille quel concert avant de réserver : l'événement se répartit sur plusieurs salles",
    "Toute sortie du Parc Expo est définitive ; sacs de plus de 35 L, verre, canettes et alcool interdits",
    "Mineurs non accompagnés : autorisation parentale exigée",
-   "Bouchons d'oreilles gratuits au stand prévention et aux bars"
+   "Bouchons d'oreilles gratuits au stand prévention et aux bars",
+   "Nourriture, gourdes et bagages interdits à l'entrée (2026)"
   ],
   "official": "https://www.lestrans.com",
   "sources": [
@@ -6746,7 +6769,7 @@
   "short": "",
   "region": "Bretagne",
   "venue": "Prairie de Landaoudec, Crozon",
-  "maps_q": "Prairie de Landaoudec, Crozon Crozon",
+  "maps_q": "Festival du Bout du Monde, rue de la Rade, 29160 Lanvéoc",
   "genres": [
    "Musiques du monde",
    "Pop",
@@ -6824,16 +6847,21 @@
    "Navettes à 2 € entre les communes de la presqu'île (Camaret, Lanvéoc, Telgruc, Le Fret) et le site, pendant les concerts",
    "Parkings à côté du site dès le vendredi 7 h ; camping-cars et vans acceptés sur des parkings réservés",
    "Une seule route mène à la presqu'île de Crozon : partir tôt le vendredi ; site rue de la Rade à Lanvéoc",
-   "Parkings gratuits à côté du site, ouverts le vendredi dès 7 h, avec places PMR et motos (édition 2027)"
+   "Parkings gratuits à côté du site, ouverts le vendredi dès 7 h, avec places PMR et motos (édition 2027)",
+   "Adresse à donner au GPS : rue de la Rade, 29160 Lanvéoc, au rond-point du Poteau (site officiel)"
   ],
   "tips": [
+   "Concerts ouverts le vendredi de 15 h à 2 h 30, le samedi et le dimanche de 14 h 30 à 3 h 30 (2027)",
+   "Billet 1 jour : toute sortie est définitive (2027)",
    "Le camping est gratuit et sans réservation, avec une zone plus calme pour les nuits",
    "Paiement en « Gwenneg » sur bracelet ou carte, rechargeable en ligne : il n'y a pas de distributeur sur le site",
    "Gourde acceptée vide à l'entrée ; verre et alcool extérieur interdits",
    "Une crêpe offerte à chaque festivalier venu à vélo",
    "Camping gratuit avec le billet, du vendredi 8 h au lundi midi, seulement pour les jours du billet ; espace familles séparé",
    "Consignes gratuites à l'entrée du camping et de l'espace concerts",
-   "Paiement Gwenneg : crée ton compte en ligne avec ton numéro de billet pour te faire rembourser le solde ; le support de l'an dernier ne marche plus"
+   "Paiement Gwenneg : crée ton compte en ligne avec ton numéro de billet pour te faire rembourser le solde ; le support de l'an dernier ne marche plus",
+   "Revente officielle sur Reelax Tickets",
+   "Entrée gratuite avant 12 ans : apporte une pièce d'identité de l'enfant"
   ],
   "official": "https://www.festivalduboutdumonde.com/",
   "sources": [
@@ -6893,8 +6921,8 @@
   "city": "Crozon",
   "country": "France",
   "geo": [
-   48.2396,
-   -4.4679
+   48.2765,
+   -4.4939
   ],
   "lineup_edition": "2027",
   "liens": [
@@ -6997,11 +7025,28 @@
    "2027-07-25"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 confirmées par l'organisateur : deux week-ends, du 16 au 18 juillet et du 23 au 25 juillet 2027, au domaine De Schorre à Boom. Calendrier officiel des ventes : préinscription ouverte (obligatoire pour acheter), packages Global Journey le samedi 30 janvier 2027, prévente mondiale le samedi 6 février et vente générale le samedi 13 février 2027, chaque fois à 17 h (heure de Bruxelles).",
+  "status_note": "Dates 2027 confirmées par l'organisateur : deux week-ends, du 16 au 18 juillet et du 23 au 25 juillet 2027, au domaine De Schorre à Boom. Calendrier officiel des ventes : préinscription ouverte (obligatoire pour acheter), packages Global Journey le samedi 30 janvier 2027, prévente mondiale le samedi 6 février et vente générale le samedi 13 février 2027, chaque fois à 17 h (heure de Bruxelles). Une vente réservée aux habitants de Boom, Rumst et de la région du Rupel ouvre avant, le vendredi 29 janvier (Paris Match Belgique, 19/11/2026).",
   "price_from": null,
   "price_label": "Voir la billetterie officielle",
-  "prices": [],
-  "prices_note": "Tarifs 2027 pas encore publiés sur le site officiel (relevé du 5 décembre 2026) : ils seront visibles au moment des ventes, réservées aux préinscrits.",
+  "prices": [
+   [
+    "Billet 1 jour, prévente du 6 février (2027, selon la presse)",
+    "144 €"
+   ],
+   [
+    "Billet 1 jour, vente générale du 13 février (2027, selon la presse)",
+    "159 €"
+   ],
+   [
+    "Week-end 3 jours, prévente du 6 février (2027, selon la presse)",
+    "335 €"
+   ],
+   [
+    "Week-end 3 jours, vente générale du 13 février (2027, selon la presse)",
+    "410 €"
+   ]
+  ],
+  "prices_note": "Prix 2027 donnés par The Brussels Times et le magazine JFK, relevés le 25/12/2026. Au 5 décembre, le site officiel ne les affichait pas encore : ils seront visibles au moment des ventes, réservées aux préinscrits.",
   "last_label": "",
   "last_dates": "",
   "lineup": [],
@@ -7046,6 +7091,18 @@
    [
     "EDMTunes : horaires 2026 (18/06/2026)",
     "https://www.edmtunes.com/2026/06/18/tomorrowland-2026-full-lineup-timetable-revealed-for-consciencia/"
+   ],
+   [
+    "Paris Match Belgique : ouverture de la billetterie 2027 (19/11/2026)",
+    "https://www.parismatch.be/culture/musique/2026/11/19/voici-quand-la-billetterie-de-tomorrowland-2027-ouvrira-OJOST73JFVHT3GN4G3XEF65NRA/"
+   ],
+   [
+    "The Brussels Times : ventes et prix 2027",
+    "https://www.brusselstimes.com/2414356/tomorrowland-2027-everything-you-need-to-know-about-ticket-sales-in-belgium"
+   ],
+   [
+    "JFK : prix des billets 2027",
+    "https://jfk.nl/news/tomorrowland-2027-tickets-prijzen-voorverkoop-inschrijven/"
    ]
   ],
   "visiteurs": null,
@@ -8056,11 +8113,20 @@
     "gratuit"
    ]
   ],
-  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur la billetterie officielle (relevé du 22/12/2026). Billetterie PSH et Pass Culture annoncées « à venir ».",
+  "prices_note": "Tarifs de l'édition 2027, hors frais de location, publiés sur la billetterie officielle (relevé du 22/12/2026). La billetterie pour les personnes en situation de handicap est ouverte ; le Pass Culture est annoncé « à venir » (relevé du 25/12/2026).",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Hubert-Félix Thiéfaine (vendredi 30 juillet)",
+   "Bernard Lavilliers (samedi 31 juillet)",
+   "La Rue Kétanou (vendredi 30 juillet)",
+   "Dominique A (samedi 31 juillet)",
+   "Ben PLG (samedi 31 juillet)",
+   "Burning Heads (vendredi 30 juillet)",
+   "Tramhaus (samedi 31 juillet)",
+   "Tagada Jones"
+  ],
+  "lineup_note": "Huit premiers noms de l'édition 2027, annoncés le 12 décembre 2026 (site officiel et Les Infos du Pays Gallo). Jours d'après les pages des artistes sur le site officiel (relevé du 25/12/2026). Celle de Tagada Jones porte une date qui ne correspond pas à 2027 : son jour n'est pas repris ici.",
   "about": "Festival de rock et de musiques actuelles organisé par l'association Aux Arts Etc à Malestroit, dans le Morbihan, sur l'espace Maurice Melois. Deux soirées fin juillet, un camping réservé aux festivaliers et une démarche de développement durable mise en avant (transports en commun, tri des déchets).",
   "access": [
    "En train : gare de Vannes (2 h 30 depuis Paris) puis bus BreizhGo n°4 jusqu'à Malestroit, ou gare de Redon puis bus BreizhGo n°12 (via La Gacilly)",
@@ -8096,6 +8162,14 @@
    [
     "Au Pont du Rock : accessibilité",
     "https://aupontdurock.com/acces-handicape/"
+   ],
+   [
+    "Au Pont du Rock : programmation 2027",
+    "https://aupontdurock.com/programme/"
+   ],
+   [
+    "Les Infos du Pays Gallo : les huit premiers noms 2027 (12/12/2026)",
+    "https://www.lesinfosdupaysgallo.com/2026/12/12/malestroit-au-pont-du-rock-2027-thiefaine-fera-ses-adieux-lavilliers-sera-de-retour-sur-scene/"
    ]
   ],
   "visiteurs": null,
@@ -8176,7 +8250,8 @@
     ]
    }
   ],
-  "exemples_note": "Prix du site officiel au 22/12/2026, hors frais de location. Le trajet en car coûte 2 € avant 26 ans. Repas et boissons non compris."
+  "exemples_note": "Prix du site officiel au 22/12/2026, hors frais de location. Le trajet en car coûte 2 € avant 26 ans. Repas et boissons non compris.",
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -11668,16 +11743,16 @@
   "last_label": "",
   "last_dates": "",
   "lineup": [
-   "Black Eyed Peas",
-   "UB40",
-   "Paul Kalkbrenner",
-   "PLK",
-   "Hoshi",
-   "Lost Frequencies",
-   "Suzane",
-   "Mosimann"
+   "Black Eyed Peas (dimanche 8 août)",
+   "UB40 (samedi 7 août)",
+   "Paul Kalkbrenner (samedi 7 août)",
+   "PLK (vendredi 6 août)",
+   "Hoshi (vendredi 6 août)",
+   "Lost Frequencies (vendredi 6 août)",
+   "Suzane (dimanche 8 août)",
+   "Mosimann (samedi 7 août)"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 (6–8 août) affichés sur le site officiel de l'étape de Landerneau, sans répartition par jour (relevé du 12/12/2026).",
+  "lineup_note": "Premiers noms de l'édition 2027 (6–8 août) avec leur jour, d'après la page Programmation du site officiel de l'étape de Landerneau (relevé du 25/12/2026).",
   "about": "Festival breton qui se tient dans deux villes : Landerneau (Finistère) et Saint-Nolff (Morbihan).",
   "access": [
    "Le site, les jardins de la Palud au bord de l'Élorn, est à environ 5 minutes à pied de la gare de Landerneau et du centre-ville.",
@@ -11708,6 +11783,10 @@
    [
     "Office de tourisme Landerneau-Daoulas",
     "https://www.tourisme-landerneau-daoulas.fr/en/agenda-animations-evenements/evenements-temps-forts/fete-du-bruit-landerneau/"
+   ],
+   [
+    "Fête du Bruit Landerneau : programmation 2027 par jour",
+    "https://landerneau.festival-fetedubruit.com/programmation/"
    ]
   ],
   "visiteurs": null,
@@ -18390,7 +18469,9 @@
    "Les premiers pass 3 jours partent vite : surveille les ouvertures de billetterie annoncées sur le site et les réseaux officiels",
    "Public très jeune : 84 % des festivaliers 2026 avaient moins de 30 ans selon le bilan publié",
    "Entre deux éditions, le site officiel ne montre que sa page d'accueil : les infos pratiques 2027 seront publiées plus tard",
-   "Accès interdit avant 3 ans et déconseillé de 3 à 6 ans ; jusqu'à 14 ans, venir avec un adulte (2027)"
+   "Accès interdit avant 3 ans et déconseillé de 3 à 6 ans ; jusqu'à 14 ans, venir avec un adulte (2027)",
+   "De 14 à 16 ans, une autorisation parentale peut être demandée au contrôle du billet (2027)",
+   "Pas de remboursement si un artiste annule de son côté (billetterie 2027)"
   ],
   "official": "https://rosefestival.fr",
   "sources": [
@@ -19110,9 +19191,13 @@
    "Parking PMR gratuit sur réservation obligatoire, rue de l'Artisanat, avec dépose-minute (2027)"
   ],
   "tips": [
+   "Ouverture des portes à 14 h le vendredi, 12 h le samedi et le dimanche (2027)",
+   "Sacs de plus de 15 L ou 45 cm interdits ; seules les gourdes vides entrent, avec des fontaines à eau sur place",
    "Ajouter ses billets au portefeuille du téléphone via l'appli Ticketmaster pour éviter les soucis de réseau à l'entrée",
    "Paiement cashless sur le site",
-   "Revente et rachat de billets via la page officielle « Revendre/Racheter »"
+   "Revente et rachat de billets via la page officielle « Revendre/Racheter »",
+   "Casiers à l'entrée : 7, 9 ou 12 € par jour selon la taille",
+   "Revente officielle au prix d'origine maximum"
   ],
   "official": "https://lessolidarites.be/",
   "sources": [
@@ -19143,6 +19228,10 @@
    [
     "Info-lux : tarif jour 2026",
     "https://www.info-lux.com/les-solidarites-2026-namur-festival-programmation/"
+   ],
+   [
+    "Les Solidarités : sécurité et objets interdits",
+    "https://lessolidarites.be/securite/"
    ]
   ],
   "liens": [
@@ -20285,28 +20374,35 @@
   "last_label": "Édition 2026",
   "last_dates": "10 au 12 juillet 2026",
   "lineup": [
-   "Suzane",
+   "Suzane (dimanche 11 juillet)",
    "Jean-Louis Aubert",
-   "MC Solaar & Youssoupha, Supersonic Social Club",
-   "MEUTE",
-   "ENSEMBLE !!!",
-   "Camille",
-   "Luiza"
+   "MC Solaar & Youssoupha, Supersonic Social Club (dimanche 11 juillet)",
+   "MEUTE (vendredi 9 juillet)",
+   "Pierre de Maere (samedi 10 juillet)",
+   "Typh Barrow (vendredi 9 juillet)",
+   "Camille (samedi 10 juillet)",
+   "Luiza (dimanche 11 juillet)",
+   "ENSEMBLE !!!"
   ],
-  "lineup_note": "Premiers noms de l'édition 2027 (20 ans du festival), dans l'ordre de la rubrique « À l'affiche » du site officiel (relevé du 15/12/2026). Selon la DH (30 novembre 2026), MEUTE joue le vendredi 9 juillet et Suzane le dimanche 11 juillet. Le reste de l'affiche n'est pas encore annoncé. Pour mémoire, l'édition 2026 accueillait Julien Doré, Nile Rodgers & Chic et Vanessa Paradis.",
+  "lineup_note": "Premiers noms de l'édition 2027 (20 ans du festival), d'après la rubrique « À l'affiche » du site officiel (relevé du 25/12/2026). Jours de passage d'après L'Avenir (9 et 15 décembre 2026) et la DH (30 novembre 2026). La suite de l'affiche est annoncée pour les prochaines semaines. Pour mémoire, l'édition 2026 accueillait Julien Doré, Nile Rodgers & Chic et Vanessa Paradis.",
   "about": "Festival familial et écoresponsable installé dans le parc du château d'Enghien, à mi-chemin entre Bruxelles et Mons. Les concerts de chanson, pop et musiques du monde y côtoient une vingtaine d'univers à explorer (spectacles, animations pour enfants, Jardins Divers) et plusieurs campings, dont un réservé aux familles.",
   "access": [
    "En train : gare d'Enghien, avec une navette gratuite vers les campings",
    "À vélo : départs groupés et parkings vélos organisés par le festival",
-   "En voiture : parking payant à réserver à part sur la billetterie ; covoiturage encouragé"
+   "En voiture : parking payant à réserver à part sur la billetterie ; covoiturage encouragé",
+   "Retour vers Bruxelles en bus depuis la gare d'Enghien : 1 h 30 vendredi et samedi, 0 h 30 dimanche, arrêts Montgomery et Gare Centrale (2026)",
+   "LaSemo Express entre les parkings et le festival : 6 € le jour, 12 € les 3 jours, gratuit pour les enfants (2026)"
   ],
   "tips": [
+   "Site ouvert le vendredi de 14 h à 2 h 30 (2026)",
    "Le billet festival ne comprend ni le camping, ni le parking, ni la navette",
    "Paiement sur place uniquement en cashless : le solde restant se fait rembourser après le festival",
    "Cinq campings au choix (festif, calme, cocon, famille, van) selon le rythme de nuit souhaité",
    "Une équipe accessibilité en chasubles bleues accompagne les personnes à besoins spécifiques ; les bus et navettes ne sont pas accessibles en fauteuil",
    "Chiens interdits (sauf chiens d'assistance) ; verre, vélos, drones et tentes interdits sur la plaine (2026)",
-   "Gourdes d'eau autorisées ; casques anti-bruit pour enfants prêtés au stand info contre une pièce d'identité (2026)"
+   "Gourdes d'eau autorisées ; casques anti-bruit pour enfants prêtés au stand info contre une pièce d'identité (2026)",
+   "Campings ouverts du jeudi 15 h au lundi 12 h, le festif dès 17 h 30 (2026) ; 12 canettes de 33 cl ou 8 de 50 cl par personne",
+   "Pique-nique autorisé dans des boîtes réutilisables (2026)"
   ],
   "official": "https://www.lasemo.be/",
   "sources": [
@@ -20349,6 +20445,14 @@
    [
     "LaSemo : billetterie officielle 2027, parkings",
     "https://shop.lasemo.be/a51a3d0db0514d03832dcb013dcaa939/parking"
+   ],
+   [
+    "L'Avenir : Typh Barrow et Pierre de Maere à LaSemo (15/12/2026)",
+    "https://www.lavenir.net/culture/festival/2026/12/15/typh-barrow-et-pierre-de-maere-en-concert-au-festival-lasemo-2027-UJ74IDBE4RBWRMKFZR6N5R5UUA/"
+   ],
+   [
+    "L'Avenir : Luiza et Camille à LaSemo (09/12/2026)",
+    "https://www.lavenir.net/regions/wallonie-picarde/enghien/2026/12/09/deux-voix-feminines-deux-univers-luiza-et-camille-rejoignent-lasemo-pour-ses-20-ans-6WBJMQ72RVARZCT54IE7RDVGTI/"
    ]
   ],
   "liens": [
