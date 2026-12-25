@@ -1,6 +1,6 @@
 # Contrôle des données
 
-Écrit par `python src/controle.py` le 24/12/2026. Ne pas modifier à la main.
+Écrit par `python src/controle.py` le 25/12/2026. Ne pas modifier à la main.
 
 174 fiches. Erreurs : 0. Alertes : 2. À suivre : 76.
 
