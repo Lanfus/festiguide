@@ -1472,6 +1472,8 @@ def build(fests):
         chips = P.lineup_html(sys.modules[__name__], f)
         acc = "".join(f"<li>{esc(a)}</li>" for a in (f.get("access") or [])) or "<li>Voir le site officiel.</li>"
         tips = "".join(f"<li>{esc(a)}</li>" for a in (f.get("tips") or [])) or "<li>Rien de particulier à signaler.</li>"
+        if f["slug"] in VECU_FESTIVALS:
+            tips = f'<li>L\'éditeur de {SITE} y a travaillé à la sécurité en 2025 : <a href="{GUIDE_SLUG}#vecu">ses conseils</a></li>' + tips
         src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in (f.get("sources") or []))
         # Liens utiles : les plans officiels vont dans « Plan et localisation » (lien, jamais recopiés), le reste dans « Y aller »
         liens = f.get("liens") or []
@@ -1690,6 +1692,29 @@ GUIDE_SOURCES = [
 ]
 
 
+# Vécu de l'éditeur, raconté par lui le 25/12/2026 : n'y ajouter que ce qu'il dit lui-même
+VECU_FESTIVALS = ("solidays", "we-love-green", "peacock-society", "dream-nation", "yardland-festival")
+VECU_HTML = """<section class="box" id="vecu"><h2>Vu de l'intérieur : mes conseils après une saison à la sécurité</h2>
+<p>En 2025, j'ai travaillé à la sécurité de {festivals}, sur toutes leurs dates. Voici ce que j'aurais aimé savoir avant d'y mettre les pieds, pour y travailler ou pour faire la fête.</p>
+<h3>Le retour se prépare avant l'aller</h3>
+<p>J'y allais en voiture, garé dans un parking privé ou dans la rue, avec au moins 30 minutes d'avance. Le plus long, c'est de repartir. En quittant le site un peu avant la fin, tu peux gagner 30 à 45 minutes de bouchons.</p>
+<h3>Les files d'attente</h3>
+<p>À l'entrée, j'ai vu des files avancer à un rythme correct. Le bar va vite, les toilettes hommes aussi. Côté femmes, il y a très souvent la queue : n'attends pas le dernier moment.</p>
+<h3>Le budget sur place</h3>
+<p>Compte au moins deux fois le prix d'un supermarché pour manger et boire.</p>
+<h3>Tes affaires</h3>
+<p>Personne ne les surveillera à ta place. Prends le strict minimum et attache ton téléphone à toi. Il te faut de quoi payer à manger, appeler et demander de l'aide. La carte est acceptée, et une montre connectée peut suffire.</p>
+<h3>Viens avec quelqu'un</h3>
+<p>Restez ensemble. En cas de problème, cette personne pourra t'aider ou aller chercher du secours.</p>
+<h3>La drogue</h3>
+<p>Il peut toujours y avoir un coin où ça circule et où ça se vend. Passe ton chemin : ça peut finir très mal. Si quelqu'un va mal, préviens tout de suite les secouristes ou la sécurité, <a href="#secours">les numéros utiles sont plus bas</a>.</p>
+<h3>Ce que j'en retiens</h3>
+<p>La foule qui s'amuse avec toi. Personne n'est là pour te regarder ni se moquer, et l'ambiance est bonne presque partout.</p>
+<p>En salle, j'ai aussi fait Indochine à l'Accor Arena (Bercy). Le public était plus âgé, très respectueux, et j'ai été surpris de voir à quel point c'était agréable. Deux défauts : le prix de la nourriture, et la fosse sans chaise, donc 3 à 4 heures debout.</p>
+<p class="small">Témoignage de {editeur}, éditeur de {site}. Il raconte la saison 2025 et n'engage aucun festival : vérifie les règles de l'édition où tu vas.</p>
+</section>"""
+
+
 def build_guide(fests):
     """Guide pratique : uniquement des règles sourcées (liste GUIDE_SOURCES) et des réflexes de bon sens.
     Les exemples de festivals viennent de festivals.json, rien n'est inventé."""
@@ -1701,6 +1726,9 @@ def build_guide(fests):
     ex_chaleur = "".join(f'<p>Ce n\'est pas théorique : {lien(f)} — {esc(f["status_note"])}</p>' for f in canicule[:1])
     temoin = (f'<blockquote class="temoin"><p>{esc(GUIDE_TEMOIGNAGE)}</p><footer>— {EDITEUR}, sécurité événementielle en festival</footer></blockquote>'
               if GUIDE_TEMOIGNAGE else "")
+    par_slug = {f["slug"]: f for f in fests}
+    noms = [lien(par_slug[s]) for s in VECU_FESTIVALS if s in par_slug]
+    vecu = VECU_HTML.format(festivals=", ".join(noms[:-1]) + " et " + noms[-1], editeur=EDITEUR, site=SITE)
     src = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}{EXT}</a></li>' for t, u in GUIDE_SOURCES)
     url = f"{BASE_URL}/{GUIDE_SLUG}"
     title = "Sécurité en festival : billets, bruit, chaleur | " + SITE
@@ -1718,9 +1746,11 @@ def build_guide(fests):
 <p class="lead">Acheter un billet sans se faire avoir, passer l'entrée sans perdre une heure, tenir plusieurs jours au soleil et devant les enceintes. Chaque règle citée renvoie à sa source officielle, en bas de page.</p></div>
 {temoin}
 <nav class="toc" aria-label="Sommaire"><ol>
-<li><a href="#billets">Billets</a></li><li><a href="#entree">Entrée et fouilles</a></li><li><a href="#bruit">Bruit</a></li>
+<li><a href="#vecu">Vu de l'intérieur</a></li><li><a href="#billets">Billets</a></li><li><a href="#entree">Entrée et fouilles</a></li><li><a href="#bruit">Bruit</a></li>
 <li><a href="#chaleur">Chaleur</a></li><li><a href="#secours">Malaise, alcool, drogues</a></li><li><a href="#sac">Le sac</a></li>
 </ol></nav>
+
+{vecu}
 
 <section class="box" id="billets"><h2>1. Billets : seulement l'officiel</h2>
 <p>Achète sur la billetterie officielle du festival ou sur sa plateforme de revente officielle. Chaque fiche {SITE} renvoie vers le site officiel, jamais vers un revendeur.</p>
