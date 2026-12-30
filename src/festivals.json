@@ -15468,8 +15468,15 @@
   "prices_note": "Tarifs de l'édition 2027 relevés sur la billetterie officielle (Weeztix) : frais de service et de paiement inclus.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Europe (jeudi 5 août)",
+   "Architects (vendredi 6 août)",
+   "The Cult (samedi 7 août)",
+   "Mercyful Fate (dimanche 8 août)",
+   "Skillet (vendredi 6 août)",
+   "Cavalera (samedi 7 août)"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 (jour indiqué) relevés sur la page Line-up du site officiel le 30/12/2026 ; le site annonce 120 groupes.",
   "about": "Festival de metal à Courtrai. Il est organisé par Apache Productions. Le camping officiel s'appelle Graveyard.",
   "access": [
    "Site de la Lange Munte, Bad Godesberglaan 22, 8500 Courtrai (Kortrijk)",
@@ -15499,6 +15506,10 @@
    [
     "Alcatraz : historique des line-ups",
     "https://www.alcatraz.be/en/history"
+   ],
+   [
+    "Alcatraz : line-up 2027",
+    "https://www.alcatraz.be/fr/line-up"
    ]
   ],
   "visiteurs": null,
@@ -15516,7 +15527,8 @@
   "geo": [
    50.8276,
    3.266
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
