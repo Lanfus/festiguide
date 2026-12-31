@@ -10959,7 +10959,7 @@
    "2027-01-31"
   ],
   "status": "Dates annoncées",
-  "status_note": "Dates 2027 données par le site officiel. Le thème 2027, « Galaxies Beethoven », est cité par un guide touristique.",
+  "status_note": "Dates 2027 données par le site officiel. Thème 2027 « Galaxies Beethoven » (bicentenaire de la mort du compositeur) confirmé par l'agenda de Nantes Métropole ; environ 300 concerts annoncés et 97 000 places en vente au lieu des 140 000 habituelles (Nantes Métropole, relu le 29/12/2026).",
   "price_from": 2.0,
   "price_label": "de 2 à 39 € le concert (2027)",
   "prices": [
@@ -10983,8 +10983,10 @@
   "prices_note": "Tarifs de l'édition 2027 publiés sur la page billetterie officielle. Billetterie ouverte le samedi 5 décembre 2026 à 9 h.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Vanessa Wagner (pianiste, artiste invitée)"
+  ],
+  "lineup_note": "Seule artiste nommée pour l'édition 2027 par Nantes Métropole (article du 26/11/2026, relu le 29/12/2026). Le programme complet des quelque 300 concerts est sur follejournee.fr.",
   "about": "Festival de musique classique à Nantes. 33e édition en 2027. L'édition 2027 a pour thème « Galaxies Beethoven ». Les concerts ont lieu à la Cité des Congrès, chacun avec son propre tarif, de 2 à 39 €.",
   "access": [
    "Concerts à la Cité des Congrès de Nantes, plus quelques salles en ville (Conservatoire, Théâtre Graslin)",
@@ -11027,6 +11029,18 @@
    [
     "La Folle Journée : FAQ 2027",
     "https://www.follejournee.fr/fr/page/faq-1"
+   ],
+   [
+    "Nantes Métropole : Vanessa Wagner et la Folle Journée 2027",
+    "https://metropole.nantes.fr/actualites/la-pianiste-vanessa-wagner-se-confie-sur-la-folle-journee-2027"
+   ],
+   [
+    "Nantes Métropole : hommage à Beethoven (jauge 2027)",
+    "https://metropole.nantes.fr/actualites/a-la-folle-journee-de-nantes-2027-un-hommage-a-beethoven"
+   ],
+   [
+    "Agenda Nantes Métropole : thème « Galaxies Beethoven »",
+    "https://metropole.nantes.fr/que-faire-a-nantes/agenda/la-folle-journee-de-nantes-2027-ouverture-billetterie-le-5-decembre"
    ]
   ],
   "visiteurs": null,
@@ -11068,7 +11082,8 @@
   "geo": [
    47.2382,
    -1.5603
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
@@ -12921,11 +12936,21 @@
     "340 € (1 jour), 950 € (4 jours), 1 125 € (7 jours) : épuisées"
    ]
   ],
-  "prices_note": "Tarifs 2027 de la boutique officielle (relevé du 15/12/2026), forfait de remontées mécaniques compris, hors envoi du bracelet (à partir de 15 €). La MainStage ouvre du mardi au vendredi. Réservé aux 18 ans et plus. Des packages avec hébergement se vendent à part.",
+  "prices_note": "Tarifs 2027 de la boutique officielle (relevé du 15/12/2026), forfait de remontées mécaniques compris, hors envoi du bracelet (à partir de 15 €). La MainStage ouvre du mardi au vendredi. Réservé aux 18 ans et plus. Les packages 4 et 7 jours avec hébergement sont épuisés (site officiel, relu le 28/12/2026) ; les pass 1, 4 et 7 jours restent en vente.",
   "last_label": "",
   "last_dates": "",
-  "lineup": [],
-  "lineup_note": "",
+  "lineup": [
+   "Nico Moreno",
+   "Space 92",
+   "Dimitri Vegas & Like Mike",
+   "Lost Frequencies",
+   "Hannah Laing",
+   "Korolova",
+   "Miss Monique",
+   "Novah",
+   "ELFIGO"
+  ],
+  "lineup_note": "Premiers noms de l'édition 2027 annoncés par Tomorrowland le 10/11/2026 (article officiel, relu le 28/12/2026), dans l'ordre de l'annonce. Plus de 150 artistes sont attendus ; la programmation complète par jour est sur la page Line-up du site officiel.",
   "about": "Version hivernale de Tomorrowland : une semaine de musique électronique à la montagne, à l'Alpe d'Huez.",
   "access": [
    "Train jusqu'à la gare de Grenoble, puis environ 90 minutes de bus ou de taxi jusqu'à l'Alpe d'Huez",
@@ -12964,6 +12989,10 @@
    [
     "Boutique officielle : pass festival 2027",
     "https://shop.paylogic.com/1ce33bde59d4424485a94e36e38e1254/tickets-festival"
+   ],
+   [
+    "Tomorrowland : thème et premiers artistes 2027 (10/11/2026)",
+    "https://www.tomorrowland.com/article/tomorrowland-winter-2027-theme-and-first-names/"
    ]
   ],
   "visiteurs": null,
@@ -12997,7 +13026,8 @@
   "geo": [
    45.0972,
    6.0813
-  ]
+  ],
+  "lineup_edition": "2027"
  },
  {
   "short": "",
