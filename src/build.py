@@ -1372,7 +1372,8 @@ def build(fests):
         f"Festivals de musique {an} : dates et prix | {SITE}" if an else f"{len(fests)} festivals de musique : dates, prix | {SITE}",
         f"{len(fests)} festivals et concerts en France et en Belgique classés par date : dates 2027, lieu, prix, line-up, accès et site officiel. Rock, électro, rap, jazz.",
         f"{BASE_URL}/",
-        extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
+        # Validation Bing Webmaster Tools : à garder en ligne, sinon Bing retire l'accès
+        extra='<meta name="msvalidate.01" content="2E24F25867DDFE24180E3C5AF7DFE87C" />\n<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
             {"@type": "WebSite", "@id": BASE_URL + "/#site", "name": SITE, "url": BASE_URL + "/", "inLanguage": "fr-FR", "description": "Guide gratuit des festivals de musique en France et en Belgique.", "publisher": {"@id": BASE_URL + "/#editeur"}},
             {"@type": "Organization", "@id": BASE_URL + "/#editeur", "name": SITE, "url": BASE_URL + "/", "logo": BASE_URL + "/favicon.svg", "email": CONTACT}]}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
     idx += f'''<main id="contenu">

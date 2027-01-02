@@ -204,6 +204,9 @@ class Pages(unittest.TestCase):
     def test_verification_google_gardee(self):
         self.assertEqual(P["index.html"].count("google-site-verification"), 2)
 
+    def test_verification_bing_gardee(self):
+        self.assertEqual(P["index.html"].count('<meta name="msvalidate.01" content="2E24F25867DDFE24180E3C5AF7DFE87C" />'), 1)
+
     def test_sitemap(self):
         s = (R / "sitemap.xml").read_text(encoding="utf-8")
         for n in ("explorer.html", "artistes.html", "guide-festival.html", "a-propos.html"):
